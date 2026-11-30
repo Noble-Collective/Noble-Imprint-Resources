@@ -2794,39 +2794,37 @@ Now the first covenant had regulations for worship and also an earthly sanctuary
 #### A Sacrifice of Nobler Name
 ##### VERSE 1
 
-Not all the blood of beasts  
-On Jewish altars slain,  
-Could give the guilty conscience peace,  
-Or wash away the stain:
+Jesus, my great High Priest,
+Offered his blood and died;
+My guilty conscience seeks
+No sacrifice beside.
+His pow'rful blood did once atone,
+And now it pleads before the throne.
 
 ##### VERSE 2
 
-But Christ, the heavenly Lamb,  
-Takes all our sins away,  
-A sacrifice of nobler name  
-And richer blood than they.
-
+To Christ, my substitute,
+will I commit my cause;
+he answers and fulfills
+his Father's broken laws.
+Behold my soul at freedom set—
+my Jesus paid the dreadful debt!
 ##### VERSE 3
 
-My faith would lay her hand  
-On that dear head of Thine,  
-While like a penitent I stand,  
-And there confess my sin.
-
+My advocate appears
+for my defense on high;
+a gracious Father hears
+and lays his thunder by.
+Not all that hell or sin can say
+shall turn his heart, his love, away.
 ##### VERSE 4
 
-My soul looks back to see  
-The burdens Thou didst bear,  
-When hanging on the cursèd tree,  
-And hopes her guilt was there.
-
-##### VERSE 5
-
-Believing, we rejoice  
-To see the curse remove;  
-We bless the Lamb with cheerful voice,  
-And sing His bleeding love.
-
+Should all the hosts of death
+and pow'rs of hell unknown
+put their most dreadful forms
+of rage and mischief on,
+I shall be safe, for Christ displays
+superior pow'r and guardian grace.
 << Isaac Watts, "Not All the Blood of Beasts" 
 
 ### HISTORIC WITNESS
