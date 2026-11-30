@@ -2968,18 +2968,39 @@ _Christ offered himself alone_. He put away sin by the sacrifice of _himself;_ n
 
 ### POETICAL VERSE
 
-#### Title From the Poem
+#### By Him, Our Sacrifice and Priest
 
 <Poem>
 
-The veil is rent! Lo! Jesus stands
+The veil is rent: our souls draw near
+Unto the throne of grace;
+The merits of the Lord appear,
+They fill the holy place.
+
+His precious blood avails us there
+As we approach the throne;
+And His own wounds in heaven declare
+The atoning work is done.
+
+'Tis finished: here our souls have rest,
+His work can never fail;
+By Him, our Sacrifice and Priest,
+We pass within the veil.
+
+Within the holiest of all,
+Cleansed by His precious blood,
+Before the throne we prostrate fall,
+And worship Thee, O God.
+
+Boldly the heart and voice we raise,
+His blood, His name, our plea;
+Assured our prayers and songs of praise
+Ascend, by Christ, to Thee.
 
 
 </Poem>
 
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
+<< James George Deck, “The Veil Is Rent”
 
 ### CONFESSIONAL INSTRUCTION
 
