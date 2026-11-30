@@ -1838,6 +1838,12 @@ For sin atone, Lord, shall I flee?
 
 << Horatius Bonar, “Thy Works, Not Mine, O Christ”
 
+### HISTORIC WITNESS
+
+#### s
+
+Christian soul, soul raised from sad death, soul redeemed from miserable slavery and set free by the Blood of God, raise your thoughts; think you of your revival from the dead, and ponder well the history of your redemption and your liberation. Consider where is the virtue of your salvation, and what it is. Employ yourself in musing on it, delight yourself in contemplating it; shake off your sloth, do violence to thy heart, bend thy whole mind to it; taste the goodness of thy Redeemer, break forth in fires of love to thy Saviour. Bite the honeycomb of the words that tell of it, suck their savour pleasant above honey, swallow their health- giving sweetness. Think, and so bite them; understand, and so suck them; love and rejoice, and so swallow them. Gladden thyself by biting, exult in sucking, fill thee to the full with joy by swallowing. Where and what is the virtue and the strength of p. 137| thy salvation? Christ, Christ assuredly has raised thee up again; He, the good Samaritan, has healed thee; He, the good friend, has redeemed thee with His life, and set thee free. Christ, I say, Christ is He. And so the virtue of thy salvation is the virtue of Christ. And where is it; where is this His virtue ?. Of a truth, ' horns are in His Hands, there is His strength hid’ (Hab. in. 4). Yes, horns are in His Hands, for those Hands are fastened to the arms of the Cross. But O, what strength is there in such weakness? What grandeur in such humility? What of worshipful in such contempt? But because in weakness, therefore it is a hidden thing; because in humility, it is veiled; because in contempt, it is concealed and covered up. O hidden strength! that Man fixed to a Cross should transfix the eternal death that oppressed the race of man; that Man bound to a tree should unbind the world which had been fast bound by perpetual death! O veiled omnipotence! that Man condemned with thieves should save men condemned with demons. O virtue concealed and covered up! that one Soul given up to torment should extricate innumerable souls from hell; should as man undergo the death of the body and destroy the death of souls.
+
 ### POETICAL VERSE
 
 #### Hail Cross of Christ
