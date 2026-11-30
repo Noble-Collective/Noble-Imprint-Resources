@@ -1173,6 +1173,8 @@ The Christian church in general, and every individual believer, are exhorted to 
 << George Smeaton, _The Doctrine of the Atonement_
 
 
+But because I am at all points full of faults, and stained with all kinds of evil propensities, I need to be cleansed from my sins by a washing of exceeding thoroughness. To Thee, therefore, do I stretch forth my hands; and with the knees of my heart humbly bent before You, I pray You that You would vouchsafe to wash carefully and thoroughly, not my feet only, but also my hands and my head; for in many ways have I sinned against You, by thought and by speech, both in what I have done and in what I have left undone. Wash me, therefore, O my Jesus, from all the filth of my sins, cleanse me from every defilement, whether of body or of soul; that so, being made clean from head to foot, I may be found meet to have part with You, in that everlasting joy, which You have promised to all Thy loved ones,w
+
 ## Ninth Day of Lent
 
 ### SCRIPTURE READING
