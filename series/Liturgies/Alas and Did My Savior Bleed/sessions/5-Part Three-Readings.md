@@ -1603,7 +1603,25 @@ We follow thee, blest Son of God.
 
 #### 
 
-Though sin is death, the sinner need not die. There is a fortress of escape. There is a remedy to heal these wounds. What though your sins be countless as the sands? They all may disappear. What though the dye of each be double crimson? Each may be washed away. The filth may all be cleansed. The debts may be wiped out. The soul may meet Jehovah’s eye with-out one stain. There is a way, by which the vilest may stand pure. God’s love decreed a plan. He willed a ransom, and His Son achieved it. Let us draw nearer to the amazing sight. When God would save, justice and truth and holiness proposed tremendous terms. Each sin must bear its merited load of woe. Each curse must be endured. Each violation of the holy law must drink the dregs of condemnation. Jesus comes forth to help. The guiltless takes the guilty place. The God-man represents His flock. He stands their ready and complete Sin-offering. He pays in anguish and in blood their every due. Wrath is endured. Penalties are paid. Sufferings are suffered. Agonies are agonized. The work requires infinity of woe. Infinity 01 woe is borne by Him. His Deity enables. His manhood qualifies. Thus sin is fully punished. Thus the redeemed are fully saved.
+Though sin is death, the sinner need not die. There is a fortress of escape. There is a remedy to heal these wounds. What though your sins be countless as the sands? They all may disappear. What though the dye of each be double crimson? Each may be washed away. The filth may all be cleansed. The debts may be wiped out. The soul may meet Jehovah’s eye with-out one stain. There is a way, by which the vilest may stand pure. God’s love decreed a plan. He willed a ransom, and His Son achieved it. Let us draw nearer to the amazing sight. When God would save, justice and truth and holiness proposed tremendous terms. Each sin must bear its merited load of woe. Each curse must be endured. Each violation of the holy law must drink the dregs of condemnation. Jesus comes forth to help. The guiltless takes the guilty place. The God-man represents His flock. He stands their ready and complete Sin-offering. He pays in anguish and in blood their every due. Wrath is endured. Penalties are paid. Sufferings are suffered. Agonies are agonized. The work requires infinity of woe. Infinity of woe is borne by Him. His Deity enables. His manhood qualifies. Thus sin is fully punished. Thus the redeemed are fully saved.
+
+Say, is. not this the truth of truths? All minds should ponder it. All hearts should welcome it. All eyes should gaze upon it. All hands should grasp. it. All lips should praise it. Parents should teach it. Children should learn it. Pulpits should echo it. The cottage—the sick chamber—the-dying bed, should brighten with this light. It should be the steady centre of the soul:— the joy of social converse :—the bond of Christian fellowship. Men should walk up and down in the full freedom of redemption’s plains.
+
+Believer, your sins slew Christ. They cannot now alay THE
+
+SIN-OFFERING.
+
+ST
+
+you.
+
+His death is yours.
+
+Therefore you live.
+
+God’s milo|
+
+is on you, not because your sins are none, but beeause each. has diedin Christ.
 
 ### POETICAL VERSE
 
