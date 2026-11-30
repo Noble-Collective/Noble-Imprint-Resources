@@ -1453,21 +1453,11 @@ John 6:32–35
 
 #### Title From the Prayer
 
-We thank You, O God, for life, and light, and love: for the life which You have given as our Creator, and for that which is ours in Him who is the Life of men; for the light of Your mercy shining across our path. May Your love enter our hearts as a rift of sunlight into the chamber that looks toward the sunrising. Enable us so to think, and speak, and live that there may be nothing inconsistent with the reign of perfect love. May we put away anger, wrath, malice, and evil communications, loveless words and loveless acts, and may we put on, as Your elect, a heart of compassion, kindness, humility, meekness, long-suffering. May we forbear with and forgive one another as You do forgive us. We present to You our bodies to be a living sacrifice, holy and acceptable, our reasonable service. Fulfill through us the good pleasure of Your goodness, and the work of faith with power. May the Name of our Lord Jesus be glorified in us. Teach us to rejoice alway, to pray without ceasing, and in everything to give thanks. May we prove all things, and hold fast that which is good. Make us diligent in business, fervent in spirit, serving the Lord; rejoicing in hope; patient in tribulation. May our gentleness be known unto all men.
+We thank You, O God, for life, and light, and love: for the life which You have given as our Creator, and for that which is ours in Him who is the Life of men; for the light of Your mercy shining across our path. May Your love enter our hearts as a rift of sunlight into the chamber that looks toward the sunrising. Enable us so to think, and speak, and live that there may be nothing inconsistent with the reign of perfect love. May we put away anger, wrath, malice, and evil communications, loveless words and loveless acts, and may we put on, as Your elect, a heart of compassion, kindness, humility, meekness, long-suffering. May we forbear with and forgive one another as You do forgive us. We present to You our bodies to be a living sacrifice, holy and acceptable, our reasonable service. Fulfill through us the good pleasure of Your goodness, and the work of faith with power. May the Name of our Lord Jesus be glorified in us. Teach us to rejoice alway, to pray without ceasing, and in everything to give thanks. May we prove all things, and hold fast that which is good. Make us diligent in business, fervent in spirit, serving the Lord; rejoicing in hope; patient in tribulation. May our gentleness be known unto all men. Clothe us with the meekness and gentleness of Christ; breathe into us His Spirit; change us into His likeness from glory to glory. Let every moment be lit by His light shining on us, and reflected from us to the world. Let our speed on the highway of holiness be quickened. Let the fruits of the Spirit become mellower and riper. Give us the alert, eager, devoted temper of Thy true soldiers in this great and difficult battle-field.
 
-Clothe us with the meekness and
 
-gentleness of Christ ; breathe into us His Spirit ; change us into His likeness from glory to glory. Let every moment be lit by His light shining on us, and
 
-reflected from us to the world.
-
-Let our speed on the
-
-highway of holiness be quickened. Let the fruits of the Spirit become mellower and riper. Give us the alert, eager, devoted temper of Thy true soldiers in
-
-this great and difficult battle-field.
-
-<< Author, _Book Title_
+<< F. B. Meyer, _Book Title_
 
 Whole day: about 1,300 words of prose plus about 55 lines of hymn and poem.
 
