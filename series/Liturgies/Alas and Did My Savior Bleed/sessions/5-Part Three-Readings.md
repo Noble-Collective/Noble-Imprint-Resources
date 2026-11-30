@@ -3420,15 +3420,6 @@ The cross is the impregnable wall, the invulnerable shield, the safeguard of the
 
 <Poem>
 
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
 Would'st thou dwell in joy abounding, 
 All thy life with light surrounding,
 Make the cross thy constant care;
@@ -3450,7 +3441,44 @@ In the cross, though sore and grieving,
 He that humbly seeks relieving,
 Findeth refuge, findeth peace.
 
-<< Author, “Poem Title”
+'Tis the open door of heaven, 
+Whence the streaming light was given 
+To the Saints to conquer shame; 
+'Tis the world's eternal healing,
+Whence the Lord, his mercies dealing,
+Worketh wonders to his name.
+
+Health of souls, salvation's portal,
+Guiding light to bliss immortal,
+Charm to soothe the hardened heart;
+Life of saints in benediction, 
+Treasure house of all perfection,
+Fraught with living joy thou art.
+
+Virtue's glass and manhood's mirror, 
+Leader guiding souls from error,
+Hope of all who hold the faith;
+To the bold in Christ a glory, 
+As the symbol and the story.
+Of their war on sin and death.
+
+'Tis the tree of holy seeming
+Through the blood of Christ, and teeming
+With that fruit, the food of might,
+Which to struggling souls has given
+Strength to climb the hills of Heaven,
+Out of darkness into light.
+
+Saviour, on the cross extended,
+Be my soul with grace amended
+Evermore to mourn thy pain;
+Feel the tortures that efface thee,
+And with prostrate soul embrace thee,
+On the cross where thou art slain.
+
+</Poem>
+
+<< Bonaventure, “On the Holy Cross”
 
 ### CONFESSIONAL INSTRUCTION
 
