@@ -1029,7 +1029,138 @@ O Eternal God, Father of our Lord Jesus Christ, who when Your Son had drank of t
 
 Memling, Hans. _Annunciation_. 1480. Oil on panel, 76.5 x 54.6 cm. Metropolitan Museum of Art.
 
-## Eighth Day of Lent
+## - Eighth Day of Lent
+
+### SCRIPTURE READING
+
+#### It Is the Lord’s Passover
+
+Now the Lord said to Moses and Aaron in the land of Egypt, “This month is the beginning of months for you; it shall be the first month of your year. Tell the whole congregation of Israel that on the tenth day of this month each man must select a lamb for his family, one per household. If the household is too small for a whole lamb, they are to share with the nearest neighbor based on the number of people, and apportion the lamb accordingly. Your lamb must be an unblemished year-old male, and you may take it from the sheep or the goats. You must keep it until the fourteenth day of the month, when the whole assembly of the congregation of Israel will slaughter the animals at twilight. They are to take some of the blood and put it on the sides and tops of the doorframes of the houses where they eat the lambs. They are to eat the meat that night, roasted over the fire, along with unleavened bread and bitter herbs. Do not eat any of the meat raw or cooked in boiling water, but only roasted over the fire— its head and legs and inner parts. Do not leave any of it until morning; before the morning you must burn up any part that is left over. This is how you are to eat it: You must be fully dressed for travel, with your sandals on your feet and your staff in your hand. You are to eat in haste; it is the Lord’s Passover. On that night I will pass through the land of Egypt and strike down every firstborn male, both man and beast, and I will execute judgment against all the Gods of Egypt. I am the Lord. The blood on the houses where you are staying will distinguish them; when I see the blood, I will pass over you. No plague will fall on you to destroy you when I strike the land of Egypt. And this day will be a memorial for you, and you are to celebrate it as a feast to the Lord as a permanent statute for the generations to come. For seven days you must eat unleavened bread. On the first day you are to remove the leaven from your houses. Whoever eats anything leavened from the first day through the seventh must be cut off from Israel. On the first day you are to hold a sacred assembly, and another on the seventh day. You must not do any work on those days, except to prepare the meals—that is all you may do. So you are to keep the Feast of Unleavened Bread, for on this very day I brought your divisions out of the land of Egypt. You must keep this day as a permanent statute for the generations to come. In the first month you are to eat unleavened bread, from the evening of the fourteenth day until the evening of the twenty-first day. For seven days there must be no leaven found in your houses. If anyone eats something leavened, that person, whether a foreigner or native of the land, must be cut off from the congregation of Israel. You are not to eat anything leavened; eat unleavened bread in all your homes.” Then Moses summoned all the elders of Israel and told them, “Go at once and select for yourselves a lamb for each family, and slaughter the Passover lamb. Take a cluster of hyssop, dip it into the blood in the basin, and brush the blood on the top and sides of the doorframe. None of you shall go out the door of his house until morning. When the Lord passes through to strike down the Egyptians, He will see the blood on the top and sides of the doorframe and will pass over that doorway; so He will not allow the destroyer to enter your houses and strike you down. And you are to keep this command as a permanent statute for you and your descendants. When you enter the land that the Lord will give you as He promised, you are to keep this service. When your children ask you, ‘What does this service mean to you?’ you are to reply, ‘It is the Passover sacrifice to the Lord, who passed over the houses of the Israelites in Egypt when He struck down the Egyptians and spared our homes.’ ” Then the people bowed down and worshiped. And the Israelites went and did just what the Lord had commanded Moses and Aaron.
+
+<< Exodus 12:1–28
+
+### DEVOTIONAL HYMN
+
+#### Where the Paschal Blood Is Poured
+
+##### VERSE 1
+
+At the Lamb’s high feast we sing
+Praise to our victorious King,
+Who hath washed us in the tide
+Flowing from His piercèd side;
+Praise we Him whose love Divine
+Gives His sacred blood for wine,
+Gives His body for the feast,
+Christ the Victim, Christ the Priest.
+
+##### VERSE 2
+
+Where the paschal blood is poured,
+Death’s dark angel sheathes his sword;
+Israel’s hosts triumphant go
+Through the wave that drowns the foe.
+Praise we Christ, whose blood is shed,
+Paschal Victim, Paschal Bread;
+With sincerity and love
+Eat we manna from above.
+
+##### VERSE 3
+
+Mighty Victim from the sky,
+Powers of hell beneath Thee lie;
+Death is conquered in the fight,
+Thou hast brought us life and light:
+Paschal triumph, paschal joy,
+Only sin can this destroy;
+From the death of sin set free
+Souls re-born, dear Lord, in Thee.
+
+<< Anonymous, “At the Lamb’s High Feast We Sing”
+
+### HISTORIC WITNESS
+
+#### d
+
+Today salvation has come unto the world, to that which is visible, and to that which is invisible. Christ is risen from the dead, rise you with Him. Christ returned again to Himself, you too, return. Christ is freed from the tomb, be you freed from the bond of sin. The gates of hell are opened, and death is destroyed, and the old Adam is put aside, and the New is fulfilled; if any man be in Christ he is a new creature; be you renewed.
+
+The Lord’s Passover, the Passover, and again I say the Passover to the honour of the Trinity. This is to us a Feast of feasts and a Solemnity of solemnities as far exalted above all others as the Sun is above the stars. I would have you celebrate both the Birthday and the Burial of Him Who was born for you and suffered for you. Such is the Mystery of the Passover; such are the mysteries sketched by the Law and fulfilled by Christ, the Abolisher of the letter, the Perfecter of the Spirit, who by His Passion taught us how to suffer, and by His glorification grants us to be glorified with Him.
+
+If you are a Simon of Cyrene, take up the Cross and follow. If you are crucified with Him as a robber, acknowledge God as a _penitent_ robber. Worship Him Who was hanged for you, even if you yourself are hanging; make some gain even from your wickedness; enter with Jesus into Paradise. Contemplate the glories that are there; let the murderer die outside with his blasphemies; and if you be a Joseph of Arimathaea, beg the Body from him that crucified Him, make your own that which cleanses the world. If you be a Nicodemus, the worshipper of God by night, bury Him with spices. If you be a Mary, or another Mary, or a Salome, or a Joanna, weep in the early morning. Be first to see the stone taken away, and perhaps you will see the Angels and Jesus Himself. 
+
+Be a Peter or a John. Hasten to the Sepulchre, running together, running against one another, vying in the noble race. And even if you be beaten in speed, win the victory of zeal, not looking into the tomb, but going in. And if, like a Thomas, you were left out when the disciples were assembled to whom Christ shows Himself, when you do see Him be not faithless; and if you do not believe, then believe those who tell you; and if you cannot believe them either, then have confidence in the print of the nails. Set forth the beauty of the array of the Body that suffered, adorned by the Passion, and made splendid by the Godhead, than which nothing can be more lovely or more beautiful.
+
+Will you deem Him little on this account, that He humbled Himself for your sake? That the Good Shepherd, He who lays down His life for the sheep, came upon the mountains and hills upon which you used to sacrifice to seek for that which had wandered, and found the wandering one; and having found it, took it upon His shoulders, on which He also bore the wood; and having borne it, brought it back to the life above. That He lit a candle, His own flesh, and swept the house, by cleansing away the sin of the world. Do you conceive of Him as less because He girds Himself with a towel and washes His disciples, and shows that humiliation is the best road to exaltation; because He humbles Himself for the sake of the soul that is bent down to the ground, that He may even exalt with Himself that which is bent double under a weight of sin? We needed an Incarnate God, a God put to death, that we might live. We were put to death together with Him, that we might be cleansed; we rose again with Him because we were put to death with Him; we were glorified with Him, because we rose again with Him.
+
+ Gregory Nazianzen, “[Select Orations of Saint Gregory Nazianzen](https://ref.ly/logosres/npnf21?ref=GregoryNazianzen.Orat.+45.28&off=813&ctx=+by+not+keeping+it.+~We+needed+an+Incarna),” in _S. Cyril of Jerusalem, S. Gregory Nazianzen_, ed. Philip Schaff and Henry Wace, trans. Charles Gordon Browne and James Edward Swallow, vol. 7, A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church, Second Series (New York: Christian Literature Company, 1894), 433.
+
+### POETICAL VERSE
+
+#### O Blessed Lamb That Took’st My Sinne
+
+O my chief good!
+  My dear, dear God!
+  When thy blest bloud
+Did Issue forth forc’d by the Rod,
+  What pain didst thou
+  Feel in each blow!
+  How didst thou weep,
+  And thy self steep
+In thy own precious, saving teares!
+  What cruell smart
+  Did teare thy heart!
+  How didst thou grone it
+  In the spirit,
+O thou, whom my soul Loves, and feares!
+
+Most blessed Vine!
+  Whose juice so good
+  I feel as Wine,
+But thy faire branches felt as bloud,
+  How wert thou prest
+  To be my feast!
+  In what deep anguish
+  Didst thou languish,
+What springs of Sweat, and bloud did drown thee!
+  How in one path
+  Did the full wrath
+  Of thy great Father
+  Crowd, and gather,
+Doubling thy griefs, when none would own thee!
+
+How did the weight
+  Of all our sinnes,
+  And death unite
+To wrench, and Rack thy blessed limbes!
+  How pale, and bloudie
+  Lookt thy Body!
+  How bruis’d, and broke
+  With every stroke!
+How meek, and patient was thy spirit!
+  How didst thou cry,
+  And grone on high
+  _Father forgive_
+  And let them live,
+I dye to make my foes inherit!
+
+O blessed Lamb !
+  That took’st my sinne,
+  That took’st my shame
+How shall thy dust thy praises sing!
+  I would I were
+  One hearty tear!
+  One constant spring!
+  Then would I bring
+Thee two small mites, and be at strife
+  Which should most vie
+  My heart, or eye,
+  Teaching my years
+  In smiles, and tears
+To weep, to sing, thy Death, my Life.
+
+<< Henry Vaughan, “The Passion”
+
+## Ninth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -1134,7 +1265,7 @@ O most loving Father, weigh not my sins, but remember the most gentle promises. 
 
 Whole day: about 1,300 words of prose plus about 55 lines of hymn and poem
 
-## Ninth Day of Lent
+## Tenth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -1306,7 +1437,7 @@ Prayer text [180–300 words]
 
 Whole day: about 1,300 words of prose plus about 55 lines of hymn and poem.
 
-## - Tenth Day of Lent
+## - Eleventh Day of Lent
 
 ### SCRIPTURE READING
 
@@ -1426,7 +1557,7 @@ Into his favour, and them princes makes.
 
 << John Bunyan, “Of the Love of Christ”
 
-## - Eleventh Day of Lent
+## - Twelfth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -1555,7 +1686,7 @@ Now take the spoils of death and hell.
 << Nikolaus Ludwig von Zinzendorf,
 << “Jesus, Thy Blood and Righteousness”
 
-## - Twelfth Day of Lent
+## - Thirteenth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -1645,137 +1776,6 @@ Nor ever crucify afresh
   The God Who died for me!
 
 << John Sharp, “The Passion”
-
-## - Thirteenth Day of Lent
-
-### SCRIPTURE READING
-
-#### It Is the Lord’s Passover
-
-Now the Lord said to Moses and Aaron in the land of Egypt, “This month is the beginning of months for you; it shall be the first month of your year. Tell the whole congregation of Israel that on the tenth day of this month each man must select a lamb for his family, one per household. If the household is too small for a whole lamb, they are to share with the nearest neighbor based on the number of people, and apportion the lamb accordingly. Your lamb must be an unblemished year-old male, and you may take it from the sheep or the goats. You must keep it until the fourteenth day of the month, when the whole assembly of the congregation of Israel will slaughter the animals at twilight. They are to take some of the blood and put it on the sides and tops of the doorframes of the houses where they eat the lambs. They are to eat the meat that night, roasted over the fire, along with unleavened bread and bitter herbs. Do not eat any of the meat raw or cooked in boiling water, but only roasted over the fire— its head and legs and inner parts. Do not leave any of it until morning; before the morning you must burn up any part that is left over. This is how you are to eat it: You must be fully dressed for travel, with your sandals on your feet and your staff in your hand. You are to eat in haste; it is the Lord’s Passover. On that night I will pass through the land of Egypt and strike down every firstborn male, both man and beast, and I will execute judgment against all the Gods of Egypt. I am the Lord. The blood on the houses where you are staying will distinguish them; when I see the blood, I will pass over you. No plague will fall on you to destroy you when I strike the land of Egypt. And this day will be a memorial for you, and you are to celebrate it as a feast to the Lord as a permanent statute for the generations to come. For seven days you must eat unleavened bread. On the first day you are to remove the leaven from your houses. Whoever eats anything leavened from the first day through the seventh must be cut off from Israel. On the first day you are to hold a sacred assembly, and another on the seventh day. You must not do any work on those days, except to prepare the meals—that is all you may do. So you are to keep the Feast of Unleavened Bread, for on this very day I brought your divisions out of the land of Egypt. You must keep this day as a permanent statute for the generations to come. In the first month you are to eat unleavened bread, from the evening of the fourteenth day until the evening of the twenty-first day. For seven days there must be no leaven found in your houses. If anyone eats something leavened, that person, whether a foreigner or native of the land, must be cut off from the congregation of Israel. You are not to eat anything leavened; eat unleavened bread in all your homes.” Then Moses summoned all the elders of Israel and told them, “Go at once and select for yourselves a lamb for each family, and slaughter the Passover lamb. Take a cluster of hyssop, dip it into the blood in the basin, and brush the blood on the top and sides of the doorframe. None of you shall go out the door of his house until morning. When the Lord passes through to strike down the Egyptians, He will see the blood on the top and sides of the doorframe and will pass over that doorway; so He will not allow the destroyer to enter your houses and strike you down. And you are to keep this command as a permanent statute for you and your descendants. When you enter the land that the Lord will give you as He promised, you are to keep this service. When your children ask you, ‘What does this service mean to you?’ you are to reply, ‘It is the Passover sacrifice to the Lord, who passed over the houses of the Israelites in Egypt when He struck down the Egyptians and spared our homes.’ ” Then the people bowed down and worshiped. And the Israelites went and did just what the Lord had commanded Moses and Aaron.
-
-<< Exodus 12:1–28
-
-### DEVOTIONAL HYMN
-
-#### Where the Paschal Blood Is Poured
-
-##### VERSE 1
-
-At the Lamb’s high feast we sing
-Praise to our victorious King,
-Who hath washed us in the tide
-Flowing from His piercèd side;
-Praise we Him whose love Divine
-Gives His sacred blood for wine,
-Gives His body for the feast,
-Christ the Victim, Christ the Priest.
-
-##### VERSE 2
-
-Where the paschal blood is poured,
-Death’s dark angel sheathes his sword;
-Israel’s hosts triumphant go
-Through the wave that drowns the foe.
-Praise we Christ, whose blood is shed,
-Paschal Victim, Paschal Bread;
-With sincerity and love
-Eat we manna from above.
-
-##### VERSE 3
-
-Mighty Victim from the sky,
-Powers of hell beneath Thee lie;
-Death is conquered in the fight,
-Thou hast brought us life and light:
-Paschal triumph, paschal joy,
-Only sin can this destroy;
-From the death of sin set free
-Souls re-born, dear Lord, in Thee.
-
-<< Anonymous, “At the Lamb’s High Feast We Sing”
-
-### HISTORIC WITNESS
-
-#### d
-
-Today salvation has come unto the world, to that which is visible, and to that which is invisible. Christ is risen from the dead, rise you with Him. Christ returned again to Himself, you too, return. Christ is freed from the tomb, be you freed from the bond of sin. The gates of hell are opened, and death is destroyed, and the old Adam is put aside, and the New is fulfilled; if any man be in Christ he is a new creature; be you renewed.
-
-The Lord’s Passover, the Passover, and again I say the Passover to the honour of the Trinity. This is to us a Feast of feasts and a Solemnity of solemnities as far exalted above all others as the Sun is above the stars. I would have you celebrate both the Birthday and the Burial of Him Who was born for you and suffered for you. Such is the Mystery of the Passover; such are the mysteries sketched by the Law and fulfilled by Christ, the Abolisher of the letter, the Perfecter of the Spirit, who by His Passion taught us how to suffer, and by His glorification grants us to be glorified with Him.
-
-If you are a Simon of Cyrene, take up the Cross and follow. If you are crucified with Him as a robber, acknowledge God as a _penitent_ robber. Worship Him Who was hanged for you, even if you yourself are hanging; make some gain even from your wickedness; enter with Jesus into Paradise. Contemplate the glories that are there; let the murderer die outside with his blasphemies; and if you be a Joseph of Arimathaea, beg the Body from him that crucified Him, make your own that which cleanses the world. If you be a Nicodemus, the worshipper of God by night, bury Him with spices. If you be a Mary, or another Mary, or a Salome, or a Joanna, weep in the early morning. Be first to see the stone taken away, and perhaps you will see the Angels and Jesus Himself. 
-
-Be a Peter or a John. Hasten to the Sepulchre, running together, running against one another, vying in the noble race. And even if you be beaten in speed, win the victory of zeal, not looking into the tomb, but going in. And if, like a Thomas, you were left out when the disciples were assembled to whom Christ shows Himself, when you do see Him be not faithless; and if you do not believe, then believe those who tell you; and if you cannot believe them either, then have confidence in the print of the nails. Set forth the beauty of the array of the Body that suffered, adorned by the Passion, and made splendid by the Godhead, than which nothing can be more lovely or more beautiful.
-
-Will you deem Him little on this account, that He humbled Himself for your sake? That the Good Shepherd, He who lays down His life for the sheep, came upon the mountains and hills upon which you used to sacrifice to seek for that which had wandered, and found the wandering one; and having found it, took it upon His shoulders, on which He also bore the wood; and having borne it, brought it back to the life above. That He lit a candle, His own flesh, and swept the house, by cleansing away the sin of the world. Do you conceive of Him as less because He girds Himself with a towel and washes His disciples, and shows that humiliation is the best road to exaltation; because He humbles Himself for the sake of the soul that is bent down to the ground, that He may even exalt with Himself that which is bent double under a weight of sin? We needed an Incarnate God, a God put to death, that we might live. We were put to death together with Him, that we might be cleansed; we rose again with Him because we were put to death with Him; we were glorified with Him, because we rose again with Him.
-
- Gregory Nazianzen, “[Select Orations of Saint Gregory Nazianzen](https://ref.ly/logosres/npnf21?ref=GregoryNazianzen.Orat.+45.28&off=813&ctx=+by+not+keeping+it.+~We+needed+an+Incarna),” in _S. Cyril of Jerusalem, S. Gregory Nazianzen_, ed. Philip Schaff and Henry Wace, trans. Charles Gordon Browne and James Edward Swallow, vol. 7, A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church, Second Series (New York: Christian Literature Company, 1894), 433.
-
-### POETICAL VERSE
-
-#### O Blessed Lamb That Took’st My Sinne
-
-O my chief good!
-  My dear, dear God!
-  When thy blest bloud
-Did Issue forth forc’d by the Rod,
-  What pain didst thou
-  Feel in each blow!
-  How didst thou weep,
-  And thy self steep
-In thy own precious, saving teares!
-  What cruell smart
-  Did teare thy heart!
-  How didst thou grone it
-  In the spirit,
-O thou, whom my soul Loves, and feares!
-
-Most blessed Vine!
-  Whose juice so good
-  I feel as Wine,
-But thy faire branches felt as bloud,
-  How wert thou prest
-  To be my feast!
-  In what deep anguish
-  Didst thou languish,
-What springs of Sweat, and bloud did drown thee!
-  How in one path
-  Did the full wrath
-  Of thy great Father
-  Crowd, and gather,
-Doubling thy griefs, when none would own thee!
-
-How did the weight
-  Of all our sinnes,
-  And death unite
-To wrench, and Rack thy blessed limbes!
-  How pale, and bloudie
-  Lookt thy Body!
-  How bruis’d, and broke
-  With every stroke!
-How meek, and patient was thy spirit!
-  How didst thou cry,
-  And grone on high
-  _Father forgive_
-  And let them live,
-I dye to make my foes inherit!
-
-O blessed Lamb !
-  That took’st my sinne,
-  That took’st my shame
-How shall thy dust thy praises sing!
-  I would I were
-  One hearty tear!
-  One constant spring!
-  Then would I bring
-Thee two small mites, and be at strife
-  Which should most vie
-  My heart, or eye,
-  Teaching my years
-  In smiles, and tears
-To weep, to sing, thy Death, my Life.
-
-<< Henry Vaughan, “The Passion”
 
 ## - Fourteenth Day of Lent
 
