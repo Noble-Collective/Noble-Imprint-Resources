@@ -1172,13 +1172,11 @@ The Christian church in general, and every individual believer, are exhorted to 
 
 << George Smeaton, _The Doctrine of the Atonement_
 
-Grant to me especially, I beseech You, to bow my most stubborn of necks to the doing of all work, no matter how humble, and to the fulfilment of all duties, no matter how servile; utterly to overcome my pride and false shame, that so I may learn to spend myself in the loving service, not only of my fellow-religious, and
-
-ofmy friends, but also ofthose who are repulsive to me from defects of mind or body. May I never think it a great matter to have to ask pardon for my shortcomings, when Thou, my God, wast not ashamed to bend Thy most sacred knees in the presence ofThy disciples, and to wash their feet. Taught, as I am, by Thy example, help me to
-
-carry into act what I hear and read ofThee.
+Grant to me especially, I beseech You, to bow my most stubborn of necks to the doing of all work, no matter how humble, and to the fulfilment of all duties, no matter how servile; utterly to overcome my pride and false shame, that so I may learn to spend myself in the loving service. May I never think it a great matter to have to ask pardon for my shortcomings, when You, my God, was not ashamed to bend Your most sacred knees in the presence of Your disciples, and to wash their feet. Taught, as I am, by Your example, help me to carry into act what I hear and read of You.
 
 But because I am at all points full of faults, and stained with all kinds of evil propensities, I need to be cleansed from my sins by a washing of exceeding thoroughness. To Thee, therefore, do I stretch forth my hands; and with the knees of my heart humbly bent before You, I pray You that You would vouchsafe to wash carefully and thoroughly, not my feet only, but also my hands and my head; for in many ways have I sinned against You, by thought and by speech, both in what I have done and in what I have left undone. Wash me, therefore, O my Jesus, from all the filth of my sins, cleanse me from every defilement, whether of body or of soul; that so, being made clean from head to foot, I may be found meet to have part with You, in that everlasting joy, which You have promised to all Your loved ones. 
+
+<< Thomas à Kempis, _Prayers and Meditations_
 
 ## Ninth Day of Lent
 
