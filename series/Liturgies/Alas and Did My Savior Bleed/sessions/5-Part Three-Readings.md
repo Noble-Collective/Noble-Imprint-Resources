@@ -1092,7 +1092,7 @@ Be a Peter or a John. Hasten to the Sepulchre, running together, running against
 
 Will you deem Him little on this account, that He humbled Himself for your sake? That the Good Shepherd, He who lays down His life for the sheep, came upon the mountains and hills upon which you used to sacrifice to seek for that which had wandered, and found the wandering one; and having found it, took it upon His shoulders, on which He also bore the wood; and having borne it, brought it back to the life above. That He lit a candle, His own flesh, and swept the house, by cleansing away the sin of the world. Do you conceive of Him as less because He girds Himself with a towel and washes His disciples, and shows that humiliation is the best road to exaltation; because He humbles Himself for the sake of the soul that is bent down to the ground, that He may even exalt with Himself that which is bent double under a weight of sin? We needed an Incarnate God, a God put to death, that we might live. We were put to death together with Him, that we might be cleansed; we rose again with Him because we were put to death with Him; we were glorified with Him, because we rose again with Him.
 
- Gregory Nazianzen, “[Select Orations of Saint Gregory Nazianzen](https://ref.ly/logosres/npnf21?ref=GregoryNazianzen.Orat.+45.28&off=813&ctx=+by+not+keeping+it.+~We+needed+an+Incarna),” in _S. Cyril of Jerusalem, S. Gregory Nazianzen_, ed. Philip Schaff and Henry Wace, trans. Charles Gordon Browne and James Edward Swallow, vol. 7, A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church, Second Series (New York: Christian Literature Company, 1894), 433.
+<< Gregory Nazianzen, *Orations*
 
 ### POETICAL VERSE
 
@@ -1440,7 +1440,7 @@ Till all in heaven with Christ appear
 
 << Charles Wesley, “Jesu, We Know That Thou Hast Died”
 
-### CONFESSIONAL STATEMENT
+### CONFESSIONAL INSTRUCTION
 
 #### Sacrifice a Thank Offering to God
 
