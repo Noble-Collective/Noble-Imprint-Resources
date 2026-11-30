@@ -3030,7 +3030,7 @@ Therefore, since we have been justified through faith, we have peace with God th
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### By One Man, Who Took Our Place
 
 ##### VERSE 1
 
@@ -3053,21 +3053,21 @@ Nor seeks nor finds its heav'nly goal.
 ##### VERSE 4
 
 But Christ, the second Adam, came
-to bear our sin and woe and shame,
-to be our life, our light, our way,
-our only hope, our only stay.
+To bear our sin and woe and shame,
+To be our life, our light, our way,
+Our only hope, our only stay.
 ##### VERSE 5
 
 As by one man all mankind fell
-and, born in sin, was doomed to hell,
-so by one Man, who took our place,
-we all were justified by grace.
+And, born in sin, was doomed to hell,
+So by one Man, who took our place,
+We all were justified by grace.
 ##### VERSE 6
 
 We thank you, Christ; new life is ours,
-new light, new hope, new strength, new pow'rs.
+New light, new hope, new strength, new pow'rs.
 This grace our ev'ry way attend
-until we reach our journey's end.
+Until we reach our journey's end.
 
 << Lazarus Spengler, "All Mankind Fell in Adam's Fall"
 
