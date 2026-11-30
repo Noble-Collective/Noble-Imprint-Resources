@@ -1160,6 +1160,12 @@ To weep, to sing, thy Death, my Life.
 
 << Henry Vaughan, “The Passion”
 
+### CONFESSIONAL INSTRUCTION
+
+#### 
+
+The Christian church in general, and every individual believer, are exhorted to keep the feast, and to keep it, not once a year, but constantly. Our entire life is to be the keeping of a redemption festival, the reality of which the deliverance from Egypt was but a type. All our life, nay, the entire period of the Christian church on earth, must be festival days,—days of pleasantness and joy, because of the magnitude of those blessings which the atonement conferred on us; for the Son of God was sacrificed that we might keep the feast perpetually, and with festive joy.
+
 ## Ninth Day of Lent
 
 ### SCRIPTURE READING
