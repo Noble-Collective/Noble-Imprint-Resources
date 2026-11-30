@@ -1695,6 +1695,14 @@ Souls re-born, dear Lord, in Thee.
 
 << Anonymous, “At the Lamb’s High Feast We Sing”
 
+### HISTORIC WITNESS
+
+#### d
+
+We needed an Incarnate God, a God put to death, that we might live. We were put to death together with Him, that we might be cleansed; we rose again with Him because we were put to death with Him; we were glorified with Him, because we rose again with Him.
+
+ Gregory Nazianzen, “[Select Orations of Saint Gregory Nazianzen](https://ref.ly/logosres/npnf21?ref=GregoryNazianzen.Orat.+45.28&off=813&ctx=+by+not+keeping+it.+~We+needed+an+Incarna),” in _S. Cyril of Jerusalem, S. Gregory Nazianzen_, ed. Philip Schaff and Henry Wace, trans. Charles Gordon Browne and James Edward Swallow, vol. 7, A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church, Second Series (New York: Christian Literature Company, 1894), 433.
+
 ### POETICAL VERSE
 
 #### O Blessed Lamb That Took’st My Sinne
