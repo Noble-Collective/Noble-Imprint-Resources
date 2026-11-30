@@ -3274,7 +3274,7 @@ Another principal part of our reconciliation with God was, that man, who had los
 
 ### POETICAL VERSE
 
-#### Title From the Poem
+#### Faithful Cross, True Sign of Triumph
 
 <Poem>
 
@@ -3322,7 +3322,7 @@ Now and evermore be done;
 Praise and glory in the highest,  
 While the timeless ages run.
 
-<< Author, “Poem Title”
+<< Venatius Fortunatus, “Sing, My Tongue, the Glorious Battle”
 
 ### CONFESSIONAL INSTRUCTION
 
