@@ -1560,7 +1560,7 @@ Into his favour, and them princes makes.
 
 ### CONFESSIONAL INSTRUCTION
 
-
+#### 
 
 ## - Twelfth Day of Lent
 
@@ -1691,6 +1691,11 @@ Now take the spoils of death and hell.
 << Nikolaus Ludwig von Zinzendorf,
 << “Jesus, Thy Blood and Righteousness”
 
+
+
+### CONFESSIONAL INSTRUCTION
+
+#### 
 
 
 ## - Thirteenth Day of Lent
