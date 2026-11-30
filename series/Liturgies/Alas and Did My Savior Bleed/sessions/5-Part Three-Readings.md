@@ -2869,75 +2869,55 @@ For what other thing was capable of covering our sins than His righteousness? By
 
 ### POETICAL VERSE
 
-#### O Blessed Lamb That Took'st My Sin
-
+#### Behold, I Bear Your Sins Away
 
 <Poem>
 
-O my chief good!
-    My dear, dear God!
-    When Thy blest blood
-Did issue forth forc'd by the rod,
-    What pain didst Thou
-    Feel in each blow!
-    How didst Thou weep,
-    And Thyself steep
-In Thy own precious, saving tears!
-    What cruel smart
-    Did tear Thy heart!
-    How didst Thou groan it
-    In the spirit,
-O Thou, whom my soul loves, and fears!
+Israel in ancient days
+Not only had a view
+Of Sinai in a blaze,
+But learn'd the gospel too:
+The types and figures were a glass,
+In which they saw the Saviour's face.
 
-Most blessed Vine!
-    Whose juice so good
-    I feel as wine,
-But Thy fair branches felt as blood,
-    How wert Thou prest
-    To be my feast!
-    In what deep anguish
-    Didst Thou languish,
-What springs of sweat and blood did drown Thee!
-    How in one path
-    Did the full wrath
-    Of Thy great Father
-    Crowd and gather,
-Doubling Thy griefs, when none would own Thee!
+The paschal sacrifice,
+And blood-besprinkled door,
+Seen with enlighten'd eyes,
+And once apply'd with pow'r;
+Would teach the need of other blood,
+To reconcile an angry God.
 
-How did the weight
-    Of all our sins,
-    And death unite
-To wrench and rack Thy blessed limbs!
-    How pale and bloody
-    Look'd Thy body!
-    How bruis'd and broke
-    With every stroke!
-How meek and patient was Thy spirit!
-    How didst Thou cry,
-    And groan on high,
-    "Father forgive,
-    And let them live!
-I die to make my foes inherit!"
+The Lamb, the Dove, set forth
+His perfect innocence,
+Whose blood, of matchless worth,
+Should be the soul's defence:
+For he who can for sin atone,
+Must have no failings of his own.
 
-O blessed Lamb!
-    That took'st my sin,
-    That took'st my shame,
-How shall Thy dust Thy praises sing!
-    I would I were
-    One hearty tear!
-    One constant spring!
-    Then would I bring
-Thee two small mites, and be at strife
-    Which should most vie,
-    My heart, or eye,
-    Teaching my years
-    In smiles and tears
-To weep, to sing, Thy death, my life.
+The scape-goat on his head
+The people's trespass bore,
+And to the desert led,
+Was to be seen no more:
+In him, our Surety seem'd to say,
+"Behold, I bear your sins away."
+
+Dipt in his fellow's blood,
+The living bird went free;
+The type, well understood,
+Express'd the sinner's plea;
+Describ'd a guilty soul enlarg'd,
+And by a Saviour's death discharg'd.
+
+Jesus, I love to trace,
+Throughout the sacred page,
+The footsteps of thy grace,
+The same in ev'ry age!
+O grant that I may faithful be
+To clearer light, vouchsaf'd to me!
 
 </Poem>
 
-<< Henry Vaughan, “The Passion”
-
+<< William Cowper, “Old-Testament Gospel”
 
 ### CONFESSIONAL INSTRUCTION
 
