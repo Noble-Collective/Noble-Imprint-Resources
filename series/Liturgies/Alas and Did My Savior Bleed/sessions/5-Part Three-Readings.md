@@ -1599,6 +1599,20 @@ We follow thee, blest Son of God.
 
 << Samuel F. Smith, “How Blest the Hour When First We Gave”
 
+### HISTORIC WITNESS
+
+#### 
+
+Though sin is death, the sinner need not die. There is a fortress of escape. There is a remedy to heal these wounds. What though your sins be
+
+countless as the sands? They all may disappear. What though the dye of each be double crimson? Each may be washed away. The filth may all be cleansed. The debts may be wiped out. The soul may meet Jehovah’s eye with-
+
+out one stain.
+
+There is a way, by which the vilest may stand
+
+pure. ‘This is the blessed and the wondrous truth, which the Sin-offering proclaims.—God’s love decreed a plan. He willed a ransom, and His Son achieved it. Let us draw nearer to the amazing sight.
+
 ### POETICAL VERSE
 
 #### When I Lift Mine Eyes to Thee, and See Thy Bitter Woe
