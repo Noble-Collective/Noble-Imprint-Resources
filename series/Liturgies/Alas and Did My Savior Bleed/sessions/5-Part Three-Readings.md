@@ -3429,7 +3429,26 @@ Line
 
 </Poem>
 
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+Would'st thou dwell in joy abounding, 
+All thy life with light surrounding,
+Make the cross thy constant care;
+On the rood of thy Redeemer 
+Be thy soul an ardent dreamer, 
+Bear it with thee everywhere.
+
+Be thou toiling, be thou sleeping, 
+Be thou smiling, be thou weeping,
+Deep in grief or ecstasy; 
+Be thou coming, be thou going,
+Pale with pain, with pleasure glowing, 
+Let the cross thy comrade be.
+
+Every sin and every sorrow, 
+Every ill that life can borrow,
+In the cross will gain surcease; 
+In the cross, though sore and grieving, 
+He that humbly seeks relieving,
+Findeth refuge, findeth peace.
 
 << Author, “Poem Title”
 
