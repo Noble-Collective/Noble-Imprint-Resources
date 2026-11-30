@@ -1699,7 +1699,7 @@ Souls re-born, dear Lord, in Thee.
 
 #### d
 
-Today salvation has come unto the world, to that which is visible, and to that which is invisible. Christ is risen from the dead, rise you with Him. Christ returned again to Himself, you return. Christ is freed from the tomb, be you freed from the bond of sin. The gates of hell are opened, and death is destroyed, and the old Adam is put aside, and the New is fulfilled; if any man be in Christ he is a new creature; be you renewed.
+Today salvation has come unto the world, to that which is visible, and to that which is invisible. Christ is risen from the dead, rise you with Him. Christ returned again to Himself, you too, return. Christ is freed from the tomb, be you freed from the bond of sin. The gates of hell are opened, and death is destroyed, and the old Adam is put aside, and the New is fulfilled; if any man be in Christ he is a new creature; be you renewed.
 
 The Lord’s Passover, the Passover, and again I say the Passover to the honour of the Trinity. This is to us a Feast of feasts and a Solemnity of solemnities as far exalted above all others as the Sun is above the stars. I would have you celebrate both the Birthday and the Burial of Him Who was born for you and suffered for you. Such is the Mystery of the Passover; such are the mysteries sketched by the Law and fulfilled by Christ, the Abolisher of the letter, the Perfecter of the Spirit, who by His Passion taught us how to suffer, and by His glorification grants us to be glorified with Him.
 
