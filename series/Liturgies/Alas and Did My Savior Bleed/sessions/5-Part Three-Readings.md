@@ -2869,132 +2869,75 @@ For what other thing was capable of covering our sins than His righteousness? By
 
 ### POETICAL VERSE
 
-#### Title From the Poem
+#### O Blessed Lamb That Took'st My Sin
+
 
 <Poem>
 
-THE PASSION.
-
-O My chief good!
-My dear, dear God!
-When Thy best blood
+O my chief good!
+    My dear, dear God!
+    When Thy blest blood
 Did issue forth forc'd by the rod,
-What pain didst Thou
-Feel in each blow!
-How didst Thou weep.
-
-And Thyself steep
-
-In Thy own precious, saving tears !
-
-What cruel smart
-
-Did tear Thy heart !
-
-How didst Thou groan it
-
-In the spirit,
-
-O Thou, whom my soul loves, and fears !
-
-2.
+    What pain didst Thou
+    Feel in each blow!
+    How didst Thou weep,
+    And Thyself steep
+In Thy own precious, saving tears!
+    What cruel smart
+    Did tear Thy heart!
+    How didst Thou groan it
+    In the spirit,
+O Thou, whom my soul loves, and fears!
 
 Most blessed Vine!
-
-Whose juice so good
-
-1 feel as wine,
-
-But Thy fair branches felt as blood.
-
-How wert Thou prest
-
-To be my feast !
-
-In what deep anguish
-
-Didst Thou languish1
-
+    Whose juice so good
+    I feel as wine,
+But Thy fair branches felt as blood,
+    How wert Thou prest
+    To be my feast!
+    In what deep anguish
+    Didst Thou languish,
 What springs of sweat and blood did drown Thee!
-
-How in one path
-
-Did the full wrath
-
-Of Thy great Father
-
-Crowd and gather,
-
+    How in one path
+    Did the full wrath
+    Of Thy great Father
+    Crowd and gather,
 Doubling Thy griefs, when none would own Thee!
 
-6'
-
 How did the weight
+    Of all our sins,
+    And death unite
+To wrench and rack Thy blessed limbs!
+    How pale and bloody
+    Look'd Thy body!
+    How bruis'd and broke
+    With every stroke!
+How meek and patient was Thy spirit!
+    How didst Thou cry,
+    And groan on high,
+    "Father forgive,
+    And let them live!
+I die to make my foes inherit!"
 
-Of all our sins,
-
-And death unite
-
-To wrench and rack Thy blessed limbs f
-
-How pale and bloody
-
-Look'd Thy body!
-
-How bruis'd and broke
-
-With every stroke!
-
-How meek and patient was Thy spirit I
-
-How didst Thou cry,
-
-And groan on high
-
-"
-
-Father forgive,
-
-And let them live !
-
-"
-
-I die to make my foes inherit!
-
-4-
-
-O blessed Lamb ;
-
-That took'st my sin,
-
-That took'st my shame,
-
-How shall thy dust Thy praises sing!
-
-I would I were
-
-One hearty tear!
-
-One constant spring!
-
-Then would I bring
-
+O blessed Lamb!
+    That took'st my sin,
+    That took'st my shame,
+How shall Thy dust Thy praises sing!
+    I would I were
+    One hearty tear!
+    One constant spring!
+    Then would I bring
 Thee two small mites, and be at strife
-
-\Vhich should most \ne.
-
-My heart, or eye,
-
-Teaching myyears
-
-In smiles and tears
-
+    Which should most vie,
+    My heart, or eye,
+    Teaching my years
+    In smiles and tears
 To weep, to sing, Thy death, my life.
 
 </Poem>
 
+<< Henry Vaughan, “The Passion”
 
-<< Author, “Poem Title”
 
 ### CONFESSIONAL INSTRUCTION
 
