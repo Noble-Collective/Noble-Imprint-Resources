@@ -1420,7 +1420,7 @@ Till all in heaven with Christ appear
 
 << Charles Wesley, “Jesu, We Know That Thou Hast Died”
 
-### CONFESSIONAL INSTRUCTION
+### CONFESSIONAL STATEMENT
 
 #### Sacrifice a Thank Offering to God
 
@@ -1428,6 +1428,9 @@ Hear, O My people, and I will speak, O Israel, and I will testify against you: I
 
 << Psalm 50:7–15
 
+Jesus said to them, “Truly, truly, I tell you, it was not Moses who gave you the bread from heaven, but it is My Father who gives you the true bread from heaven. For the bread of God is He who comes down from heaven and gives life to the world.” “Sir,” they said, “give us this bread at all times.” Jesus answered, “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst."
+
+John 6:32–35
 ### REFLECTIVE PRAYER
 
 #### Title From the Prayer
