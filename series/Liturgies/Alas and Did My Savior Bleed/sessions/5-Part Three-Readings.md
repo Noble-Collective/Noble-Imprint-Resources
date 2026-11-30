@@ -1453,7 +1453,29 @@ John 6:32–35
 
 #### Title From the Prayer
 
-Prayer text [180–300 words]
+We thank You, O God, for life, and light, and love: for the life which You hast given as our Creator,
+
+and for that which is ours in Him who is the Life of
+
+men ; for the light of Thy mercy shining across our path ; and, above all, for the love which binds us in this family circle, and reveals to us Thy infinite love
+
+without beginning or end. May Thy love enter our hearts as a rift of sunlight into the chamber that looks
+
+toward the sunrising. Enable us so to think, and speak, and live that there may be nothing in this home inconsistent with the reign of perfect love. May we put away anger, wrath, malice, and evil communi-
+
+cations, loveless words and loveless acts, and may we
+
+put on, as Thine elect, a heart of compassion, kindness, humility, meekness, long-suffering. May we forbear with and forgive one another as Thou dost forgive
+
+us.
+
+We present to Thee our bodies to be a living sacrifice, holy and acceptable, our reasonable service. Fulfil through us the good pleasure of Thy goodness, and
+
+the work of faith with power.
+
+May the Name of our
+
+Lord Jesus be glorified in us. Teach us to rejoice alway, to pray without ceasing, and in everything to give thanks. May we prove all things, and hold
 
 << Author, _Book Title_
 
