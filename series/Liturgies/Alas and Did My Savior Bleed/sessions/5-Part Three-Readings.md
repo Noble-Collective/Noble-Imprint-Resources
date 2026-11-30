@@ -1978,6 +1978,16 @@ To the soul that beholds the Lamb of God, and finds peace through the blood of t
 
 #### d
 
+But the true Mediator, Whom in Your secret mercy You have showed to the humble, and sent, that by His example also they might learn that same humility, that _Mediator between God and man, the Man Christ Jesus,_ appeared betwixt mortal sinners and the immortal Just One; mortal with men, just with God: that because the wages of righteousness is life and peace, He might by a righteousness conjoined with God make void that death of sinners, now made righteous, which He willed to have in common with them. Hence He was showed forth to holy men of old; that so they, through faith in His Passion to come, as we through faith of it passed, might be saved. For as Man, He was a Mediator; but as the Word, not in the middle between God and man, because equal to God, and God with God, and together one God.
+
+How hast Thou loved us, good Father, who _sparedst not Thine only Son, but deliveredst Him up for us ungodly!_ How hast Thou loved us, for whom _He that thought it no robbery to be equal with Thee, was made subject even to the death of the cross,_471 He alone, _free among the dead,_ _having power to lay down his life, and power to take it again:_473 for us to Thee both Victor and Victim, and therefore Victor, because the Victim; for us to Thee Priest and Sacrifice, and therefore Priest because the Sacrifice; making us to Thee, of servants, sons, by being born of Thee, and serving us. Well then is my hope strong in Him, that Thou _wilt heal all my infirmities,_ by Him Who _sitteth at Thy right hand and maketh intercession for us,_475 else should I despair. For many and great are my infirmities, many they are, and great; but Thy medicine is mightier. We might imagine that Thy Word was far from any union with man, and despair of ourselves, unless He had been _made flesh and dwelt among us._
+
+Affrighted with my sins and the burden of my misery, I had cast in my heart, and had purposed to _flee to the wilderness._ But Thou forbadest me, and strengthenedst me, saying, _Therefore Christ died for all, that they which live may now no longer live unto themselves, but unto Him that died for them._478 See, Lord, _I cast my care upon Thee,_ that I may live, and _consider wondrous things out of Thy law._480 Thou knowest my unskillfulness, and my infirmities; teach me, and heal me. He Thine only Son, _in Whom are hid all the treasures of wisdom and knowledge,_ hath redeemed me with His blood. _Let not the proud speak evil of me;_482 because I meditate on my Ransom, and eat and drink, and communicate it; and _poor,_ desired to be _satisfied_ from Him, amongst those that _eat and are satisfied, and they shall praise the Lord who seek Him._
+
+  
+
+ St. Augustine, “[The Confessions of St. Augustine](https://ref.ly/logosres/hvdcl07?ref=Page.p+205&off=555&ctx=condemned+to+death.%0a~But+the+true+Mediato),” in _The Harvard Classics 7: Confessions of St. Augustine & The Imitation of Christ_, ed. Charles W. Eliot, trans. Edward B Pusey (New York: P.F. Collier & Son, 1909), 205–6.
+
 << Augustine
 
 
