@@ -1691,8 +1691,6 @@ Now take the spoils of death and hell.
 << Nikolaus Ludwig von Zinzendorf,
 << “Jesus, Thy Blood and Righteousness”
 
-
-
 ### CONFESSIONAL INSTRUCTION
 
 #### Unless the Justice of God Be Satisfied
