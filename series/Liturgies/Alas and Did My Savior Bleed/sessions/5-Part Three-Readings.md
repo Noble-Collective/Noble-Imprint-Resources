@@ -3177,7 +3177,7 @@ Our justification does come freely by the mere mercy of God, and of so great and
 
 ### POETICAL VERSE
 
-#### Cleave Close to Him Alway
+#### Drink at Unexhausted Fount of Joy Unto Eternity
 
 <Poem>
 
