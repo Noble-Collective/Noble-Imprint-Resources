@@ -1891,7 +1891,7 @@ Hail Cross of Christ, my God and King!
 
 ####
 
-Christ’s death upon the cross, both as a substitute and as the federal representative of humanity, voluntary, altruistic, vicarious, sinless, sacrificial, purposed not accidental, from the standpoint of humanity unconscionably brutal, but from the standpoint of love indescribably glorious, not only satisfied all the demands of the Divine righteousness, but offered the most powerful incentive to repentance, morality, and self-sacrifice.
+The Atonement is Christianity in epitome. It is the heart of Christianity as a system; it is the distinguishing mark of the Christian religion. For Christianity is more than a revelation; it is more than an ethic. Christianity is uniquely a religion of redemption. Christ’s death upon the cross, both as a substitute and as the federal representative of humanity, voluntary, altruistic, vicarious, sinless, sacrificial, purposed not accidental, from the standpoint of humanity unconscionably brutal, but from the standpoint of love indescribably glorious, not only satisfied all the demands of the Divine righteousness, but offered the most powerful incentive to repentance, morality, and self-sacrifice.
 
 
 ## - Fifteenth Day of Lent
