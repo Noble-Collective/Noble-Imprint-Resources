@@ -1450,13 +1450,9 @@ Hear, O My people, and I will speak, O Israel, and I will testify against you: I
 
 ### REFLECTIVE PRAYER
 
-#### His Mediatorial Sacrifice Is Finished 
+#### DD 
 
-O God Of Life, You have filled our hearts with joy unspeakable and full of glory! We thank You, we praise You, we bless You, we magnify You, because You have put the topstone upon the work of redemption, by raising up our Saviour Jesus Christ from the grave. You have declared Him to be the Son of God with power, by the resurrection from the dead. We have been this morning to the empty grave; we have heard the angels say that He is risen; we have beheld the place where He lay. We have met Him in the garden, and heard His message to us and to all His Church-All hail! We thank You that His mediatorial sacrifice is finished, that He lives no more to die, that He has abolished death, and brought life and immortality to light by the Gospel. We thank You that He is the Resurrection and the Life, and that those who believe in Him shall never die. Give us Thy Holy Spirit, who raised Him from the dead, that He may raise us likewise. We know that Thou hast raised us in Thine own purpose, and in the person of our Lord, but we long that the risen life may be more evidently ours. Help us to live as those who have been raised with Christ, and who are seated with Him. Forbid that the grave of self-indulgence or sin should hold us. May our old man be left behind where Jesus left His grave-clothes, and may we put on the new man, in all the beauty of new and heavenly life, so that all may see in us daily evidence of the resurrection of our Lord.
 
-As we stand upon the margin of the empty grave of Christ, we would present ourselves as living sacrifices unto You. May we live henceforth as those alive from the dead, and yield our members so that all Your purposes may be fulfilled through us, as they are through Him. As our Head is in the light and glory of the resurrection world, may we also live there as the children of that world where He lives and reigns with You. Let the life of our risen Lord beat strongly in us, the members of His Body, as the new sap of spring is passing upward to the remotest branches of the trees. Let this be the beginning of a new life in each of us; and as You have given Your only Son to die for our sins, and to rise again for our justification, grant us to put away the leaven of malice and wickedness, that we may always serve You in pureness of living and truth. Amen
-
-<< F. B. Meyer, _Prayers for Heart and Home_
 
 ## - Eleventh Day of Lent
 
@@ -1836,6 +1832,16 @@ Christ, in the truth of our nature, was made like unto us in all things—sin on
 
 << The Irish Articles of Religion
 
+### REFLECTIVE PRAYER
+
+#### D
+
+Grant to me especially, I beseech You, to bow my most stubborn of necks to the doing of all work, no matter how humble, and to the fulfilment of all duties, no matter how servile; utterly to overcome my pride and false shame, that so I may learn to spend myself in the loving service. May I never think it a great matter to have to ask pardon for my shortcomings, when You, my God, was not ashamed to bend Your most sacred knees in the presence of Your disciples, and to wash their feet. Taught, as I am, by Your example, help me to carry into act what I hear and read of You.
+
+But because I am at all points full of faults, and stained with all kinds of evil propensities, I need to be cleansed from my sins by a washing of exceeding thoroughness. To Thee, therefore, do I stretch forth my hands; and with the knees of my heart humbly bent before You, I pray You that You would vouchsafe to wash carefully and thoroughly, not my feet only, but also my hands and my head; for in many ways have I sinned against You, by thought and by speech, both in what I have done and in what I have left undone. Wash me, therefore, O my Jesus, from all the filth of my sins, cleanse me from every defilement, whether of body or of soul; that so, being made clean from head to foot, I may be found meet to have part with You, in that everlasting joy, which You have promised to all Your loved ones. 
+
+<< Thomas à Kempis, _Prayers and Meditations_
+
 ## - Fourteenth Day of Lent
 
 ### SCRIPTURE READING
@@ -1957,6 +1963,8 @@ The Crucified is still drawing souls to Himself. He is still applying His healin
 To the soul that beholds the Lamb of God, and finds peace through the blood of the cross, there comes a sense of joyous relief, a consciousness of deep satisfaction, that is newness of life. Yes, a Christianity that is merely a system of morals, and the best only of natural religious, is not worth preserving. A Christianity without a Christ Divine, an atonement vicarious, and a Bible inspired, will never carry power. It never did produce a martyr; it never will. It never inspired a reformer, and it never will. No minister of Christ has any right to smooth off the corners of the cross. 
 
 << Dyson Hague, "At-one-ment by Propitiation"
+
+
 
 ## - Fifteenth Day of Lent
 
