@@ -3343,8 +3343,7 @@ O let me count each hour a day
 
 </Poem>
 
-
-<< Author, “My Soul, Rejoice Thou in Thy God”
+<< Anne Bradstreet, “My Soul, Rejoice Thou in Thy God”
 
 ### CONFESSIONAL INSTRUCTION
 
