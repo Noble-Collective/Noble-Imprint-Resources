@@ -1607,21 +1607,7 @@ Though sin is death, the sinner need not die. There is a fortress of escape. The
 
 Say, is. not this the truth of truths? All minds should ponder it. All hearts should welcome it. All eyes should gaze upon it. All hands should grasp. it. All lips should praise it. Parents should teach it. Children should learn it. Pulpits should echo it. The cottage—the sick chamber—the-dying bed, should brighten with this light. It should be the steady centre of the soul:— the joy of social converse :—the bond of Christian fellowship. Men should walk up and down in the full freedom of redemption’s plains.
 
-Believer, your sins slew Christ. They cannot now alay THE
-
-SIN-OFFERING.
-
-ST
-
-you.
-
-His death is yours.
-
-Therefore you live.
-
-God’s milo|
-
-is on you, not because your sins are none, but beeause each. has diedin Christ.
+Believer, your sins slew Christ. They cannot now alay you. His death is yours. Therefore you live. God’s smile is on you, not because your sins are none, but because each. has died in Christ.
 
 ### POETICAL VERSE
 
