@@ -2687,24 +2687,51 @@ Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He ha
 ### DEVOTIONAL HYMN
 
 #### Title From the Hymn
-
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+I lay my sins on Jesus,  
+The spotless Lamb of God;  
+He bears them all, and frees us  
+From the accursed load:  
+I bring my guilt to Jesus,  
+To wash my crimson stains  
+White in His blood most precious,  
+Till not a spot remains.
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+I lay my wants on Jesus;  
+All fulness dwells in Him;  
+He heals all my diseases,  
+He doth my soul redeem:  
+I lay my griefs on Jesus,  
+My burdens and my cares;  
+He from them all releases,  
+He all my sorrows shares.
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+I rest my soul on Jesus,  
+This weary soul of mine;  
+His right hand me embraces,  
+I on His breast recline.  
+I love the Name of Jesus,  
+Emmanuel, Christ, the Lord;  
+Like fragrance on the breezes  
+His Name abroad is poured.
+
+##### VERSE 4
+
+I long to be like Jesus,  
+Meek, loving, lowly, mild;  
+I long to be like Jesus,  
+The Father’s holy Child:  
+I long to be with Jesus  
+Amid the heavenly throng,  
+To sing with saints His praises,  
+To learn the angels’ song.
+
+<< Horatius Bonar, "I Lay My Sins on Jesus"
 
 ### HISTORIC WITNESS
 #### A Total Renovation of the Whole Man
