@@ -1897,9 +1897,9 @@ The Crucified is still drawing souls to Himself. He is still applying His healin
 
 Mere theoretic acceptance of the atonement, unaccompanied by a penetration of the life and character of the principles of Jesus Christ, is of no value whatever. The atonement is not a mere formula for assent; it is a life principle for realization. Is it not a fact that, wherever the atonement is truly received, it generates love to God, and love to man; evokes a hatred and horror of sin; and offers not only the highest incentive to self-sacrifice, but the most powerful dynamic for the life of righteousness? 
 
-To the soul that beholds the Lamb of God, and finds peace through the blood of the cross, there comes a sense of joyous relief, a consciousness of deep satisfaction, that is newness of life. Yes, a Christianity that is merely a system of morals, and the best only of natural religious, is not worth preserving. A Christianity without a Christ Divine, an atonement vicarious, and a Bible inspired, will never carry power.
+To the soul that beholds the Lamb of God, and finds peace through the blood of the cross, there comes a sense of joyous relief, a consciousness of deep satisfaction, that is newness of life. Yes, a Christianity that is merely a system of morals, and the best only of natural religious, is not worth preserving. A Christianity without a Christ Divine, an atonement vicarious, and a Bible inspired, will never carry power. It never did produce a martyr; it never will. It never inspired a reformer, and it never will. No minister of Christ has any right to smooth off the corners of the cross. 
 
-
+<< Dyson Hague, ""
 ## - Fifteenth Day of Lent
 
 ### SCRIPTURE READING
