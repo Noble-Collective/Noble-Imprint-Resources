@@ -1452,7 +1452,50 @@ Hear, O My people, and I will speak, O Israel, and I will testify against you: I
 
 #### DD 
 
+O Lord our God, many are the wonderful works which You have done, and Your thoughts which are to usward are thoughts of good and not of evil. And we bless Your for the peaceful confidence we have that there is nothing in Your heart or mind towards us but a Father's pitying love. 
 
+When we come to You, O Lord, we are overwhelmed with the number of Your mercies. They cannot be reckoned up in order unto You; they can only be reckoned up in order by You. And yet we pray that we may have a clear perception of, and a more adequate thankfulness for, and a more entire dependence upon, Your loving heart and Your innumerable mercies. Draw us, we beseech You, to Yourself by thoughts of
+Thee; and when there rise up in our consciences the
+
+sins that are more than the hairs of our heads, and we
+
+feel as if we durst not look up, may the thought of Thy greater mercies, more numerous still than these,
+
+strengthen and encourage us.
+
+What should we do if
+
+the measure of Thy forgiveness did not overlap and exist far beyond the measure of any man's or of all
+
+men's sin ?
+
+We thank Thee that we can cast ourselves
+
+on Thee, and flee to Thee from ourselves ; and we
+
+beseech Thee that Thy good Spirit, which Thou dost give to them that ask Thee, may indeed dwell in our hearts, and mould us by the power of thankfulness for Thy service. May it be true of us, too, that we delight to do Thy will, and that Thy law is within our hearts.
+
+We come to Thee empty-handed, sacrifice and offering
+
+Thou dost not require; Thou hast provided it.
+
+We
+
+come to Thee to receive, not to give ; we come as those
+
+for whom the great offering has already been presented which makes all ours needless,except as thank-offerings. And we pray Thee to help us to render ourselves to
+
+Thee in entire surrender and devotion, as the token of
+
+our grateful acceptance of Thy greatest gift.
+
+O Lord, regard each of us as we are here before Thee this morning, and in Thy great mercy help us really to draw near to Thee. How often, how long, and how far
+
+we have wandered from Thee Thou knowest, and we
+
+partly know. We are glad that our brethren do not know. We pray that we may know it better; and we beseech Thee that Thou wouldst now, in Thy grace and according to Thy promises, move upon all our hearts and bring us very near to Thyself in grateful love and quiet dependence, and longing aspiration after Thee ; that our minds and hearts and wills may all be filled,
+
+<< Alexander Maclaren, _Pulpit Prayers_
 
 ## - Eleventh Day of Lent
 
