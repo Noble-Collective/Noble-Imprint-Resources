@@ -1964,7 +1964,35 @@ To the soul that beholds the Lamb of God, and finds peace through the blood of t
 
 << Dyson Hague, "At-one-ment by Propitiation"
 
+### REFLECTIVE PRAYER
 
+#### 
+
+My Hope, my Light, sweet Lover of mankind; True God and Christ, the Life, the Health, the Peace, The Crown of all Thine own; fain would I tell What for their saving Thou didst undergo, Flesh of our flesh, bonds, cross, wounds, death, and grave; Whence issuing in three days victoriously, Death trodden under foot, Thou didst appear To Thy disciples, strengthening their frail hearts ; Then, forty days elapsed, didst mount high heaven, Where now Thou liv'st and reign'st for evermore.'t
+
+Thou art my living God, my holy Christ, my merciful Lord, my great King, my good Shepherd, my Teacher of truth, my seasonable help, my Beloved beautiful beyond all men, my living Bread, my Priest for ever, my Guide and Leader to my fatherland, my true light, my heavenly sweetness, my straight way, my wisdom full of illumination,
+
+my stainless simplicity, my peace-making reconciliation, my safe protection, my good portion, my everlasting salvation, my great compassion, my all-enduring patience, my immaculate Victim, my holy redemption, my unfailing hope, my perfect charity, my holy resurrection, my eternal life, my exultation, and my most blessed life, Who shalt en-
+
+dure for evermore.
+
+Thee I beseech, implore, and
+
+beg, that Thou wouldest complete the work Thy
+
+mercy has begun in me; for I, the least of Thy servants, not unmindful of the benefits Thy tender mercy has bestowed on me, give thanks to Thee for that, notwithstanding my unworthiness, Thou
+
+of Thy sole compassion didst cause me to be born
+
+of Christian parents, and didst loose me from my original bonds by the waters ofholy baptism and
+
+the Holy Spirit's renovation, and didst enrol me in the company of the sons of Thy adoption ; for
+
+Thou didst give me the gift ofthe right faith, and
+
+hast evermore vouchsafed to increase and confirm
+
+it in my heart by the illumination of Thy grace,
 
 ## - Fifteenth Day of Lent
 
