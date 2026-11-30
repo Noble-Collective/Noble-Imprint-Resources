@@ -2686,7 +2686,7 @@ Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He ha
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### All Fulness Dwells in Him
 ##### VERSE 1
 
 I lay my sins on Jesus,  
@@ -2792,24 +2792,42 @@ Now the first covenant had regulations for worship and also an earthly sanctuary
 ### DEVOTIONAL HYMN
 
 #### Title From the Hymn
-
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+Not all the blood of beasts  
+On Jewish altars slain,  
+Could give the guilty conscience peace,  
+Or wash away the stain:
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+But Christ, the heavenly Lamb,  
+Takes all our sins away,  
+A sacrifice of nobler name  
+And richer blood than they.
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+My faith would lay her hand  
+On that dear head of Thine,  
+While like a penitent I stand,  
+And there confess my sin.
+
+##### VERSE 4
+
+My soul looks back to see  
+The burdens Thou didst bear,  
+When hanging on the cursèd tree,  
+And hopes her guilt was there.
+
+##### VERSE 5
+
+Believing, we rejoice  
+To see the curse remove;  
+We bless the Lamb with cheerful voice,  
+And sing His bleeding love.
+
+<< Isaac Watts, "Not All the Blood of Beasts" 
 
 ### HISTORIC WITNESS
 
