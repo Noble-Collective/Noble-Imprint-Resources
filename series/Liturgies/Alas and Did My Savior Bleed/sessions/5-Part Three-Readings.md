@@ -3416,65 +3416,65 @@ The cross is the impregnable wall, the invulnerable shield, the safeguard of the
 
 ### POETICAL VERSE
 
-#### Title From the Poem
+#### Make the Cross Thy Constant Care
 
 <Poem>
 
 Would'st thou dwell in joy abounding, 
 All thy life with light surrounding,
-Make the cross thy constant care;
+	Make the cross thy constant care;
 On the rood of thy Redeemer 
 Be thy soul an ardent dreamer, 
-Bear it with thee everywhere.
+	Bear it with thee everywhere.
 
 Be thou toiling, be thou sleeping, 
 Be thou smiling, be thou weeping,
-Deep in grief or ecstasy; 
+	Deep in grief or ecstasy; 
 Be thou coming, be thou going,
 Pale with pain, with pleasure glowing, 
-Let the cross thy comrade be.
+	Let the cross thy comrade be.
 
 Every sin and every sorrow, 
 Every ill that life can borrow,
-In the cross will gain surcease; 
+	In the cross will gain surcease; 
 In the cross, though sore and grieving, 
 He that humbly seeks relieving,
-Findeth refuge, findeth peace.
+	Findeth refuge, findeth peace.
 
 'Tis the open door of heaven, 
 Whence the streaming light was given 
-To the Saints to conquer shame; 
+	To the Saints to conquer shame; 
 'Tis the world's eternal healing,
 Whence the Lord, his mercies dealing,
-Worketh wonders to his name.
+	Worketh wonders to his name.
 
 Health of souls, salvation's portal,
 Guiding light to bliss immortal,
-Charm to soothe the hardened heart;
+	Charm to soothe the hardened heart;
 Life of saints in benediction, 
 Treasure house of all perfection,
-Fraught with living joy thou art.
+	Fraught with living joy thou art.
 
 Virtue's glass and manhood's mirror, 
 Leader guiding souls from error,
-Hope of all who hold the faith;
+	Hope of all who hold the faith;
 To the bold in Christ a glory, 
 As the symbol and the story.
-Of their war on sin and death.
+	Of their war on sin and death.
 
 'Tis the tree of holy seeming
 Through the blood of Christ, and teeming
-With that fruit, the food of might,
+	With that fruit, the food of might,
 Which to struggling souls has given
 Strength to climb the hills of Heaven,
-Out of darkness into light.
+	Out of darkness into light.
 
 Saviour, on the cross extended,
 Be my soul with grace amended
-Evermore to mourn thy pain;
+	Evermore to mourn thy pain;
 Feel the tortures that efface thee,
 And with prostrate soul embrace thee,
-On the cross where thou art slain.
+	On the cross where thou art slain.
 
 </Poem>
 
