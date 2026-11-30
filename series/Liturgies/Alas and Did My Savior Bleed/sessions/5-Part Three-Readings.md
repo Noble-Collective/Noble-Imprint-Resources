@@ -2972,12 +2972,8 @@ _Christ offered himself alone_. He put away sin by the sacrifice of _himself;_ n
 
 <Poem>
 
-Line
-Line
-    Indented line
+The veil is rent! Lo! Jesus stands
 
-Line
-Line
 
 </Poem>
 
