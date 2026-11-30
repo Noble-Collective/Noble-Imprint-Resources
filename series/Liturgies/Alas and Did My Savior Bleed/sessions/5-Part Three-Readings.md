@@ -1560,14 +1560,14 @@ Into his favour, and them princes makes.
 
 ### CONFESSIONAL INSTRUCTION
 
-#### 
+#### To Bring Both to Friendship and Concord
 
 He caused man (human nature) to cleave to and to become one with God. For unless man had overcome the enemy of man, the enemy would not have been legitimately vanquished. And again: unless it had been God who had freely given salvation, we could never have possessed it securely. And unless man had been joined to God, he could never have become a partaker of incorruptibility. For it was incumbent upon the Mediator between God and men, by His relationship to both, to bring both to friendship and concord, and present man to God, while He revealed God to man. For, in what way could we be partaken of the adoption of sons, unless we had received from Him through the Son that fellowship which refers to Himself, unless His Word, having been made flesh, had entered into communion with us? Wherefore also He passed through every stage of life, restoring to all communion with God.
 
 Those, therefore, who assert that He appeared putatively, and was neither 
 For as by the disobedience of the one man who was originally moulded from virgin soil, the many were made sinners, and forfeited life; so was it necessary that, by the obedience of one man, who was originally born from a virgin, many should be justified and receive salvation. But if, not having been made flesh, He did appear as if flesh, His work was not a true one. But what He did appear, that He also was: God recapitulated in Himself the ancient formation of man, that He might kill sin, deprive death of its power, and vivify man; and therefore His works are true.
 
-<< Irenaeus, Against Heresies
+<< Irenaeus, _Against Heresies_
 
 ## - Twelfth Day of Lent
 
