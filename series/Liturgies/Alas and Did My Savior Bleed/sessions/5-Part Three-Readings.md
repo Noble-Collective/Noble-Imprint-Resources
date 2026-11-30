@@ -2791,7 +2791,7 @@ Now the first covenant had regulations for worship and also an earthly sanctuary
 
 ### DEVOTIONAL HYMN
 
-#### A Sacrifice of Nobler Name
+#### To Christ, My Substitute
 ##### VERSE 1
 
 Jesus, my great High Priest,
@@ -2804,28 +2804,29 @@ And now it pleads before the throne.
 ##### VERSE 2
 
 To Christ, my substitute,
-will I commit my cause;
-he answers and fulfills
-his Father's broken laws.
+Will I commit my cause;
+He answers and fulfills
+His Father's broken laws.
 Behold my soul at freedom set—
-my Jesus paid the dreadful debt!
+My Jesus paid the dreadful debt!
 ##### VERSE 3
 
 My advocate appears
-for my defense on high;
-a gracious Father hears
-and lays his thunder by.
+For my defense on high;
+A gracious Father hears
+And lays his thunder by.
 Not all that hell or sin can say
-shall turn his heart, his love, away.
+Shall turn his heart, his love, away.
 ##### VERSE 4
 
 Should all the hosts of death
-and pow'rs of hell unknown
-put their most dreadful forms
-of rage and mischief on,
+And pow'rs of hell unknown
+Put their most dreadful forms
+Of rage and mischief on,
 I shall be safe, for Christ displays
-superior pow'r and guardian grace.
-<< Isaac Watts, "Not All the Blood of Beasts" 
+Superior pow'r and guardian grace.
+
+<< Isaac Watts, "Jesus, my great High Priest" 
 
 ### HISTORIC WITNESS
 
