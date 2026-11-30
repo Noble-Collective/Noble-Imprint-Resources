@@ -1585,6 +1585,16 @@ For as by the disobedience of the one man who was originally moulded from virgin
 
 << Irenaeus, _Against Heresies_
 
+### REFLECTIVE PRAYER
+
+#### My Peace-Making Reconciliation
+
+You are my living God, my holy Christ, my merciful Lord, my great King, my good Shepherd, my Teacher of truth, my seasonable help, my Beloved beautiful beyond all men, my living Bread, my Priest for ever, my Guide and Leader to my fatherland, my true light, my heavenly sweetness, my straight way, my wisdom full of illumination, my stainless simplicity, my peace-making reconciliation, my safe protection, my good portion, my everlasting salvation, my great compassion, my all-enduring patience, my immaculate Victim, my holy redemption, my unfailing hope, my perfect charity, my holy resurrection, my eternal life, my exultation, and my most blessed life, Who shalt endure for evermore.
+
+I beseech you, implore, and beg, that You would complete the work Your mercy has begun in me. I am indeed a little, frail, and worthless son of man, having in me nothing that can be of service, and therefore, despairing altogether on account of my own littleness and incapacity, I only find relief and breathe again in Your mercy, in that and nothing else.
+
+<< Anselm, _Meditations and Prayers_
+
 ## - Twelfth Day of Lent
 
 ### SCRIPTURE READING
@@ -1966,15 +1976,11 @@ To the soul that beholds the Lamb of God, and finds peace through the blood of t
 
 ### REFLECTIVE PRAYER
 
-#### 
+#### d
 
-My Hope, my Light, sweet Lover of mankind; True God and Christ, the Life, the Health, the Peace, The Crown of all Thine own; fain would I tell What for their saving Thou didst undergo, Flesh of our flesh, bonds, cross, wounds, death, and grave; Whence issuing in three days victoriously, Death trodden under foot, Thou didst appear To Thy disciples, strengthening their frail hearts ; Then, forty days elapsed, didst mount high heaven, Where now Thou liv'st and reign'st for evermore.'t
 
-Thou art my living God, my holy Christ, my merciful Lord, my great King, my good Shepherd, my Teacher of truth, my seasonable help, my Beloved beautiful beyond all men, my living Bread, my Priest for ever, my Guide and Leader to my fatherland, my true light, my heavenly sweetness, my straight way, my wisdom full of illumination, my stainless simplicity, my peace-making reconciliation, my safe protection, my good portion, my everlasting salvation, my great compassion, my all-enduring patience, my immaculate Victim, my holy redemption, my unfailing hope, my perfect charity, my holy resurrection, my eternal life, my exultation, and my most blessed life, Who shalt endure for evermore.
 
-I beseech you, implore, and beg, that You would complete the work Your mercy has begun in me. I am indeed a little, frail, and worthless son of man, having in me nothing that can be of service, and therefore, despairing altogether on account of my own littleness and incapacity, I only find relief and breathe again in Your mercy, in that and nothing else.
 
-<< Anselm, _Meditations and Prayers_
 ## - Fifteenth Day of Lent
 
 ### SCRIPTURE READING
