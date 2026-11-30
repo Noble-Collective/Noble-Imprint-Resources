@@ -1893,6 +1893,10 @@ Hail Cross of Christ, my God and King!
 
 The Atonement is Christianity in epitome. It is the heart of Christianity as a system; it is the distinguishing mark of the Christian religion. For Christianity is more than a revelation; it is more than an ethic. Christianity is uniquely a religion of redemption. Christ’s death upon the cross, both as a substitute and as the federal representative of humanity, voluntary, altruistic, vicarious, sinless, sacrificial, purposed not accidental, from the standpoint of humanity unconscionably brutal, but from the standpoint of love indescribably glorious, not only satisfied all the demands of the Divine righteousness, but offered the most powerful incentive to repentance, morality, and self-sacrifice.
 
+The Crucified is still drawing souls to Himself. He is still applying His healing blood to the wounded conscience. We do not preach a Christ who was alive and is dead; we preach the Christ who was dead and is alive. It is not the extension of the Incarnation merely; it is the perpetuation of the crucifixion that is the vital nerve of Christianity.
+
+Mere theoretic acceptance of the atonement, unaccompanied by a penetration of the life and character of the principles of Jesus Christ, is of no value whatever. The atonement is not a mere formula for assent; it is a life principle for realization. Is it not a fact that, wherever the atonement is truly received, it generates love to God, and love to man; evokes a hatred and horror of sin; and offers not only the highest incentive to self-sacrifice, but the most powerful dynamic for the life of righteousness?
+
 
 ## - Fifteenth Day of Lent
 
