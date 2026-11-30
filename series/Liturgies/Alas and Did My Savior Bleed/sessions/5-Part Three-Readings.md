@@ -1972,8 +1972,9 @@ My Hope, my Light, sweet Lover of mankind; True God and Christ, the Life, the He
 
 Thou art my living God, my holy Christ, my merciful Lord, my great King, my good Shepherd, my Teacher of truth, my seasonable help, my Beloved beautiful beyond all men, my living Bread, my Priest for ever, my Guide and Leader to my fatherland, my true light, my heavenly sweetness, my straight way, my wisdom full of illumination, my stainless simplicity, my peace-making reconciliation, my safe protection, my good portion, my everlasting salvation, my great compassion, my all-enduring patience, my immaculate Victim, my holy redemption, my unfailing hope, my perfect charity, my holy resurrection, my eternal life, my exultation, and my most blessed life, Who shalt endure for evermore.
 
-I beseech you, implore, and beg, that You would complete the work Your mercy has begun in me; 
+I beseech you, implore, and beg, that You would complete the work Your mercy has begun in me. I am indeed a little, frail, and worthless son of man, having in me nothing that can be of service, and therefore, despairing altogether on account of my own littleness and incapacity, I only find relief and breathe again in Your mercy, in that and nothing else.
 
+<< Anselm, _Meditations and Prayers_
 ## - Fifteenth Day of Lent
 
 ### SCRIPTURE READING
