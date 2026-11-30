@@ -1886,6 +1886,14 @@ Hail Cross of Christ, my God and King!
 
 << A. Cleveland Coxe, “The Atonement”
 
+
+### CONFESSIONAL INSTRUCTION
+
+####
+
+Christ’s death upon the cross, both as a substitute and as the federal representative of humanity, voluntary, altruistic, vicarious, sinless, sacrificial, purposed not accidental, from the standpoint of humanity unconscionably brutal, but from the standpoint of love indescribably glorious, not only satisfied all the demands of the Divine righteousness, but offered the most powerful incentive to repentance, morality, and self-sacrifice.
+
+
 ## - Fifteenth Day of Lent
 
 ### SCRIPTURE READING
