@@ -1993,59 +1993,6 @@ How have You loved us, good Father, who _spared not Your only Son, but delivered
 
 ### SCRIPTURE READING
 
-#### A Voice of One Calling
-
-“Comfort, comfort My people,” says your God. “Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the Lord double for all her sins.” A voice of one calling: “Prepare the way for the Lord in the wilderness; a make a straight highway for our God in the desert. Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain. And the glory of the Lord will be revealed, and all humanity together will see it.d For the mouth of the Lord has spoken.” A voice says, “Cry out!” And I asked, “What should I cry out?” “All flesh is like grass, and all its glory like the flowers of the field. The grass withers and the flowers fall when the breath of the Lord blows on them; indeed, the people are grass. The grass withers and the flowers fall, but the word of our God stands forever.” Go up on a high mountain, O Zion, herald of good news. Raise your voice loudly, O Jerusalem, herald of good news. Lift it up,f do not be afraid! Say to the cities of Judah, “Here is your God!” Behold, the Lord God comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him. He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.
-
-<< Isaiah 40:1–11
-
-## - Sixteenth Day of Lent
-
-### SCRIPTURE READING
-
-#### See, Your King Comes to You
-
-This is the burden of the word of the Lord against the land of Hadrach and Damascus its resting place—for the eyes of men and of all the tribes of Israel are upon the Lord—and also against Hamath, which borders it, as well as Tyre and Sidon, though they are very shrewd. Tyre has built herself a fortress; she has heaped up silver like dust, and gold like the dirt of the streets. Behold, the Lord will impoverish her and cast her wealth into the sea, and she will be consumed by fire. Ashkelon will see and fear; Gaza will writhe in agony, as will Ekron, for her hope will wither. There will cease to be a king in Gaza, and Ashkelon will be uninhabited. A mixed race will occupy Ashdod, and I will cut off the pride of the Philistines. I will remove the blood from their mouths and the abominations from between their teeth. Then they too will become a remnant for our God; they will become like a clan in Judah, and Ekron will be like the Jebusites. But I will camp around My house because of an army, because of those who march to and fro, and never again will an oppressor overrun My people, for now I keep watch with My own eyes. Rejoice greatly, O Daughter of Zion! Shout in triumph, O Daughter of Jerusalem! See, your King comes to you, righteous and victorious, humble and riding on a donkey, on a colt, the foal of a donkey. And I will cut off the chariot from Ephraim a and the horse from Jerusalem, and the bow of war will be broken. Then He will proclaim peace to the nations. His dominion will extend from sea to sea, and from the Euphrates to the ends of the earth. As for you, because of the blood of My covenant, I will release your prisoners from the waterless pit. Return to your stronghold, O prisoners of hope; even today I declare that I will restore to you double. For I will bend Judah as My bow and fit it with Ephraim. I will rouse your sons, O Zion, against the sons of Greece. I will make you like the sword of a mighty man. Then the Lord will appear over them, and His arrow will go forth like lightning. The Lord God will sound the ram’s horn and advance in the whirlwinds of the south. The Lord of Hosts will shield them. They will destroy and conquer with slingstones; they will drink and roar as with wine. And they will be filled like sprinkling bowls, drenched like the corners of the altar. On that day the Lord their God will save them as the flock of His people; for like jewels in a crown they will sparkle over His land. How lovely they will be, and how beautiful! Grain will make the young men flourish, and new wine, the young women.
-
-<< Zechariah 9:1–17
-
-## - Seventeenth Day of Lent
-
-### SCRIPTURE READING
-
-#### Thirty Pieces of Silver
-
-Open your doors, O Lebanon, that the fire may consume your cedars! Wail, O cypress, for the cedar has fallen; the majestic trees are ruined! Wail, O oaks of Bashan, for the dense forest has been cut down! Listen to the wailing of the shepherds, for their glory is in ruins. Listen to the roaring of the young lions, for the thickets of the Jordan are destroyed. This is what the Lord my God says: “Pasture the flock marked for slaughter, whose buyers slaughter them without remorse. Those who sell them say, ‘Blessed be the Lord, for I am rich!’ Even their own shepherds have no com- passion on them. For I will no longer have compassion on the people of the land, declares the Lord, but behold, I will cause each man to fall into the hands of his neighbor and his king, who will devastate the land, and I will not deliver it from their hands.” So I pastured the flock marked for slaughter, especially the afflicted of the flock. Then I took for myself two staffs, calling one Favor and the other Union, and I pastured the flock. And in one month I dismissed three shepherds. My soul grew impatient with the flock, and their souls also detested me. Then I said, “I will no longer shepherd you. Let the dying die, and the perishing perish; and let those who remain devour one another’s flesh.” Next I took my staff called Favor and cut it in two, revoking the covenant I had made with all the nations. It was revoked on that day, and so the afflicted of the flock who were watching me knew that it was the word of the Lord. Then I told them, “If it seems right to you, give me my wages; but if not, keep them.” So they weighed out my wages, thirty pieces of silver. And the Lord said to me, “Throw it to the potter”—this magnificent price at which they valued me. So I took the thirty pieces of silver and threw them to the potter in the house of the Lord. Then I cut in two my second staff called Union, breaking the brotherhood between Judah and Israel. And the Lord said to me: “Take up once more the equipment of a foolish shepherd. For behold, I will raise up a shepherd in the land who will neither care for the lost, nor seek the young, nor heal the broken, nor sustain the healthy, but he will devour the flesh of the choice sheep and tear off their hooves. Woe to the worthless shepherd, who deserts the flock! May a sword strike his arm and his right eye! May his arm be completely withered and his right eye utterly blinded!”
-
-<< Zechariah 11:1–17
-
-## - Eighteenth Day of Lent
-
-### SCRIPTURE READING
-
-#### They Will Look on Me, the One They Have Pierced
-
-Thus declares the Lord, who stretches out the heavens and lays the foundation of the earth, who forms the spirit of man within him: “Behold, I will make Jerusalem a cup of drunkenness to all the surrounding peoples. Judah will be besieged, as well as Jerusalem. On that day, when all the nations of the earth gather against her, I will make Jerusalem a heavy stone for all the peoples; all who would heave it away will be severely injured. On that day, declares the Lord, I will strike every horse with panic, and every rider with madness. I will keep a watchful eye on the house of Judah, but I will strike with blindness all the horses of the nations. Then the leaders of Judah will say in their hearts: ‘The people of Jerusalem are my strength, for the Lord of Hosts is their God.’ On that day I will make the clans of Judah like a firepot in a woodpile, like a flaming torch among the sheaves; they will consume all the peoples around them on the right and on the left, while the people of Jerusalem remain secure there. The Lord will save the tents of Judah first, so that the glory of the house of David and of the people of Jerusalem may not be greater than that of Judah. On that day the Lord will defend the people of Jerusalem, so that the weakest among them will be like David, and the house of David will be like God, like the angel of the Lord going before them. So on that day I will set out to destroy all the nations that come against Jerusalem. Then I will pour out on the house of David and on the people of Jerusalem a spirit of grace and prayer, and they will look on Me, the One they have pierced. They will mourn for Him as one mourns for an only child, and grieve bitterly for Him as one grieves for a firstborn son. On that day the wailing in Jerusalem will be as great as the wailing of Hadad-rimmon in the plain of Megiddo. The land will mourn, each clan on its own: the clan of the house of David and their wives, the clan of the house of Nathan and their wives, the clan of the house of Levi and their wives, the clan of Shimei and their wives, and all the remaining clans and their wives.
-
-<< Zechariah 12:1–14
-
-## - Nineteenth Day of Lent
-
-### SCRIPTURE READING
-
-#### I Will Refine Them
-
-“On that day a fountain will be opened to the house of David and the people of Jerusalem, to cleanse them from sin and impurity. And on that day, declares the Lord of Hosts, I will erase the names of the idols from the land, and they will no longer be remembered. I will also remove the prophets and the spirit of impurity from the land. And if anyone still prophesies, his father and mother who bore him will say to him, ‘You shall not remain alive, because you have spoken falsely in the name of the Lord.’ When he prophesies, his father and mother who bore him will pierce him through. And on that day every prophet who prophesies will be ashamed of his vision, and he will not put on a hairy cloak in order to deceive. He will say, ‘I am not a prophet; I work the land, for I was purchased as a servant in my youth.’ If someone asks him, ‘What are these wounds on your chest?’ he will answer, ‘These are the wounds I received in the house of my friends.’ Awake, O sword, against My Shepherd, against the man who is My Companion, declares the Lord of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. And in all the land, declares the Lord, two-thirds will be cut off and perish, but a third will be left in it. This third I will bring through the fire; I will refine them like silver and test them like gold. They will call on My name, and I will answer them. I will say, ‘They are My people,’ and they will say, ‘The Lord is our God.’ ”
-
-<< Zechariah 13:1–9
-
-### HISTORIC WITNESS
-#### 
-
-## - Twentieth Day of Lent
-
-### SCRIPTURE READING
-
 #### He Was Crushed for Our Iniquities
 
 Who has believed our message? And to whom has the arm of the Lord been revealed? He grew up before Him like a tender shoot, and like a root out of dry ground. He had no stately form or majesty to attract us, no beauty that we should desire Him. He was despised and rejected by men, a man of sorrows, acquainted with grief. Like one from whom men hide their faces, He was despised, and we esteemed Him not. Surely He took on our infirmities and carried our sorrows; a yet we considered Him stricken by God, struck down and afflicted. But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. We all like sheep have gone astray, each one has turned to his own way; and the Lord has laid upon Him the iniquity of us all. He was oppressed and afflicted, yet He did not open His mouth. He was led like a lamb to the slaughter, and as a sheep before her shearers is silent, so He did not open His mouth. By oppression and judgment He was taken away, and who can recount His descendants? For He was cut off from the land of the living; He was stricken for the transgression of My people. He was assigned a grave with the wicked, and with a rich man in His death, although He had done no violence, nor was any deceit in His mouth. Yet it was the Lord’s will to crush Him and to cause Him to suffer; and when His soul is made a guilt offering, He will see His offspring, He will prolong His days, and the good pleasure of the Lord will prosper in His hand. After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities. Therefore I will allot Him a portion with the great, and He will divide the spoils with the strong, because He has poured out His life unto death, and He was numbered with the transgressors. Yet He bore the sin of many and made intercession for the transgressors.
@@ -2069,6 +2016,59 @@ Behold here an Infant without stain! Behold the Lamb without spot, the Lamb of G
 << Bernard, _Sermons_
 
 
+## - Sixteenth Day of Lent
+
+### SCRIPTURE READING
+
+#### A Voice of One Calling
+
+“Comfort, comfort My people,” says your God. “Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the Lord double for all her sins.” A voice of one calling: “Prepare the way for the Lord in the wilderness; a make a straight highway for our God in the desert. Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain. And the glory of the Lord will be revealed, and all humanity together will see it.d For the mouth of the Lord has spoken.” A voice says, “Cry out!” And I asked, “What should I cry out?” “All flesh is like grass, and all its glory like the flowers of the field. The grass withers and the flowers fall when the breath of the Lord blows on them; indeed, the people are grass. The grass withers and the flowers fall, but the word of our God stands forever.” Go up on a high mountain, O Zion, herald of good news. Raise your voice loudly, O Jerusalem, herald of good news. Lift it up,f do not be afraid! Say to the cities of Judah, “Here is your God!” Behold, the Lord God comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him. He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.
+
+<< Isaiah 40:1–11
+
+## - Seventeenth Day of Lent
+
+### SCRIPTURE READING
+
+#### See, Your King Comes to You
+
+This is the burden of the word of the Lord against the land of Hadrach and Damascus its resting place—for the eyes of men and of all the tribes of Israel are upon the Lord—and also against Hamath, which borders it, as well as Tyre and Sidon, though they are very shrewd. Tyre has built herself a fortress; she has heaped up silver like dust, and gold like the dirt of the streets. Behold, the Lord will impoverish her and cast her wealth into the sea, and she will be consumed by fire. Ashkelon will see and fear; Gaza will writhe in agony, as will Ekron, for her hope will wither. There will cease to be a king in Gaza, and Ashkelon will be uninhabited. A mixed race will occupy Ashdod, and I will cut off the pride of the Philistines. I will remove the blood from their mouths and the abominations from between their teeth. Then they too will become a remnant for our God; they will become like a clan in Judah, and Ekron will be like the Jebusites. But I will camp around My house because of an army, because of those who march to and fro, and never again will an oppressor overrun My people, for now I keep watch with My own eyes. Rejoice greatly, O Daughter of Zion! Shout in triumph, O Daughter of Jerusalem! See, your King comes to you, righteous and victorious, humble and riding on a donkey, on a colt, the foal of a donkey. And I will cut off the chariot from Ephraim a and the horse from Jerusalem, and the bow of war will be broken. Then He will proclaim peace to the nations. His dominion will extend from sea to sea, and from the Euphrates to the ends of the earth. As for you, because of the blood of My covenant, I will release your prisoners from the waterless pit. Return to your stronghold, O prisoners of hope; even today I declare that I will restore to you double. For I will bend Judah as My bow and fit it with Ephraim. I will rouse your sons, O Zion, against the sons of Greece. I will make you like the sword of a mighty man. Then the Lord will appear over them, and His arrow will go forth like lightning. The Lord God will sound the ram’s horn and advance in the whirlwinds of the south. The Lord of Hosts will shield them. They will destroy and conquer with slingstones; they will drink and roar as with wine. And they will be filled like sprinkling bowls, drenched like the corners of the altar. On that day the Lord their God will save them as the flock of His people; for like jewels in a crown they will sparkle over His land. How lovely they will be, and how beautiful! Grain will make the young men flourish, and new wine, the young women.
+
+<< Zechariah 9:1–17
+
+## - Eighteenth Day of Lent
+
+### SCRIPTURE READING
+
+#### Thirty Pieces of Silver
+
+Open your doors, O Lebanon, that the fire may consume your cedars! Wail, O cypress, for the cedar has fallen; the majestic trees are ruined! Wail, O oaks of Bashan, for the dense forest has been cut down! Listen to the wailing of the shepherds, for their glory is in ruins. Listen to the roaring of the young lions, for the thickets of the Jordan are destroyed. This is what the Lord my God says: “Pasture the flock marked for slaughter, whose buyers slaughter them without remorse. Those who sell them say, ‘Blessed be the Lord, for I am rich!’ Even their own shepherds have no com- passion on them. For I will no longer have compassion on the people of the land, declares the Lord, but behold, I will cause each man to fall into the hands of his neighbor and his king, who will devastate the land, and I will not deliver it from their hands.” So I pastured the flock marked for slaughter, especially the afflicted of the flock. Then I took for myself two staffs, calling one Favor and the other Union, and I pastured the flock. And in one month I dismissed three shepherds. My soul grew impatient with the flock, and their souls also detested me. Then I said, “I will no longer shepherd you. Let the dying die, and the perishing perish; and let those who remain devour one another’s flesh.” Next I took my staff called Favor and cut it in two, revoking the covenant I had made with all the nations. It was revoked on that day, and so the afflicted of the flock who were watching me knew that it was the word of the Lord. Then I told them, “If it seems right to you, give me my wages; but if not, keep them.” So they weighed out my wages, thirty pieces of silver. And the Lord said to me, “Throw it to the potter”—this magnificent price at which they valued me. So I took the thirty pieces of silver and threw them to the potter in the house of the Lord. Then I cut in two my second staff called Union, breaking the brotherhood between Judah and Israel. And the Lord said to me: “Take up once more the equipment of a foolish shepherd. For behold, I will raise up a shepherd in the land who will neither care for the lost, nor seek the young, nor heal the broken, nor sustain the healthy, but he will devour the flesh of the choice sheep and tear off their hooves. Woe to the worthless shepherd, who deserts the flock! May a sword strike his arm and his right eye! May his arm be completely withered and his right eye utterly blinded!”
+
+<< Zechariah 11:1–17
+
+## - Nineteenth Day of Lent
+
+### SCRIPTURE READING
+
+#### They Will Look on Me, the One They Have Pierced
+
+Thus declares the Lord, who stretches out the heavens and lays the foundation of the earth, who forms the spirit of man within him: “Behold, I will make Jerusalem a cup of drunkenness to all the surrounding peoples. Judah will be besieged, as well as Jerusalem. On that day, when all the nations of the earth gather against her, I will make Jerusalem a heavy stone for all the peoples; all who would heave it away will be severely injured. On that day, declares the Lord, I will strike every horse with panic, and every rider with madness. I will keep a watchful eye on the house of Judah, but I will strike with blindness all the horses of the nations. Then the leaders of Judah will say in their hearts: ‘The people of Jerusalem are my strength, for the Lord of Hosts is their God.’ On that day I will make the clans of Judah like a firepot in a woodpile, like a flaming torch among the sheaves; they will consume all the peoples around them on the right and on the left, while the people of Jerusalem remain secure there. The Lord will save the tents of Judah first, so that the glory of the house of David and of the people of Jerusalem may not be greater than that of Judah. On that day the Lord will defend the people of Jerusalem, so that the weakest among them will be like David, and the house of David will be like God, like the angel of the Lord going before them. So on that day I will set out to destroy all the nations that come against Jerusalem. Then I will pour out on the house of David and on the people of Jerusalem a spirit of grace and prayer, and they will look on Me, the One they have pierced. They will mourn for Him as one mourns for an only child, and grieve bitterly for Him as one grieves for a firstborn son. On that day the wailing in Jerusalem will be as great as the wailing of Hadad-rimmon in the plain of Megiddo. The land will mourn, each clan on its own: the clan of the house of David and their wives, the clan of the house of Nathan and their wives, the clan of the house of Levi and their wives, the clan of Shimei and their wives, and all the remaining clans and their wives.
+
+<< Zechariah 12:1–14
+
+## - Twentieth Day of Lent
+
+### SCRIPTURE READING
+
+#### I Will Refine Them
+
+“On that day a fountain will be opened to the house of David and the people of Jerusalem, to cleanse them from sin and impurity. And on that day, declares the Lord of Hosts, I will erase the names of the idols from the land, and they will no longer be remembered. I will also remove the prophets and the spirit of impurity from the land. And if anyone still prophesies, his father and mother who bore him will say to him, ‘You shall not remain alive, because you have spoken falsely in the name of the Lord.’ When he prophesies, his father and mother who bore him will pierce him through. And on that day every prophet who prophesies will be ashamed of his vision, and he will not put on a hairy cloak in order to deceive. He will say, ‘I am not a prophet; I work the land, for I was purchased as a servant in my youth.’ If someone asks him, ‘What are these wounds on your chest?’ he will answer, ‘These are the wounds I received in the house of my friends.’ Awake, O sword, against My Shepherd, against the man who is My Companion, declares the Lord of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. And in all the land, declares the Lord, two-thirds will be cut off and perish, but a third will be left in it. This third I will bring through the fire; I will refine them like silver and test them like gold. They will call on My name, and I will answer them. I will say, ‘They are My people,’ and they will say, ‘The Lord is our God.’ ”
+
+<< Zechariah 13:1–9
+
+### HISTORIC WITNESS
+#### 
+
 ## - Twenty-First Day of Lent
 
 ### SCRIPTURE READING
@@ -2083,13 +2083,23 @@ Behold, the days are coming, declares the Lord, when I will make a new covenant 
 
 ### SCRIPTURE READING
 
+#### You Will Not Let Your Holy One See Decay
+
+Preserve me, O God, for in You I take refuge. I said to the Lord, “You are my Lord; apart from You I have no good thing.” As for the saints in the land, they are the excellence in whom all my delight resides. Sorrows will multiply to those who chase other Gods. I will not pour out their libations of blood, or speak their names with my lips. The Lord is my chosen portion and my cup; You have made my lot secure. The lines of my boundary have fallen in pleasant places; surely my inheritance is delightful. I will bless the Lord who counsels me; even at night my conscience instructs me. I have set e the Lord always before me. Because He is at my right hand, I will not be shaken. Therefore my heart is glad and my tongue rejoices; my body also will dwell securely. For You will not abandon my soul to Sheol, nor will You let Your Holy One see decay. You have made known to me the path of life; You will fill me with joy in Your presence, with eternal pleasures at Your right hand.
+
+<< Psalm 16:1–11
+
+## - Twenty-Third Day of Lent
+
+### SCRIPTURE READING
+
 #### Even My Close Friend Has Lifted Up His Heel Against Me
 
 Blessed is the one who cares for the poor; the Lord will deliver him in the day of trouble. The Lord will protect and preserve him; He will bless him in the land and refuse to surrender him to the will of his foes. The Lord will sustain him on his bed of illness and restore him from his bed of sic	kness. I said, “O Lord, be gracious to me; heal me, for I have sinned against You.” My enemies say with malice: “When will he die and be forgotten?” My visitor speaks falsehood; he gathers slander in his heart; he goes out and spreads it abroad. All who hate me whisper against me; they imagine the worst for me: “A vile disease has been poured into him; he will never get up from where he lies!” Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me. But You, O Lord, be gracious to me and raise me up, that I may repay them. By this I know that You delight in me, for my enemy does not triumph over me. In my integrity You uphold me and set me in Your presence forever. Blessed be the Lord, the God of Israel, from everlasting to everlasting. Amen and Amen.
 
 << Psalm 41:1–13
 
-## - Twenty-Third Day of Lent
+## - Twenty-Fourth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -2099,7 +2109,7 @@ Save me, O God, for the waters are up to my neck. I have sunk into the miry dept
 
 << Psalm 69:1–36
 
-## - Twenty-Fourth Day of Lent
+## - Twenty-Fifth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -2109,7 +2119,7 @@ I waited patiently for the Lord; He inclined to me and heard my cry. He lifted m
 
 << Psalm 40:1–17
 
-## - Twenty-Fifth Day of Lent
+## - Twenty-Sixth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -2119,7 +2129,7 @@ My God, my God, why have You forsaken me? Why are You so far from saving me, so 
 
 << Psalm 22:1–31
 
-## - Twenty-Sixth Day of Lent
+## - Twenty-Seventh Day of Lent
 
 ### SCRIPTURE READING
 
@@ -2128,16 +2138,6 @@ My God, my God, why have You forsaken me? Why are You so far from saving me, so 
 In You, O Lord, I have taken refuge; let me never be put to shame; save me by Your righteousness. Incline Your ear to me; come quickly to my rescue. Be my rock of refuge, the stronghold of my deliverance. For You are my rock and my fortress; lead me and guide me for the sake of Your name. You free me from the net laid out for me, for You are my refuge. Into Your hands I commit my spirit; You have redeemed me, O Lord, God of truth. I hate those who cling to worthless idols, but in the Lord I trust. I will be glad and rejoice in Your loving devotion, for You have seen my affliction; You have known the anguish of my soul. You have not delivered me to the enemy; You have set my feet in the open. Be merciful to me, O Lord, for I am in distress; my eyes fail from sorrow, my soul and body as well. For my life is consumed with grief and my years with groaning; my iniquity has drained my strength, and my bones are wasting away. Among all my enemies I am a disgrace, and among my neighbors even more. I am dreaded by my friends—they flee when they see me on the street. I am forgotten like a dead man, out of mind. I am like a broken vessel. For I hear the slander of many; there is terror on every side. They conspire against me and plot to take my life. But I trust in You, O Lord; I say, “You are my God.” My times are in Your hands; deliver me from my enemies and from those who pursue me. Make Your face shine on Your servant; save me by Your loving devotion. O Lord, let me not be ashamed, for I have called on You. Let the wicked be put to shame; let them lie silent in Sheol. May lying lips be silenced—lips that speak with arrogance against the righteous, full of pride and contempt. How great is Your goodness which You have laid up for those who fear You, which You have bestowed before the sons of men on those who take refuge in You! You hide them in the secret place of Your presence from the schemes of men. You conceal them in Your shelter from accusing tongues. Blessed be the Lord, for He has shown me His loving devotion in a city under siege. In my alarm I said, “I am cut off from Your sight!” But You heard my plea for mercy when I called to You for help. Love the Lord, all His saints. The Lord preserves the faithful, but fully repays the arrogant. Be strong and courageous, all you who hope in the Lord.
 
 << Psalm 31:1–24
-
-## - Twenty-Seventh Day of Lent
-
-### SCRIPTURE READING
-
-#### You Will Not Let Your Holy One See Decay
-
-Preserve me, O God, for in You I take refuge. I said to the Lord, “You are my Lord; apart from You I have no good thing.” As for the saints in the land, they are the excellence in whom all my delight resides. Sorrows will multiply to those who chase other Gods. I will not pour out their libations of blood, or speak their names with my lips. The Lord is my chosen portion and my cup; You have made my lot secure. The lines of my boundary have fallen in pleasant places; surely my inheritance is delightful. I will bless the Lord who counsels me; even at night my conscience instructs me. I have set e the Lord always before me. Because He is at my right hand, I will not be shaken. Therefore my heart is glad and my tongue rejoices; my body also will dwell securely. For You will not abandon my soul to Sheol, nor will You let Your Holy One see decay. You have made known to me the path of life; You will fill me with joy in Your presence, with eternal pleasures at Your right hand.
-
-<< Psalm 16:1–11
 
 ## - Twenty-Eighth Day of Lent
 
@@ -2678,6 +2678,84 @@ Prayer text [180–300 words]
 
 ### SCRIPTURE READING
 
+#### You Were Redeemed From the Empty Way of Life
+
+Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead, and into an inheritance that is imperishable, undefiled, and unfading, reserved in heaven for you, who through faith are shielded by God’s power for the salvation that is ready to be revealed in the last time. In this you greatly rejoice, though now for a little while you may have had to suffer grief in various trials so that the proven character of your faith—more precious than gold, which perishes even though refined by fire—may result in praise, glory, and honor at the revelation of Jesus Christ. Though you have not seen Him, you love Him; and though you do not see Him now, you believe in Him and rejoice with an inexpressible and glorious joy, now that you are receiving the goal of your faith, the salvation of your souls. Concerning this salvation, the prophets who foretold the grace to come to you searched and investigated carefully, trying to determine the time and setting to which the Spirit of Christ in them was pointing when He predicted the sufferings of Christ and the glories to follow. It was revealed to them that they were not serving themselves, but you, when they foretold the things now announced by those who preached the gospel to you by the Holy Spirit sent from heaven. Even angels long to look into these things. Therefore prepare your minds for action. Be sober-minded. Set your hope fully on the grace to be given you at the revelation of Jesus Christ. As obedient children, do not conform to the passions of your former ignorance. But just as He who called you is holy, so be holy in all you do, for it is written: “Be holy, because I am holy.” Since you call on a Father who judges each one’s work impartially, conduct yourselves in reverent fear during your stay as foreigners. For you know that it was not with perishable things such as silver or gold that you were redeemed from the empty way of life you inherited from your forefathers, but with the precious blood of Christ, a lamb without blemish or spot. He was known before the foundation of the world, but was revealed in the last times for your sake. Through Him you believe in God, who raised Him from the dead and glorified Him; and so your faith and hope are in God.
+
+<< 1 Peter 1:3–21
+
+### DEVOTIONAL HYMN
+
+#### Title From the Hymn
+
+##### VERSE 1
+
+Line
+Line
+Line
+Line
+
+##### VERSE 2
+
+Line
+Line
+Line
+Line
+
+[3–5 stanzas, no more than 25 lines]
+
+<< Author, “Hymn Title”
+
+### HISTORIC WITNESS
+#### A Total Renovation of the Whole Man
+
+By sanctification, I mean a total renovation of the whole man; by the righteousness of Christ, believers become legally, by sanctification they are made spiritually, alive; by one they are entitled to, by the other they are made meet for, glory. 
+
+Their understandings, which were before dark, now become light in the Lord; and their wills, before contrary to, now become one with, the will of God: their affections are now set on things above; their memory is now filled with divine things; their natural consciences are now enlightened; their members, which were before instruments of uncleanness, and of iniquity unto iniquity, are now instruments of righteousness and true holiness; in short, they are new creatures; in their hearts; sin has now no longer dominion over them; they are freed from the power, though not the indwelling and being, of it; they are holy both in heart and life, in all manner of conversation; they are made partakers of a divine nature; and from Jesus Christ, they receive grace for grace; and every grace that is in Christ, is copied and transcribed into their souls; they are transformed into his likeness; he is formed within them; they dwell in him, and he in them; they are led by the Spirit, and bring forth the fruits thereof; they know that Christ is their _Emmanuel_, God with and in them; they are living temples of the Holy Ghost. And therefore, being a holy habitation unto the Lord, the whole trinity dwells and walks in them; even here, they fit together with Christ in heavenly places, and are vitally united to him, their head, by a living faith; their Redeemer, their Maker, is their husband; they are flesh of his flesh, bone of his bone; they talk, they walk with him, as a man talketh and walketh with his friend; in short, they are one with Christ, even as Jesus Christ and the Father are one.
+
+Thus is Christ made to believers sanctification. And O what a privilege is this! to be changed from beasts into saints, and from a devilish, to be made partakers of a divine nature; to be translated from the kingdom of Satan, into the kingdom of God’s dear Son! to put off the old man, which is corrupt, and to put on the new man, which is created after God, in righteousness and true holiness. O what an unspeakable blessing is this! I almost stand amazed at the contemplation there-of. Well might the apostle exhort believers to rejoice in the Lord; indeed they have reason always to rejoice, yea, to rejoice on a dying bed; for the kingdom of God is in them; they are changed from glory to glory, even by the Spirit of the Lord: well may this be a mystery to the natural, for it is a mystery even to the spiritual man himself, a mystery which he cannot fathom. Does it not often dazzle your eyes, O ye children of God, to look at your own brightness, when the candle of the Lord shines out, and your Redeemer lifts up the light of his blessed countenance upon your souls? Are not you astonished, when you feel the love of God shed abroad in your hearts, by the Holy Ghost, and God holds out the golden sceptre of his mercy, and bids you ask what you will, and it shall be given you? Does not that peace of God, which keeps and rules your hearts, surpass the utmost limits of your understandings? and is not the joy you feel unspeakable? is it not full of glory? I am persuaded it is; and in your secret communion, when the Lord’s love flows in upon your souls, you are as it were swallowed up in, or, to use the apostle’s phrase, “filled with all the fulness of God.” Are not you ready to cry out with _Solomon_, “And will the Lord, indeed, dwell thus with men!” How is it that we should be thus thy sons and daughters, O Lord God Almighty!
+
+<< George Whitefield, "Christ the Believer’s Wisdom, Righteousness, Sanctification, and Redemption"
+
+### POETICAL VERSE
+
+#### Title From the Poem
+
+<Poem>
+
+Line
+Line
+    Indented line
+
+Line
+Line
+
+</Poem>
+
+[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+
+<< Author, “Poem Title”
+
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Confession text [120–220 words]
+
+<< Confession or Catechism Name
+
+### REFLECTIVE PRAYER
+
+#### Title From the Prayer
+
+Prayer text [180–300 words]
+
+<< Author, _Book Title_
+
+## - Thirty-Seventh Day of Lent
+
+### SCRIPTURE READING
+
 #### Thus Securing Eternal Redemption
 
 Now the first covenant had regulations for worship and also an earthly sanctuary. A tabernacle was prepared. In its first room were the lampstand, the table, and the consecrated bread. This was called the Holy Place. Behind the second curtain was a room called the Most Holy Place, containing the golden altar of incense and the gold-covered ark of the covenant. Inside the ark were the gold jar of manna, Aaron’s staff that had budded, and the stone tablets of the covenant. Above the ark were the cherubim of glory, overshadowing the mercy seat. But we cannot discuss these things in detail now. When everything had been prepared in this way, the priests entered regularly into the first room to perform their sacred duties. But only the high priest entered the second room, and then only once a year, and never without blood, which he offered for himself and for the sins the people had committed in ignorance. By this arrangement the Holy Spirit was showing that the way into the Most Holy Place had not yet been disclosed as long as the first tabernacle was still standing. It is an illustration for the present time, because the gifts and sacrifices being offered were unable to cleanse the conscience of the worshiper. They consist only in food and drink and special washings—external regulations imposed until the time of reform. But when Christ came as high priest of the good things that have come, He went through the greater and more perfect tabernacle that is not made by hands and is not a part of this creation. He did not enter by the blood of goats and calves, but He entered the Most Holy Place once for all by His own blood, thus securing eternal redemption. For if the blood of goats and bulls and the ashes of a heifer sprinkled on those who are ceremonially unclean sanctify them so that their bodies are clean, how much more will the blood of Christ, who through the eternal Spirit offered Himself unblemished to God, purify our consciences from works of death, so that we may serve the living God! Therefore Christ is the mediator of a new covenant, so that those who are called may receive the promised eternal inheritance, now that He has died to redeem them from the transgressions committed under the first covenant. In the case of a will, it is necessary to establish the death of the one who made it, because a will does not take effect until the one who made it has died; it cannot be executed while he is still alive. That is why even the first covenant was not put into effect without blood. For when Moses had proclaimed every commandment of the law to all the people, he took the blood of calves and goats, along with water, scarlet wool, and hyssop, and sprinkled the scroll and all the people, saying, “This is the blood of the covenant, which God has commanded you to keep.” In the same way, he sprinkled with blood the tabernacle and all the vessels used in worship. According to the law, in fact, nearly everything must be purified with blood, and without the shedding of blood there is no forgiveness. So it was necessary for the copies of the heavenly things to be purified with these sacrifices, but the heavenly things themselves with better sacrifices than these. For Christ did not enter a man-made copy of the true sanctuary, but He entered heaven itself, now to appear on our behalf in the presence of God. Nor did He enter heaven to offer Himself again and again, as the high priest enters the Most Holy Place every year with blood that is not his own. Otherwise, Christ would have had to suffer repeatedly since the foundation of the world. But now He has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself. Just as man is appointed to die once, and after that to face judgment, so also Christ was offered once to bear the sins of many; and He will appear a second time, not to bear sin, but to bring salvation to those who eagerly await Him.
@@ -2754,7 +2832,7 @@ Prayer text [180–300 words]
 
 << Author, _Book Title_
 
-## - Thirty-Seventh Day of Lent
+## - Thirty-Eighth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -2797,87 +2875,6 @@ Take a good look at Calvary; get the cross distinctly photographed upon your eye
 _Christ offered himself alone_. He put away sin by the sacrifice of _himself;_ not by the sacrifice of his Church, not by the sacrifice of martyrs, not by the offering of wafers and consecrated wine; but by the sacrifice of himself alone. You must not add anything to Christ’s sacrifice. Christ does not put away sin through your tears, and your grief, and your merit, and your almsgiving. No, he put away sin by the sacrifice of _himself;_ nothing else. You must take nothing from Christ’s sacrifice, and you must add nothing to it.
 
 << Charles Spurgeon, "Christ’s One Sacrifice for Sin"
-
-### POETICAL VERSE
-
-#### Title From the Poem
-
-<Poem>
-
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
-
-Confession text [120–220 words]
-
-<< Confession or Catechism Name
-
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
-
-Prayer text [180–300 words]
-
-<< Author, _Book Title_
-
-## - Thirty-Eighth Day of Lent
-
-### SCRIPTURE READING
-
-#### While We Were Still Sinners, Christ Died for Us
-
-Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ, through whom we have gained access by faith into this grace in which we stand. And we rejoice in the hope of the glory of God. Not only that, but we also rejoice in our sufferings, because we know that suffering produces perseverance; perseverance, character; and character, hope. And hope does not disappoint us, because God has poured out His love into our hearts through the Holy Spirit, whom He has given us. For at just the right time, while we were still powerless, Christ died for the ungodly. Very rarely will anyone die for a righteous man, though for a good man someone might possibly dare to die. But God proves His love for us in this: While we were still sinners, Christ died for us. Therefore, since we have now been justified by His blood, how much more shall we be saved from wrath through Him! For if, when we were enemies of God, we were reconciled to Him through the death of His Son, how much more, having been reconciled, shall we be saved through His life! Not only that, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received reconciliation. Therefore, just as sin entered the world through one man, and death through sin, so also death was passed on to all men, because all sinned. For sin was in the world before the law was given; but sin is not taken into account when there is no law. Nevertheless, death reigned from Adam until Moses, even over those who did not sin in the way that Adam transgressed. He is a pattern of the One to come. But the gift is not like the trespass. For if the many died by the trespass of the one man, how much more did God’s grace and the gift that came by the grace of the one man, Jesus Christ, abound to the many! Again, the gift is not like the result of the one man’s sin: The judgment that followed one sin brought condemnation, but the gift that followed many trespasses brought justification. For if, by the trespass of the one man, death reigned through that one man, how much more will those who receive the abundance of grace and of the gift of righteousness reign in life through the one man, Jesus Christ! So then, just as one trespass brought condemnation for all men, so also one act of righteousness brought justification and life for all men. For just as through the disobedience of the one man the many were made sinners, so also through the obedience of the one man the many will be made righteous. The law came in so that the trespass would increase; but where sin increased, grace increased all the more, so that, just as sin reigned in death, so also grace might reign through righteousness to bring eternal life through Jesus Christ our Lord.
-
-<< Romans 5:1–21
-
-### DEVOTIONAL HYMN
-
-#### Title From the Hymn
-
-##### VERSE 1
-
-Line
-Line
-Line
-Line
-
-##### VERSE 2
-
-Line
-Line
-Line
-Line
-
-[3–5 stanzas, no more than 25 lines]
-
-<< Author, “Hymn Title”
-
-### HISTORIC WITNESS
-
-#### The Most Precious Jewels of Christ's Body and Blood
-
-Because all men are sinners and offenders against God, and breakers of his law and commandments, therefore no man can by his own acts, works, and deeds be justified and made righteous before God; but every man of necessity is constrained to seek for another righteousness, or justification, to be received at God's own hands. All the world being wrapped in sin by breaking of the law, God sent his only Son our Savior Christ into this world, to fulfill the law for us; and by shedding of his most precious blood, to make a sacrifice and satisfaction, or (as it may be called) amends, to his Father for our sins, to assuage his wrath and indignation conceived against us for the same.
-
-By the great wisdom of God in this mystery of our redemption, God has so tempered his justice and mercy together, that he would neither by his justice condemn us unto the perpetual captivity of the devil, and his prison of hell, remediless for ever, without mercy; nor by his mercy deliver us clearly, without justice, or payment of a just ransom; but with his endless mercy he joined his most upright and equal justice. His great mercy he showed unto us in delivering us from our former captivity, without requiring of any ransom to be paid, or amends to be made upon our parts; which thing by us had been impossible to be done. And whereas it lay not in us that to do, he provided a ransom for us; that was the most precious body and blood of his most dear and best beloved son Jesus Christ, who, besides his ransom, fulfilled the law for us perfectly.
-
-Three things must concur and go together in our justification: upon God's part, his great mercy and grace; upon Christ's part, justice, that is, the satisfaction of God's justice, or price of our redemption, by the offering of his body and shedding of his blood, with fulfilling of the law perfectly and throughly; and upon our part, true and lively faith in the merits of Jesus Christ, which yet is not ours, but by God's working in us. 
-
-Our justification does come freely by the mere mercy of God, and of so great and free mercy, that whereas all the world was not able of themselves to pay any part towards their ransom, it pleased our heavenly Father, of his infinite mercy, without any our desert or deserving, to prepare for us the most precious jewels of Christ's body and blood, whereby our ransom might be fully paid, the law fulfilled, and his justice fully satisfied. So that Christ is now the righteousness of all them that truly do believe in him. He for them paid their ransom by his death: he for them fulfilled the law in his life: so that now in him, and by him, every true Christian man may be called a fulfiller of the law; forasmuch as that which their infirmity lacks, Christ's justice has supplied.
-
-<< Thomas Cranmer, "Homily of Salvation"
 
 ### POETICAL VERSE
 
@@ -3025,11 +3022,11 @@ Prayer text [180–300 words]
 
 ### SCRIPTURE READING
 
-#### For He Himself Is Our Peace
+#### While We Were Still Sinners, Christ Died for Us
 
-And you were dead in your trespasses and sins, in which you used to walk when you conformed to the ways of this world and of the ruler of the power of the air, the spirit who is now at work in the sons of disobedience. All of us also lived among them at one time, fulfilling the cravings of our flesh and indulging its desires and thoughts. Like the rest, we were by nature children of wrath. But because of His great love for us, God, who is rich in mercy, made us alive with Christ even when we were dead in our trespasses. It is by grace you have been saved! And God raised us up with Christ and seated us with Him in the heavenly realms in Christ Jesus, in order that in the coming ages He might display the surpassing riches of His grace, demonstrated by His kindness to us in Christ Jesus. For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast. For we are God’s workmanship, created in Christ Jesus to do good works, which God prepared in advance as our way of life. Therefore remember that formerly you who are Gentiles in the flesh and called uncircumcised by the so-called circumcision (that done in the body by human hands)—remember that at that time you were separate from Christ, alienated from the commonwealth of Israel, and strangers to the covenants of the promise, without hope and without God in the world. But now in Christ Jesus you who once were far away have been brought near through the blood of Christ. For He Himself is our peace, who has made the two one and has torn down the dividing wall of hostility by abolishing in His flesh the law of commandments and decrees. He did this to create in Himself one new man out of the two, thus making peace and reconciling both of them to God in one body through the cross, by which He put to death their hostility. He came and preached peace to you who were far away and peace to those who were near. For through Him we both have access to the Father by one Spirit. Therefore you are no longer strangers and foreigners, but fellow citizens with the saints and members of God’s household, built on the foundation of the apostles and prophets, with Christ Jesus Himself as the cornerstone. In Him the whole building is fitted together and grows into a holy temple in the Lord. And in Him you too are being built together into a dwelling place for God in His Spirit.
+Therefore, since we have been justified through faith, we have peace with God through our Lord Jesus Christ, through whom we have gained access by faith into this grace in which we stand. And we rejoice in the hope of the glory of God. Not only that, but we also rejoice in our sufferings, because we know that suffering produces perseverance; perseverance, character; and character, hope. And hope does not disappoint us, because God has poured out His love into our hearts through the Holy Spirit, whom He has given us. For at just the right time, while we were still powerless, Christ died for the ungodly. Very rarely will anyone die for a righteous man, though for a good man someone might possibly dare to die. But God proves His love for us in this: While we were still sinners, Christ died for us. Therefore, since we have now been justified by His blood, how much more shall we be saved from wrath through Him! For if, when we were enemies of God, we were reconciled to Him through the death of His Son, how much more, having been reconciled, shall we be saved through His life! Not only that, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received reconciliation. Therefore, just as sin entered the world through one man, and death through sin, so also death was passed on to all men, because all sinned. For sin was in the world before the law was given; but sin is not taken into account when there is no law. Nevertheless, death reigned from Adam until Moses, even over those who did not sin in the way that Adam transgressed. He is a pattern of the One to come. But the gift is not like the trespass. For if the many died by the trespass of the one man, how much more did God’s grace and the gift that came by the grace of the one man, Jesus Christ, abound to the many! Again, the gift is not like the result of the one man’s sin: The judgment that followed one sin brought condemnation, but the gift that followed many trespasses brought justification. For if, by the trespass of the one man, death reigned through that one man, how much more will those who receive the abundance of grace and of the gift of righteousness reign in life through the one man, Jesus Christ! So then, just as one trespass brought condemnation for all men, so also one act of righteousness brought justification and life for all men. For just as through the disobedience of the one man the many were made sinners, so also through the obedience of the one man the many will be made righteous. The law came in so that the trespass would increase; but where sin increased, grace increased all the more, so that, just as sin reigned in death, so also grace might reign through righteousness to bring eternal life through Jesus Christ our Lord.
 
-<< Ephesians 2:1–22
+<< Romans 5:1–21
 
 ### DEVOTIONAL HYMN
 
@@ -3055,15 +3052,17 @@ Line
 
 ### HISTORIC WITNESS
 
-#### So Great Are the Benefits of the Cross
+#### The Most Precious Jewels of Christ's Body and Blood
 
-The cross destroyed the enmity of God towards man, brought about the reconciliation, made the earth Heaven, associated men with angels, pulled down the citadel of death, unstrung the force of the devil, extinguished the power of sin, delivered the world from error, brought back the truth, expelled the Demons, destroyed temples, overturned altars, suppressed the sacrificial offering, implanted virtue, founded the Churches. The cross is the will of the Father, the glory of the Son, the rejoicing of the Spirit, the boast of Paul “for,” he says, “God forbid that I should boast save in the cross of our Lord Jesus Christ.”
+Because all men are sinners and offenders against God, and breakers of his law and commandments, therefore no man can by his own acts, works, and deeds be justified and made righteous before God; but every man of necessity is constrained to seek for another righteousness, or justification, to be received at God's own hands. All the world being wrapped in sin by breaking of the law, God sent his only Son our Savior Christ into this world, to fulfill the law for us; and by shedding of his most precious blood, to make a sacrifice and satisfaction, or (as it may be called) amends, to his Father for our sins, to assuage his wrath and indignation conceived against us for the same.
 
-The cross is that which is brighter than the sun, more brilliant than the sunbeam: for when the sun is darkened then the cross shines brightly: and the sun is darkened not because it is extinguished, but because it is overpowered by the brilliancy of the cross. The cross has broken our bond, it has made the prison of death ineffectual, it is the demonstration of the love of God. 
+By the great wisdom of God in this mystery of our redemption, God has so tempered his justice and mercy together, that he would neither by his justice condemn us unto the perpetual captivity of the devil, and his prison of hell, remediless for ever, without mercy; nor by his mercy deliver us clearly, without justice, or payment of a just ransom; but with his endless mercy he joined his most upright and equal justice. His great mercy he showed unto us in delivering us from our former captivity, without requiring of any ransom to be paid, or amends to be made upon our parts; which thing by us had been impossible to be done. And whereas it lay not in us that to do, he provided a ransom for us; that was the most precious body and blood of his most dear and best beloved son Jesus Christ, who, besides his ransom, fulfilled the law for us perfectly.
 
-The cross is the impregnable wall, the invulnerable shield, the safeguard of the rich, the resource of the poor, the defense of those who are exposed to snares, the armor of those who are attacked, the means of suppressing passion, and of acquiring virtue, the wonderful and marvelous sign. The cross opened Paradise, it brought in the robber, it conducted into the kingdom of Heaven the race of man which was about to perish, and was not worthy even of earth. So great are the benefits which have sprung and do spring from the cross.
+Three things must concur and go together in our justification: upon God's part, his great mercy and grace; upon Christ's part, justice, that is, the satisfaction of God's justice, or price of our redemption, by the offering of his body and shedding of his blood, with fulfilling of the law perfectly and throughly; and upon our part, true and lively faith in the merits of Jesus Christ, which yet is not ours, but by God's working in us. 
 
-<< John Chrysostom, _Against Marcionists_
+Our justification does come freely by the mere mercy of God, and of so great and free mercy, that whereas all the world was not able of themselves to pay any part towards their ransom, it pleased our heavenly Father, of his infinite mercy, without any our desert or deserving, to prepare for us the most precious jewels of Christ's body and blood, whereby our ransom might be fully paid, the law fulfilled, and his justice fully satisfied. So that Christ is now the righteousness of all them that truly do believe in him. He for them paid their ransom by his death: he for them fulfilled the law in his life: so that now in him, and by him, every true Christian man may be called a fulfiller of the law; forasmuch as that which their infirmity lacks, Christ's justice has supplied.
+
+<< Thomas Cranmer, "Homily of Salvation"
 
 ### POETICAL VERSE
 
@@ -3185,11 +3184,11 @@ Prayer text [180–300 words]
 
 ### SCRIPTURE READING
 
-#### You Were Redeemed From the Empty Way of Life
+#### For He Himself Is Our Peace
 
-Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead, and into an inheritance that is imperishable, undefiled, and unfading, reserved in heaven for you, who through faith are shielded by God’s power for the salvation that is ready to be revealed in the last time. In this you greatly rejoice, though now for a little while you may have had to suffer grief in various trials so that the proven character of your faith—more precious than gold, which perishes even though refined by fire—may result in praise, glory, and honor at the revelation of Jesus Christ. Though you have not seen Him, you love Him; and though you do not see Him now, you believe in Him and rejoice with an inexpressible and glorious joy, now that you are receiving the goal of your faith, the salvation of your souls. Concerning this salvation, the prophets who foretold the grace to come to you searched and investigated carefully, trying to determine the time and setting to which the Spirit of Christ in them was pointing when He predicted the sufferings of Christ and the glories to follow. It was revealed to them that they were not serving themselves, but you, when they foretold the things now announced by those who preached the gospel to you by the Holy Spirit sent from heaven. Even angels long to look into these things. Therefore prepare your minds for action. Be sober-minded. Set your hope fully on the grace to be given you at the revelation of Jesus Christ. As obedient children, do not conform to the passions of your former ignorance. But just as He who called you is holy, so be holy in all you do, for it is written: “Be holy, because I am holy.” Since you call on a Father who judges each one’s work impartially, conduct yourselves in reverent fear during your stay as foreigners. For you know that it was not with perishable things such as silver or gold that you were redeemed from the empty way of life you inherited from your forefathers, but with the precious blood of Christ, a lamb without blemish or spot. He was known before the foundation of the world, but was revealed in the last times for your sake. Through Him you believe in God, who raised Him from the dead and glorified Him; and so your faith and hope are in God.
+And you were dead in your trespasses and sins, in which you used to walk when you conformed to the ways of this world and of the ruler of the power of the air, the spirit who is now at work in the sons of disobedience. All of us also lived among them at one time, fulfilling the cravings of our flesh and indulging its desires and thoughts. Like the rest, we were by nature children of wrath. But because of His great love for us, God, who is rich in mercy, made us alive with Christ even when we were dead in our trespasses. It is by grace you have been saved! And God raised us up with Christ and seated us with Him in the heavenly realms in Christ Jesus, in order that in the coming ages He might display the surpassing riches of His grace, demonstrated by His kindness to us in Christ Jesus. For it is by grace you have been saved through faith, and this not from yourselves; it is the gift of God, not by works, so that no one can boast. For we are God’s workmanship, created in Christ Jesus to do good works, which God prepared in advance as our way of life. Therefore remember that formerly you who are Gentiles in the flesh and called uncircumcised by the so-called circumcision (that done in the body by human hands)—remember that at that time you were separate from Christ, alienated from the commonwealth of Israel, and strangers to the covenants of the promise, without hope and without God in the world. But now in Christ Jesus you who once were far away have been brought near through the blood of Christ. For He Himself is our peace, who has made the two one and has torn down the dividing wall of hostility by abolishing in His flesh the law of commandments and decrees. He did this to create in Himself one new man out of the two, thus making peace and reconciling both of them to God in one body through the cross, by which He put to death their hostility. He came and preached peace to you who were far away and peace to those who were near. For through Him we both have access to the Father by one Spirit. Therefore you are no longer strangers and foreigners, but fellow citizens with the saints and members of God’s household, built on the foundation of the apostles and prophets, with Christ Jesus Himself as the cornerstone. In Him the whole building is fitted together and grows into a holy temple in the Lord. And in Him you too are being built together into a dwelling place for God in His Spirit.
 
-<< 1 Peter 1:3–21
+<< Ephesians 2:1–22
 
 ### DEVOTIONAL HYMN
 
@@ -3214,15 +3213,16 @@ Line
 << Author, “Hymn Title”
 
 ### HISTORIC WITNESS
-#### A Total Renovation of the Whole Man
 
-By sanctification, I mean a total renovation of the whole man; by the righteousness of Christ, believers become legally, by sanctification they are made spiritually, alive; by one they are entitled to, by the other they are made meet for, glory. 
+#### So Great Are the Benefits of the Cross
 
-Their understandings, which were before dark, now become light in the Lord; and their wills, before contrary to, now become one with, the will of God: their affections are now set on things above; their memory is now filled with divine things; their natural consciences are now enlightened; their members, which were before instruments of uncleanness, and of iniquity unto iniquity, are now instruments of righteousness and true holiness; in short, they are new creatures; in their hearts; sin has now no longer dominion over them; they are freed from the power, though not the indwelling and being, of it; they are holy both in heart and life, in all manner of conversation; they are made partakers of a divine nature; and from Jesus Christ, they receive grace for grace; and every grace that is in Christ, is copied and transcribed into their souls; they are transformed into his likeness; he is formed within them; they dwell in him, and he in them; they are led by the Spirit, and bring forth the fruits thereof; they know that Christ is their _Emmanuel_, God with and in them; they are living temples of the Holy Ghost. And therefore, being a holy habitation unto the Lord, the whole trinity dwells and walks in them; even here, they fit together with Christ in heavenly places, and are vitally united to him, their head, by a living faith; their Redeemer, their Maker, is their husband; they are flesh of his flesh, bone of his bone; they talk, they walk with him, as a man talketh and walketh with his friend; in short, they are one with Christ, even as Jesus Christ and the Father are one.
+The cross destroyed the enmity of God towards man, brought about the reconciliation, made the earth Heaven, associated men with angels, pulled down the citadel of death, unstrung the force of the devil, extinguished the power of sin, delivered the world from error, brought back the truth, expelled the Demons, destroyed temples, overturned altars, suppressed the sacrificial offering, implanted virtue, founded the Churches. The cross is the will of the Father, the glory of the Son, the rejoicing of the Spirit, the boast of Paul “for,” he says, “God forbid that I should boast save in the cross of our Lord Jesus Christ.”
 
-Thus is Christ made to believers sanctification. And O what a privilege is this! to be changed from beasts into saints, and from a devilish, to be made partakers of a divine nature; to be translated from the kingdom of Satan, into the kingdom of God’s dear Son! to put off the old man, which is corrupt, and to put on the new man, which is created after God, in righteousness and true holiness. O what an unspeakable blessing is this! I almost stand amazed at the contemplation there-of. Well might the apostle exhort believers to rejoice in the Lord; indeed they have reason always to rejoice, yea, to rejoice on a dying bed; for the kingdom of God is in them; they are changed from glory to glory, even by the Spirit of the Lord: well may this be a mystery to the natural, for it is a mystery even to the spiritual man himself, a mystery which he cannot fathom. Does it not often dazzle your eyes, O ye children of God, to look at your own brightness, when the candle of the Lord shines out, and your Redeemer lifts up the light of his blessed countenance upon your souls? Are not you astonished, when you feel the love of God shed abroad in your hearts, by the Holy Ghost, and God holds out the golden sceptre of his mercy, and bids you ask what you will, and it shall be given you? Does not that peace of God, which keeps and rules your hearts, surpass the utmost limits of your understandings? and is not the joy you feel unspeakable? is it not full of glory? I am persuaded it is; and in your secret communion, when the Lord’s love flows in upon your souls, you are as it were swallowed up in, or, to use the apostle’s phrase, “filled with all the fulness of God.” Are not you ready to cry out with _Solomon_, “And will the Lord, indeed, dwell thus with men!” How is it that we should be thus thy sons and daughters, O Lord God Almighty!
+The cross is that which is brighter than the sun, more brilliant than the sunbeam: for when the sun is darkened then the cross shines brightly: and the sun is darkened not because it is extinguished, but because it is overpowered by the brilliancy of the cross. The cross has broken our bond, it has made the prison of death ineffectual, it is the demonstration of the love of God. 
 
-<< George Whitefield, "Christ the Believer’s Wisdom, Righteousness, Sanctification, and Redemption"
+The cross is the impregnable wall, the invulnerable shield, the safeguard of the rich, the resource of the poor, the defense of those who are exposed to snares, the armor of those who are attacked, the means of suppressing passion, and of acquiring virtue, the wonderful and marvelous sign. The cross opened Paradise, it brought in the robber, it conducted into the kingdom of Heaven the race of man which was about to perish, and was not worthy even of earth. So great are the benefits which have sprung and do spring from the cross.
+
+<< John Chrysostom, _Against Marcionists_
 
 ### POETICAL VERSE
 
