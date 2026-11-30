@@ -1699,8 +1699,9 @@ Souls re-born, dear Lord, in Thee.
 
 #### d
 
+Today is salvation come unto the world, to that which is visible, and to that which is invisible. Christ is risen from the dead, rise you with Him. Christ is returned again to Himself, return you. Christ is freed from the tomb, be you freed from the bond of sin. The gates of hell are opened, and death is destroyed, and the old Adam is put aside, and the New is fulfilled; if any man be in Christ he is a new creature; be you renewed. Thus he speaks; and the rest sing out, as they did before when Christ was manifested to us by His birth on earth, their glory to God in the highest, on earth, peace, goodwill among men. And with them I also utter the same words among you. And would that I might receive a voice that should rank with the Angel’s, and should sound through all the ends of the earth.
 
-I would have thee celebrate both the Birthday and the Burial of Him Who was born for you and suffered for you. Such is the Mystery of the Passover; such are the mysteries sketched by the Law and fulfilled by Christ, the Abolisher of the letter, the Perfecter of the Spirit, who by His Passion taught us how to suffer, and by His glorification grants us to be glorified with Him.
+I would have you celebrate both the Birthday and the Burial of Him Who was born for you and suffered for you. Such is the Mystery of the Passover; such are the mysteries sketched by the Law and fulfilled by Christ, the Abolisher of the letter, the Perfecter of the Spirit, who by His Passion taught us how to suffer, and by His glorification grants us to be glorified with Him.
 
 To Whom was that Blood offered that was shed for us, and why was It shed? I mean the precious and famous Blood of our God and Highpriest and Sacrifice. We were detained in bondage by the Evil One, sold under sin, and receiving pleasure in exchange for wickedness. 
 
