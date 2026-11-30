@@ -2889,7 +2889,7 @@ For the law is only a shadow of the good things to come, not the realities thems
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### Justice Now Objects No More
 
 #### VERSE 1
 
