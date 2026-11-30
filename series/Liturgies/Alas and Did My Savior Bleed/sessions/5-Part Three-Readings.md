@@ -3111,25 +3111,43 @@ Therefore, just as you have received Christ Jesus as Lord, continue to walk in H
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
-
+#### Christ Their Legions Hath Dispersed
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+The strife is o’er, the battle done;  
+The victory of life is won;  
+The song of triumph has begun.  
+Alleluia!
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+The powers of death have done their worst,  
+But Christ their legions hath dispersed:  
+Let shouts of holy joy outburst.  
+Alleluia!
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+The three sad days have quickly sped,  
+He rises glorious from the dead:  
+All glory to our risen Head!  
+Alleluia!
+
+##### VERSE 4
+
+He closed the yawning gates of hell;  
+The bars from heaven’s high portals fell:  
+Let hymns of praise His triumphs tell.  
+Alleluia!
+
+##### VERSE 5
+
+Lord, by the stripes which wounded Thee,  
+From death’s dread sting Thy servants free,  
+That we may live and sing to Thee.  
+Alleluia!
+
+<< Francis Pott, "The Strife Is O'er, the Battle Done"
 
 ### HISTORIC WITNESS
 
