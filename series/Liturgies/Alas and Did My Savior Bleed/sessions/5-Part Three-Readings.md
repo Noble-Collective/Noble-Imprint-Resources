@@ -1412,7 +1412,7 @@ With so much earnestnesse you do pursue,
 
 #### Title From the Excerpt
 
-Excerpt text [250–450 words; the one to lengthen or shorten]
+
 
 << Author, _Book Title_
 
