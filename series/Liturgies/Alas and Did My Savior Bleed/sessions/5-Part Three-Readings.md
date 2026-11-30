@@ -1426,7 +1426,7 @@ Till all in heaven with Christ appear
 
 Hear, O My people, and I will speak, O Israel, and I will testify against you: I am God, your God. I do not rebuke you for your sacrifices, and your burnt offerings are ever before Me. I have no need for a bull from your stall or goats from your pens, for every beast of the forest is Mine— the cattle on a thousand hills. I know every bird in the mountains, and the creatures of the field are Mine. If I were hungry, I would not tell you, for the world is Mine, and the fullness thereof. Do I eat the flesh of bulls, or drink the blood of goats? Sacrifice a thank offering to God, and fulfill your vows to the Most High. Call upon Me in the day of trouble; I will deliver you, and you will honor Me.
 
-<< Psalm 55:7–15
+<< Psalm 50:7–15
 
 ### REFLECTIVE PRAYER
 
