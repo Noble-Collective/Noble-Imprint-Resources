@@ -3034,21 +3034,42 @@ Therefore, since we have been justified through faith, we have peace with God th
 
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
-
+All mankind fell in Adam's fall;
+One common sin infects us all.
+From one to all the curse descends,
+And over all God's wrath impends.
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+Through all our pow'rs corruption creeps
+And us in dreadful bondage keeps;
+In guilt we draw our infant breath
+And reap its fruits of woe and death.
+##### VERSE 3
 
-[3–5 stanzas, no more than 25 lines]
+From hearts depraved, to evil prone,
+Flow thoughts and deeds of sin alone;
+God's image lost, the darkened soul
+Nor seeks nor finds its heav'nly goal.
+##### VERSE 4
 
-<< Author, “Hymn Title”
+But Christ, the second Adam, came
+to bear our sin and woe and shame,
+to be our life, our light, our way,
+our only hope, our only stay.
+##### VERSE 5
+
+As by one man all mankind fell
+and, born in sin, was doomed to hell,
+so by one Man, who took our place,
+we all were justified by grace.
+##### VERSE 6
+
+We thank you, Christ; new life is ours,
+new light, new hope, new strength, new pow'rs.
+This grace our ev'ry way attend
+until we reach our journey's end.
+
+<< Lazarus Spengler, "All Mankind Fell in Adam's Fall"
 
 ### HISTORIC WITNESS
 
