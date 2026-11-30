@@ -1698,8 +1698,7 @@ Souls re-born, dear Lord, in Thee.
 ### HISTORIC WITNESS
 
 #### d
-
-We needed an Incarnate God, a God put to death, that we might live. We were put to death together with Him, that we might be cleansed; we rose again with Him because we were put to death with Him; we were glorified with Him, because we rose again with Him.
+We were created that we might be made happy. We were made happy when we were created. We were entrusted with Paradise that we might enjoy life. We received a Commandment that we might obtain a good repute by keeping it; not that God did not know what would take place, but because He had laid down the law of Free Will. We were deceived because we were the objects of envy. We were cast out because we transgressed. We fasted because we refused to fast, being overpowered by the Tree of Knowledge. For the Commandment was ancient, coeval with ourselves, and was a kind of education of our souls and curb of luxury, to which we were reasonably made subject, in order that we might recover by keeping it that which we had lost by not keeping it. We needed an Incarnate God, a God put to death, that we might live. We were put to death together with Him, that we might be cleansed; we rose again with Him because we were put to death with Him; we were glorified with Him, because we rose again with Him.
 
  Gregory Nazianzen, “[Select Orations of Saint Gregory Nazianzen](https://ref.ly/logosres/npnf21?ref=GregoryNazianzen.Orat.+45.28&off=813&ctx=+by+not+keeping+it.+~We+needed+an+Incarna),” in _S. Cyril of Jerusalem, S. Gregory Nazianzen_, ed. Philip Schaff and Henry Wace, trans. Charles Gordon Browne and James Edward Swallow, vol. 7, A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church, Second Series (New York: Christian Literature Company, 1894), 433.
 
