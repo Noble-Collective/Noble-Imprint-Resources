@@ -1172,11 +1172,16 @@ The Christian church in general, and every individual believer, are exhorted to 
 
 << George Smeaton, _The Doctrine of the Atonement_
 
-Grant to me especially, I beseech You, to bow my most stubborn of necks to the doing of all work, no matter how humble, and to the fulfilment of all duties, no matter how servile; utterly to overcome my pride and false shame, that so I may learn to spend myself in the loving service. May I never think it a great matter to have to ask pardon for my shortcomings, when You, my God, was not ashamed to bend Your most sacred knees in the presence of Your disciples, and to wash their feet. Taught, as I am, by Your example, help me to carry into act what I hear and read of You.
 
-But because I am at all points full of faults, and stained with all kinds of evil propensities, I need to be cleansed from my sins by a washing of exceeding thoroughness. To Thee, therefore, do I stretch forth my hands; and with the knees of my heart humbly bent before You, I pray You that You would vouchsafe to wash carefully and thoroughly, not my feet only, but also my hands and my head; for in many ways have I sinned against You, by thought and by speech, both in what I have done and in what I have left undone. Wash me, therefore, O my Jesus, from all the filth of my sins, cleanse me from every defilement, whether of body or of soul; that so, being made clean from head to foot, I may be found meet to have part with You, in that everlasting joy, which You have promised to all Your loved ones. 
+### REFLECTIVE PRAYER
 
-<< Thomas à Kempis, _Prayers and Meditations_
+#### His Mediatorial Sacrifice Is Finished 
+
+O God Of Life, You have filled our hearts with joy unspeakable and full of glory! We thank You, we praise You, we bless You, we magnify You, because You have put the topstone upon the work of redemption, by raising up our Saviour Jesus Christ from the grave. You have declared Him to be the Son of God with power, by the resurrection from the dead. We have been this morning to the empty grave; we have heard the angels say that He is risen; we have beheld the place where He lay. We have met Him in the garden, and heard His message to us and to all His Church-All hail! We thank You that His mediatorial sacrifice is finished, that He lives no more to die, that He has abolished death, and brought life and immortality to light by the Gospel. We thank You that He is the Resurrection and the Life, and that those who believe in Him shall never die. Give us Thy Holy Spirit, who raised Him from the dead, that He may raise us likewise. We know that Thou hast raised us in Thine own purpose, and in the person of our Lord, but we long that the risen life may be more evidently ours. Help us to live as those who have been raised with Christ, and who are seated with Him. Forbid that the grave of self-indulgence or sin should hold us. May our old man be left behind where Jesus left His grave-clothes, and may we put on the new man, in all the beauty of new and heavenly life, so that all may see in us daily evidence of the resurrection of our Lord.
+
+As we stand upon the margin of the empty grave of Christ, we would present ourselves as living sacrifices unto You. May we live henceforth as those alive from the dead, and yield our members so that all Your purposes may be fulfilled through us, as they are through Him. As our Head is in the light and glory of the resurrection world, may we also live there as the children of that world where He lives and reigns with You. Let the life of our risen Lord beat strongly in us, the members of His Body, as the new sap of spring is passing upward to the remotest branches of the trees. Let this be the beginning of a new life in each of us; and as You have given Your only Son to die for our sins, and to rise again for our justification, grant us to put away the leaven of malice and wickedness, that we may always serve You in pureness of living and truth. Amen
+
+<< F. B. Meyer, _Prayers for Heart and Home_
 
 ## Ninth Day of Lent
 
@@ -1279,9 +1284,6 @@ In this office Christ himself was the Priest, ==Sacrifice==, and Altar, he was P
 O most loving Father, weigh not my sins, but remember the most gentle promises. Consider not my evil works, but have respect unto the undefiled deeds of your Son Jesus Christ, whom you have given to be my Redeemer, my Saviour, my righteouness, my atonement-maker, my satisfaction, and the alone and all wholly sufficient sacrifice for all my sins. For his sake, for his innocency and righteousness, have mercy on me, O God, according to thy great mercy, and put away all my unrighteousnesses for thy tender compassion. I have gone astray like a sheep that was lost: yet, O Lord, for your mercy's sake, seek me up, lay me upon thy shoulders, and bring me home again to thy sheep-fold. I have been a lost son. I have riotously spent away my goods with the wicked: yet for your goodness sake, O Father, receive me, and take me home again, if not as your son, yet as one of your servants. I am grievously wounded, and can be helped neither by priest nor Levite: yet cast me not away, good Lord, for your tender mercy's sake, but pour wine and oil into my wounds, bind them up, and never leave me till you have made me perfectly whole. So shall I after this be the more circumspect in training my life according to your blessed will, and evermore sing continual praises to your most blessed name, through Jesus Christ our Lord, to whom, with you and the Holy Ghost, bo all glory and honor worlds without end. Amen.
 
 << Thomas Becon, _Prayers and Other Pieces_
-
-
-Whole day: about 1,300 words of prose plus about 55 lines of hymn and poem
 
 ## Tenth Day of Lent
 
@@ -1446,32 +1448,15 @@ Hear, O My people, and I will speak, O Israel, and I will testify against you: I
 
 << Psalm 50:7–15
 
-Jesus said to them, “Truly, truly, I tell you, it was not Moses who gave you the bread from heaven, but it is My Father who gives you the true bread from heaven. For the bread of God is He who comes down from heaven and gives life to the world.” “Sir,” they said, “give us this bread at all times.” Jesus answered, “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst."
-
-John 6:32–35
 ### REFLECTIVE PRAYER
 
-#### Title From the Prayer
+#### His Mediatorial Sacrifice Is Finished 
 
 O God Of Life, You have filled our hearts with joy unspeakable and full of glory! We thank You, we praise You, we bless You, we magnify You, because You have put the topstone upon the work of redemption, by raising up our Saviour Jesus Christ from the grave. You have declared Him to be the Son of God with power, by the resurrection from the dead. We have been this morning to the empty grave; we have heard the angels say that He is risen; we have beheld the place where He lay. We have met Him in the garden, and heard His message to us and to all His Church-All hail! We thank You that His mediatorial sacrifice is finished, that He lives no more to die, that He has abolished death, and brought life and immortality to light by the Gospel. We thank You that He is the Resurrection and the Life, and that those who believe in Him shall never die. Give us Thy Holy Spirit, who raised Him from the dead, that He may raise us likewise. We know that Thou hast raised us in Thine own purpose, and in the person of our Lord, but we long that the risen life may be more evidently ours. Help us to live as those who have been raised with Christ, and who are seated with Him. Forbid that the grave of self-indulgence or sin should hold us. May our old man be left behind where Jesus left His grave-clothes, and may we put on the new man, in all the beauty of new and heavenly life, so that all may see in us daily evidence of the resurrection of our Lord.
 
-As we stand upon the margin of the empty grave of Christ, we would present ourselves as living sacrifices unto You. May we live henceforth as those alive from the dead, and yield our members so that all Your purposes may be fulfilled through us, as they are through Him. As our Head is in the light and glory of the resurrection world, may we also live there as the children of that world where He lives and reigns with You. Let the life of our risen Lord beat strongly in us, the members of His Body, as the new sap of spring is passing upward to the remotest branches of the trees. Let this be the beginning of a new life in each of us; and as You have given Your only Son to die for our sins, and to rise again for our justification, grant us to put away the leaven of malice and wickedness, that we may always serve Thee in pureness of living and truth.
-
-We thank Thee that our Saviour is the first-fruits
-
-of the Resurrection, that in Him all shall be made alive, that the body of our humiliation shall be fashioned according to the body of His glory, and that we
-
-shall see and know the sainted dead as Mary knew
-
-our Lord. Hasten that day, we beseech Thee. May those that are in the grave hear the voice of the Son of Man, and live. We ask it in the Name of Jesus
-
-Christ.
-
-Amen
+As we stand upon the margin of the empty grave of Christ, we would present ourselves as living sacrifices unto You. May we live henceforth as those alive from the dead, and yield our members so that all Your purposes may be fulfilled through us, as they are through Him. As our Head is in the light and glory of the resurrection world, may we also live there as the children of that world where He lives and reigns with You. Let the life of our risen Lord beat strongly in us, the members of His Body, as the new sap of spring is passing upward to the remotest branches of the trees. Let this be the beginning of a new life in each of us; and as You have given Your only Son to die for our sins, and to rise again for our justification, grant us to put away the leaven of malice and wickedness, that we may always serve You in pureness of living and truth. Amen
 
 << F. B. Meyer, _Prayers for Heart and Home_
-
-Whole day: about 1,300 words of prose plus about 55 lines of hymn and poem.
 
 ## - Eleventh Day of Lent
 
