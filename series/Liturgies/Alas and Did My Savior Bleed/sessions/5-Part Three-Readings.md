@@ -3192,25 +3192,53 @@ And you were dead in your trespasses and sins, in which you used to walk when yo
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### By Thy Merits We Find Favor
 
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+Hail, Thou once despised Jesus,  
+Hail, Thou Galilean King!  
+Thou didst suffer to release us:  
+Thou didst free salvation bring.  
+Hail, Thou agonizing Saviour,  
+Bearer of our sin and shame!  
+By Thy merits we find favor:  
+Life is given through Thy Name.
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+Paschal Lamb, by God appointed,  
+All our sins were on Thee laid;  
+By Almighty Love anointed,  
+Thou hast full atonement made:  
+All Thy people are forgiven  
+Through the virtue of Thy blood;  
+Opened is the gate of heaven,  
+Peace is made ‘twixt man and God.
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+Jesus, hail! enthroned in glory,  
+There for ever to abide;  
+All the heavenly hosts adore Thee,  
+Seated at Thy Father’s side:  
+There for sinners Thou art pleading;  
+There Thou dost our place prepare;  
+Ever for us interceding,  
+Till in glory we appear.
+
+##### VERSE 4
+
+Worship, honor, power, and blessing  
+Thou art worthy to receive:  
+Loudest praises without ceasing,  
+Meet it is for us to give.  
+Help, ye bright angelic spirits,  
+Bring your sweetest, noblest lays;  
+Help to sing our Saviour’s merits,  
+Help to chant Emmanuel’s praise.
+
+<<  John Bakewell, "Hail, Thou Once Despised Jesus"
 
 ### HISTORIC WITNESS
 
