@@ -2791,7 +2791,7 @@ Now the first covenant had regulations for worship and also an earthly sanctuary
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### A Sacrifice of Nobler Name
 ##### VERSE 1
 
 Not all the blood of beasts  
@@ -2891,23 +2891,43 @@ For the law is only a shadow of the good things to come, not the realities thems
 
 #### Title From the Hymn
 
-##### VERSE 1
+#### VERSE 1
 
-Line
-Line
-Line
-Line
+The atoning work is done,  
+The Victim’s blood is shed;  
+And Jesus now is gone  
+His people’s cause to plead:  
+He stands in heaven their Great High Priest,  
+And bears their names upon His breast.
 
-##### VERSE 2
+#### VERSE 2
 
-Line
-Line
-Line
-Line
+He sprinkles with His blood  
+The mercy-seat above;  
+For justice had withstood  
+The purposes of love:  
+But justice now objects no more,  
+And mercy yields her boundless store.
 
-[3–5 stanzas, no more than 25 lines]
+#### VERSE 3
 
-<< Author, “Hymn Title”
+No temple made with hands  
+His place of service is;  
+In heaven itself He stands,  
+A heavenly priesthood His:  
+In Him the shadows of the law  
+Are all fulfilled, and now withdraw.
+
+#### VERSE 4
+
+And though awhile He be  
+Hid from the eyes of men,  
+His people look to see  
+Their Great High Priest again:  
+In brightest glory He will come,  
+And take His waiting people home.
+
+<< Thomas Kelly, “The Atoning Work Is Done”
 
 ### HISTORIC WITNESS
 
