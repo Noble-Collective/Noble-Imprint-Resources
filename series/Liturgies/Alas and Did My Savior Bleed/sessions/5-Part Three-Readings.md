@@ -2816,11 +2816,11 @@ Our hearts are sure that somewhere hides
 
 ### CONFESSIONAL INSTRUCTION
 
-#### Title From the Text
+#### The Mystery of Godliness Is Great
 
-Confession text [120–220 words]
+By common confession, the mystery of godliness is great: He appeared a in the flesh, was vindicated by the Spirit,b was seen by angels, was proclaimed among the nations, was believed in throughout the world, was taken up in glory
 
-<< Confession or Catechism Name
+<< 1 Timothy 3:16
 
 ### REFLECTIVE PRAYER
 
