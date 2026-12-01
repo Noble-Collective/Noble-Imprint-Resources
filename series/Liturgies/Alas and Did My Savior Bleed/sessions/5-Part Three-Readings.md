@@ -3382,25 +3382,13 @@ Confession text [120–220 words]
 
 ### REFLECTIVE PRAYER
 
-#### 
+#### In the Righteousness of Christ
 
 How shall I look up to God? The answer is. In the righteousness of Christ. How shall I have any communion with a holy God in this world? The answer is. In the righteousness of Christ. How shall I find acceptance with God? The answer is, In the righteousness of Christ. How shall I die? The answer is, In the righteousness of Christ. How shall I stand before a judgment seat? The answer is, In the righteousness of Christ. My sure and only way under all temptations, fears, conflicts, doubts, and disputes, is by faith to remember Christ, and the sufferings of Christ, as my mediator and surety.
 
 O Christ! You are my sin, in being made sin for me, and You are my curse, in being made a curse for me; or rather, I am Your sin, and You are my righteousness; I am Your curse, and You are my blessing; I am Your death, and You are my life; I am the wrath of God to You, and You are the love of God to me; I am You hell, and You are my heaven.
 
-<< Thomas Brooks, A Cabinet of Jew
-
-#### Fit to Stand Before Your Throne
-
-O Lord God most holy, O Lord most mighty, O holy and most merciful Saviour, deliver me not into the bitter pains of eternal death. You know, Lord, the secrets of my heart, shut not Your merciful ears to my prayer: but spare me. Father, I have sinned against Heaven, and before You, and am not worthy to be called Your child: Yet, O Lord, do not cast off the bowels and compassion of a Father; but even as a Father pities his own Children, so be merciful to me.
-
-O Lord I am clothed with filthy garments, and Satan stands at my right hand to resist me: O be pleased to rebuke him, and pluck me as a brand out of the fire: cause my iniquities to pass from me, and clothe me with the righteousness of Your Son. O my God, I know that no unclean thing can enter into Your kingdom, and I am nothing but pollution; my very righteousnesses are as filthy rags. O wash me and make me white in the blood of the Lamb, so that I may be fit to stand before Your throne.
-
-O dear Jesus, who has bought me with the precious price of Your own blood, let not the malice of Hell pluck me out of Your hand. O blessed High Priest, who are able to save them to the utmost, who come unto God by You: save me I beseech You, who have no hope but in Your merits and intercession. O God, I confess I have defaced that image of Yours You did imprint upon my soul; yet, O thou faithful Creator, have pity on Your creature.
-
-O Christ, who first suffered many and grievous things, and then entered into Your Glory; make me to suffer with You, that I may also be glorified with You. Dear Jesus, who humbled Yourself to the death of the cross for me, let that death of Yours sweeten the bitterness of mine. When You had overcome the sharpness of death, You did open the kingdom of Heaven to all believers. I believe that thou shall come to be my Judge. I pray therefore help Your servant, whom You have redeemed with Your most precious blood. Make me to be numbered with Your saints in glory everlasting. Amen.
-
-<< Richard Allestree, _The Whole Duty of Man_
+<< Thomas Brooks, _A Cabinet of Jewels_
 
 ## - Forty-First Day of Lent
 
@@ -3682,10 +3670,14 @@ Confession text [120–220 words]
 
 ### REFLECTIVE PRAYER
 
-#### Title From the Prayer
+#### Fit to Stand Before Your Throne
 
-Prayer text [180–300 words]
+O Lord God most holy, O Lord most mighty, O holy and most merciful Saviour, deliver me not into the bitter pains of eternal death. You know, Lord, the secrets of my heart, shut not Your merciful ears to my prayer: but spare me. Father, I have sinned against Heaven, and before You, and am not worthy to be called Your child: Yet, O Lord, do not cast off the bowels and compassion of a Father; but even as a Father pities his own Children, so be merciful to me.
 
-<< Author, _Book Title_
+O Lord I am clothed with filthy garments, and Satan stands at my right hand to resist me: O be pleased to rebuke him, and pluck me as a brand out of the fire: cause my iniquities to pass from me, and clothe me with the righteousness of Your Son. O my God, I know that no unclean thing can enter into Your kingdom, and I am nothing but pollution; my very righteousnesses are as filthy rags. O wash me and make me white in the blood of the Lamb, so that I may be fit to stand before Your throne.
 
+O dear Jesus, who has bought me with the precious price of Your own blood, let not the malice of Hell pluck me out of Your hand. O blessed High Priest, who are able to save them to the utmost, who come unto God by You: save me I beseech You, who have no hope but in Your merits and intercession. O God, I confess I have defaced that image of Yours You did imprint upon my soul; yet, O thou faithful Creator, have pity on Your creature.
 
+O Christ, who first suffered many and grievous things, and then entered into Your Glory; make me to suffer with You, that I may also be glorified with You. Dear Jesus, who humbled Yourself to the death of the cross for me, let that death of Yours sweeten the bitterness of mine. When You had overcome the sharpness of death, You did open the kingdom of Heaven to all believers. I believe that thou shall come to be my Judge. I pray therefore help Your servant, whom You have redeemed with Your most precious blood. Make me to be numbered with Your saints in glory everlasting. Amen.
+
+<< Richard Allestree, _The Whole Duty of Man_
