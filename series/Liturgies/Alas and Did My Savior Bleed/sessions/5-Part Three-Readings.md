@@ -2947,7 +2947,26 @@ Confession text [120–220 words]
 
 #### Title From the Prayer
 
-Prayer text [180–300 words]
+I resisted You, O Lord, but I turn to You. I have fallen by mine iniquities, but I take with me words and turn to thee, saying, Take away iniquity, and receive my prayer, and I will render to thee the fruit of my lips.
+
+Spare, spare, O Lord, and give not thine inheritance for a reproach to thine enemy.
+
+Lord, Lord, be merciful; cease, I pray thee, from anger. By whom shall Jacob arise? for he is small. Repent, O Lord, for this, and let it not be.
+
+In choosing lying vanities, I forsook my own mercy, and was cast out of the sight of thine eyes. But when my soul failed within me, I remembered the Lord. I will look again towards his holy temple. Let my life be brought up from corruption.
+
+Who is a God like unto thee, passing by the transgressions of the remnant of thy people? Thou wilt not retain thine anger for ever, for thou delightest in mercy. Turn again and have compassion upon us, O Lord. Subdue our iniquities, and cast all our sins into the depths of the sea, according to thy truth and thy mercy.
+
+O Lord, I have heard thy speech, and I was afraid; I considered thy works and was astonished. In wrath remember mercy.
+
+Behold me, O Lord, clothed with filthy garments. Behold Satan standing at my right hand. And, O Lord, by the blood of thy covenant, by the fountain that is opened to sprinkle from all uncleanness, take away from me my transgressions, and purge away my sins. Save me as a brand plucked from the burning.
+
+Father, forgive me, for I knew not, truly, I knew not what I did, when I sinned against thee. Remember me, O Lord, in thy kingdom.
+
+Lord, lay not their sins to the charge of my enemies. Lord, lay not my own sins to mine own charge.
+
+<< Lancelot Andrewes, _Private Devotions_
+
 
 << Author, _Book Title_
 
