@@ -3633,26 +3633,13 @@ Prayer text [180–300 words]
 
 << Author, _Book Title_
 
-
-It was for us sinners, that thou, O compassionate Love, when thou tookest on thee our nature, “wast touched with a feeling of our infirmities, and wast in all points tempted like as we are, yet without sin,” that thou mightest the more affectionately pity the weak, and succour the tempted; and therefore I praise and love thee.
-
-It was for us sinners, that thou, O beneficent Love, didst go about doing good, preaching repentance, publishing the glad tidings of salvation, sending thy disciples, confirming thy heavenly doctrine by many glorious miracles, and illustrating it by a God-like example; all thy life is full of love and pity to us sinners, which constrain us to praise and love thee.
-
-O, how amiable are all thy graces! O fill my heart with thy love, and transform me into thy likeness, that I may all my life long imitate thy perfect obedience, unspotted holiness, universal charity, uninterrupted devotion, contempt of the world, heavenly-mindedness, ardent zeal for thy Father’s glory, and unbounded love; and that for the sake of that dearest love, which inclined thee to become incarnate for me.
-
-_Under Pontius Pilate._ I believe, O my Lord and my God, that though thou didst suffer all thy life long, yet thy greatest sufferings were under the Roman Governor of Judea, Pontius Pilate. I believe all those mighty sufferings, but am as little able to express the greatness of them, as I am the greatness of thy love, which moved thee to suffer: all I can do is to love and praise thee.
-
-How great were thy sufferings, when the very apprehension of them made thy “soul very heavy, exceeding sorrowful, even to death;” made thee “offer up prayers, with strong crying and tears,” that if it were “thy Father’s will the cup might pass from thee;” and threw thee into an agony and bloody sweat, insomuch that there was an angel sent from heaven on purpose to strengthen thee! O thou agonizing Love, impress on my heart so tender a sense of thy sufferings for me, that I may agonize with thee, that I may feel thy sorrows, that though I cannot sweat blood like thee, I may dissolve into tears for thee, that I may love and suffer with thee throughout every part of thy passion.
-
-
-
 O suffering Jesus, when my meditations follow You from the Garden to Mount Calvary, I grieve and I love all the way. I grieve, and I love, when I see You, O incarnate God, who could command more than twelve legions of angels for Your rescue, out of love to sinners, and in particular to me, one of the vilest of all, humbling Yourself to be apprehended and bound by the rude soldiers, as a malefactor. I grieve, and I love, when I see You, O gracious Lord, for my sake, betrayed by the treacherous kiss of Judas, denied by Peter, and forsaken of all Your disciples.
 
 I grieve, and I love, when I see You, O spotless Innocence, out of love to me, dragged to Annas and Caiaphas, when I see You accused by false witnesses, arraigned, and condemned. I grieve, and I love, when I see You, O Divine Majesty, out of love to me, spit upon, and blindfolded, and buffeted, and mocked, sent to Pilate, then to Herod, who with his men of war put on You a white robe of mockery, and sent You again to Pilate.
 
-I grieve, and I love, O injured Goodness, when I see You, though declared innocent by the traitor Judas, though declared innocent by Pilate himself, the Judge to whom Your enemies appealed, yet worried to death by the clamours of the rabble, that cried out, “Crucify, crucify;” and when I see Barabbas, a traitor and a murderer, preferred before thee.
+I grieve, and I love, O injured Goodness, when I see You, though declared innocent by the traitor Judas, though declared innocent by Pilate himself, the Judge to whom Your enemies appealed, yet worried to death by the clamours of the rabble, that cried out, “Crucify, crucify;” and when I see Barabbas, a traitor and a murderer, preferred before You.
 
-I grieve, and I love, when I see thee, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see “the ploughers ploughing on thy back, and making long furrows.”
+I grieve, and I love, when I see You, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see “the ploughers ploughing on thy back, and making long furrows.”
 
 I grieve, and I love, O King of Heaven, when I see thee, out of love to me, humbling thyself to be “arrayed in purple, with a reed in thy hand;” when I see thee “crowned with thorns,” to multiply thy torments; when I see thee mocked by barbarous wretches with “Hail, King of the Jews.”
 
@@ -3698,10 +3685,7 @@ By the love of thy cross, O Jesus, I live; in that I will only glory, that above
 
 How amiable were thy graces amidst all thy sufferings, O thou afflicted Jesus: I admire and I love thy profound humility, unwearied patience, lamb-like meekness, immaculate innocence, invincible courage, absolute resignation, compassionate love of souls, and perfect love to thy enemies. O my Love, I cannot love thee, but I must desire above all things to be like my beloved: O give me grace to tread in thy steps, and conform me to thy image, that the more I grow like thee, the more I may love thee, and the more I may be loved by thee.
 
-_And buried; he descended into hell._ I believe, O crucified Lord, that thou wast really dead, and that there was a separation of thy body and soul: that thy side was mortally wounded, and pierced with a spear on the cross, and thy sacred body was buried, to assure us of thy death. All love, all glory be to thee.
 
-I believe, O wounded Love, that thy soul, in the state of separation, did descend into the place of spirits.
-
-Glory be to thee, O thou great Champion of Love, who didst for our sakes singly encounter all our ghostly enemies, who didst thyself taste of death, that thou mightest take away the sting of death, who didst wrestle with principalities and powers, and all the force of hell, that we might share in thy victory; for which wonderful salvation I will always praise and love thee.
+Glory be to You, O You great Champion of Love, who did for our sakes singly encounter all our ghostly enemies, who did Yourself taste of death, that You might take away the sting of death, who did wrestle with principalities and powers, and all the force of hell, that we might share in Your victory; for which wonderful salvation I will always praise and love You.
 
 << Thomas Ken, _An Exposition on the Church Catechism_
