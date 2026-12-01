@@ -3637,39 +3637,13 @@ O suffering Jesus, when my meditations follow You from the Garden to Mount Calva
 
 I grieve, and I love, when I see You, O Divine Majesty, out of love to me, spit upon, and blindfolded, and buffeted, and mocked, sent to Pilate, then to Herod, who with his men of war put on You a white robe of mockery, and sent You again to Pilate. I grieve, and I love, when I see You, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see the ploughers ploughing on thy back, and making long furrows.
 
-I grieve, and I love, O King of Heaven, when I see You, out of love to me, humbling Yourself to be arrayed in purple, with a reed in Your hand; when I see You crowned with thorns, to multiply Your torments; when I see You mocked by barbarous wretches with Hail, King of the Jews.
-
-I grieve, and I love, when I see You, O Lord God, whom the angels worship, spit upon again, and buffeted, and for my sake made the scorn and sport of Your insolent and insulting enemies; and though still declared innocent by Pilate, yet surrendered to the unrelenting cruelty of the multitude, to be crucified.
-
-I grieve, and I love, O sorrowful Jesus, when I see You, for my sake, oppressed with the weight of Your own cross, till Your tender body, quite spent with sufferings, sank under it.
-
-I grieve, and I love, O You great Martyr of Love, when for my sake I see Your virgin body stripped naked, thy hands and thy feet nailed to the cross
-
-I grieve, and I love, when I see You, O incarnate Deity, hanging on the cross, and for my sake, by Your own people, in the height of Your anguish, derided, reproached, and blasphemed, with wagging of their heads, mocked by the soldiers, and by the impenitent thief.
-
-I grieve, and I love, when I see You, O God, blessed for ever, O Fountain of all blessing, hang bleeding on the cross, and made a curse for me. How does my indignation swell against the injustice, and ingratitude, and inhumanity of the Jews, who could thus cruelly treat so irreproachable an innocence, so compassionate a Saviour!
-
-
-_Dead._ I grieve, and I love, O bleeding Love, when I see You on the cross, quite spent with pain and anguish; when I see You in Your dying pangs, commending Your spirit into the hands of Your heavenly Father
-
-
+I grieve, and I love, O sorrowful Jesus, when I see You, for my sake, oppressed with the weight of Your own cross, till Your tender body, quite spent with sufferings, sank under it. I grieve, and I love, O You great Martyr of Love, when for my sake I see Your virgin body stripped naked, thy hands and thy feet nailed to the cross. I grieve, and I love, when I see You, O incarnate Deity, hanging on the cross, and for my sake, by Your own people, in the height of Your anguish, derided, reproached, and blasphemed, with wagging of their heads, mocked by the soldiers, and by the impenitent thief. I grieve, and I love, when I see You, O God, blessed for ever, O Fountain of all blessing, hang bleeding on the cross, and made a curse for me. 
 
 Was ever any sorrow, O crucified Lord, like that sorrow which my sins caused to You! Was ever any love, O outraged Mercy, like that love which You did show in dying for sinners!
 
-
-
-
-I grieve, I love, when I hear thee on the cross crying out, “My God, my God, why hast thou forsaken me!” (Matt. xxvii. 46.) Ah! sinful wretch that I am! how infinite and inconceivable were the inward agonies thou didst undergo for us sinners, when thou didst tread the wine-press of thy Father’s wrath alone; when it pleased thy own beloved Father “to bruise thee, and to put thee to grief;” when the iniquities of the whole world were laid on thee, and my numerous sins increased thy load, and heightened thy torment; when thy own Deity withdrew all consolations from thee; when God, offended by our sins, did “afflict thee in the day of his fierce anger!” (Lam. i. 12.) No sufferings, no love, were ever like unto thine for me; no grief, no love, but thy own, should exceed mine for thee.
-
-For whom, O unutterable Goodness, didst thou suffer the extreme bitterness of sorrow, but for the vilest of all thy creatures, sinful man; and for me, one of the worst of sinners?—and therefore I praise and love thee.
-
-For what end didst thou suffer, but to save sinners from all things that were destructive, the curse of the law, (Gal. iii. 13,) the terrors of death, (Heb. ii. 14, 15,) the tyranny of sin, (Rom. vi. 14,) the powers of darkness, and torments eternal; (1 Thess. i. 10;) and to purchase for us all things conducive to our happiness, (Eph. i. 7, Heb. ix. 12, 15,) pardon and grace, consolation and acceptance, and the everlasting glories of the kingdom of heaven?—and therefore I praise and love thee.
-
-Out of what motive didst thou suffer, but out of thy own preventing love, free mercy, and pure compassion?—and therefore I praise and love thee.
-
 When no other sacrifice could atone, O You beloved Son of God, and reconcile Divine Justice and Mercy together, but the sacrifice of God incarnate, who as man, was to die, and to suffer in our stead, and as God, was to merit, and make satisfaction for our sins and did on the cross show us the mystery and miracle of love, God crucified for sinners, and sinners redeemed by the blood of God. O God incarnate, by what names shall I adore You? All are too scanty to express You; love only, nothing but love will reach You; You art Love. O Jesus, thou art all Love; soften, sweeten, refine, love me into all love like thee!
 
-By the love of thy cross, O Jesus, I live; in that I will only glory, that above all things will I study, that before all things will I value. By the love of thy cross I will take up my cross daily, and follow thee; I will persecute, and torment, and crucify my sinful affections, which persecuted, tormented, and crucified thee; and if thy love calls me to it, I will suffer on the cross for thee, as thou hast done for me.
+By the love of Your cross, O Jesus, I live; in that I will only glory, that above all things will I study, that before all things will I value. By the love of thy cross I will take up my cross daily, and follow You; I will persecute, and torment, and crucify my sinful affections, which persecuted, tormented, and crucified You; and if Your love calls me to it, I will suffer on the cross for thee, as thou hast done for me.
 
 
 Glory be to You, O You great Champion of Love, who did for our sakes singly encounter all our ghostly enemies, who did Yourself taste of death, that You might take away the sting of death, who did wrestle with principalities and powers, and all the force of hell, that we might share in Your victory; for which wonderful salvation I will always praise and love You.
