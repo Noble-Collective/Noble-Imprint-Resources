@@ -3360,21 +3360,11 @@ Confession text [120–220 words]
 #### Title From the Prayer
 
 
-O Lord God most holy, O Lord most mighty, O holy and most merciful Saviour, deliver me not into the bitter pains of eternal death.
+O Lord God most holy, O Lord most mighty, O holy and most merciful Saviour, deliver me not into the bitter pains of eternal death. You know, Lord, the secrets of my heart, shut not Your merciful ears to my prayer: but spare me.
 
-You know, Lord, the secrets of my heart, shut not Your merciful ears to my prayer: but spare me, Lord most holy, O God most mighty, O holy and merciful Saviour, You most worthy judge eternal, suffer me not at my last hour, for any pains of death to fall from thee.
+Father, I have sinned against Heaven, and before You, and am not worthy to be called Your child: Yet, O Lord, do not cast off the bowels and compassion of a Father; but even as a Father pities his own Children, so be merciful to me.
 
-Father, I have sinned against Heaven, and before thee, and am not worthy to be called thy child: Yet, O Lord, do not thou cast off the bowels and compassion of a Father; but even as a Father pitieth his own Children, so be thou merciful unto me.
-
-Lord, the Prince of this world cometh, O let him have nothing in me; but as he accuseth, do thou absolve: He lays many and grievous things to my charge, which he can too well prove; I have nothing to say for myself, do thou answer for me, O Lord my God.
-
-O Lord I am clothed with filthy garments, and Satan stands at my right hand to resist me: O be thou pleased to rebuke him, and pluck me as a brand out of the fire: cause mine iniquities to pass from me, and clothe me with the righteousness of thy Son.
-
-Behold, O God, the devil is coming towards me; having great wrath, because he knoweth that he hath but a short time. O save and deliver me, lest he devour my soul like a lion, and tear it in pieces, while there is none to help.
-
-O my God, I know that no unclean thing can enter into thy kingdom, and I am nothing but pollution; my very righteousnesses are as filthy rags. O wash me and make me white in the blood of the Lamb, so that I may be fit to stand before thy throne.
-
-Lord, the snares of death, compass me round about: O let not the pains of Hell also take hold upon me: But, though I find trouble and heaviness, yet, O Lord, beseech thee, deliver my soul.
+O Lord I am clothed with filthy garments, and Satan stands at my right hand to resist me: O be pleased to rebuke him, and pluck me as a brand out of the fire: cause my iniquities to pass from me, and clothe me with the righteousness of thy Son. O my God, I know that no unclean thing can enter into Your kingdom, and I am nothing but pollution; my very righteousnesses are as filthy rags. O wash me and make me white in the blood of the Lamb, so that I may be fit to stand before Your throne.
 
 O dear Jesus, who hast bought me with the precious price of thine own blood, challenge now thy purchase, and let not the malice of Hell pluck me out of thy hand.
 
