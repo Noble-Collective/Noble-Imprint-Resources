@@ -3370,7 +3370,17 @@ O dear Jesus, who hast bought me with the precious price of thine own blood, let
 
 O God, I confess I have defaced that image of Yours You did imprint upon my soul; yet, O thou faithful Creator, have pity on Your creature.
 
-O Jesu, I have by my many and grievous sins crucified thee afresh; yet thou who prayedst
+O Christ, who first suffered many and grievous things, and then entered into Your Glory; make me to suffer with You, that I may also be glorified with You. Dear Jesus, who humbled Yourself to the death of the cross for me, let that death of Yours sweeten the bitterness of mine. When You had overcome the sharpness of death, You did open the kingdom of Heaven to all believers.
+
+1 believe that thou shall come to be my Judge.
+
+I pray thee therefore help thy servant, whom thou hadst redeemed with thy most precious “blood.
+
+Make me to be numbered with thy saints in glory everlasting.
+
+Thou art the resurrection and the life; He that believeth in thee, though he were dead, yet shall he live: Lord, I believe, help thou my unbelief.
+
+My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever.
 
 << Richard Allestree, _The Whole Duty of Man_
 
