@@ -2948,9 +2948,9 @@ To clearer light, vouchsaf'd to me!
 
 #### Title From the Text
 
-Confession text [120–220 words]
+The Lord is a High Priest for ever; a High Priest upon His throne; eternally characterized as atoning Sacrificer and Sacrificed, once for ever; now and always doing the high-priestly work no longer of offering but of intercession related to it.
 
-<< Confession or Catechism Name
+<< Moule, 
 
 ### REFLECTIVE PRAYER
 
