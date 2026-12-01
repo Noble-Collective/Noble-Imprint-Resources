@@ -2036,6 +2036,15 @@ This is the burden of the word of the Lord against the land of Hadrach and Damas
 
 << Zechariah 9:1–17
 
+### REFLECTIVE PRAYER
+
+#### d
+
+O holy King of Sion, eternal Jesus, who, with great humility and infinite love, didst enter into the holy city, riding upon an ass, that thou mightest verify the predictions of the prophets, and give example of meekness, and of the gentle and paternal government which the eternal Father laid upon thy shoulders; be pleased, dearest Lord, to enter into my soul with triumph, trampling over all thine enemies: and give me grace to entertain thee with joy and adoration, with abjection of my own desires, with lopping off all my superfluous branches of a temporal condition, and spending them in the offices of charity and religion, and divesting myself of all my desires, laying them at thy holy feet, that I may bear the yoke and burden of the Lord with alacrity, with love, and the wonders of a satisfied and triumphant spirit. Lord, enter in, and take possession; and thou, to whose honour the very stones would give testimony, make my stony heart an instrument of thy praises; let me strew thy way with flowers of virtue, and the holy rosary of Christian graces: and, by thy aid and example, let us also triumph over all our infirmities and hostilities, and then lay our victories at thy feet, and at last follow thee into thy heavenly Jerusalem with palms in our hands, and joy in our hearts, and eternal acclamations on our lips, rejoicing in thee, and singing Hallelujahs in a happy eternity to thee, O holy King of Sion, eternal Jesus. Amen.
+
+<< Jeremy Taylor, _The Great Exemplar_
+
+
 ## - Eighteenth Day of Lent
 
 ### SCRIPTURE READING
