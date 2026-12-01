@@ -3080,9 +3080,11 @@ Ascend, by Christ, to Thee.
 
 #### Title From the Text
 
-Confession text [120–220 words]
+We believe that Jesus Christ is ordained with an oath to be an everlasting High Priest, after the order of Melchizedek; and that He has presented Himself in our behalf before the Father, to appease His wrath by His full satisfaction, by offering Himself on the tree of the cross, and pouring out His precious blood to purge away our sins, as the prophets had foretold. For it is written: _He was wounded for our transgressions, he was bruised for our iniquities; the chastisement of our peace was upon him; and with his stripes we are healed. He was led as a lamb to the slaughter, and numbered with the transgressors_; and condemned by Pontius Pilate as a malefactor, though he had first declared Him innocent. Therefore, _He restored that which he took not away, and suffered, the righteous for the unrighteous_, as well in His body as in His soul, feeling the terrible punishment which our sins had merited; insomuch that _his sweat became as it were great drops of blood falling down upon the ground_. He called out: _My God, my God, why hast thou forsaken me?_ and has suffered all this for the remission of our sins.
 
-<< Confession or Catechism Name
+Wherefore we justly say with the apostle Paul that we know nothing _save Jesus Christ, and him crucified; we count all things but loss and refuse for the excellency of the knowledge of Christ Jesus our Lord_, in whose wounds we find all manner of consolation. Neither is it necessary to seek or invent any other means of being reconciled to God than this only sacrifice, once offered, by which he _hath perfected forever them that are sanctified_. This is also the reason why He was called by the angel of God, JESUS, that is to say, SAVIOR, because He would _save his people from their sins_.
+
+<< Belgic Confession
 
 ### REFLECTIVE PRAYER
 
