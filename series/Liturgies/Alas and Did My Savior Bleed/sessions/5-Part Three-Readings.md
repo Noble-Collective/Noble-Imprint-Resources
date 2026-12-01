@@ -3384,13 +3384,11 @@ Confession text [120–220 words]
 
 #### 
 
-How shall I look up to God? The answer is. In the righteousness of Christ. How shall I have any communion with a holy God in this world? The answer is. In the righteousness of Christ. How shall I find acceptance with God? The answer is, In the righteousness of Christ. How shall I die? The answer is, In the righteousness of Christ. How shall I stand before a judgment seat? The answer is, In the righteousness of Christ. 
+How shall I look up to God? The answer is. In the righteousness of Christ. How shall I have any communion with a holy God in this world? The answer is. In the righteousness of Christ. How shall I find acceptance with God? The answer is, In the righteousness of Christ. How shall I die? The answer is, In the righteousness of Christ. How shall I stand before a judgment seat? The answer is, In the righteousness of Christ. My sure and only way under all temptations, fears, conflicts, doubts, and disputes, is by faith to remember Christ, and the sufferings of Christ, as my mediator and surety.
 
-My sure and only way under all temptations, fears, conflicts, doubts, and disputes, is by faith to remember Christ, and the sufferings of Christ, as your mediator and surety, and say, O Christ! thou art my sin, in being made sin for me, and thou art my curse, in being made a curse for me; or rather, I am thy sin, and thou art my righteousness; I am
+O Christ! You are my sin, in being made sin for me, and You are my curse, in being made a curse for me; or rather, I am Your sin, and You are my righteousness; I am Your curse, and You are my blessing; I am Your death, and You are my life; I am the wrath of God to You, and You are the love of God to me; I am You hell, and You are my heaven.
 
-' That was a rare speech of Luther: Ipse videat uhi anima mea mansura sit, qui pro ea sic soUciius fuit, ut vitam pro ea posuerit, let him see to it where my soul shall rest, who frinlr ar, mmoli oovq f.. if ao +V.O+ V>a loi’r? Arsxu-r, a Ufa fr.r if
-
-p. 487| thy curse, and thou art my blessing; I am thy death, and thou art my life; I am the wrath of God to thee, and thou art the love of God to me; I am thy hell, and thou art my heaven.
+<< Thomas Brooks, A Cabinet of Jew
 
 #### Fit to Stand Before Your Throne
 
