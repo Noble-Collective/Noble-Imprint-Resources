@@ -3675,13 +3675,9 @@ For what end didst thou suffer, but to save sinners from all things that were de
 
 Out of what motive didst thou suffer, but out of thy own preventing love, free mercy, and pure compassion?—and therefore I praise and love thee.
 
-When no other sacrifice could atone, O thou beloved Son of God, and reconcile Divine Justice and Mercy together, but the sacrifice of God incarnate, who as man, was to die, and to suffer in our stead, and as God, was to merit, and make satisfaction for our sins; it was then that thou, O God the Son, didst become Man, the very meanest of men, didst “take upon thee the form of a servant,” and didst on the cross show us the mystery and miracle of love, God crucified for sinners, and sinners redeemed by the blood of God.
-
-O God incarnate, by what names shall I adore thee? All are too scanty to express thee; love only, nothing but love will reach thee; thou art Love. (1 John iv. 8.) O Jesus, thou art all Love; soften, sweeten, refine, love me into all love like thee!
+When no other sacrifice could atone, O You beloved Son of God, and reconcile Divine Justice and Mercy together, but the sacrifice of God incarnate, who as man, was to die, and to suffer in our stead, and as God, was to merit, and make satisfaction for our sins and did on the cross show us the mystery and miracle of love, God crucified for sinners, and sinners redeemed by the blood of God. O God incarnate, by what names shall I adore You? All are too scanty to express You; love only, nothing but love will reach You; You art Love. O Jesus, thou art all Love; soften, sweeten, refine, love me into all love like thee!
 
 By the love of thy cross, O Jesus, I live; in that I will only glory, that above all things will I study, that before all things will I value. By the love of thy cross I will take up my cross daily, and follow thee; I will persecute, and torment, and crucify my sinful affections, which persecuted, tormented, and crucified thee; and if thy love calls me to it, I will suffer on the cross for thee, as thou hast done for me.
-
-How amiable were thy graces amidst all thy sufferings, O thou afflicted Jesus: I admire and I love thy profound humility, unwearied patience, lamb-like meekness, immaculate innocence, invincible courage, absolute resignation, compassionate love of souls, and perfect love to thy enemies. O my Love, I cannot love thee, but I must desire above all things to be like my beloved: O give me grace to tread in thy steps, and conform me to thy image, that the more I grow like thee, the more I may love thee, and the more I may be loved by thee.
 
 
 Glory be to You, O You great Champion of Love, who did for our sakes singly encounter all our ghostly enemies, who did Yourself taste of death, that You might take away the sting of death, who did wrestle with principalities and powers, and all the force of hell, that we might share in Your victory; for which wonderful salvation I will always praise and love You.
