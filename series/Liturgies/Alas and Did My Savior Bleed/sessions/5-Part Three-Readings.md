@@ -3634,3 +3634,74 @@ Prayer text [180–300 words]
 << Author, _Book Title_
 
 
+It was for us sinners, that thou, O compassionate Love, when thou tookest on thee our nature, “wast touched with a feeling of our infirmities, and wast in all points tempted like as we are, yet without sin,” that thou mightest the more affectionately pity the weak, and succour the tempted; and therefore I praise and love thee.
+
+It was for us sinners, that thou, O beneficent Love, didst go about doing good, preaching repentance, publishing the glad tidings of salvation, sending thy disciples, confirming thy heavenly doctrine by many glorious miracles, and illustrating it by a God-like example; all thy life is full of love and pity to us sinners, which constrain us to praise and love thee.
+
+O, how amiable are all thy graces! O fill my heart with thy love, and transform me into thy likeness, that I may all my life long imitate thy perfect obedience, unspotted holiness, universal charity, uninterrupted devotion, contempt of the world, heavenly-mindedness, ardent zeal for thy Father’s glory, and unbounded love; and that for the sake of that dearest love, which inclined thee to become incarnate for me.
+
+_Under Pontius Pilate._ I believe, O my Lord and my God, that though thou didst suffer all thy life long, yet thy greatest sufferings were under the Roman Governor of Judea, Pontius Pilate. I believe all those mighty sufferings, but am as little able to express the greatness of them, as I am the greatness of thy love, which moved thee to suffer: all I can do is to love and praise thee.
+
+How great were thy sufferings, when the very apprehension of them made thy “soul very heavy, exceeding sorrowful, even to death;” made thee “offer up prayers, with strong crying and tears,” that if it were “thy Father’s will the cup might pass from thee;” and threw thee into an agony and bloody sweat, insomuch that there was an angel sent from heaven on purpose to strengthen thee! O thou agonizing Love, impress on my heart so tender a sense of thy sufferings for me, that I may agonize with thee, that I may feel thy sorrows, that though I cannot sweat blood like thee, I may dissolve into tears for thee, that I may love and suffer with thee throughout every part of thy passion.
+
+
+
+O suffering Jesus, when my meditations follow You from the Garden to Mount Calvary, I grieve and I love all the way. I grieve, and I love, when I see You, O incarnate God, who could command more than twelve legions of angels for Your rescue, out of love to sinners, and in particular to me, one of the vilest of all, humbling Yourself to be apprehended and bound by the rude soldiers, as a malefactor. I grieve, and I love, when I see You, O gracious Lord, for my sake, betrayed by the treacherous kiss of Judas, denied by Peter, and forsaken of all Your disciples.
+
+I grieve, and I love, when I see You, O spotless Innocence, out of love to me, dragged to Annas and Caiaphas, when I see You accused by false witnesses, arraigned, and condemned. I grieve, and I love, when I see You, O Divine Majesty, out of love to me, spit upon, and blindfolded, and buffeted, and mocked, sent to Pilate, then to Herod, who with his men of war put on You a white robe of mockery, and sent You again to Pilate.
+
+I grieve, and I love, O injured Goodness, when I see You, though declared innocent by the traitor Judas, though declared innocent by Pilate himself, the Judge to whom Your enemies appealed, yet worried to death by the clamours of the rabble, that cried out, “Crucify, crucify;” and when I see Barabbas, a traitor and a murderer, preferred before thee.
+
+I grieve, and I love, when I see thee, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see “the ploughers ploughing on thy back, and making long furrows.”
+
+I grieve, and I love, O King of Heaven, when I see thee, out of love to me, humbling thyself to be “arrayed in purple, with a reed in thy hand;” when I see thee “crowned with thorns,” to multiply thy torments; when I see thee mocked by barbarous wretches with “Hail, King of the Jews.”
+
+I grieve, and I love, when I see thee, O Lord God, whom the angels worship, spit upon again, and buffeted, and for my sake made the scorn and sport of thy insolent and insulting enemies; and though still declared innocent by Pilate, yet surrendered to the unrelenting cruelty of the multitude, to be crucified.
+
+My Lord, my God, with all my heart I love and adore thy infinite love to sinners; with all my heart I lament and detest the hatred and outrage of sinners to thee.
+
+_Was crucified._ I grieve, and I love, O sorrowful Jesus, when I see thee, for my sake, oppressed with the weight of thy own cross, till thy tender body, quite spent with sufferings, sank under it.
+
+I grieve, and I love, O thou great Martyr of Love, when for my sake I see thy virgin body stripped naked, thy hands and thy feet nailed to the cross; when I see thee “crucified between two thieves,” and “numbered with the transgressors;” when I see gall given thee to eat, and vinegar to drink.
+
+I grieve, and I love, when I see thee, O incarnate Deity, hanging on the cross, and for my sake, by thy own people, in the height of thy anguish, derided, reproached, and blasphemed, with wagging of their heads, mocked by the soldiers, and by the impenitent thief.
+
+I grieve, and I love, when I see thee, O God, blessed for ever, O Fountain of all blessing, hang bleeding on the cross, and made “a curse for me.” How does my indignation swell against the injustice, and ingratitude, and inhumanity of the Jews, who could thus cruelly treat so irreproachable an innocence, so compassionate a Saviour!
+
+Alas, alas, it was the Sinner, O Love incarnate, rather than the Jew, that betrayed, and derided, and blasphemed, and tortured, and crucified thee; the sins of lapsed mankind, (Isa. liii. vi.) and particularly my sins, they were thy tormentors; and therefore from my heart I bewail, detest, and abjure them.
+
+My Lord, and my God, instil penitential love into my soul, that I may grieve for my sins, which grieved thee, and that I may love thee for suffering for us sinners, who occasioned all thy griefs: O may I always love thee, O may I never grieve thee more!
+
+_Dead._ I grieve, and I love, O bleeding Love, when I see thee on the cross, quite spent with pain and anguish; when I see thee in thy dying pangs, commending thy spirit into the hands of thy heavenly Father, bowing thy head, and giving up the ghost. Thou, O Lord of Life, didst for us sinners humble thyself to death, even to the death of the cross, a death of utmost shame, and of torment insupportable: all love, all glory be to thee.
+
+Was ever any sorrow, O crucified Lord, like that sorrow which my sins caused to thee!
+
+Was ever any love, O outraged Mercy, like that love which thou didst show in dying for sinners!
+
+All the frame of nature, O dying Saviour, fell into convulsions at the crucifixion of their great Creator: “the sun was darkened, the veil of the temple was rent from the top to the bottom, the earth quaked, the rocks clave asunder, the bodies of dead saints rose out of their graves;” insomuch that the Centurion and infidel soldiers acknowledged thee to be the Son of God. Thou wast lovely, and glorious, and adorable in thy lowest humiliation: all love, all praise be to thee.
+
+Thy bodily sufferings, O Almighty Love, were intolerable; but yet thy inward were far greater.
+
+I grieve, I love, when I hear thee on the cross crying out, “My God, my God, why hast thou forsaken me!” (Matt. xxvii. 46.) Ah! sinful wretch that I am! how infinite and inconceivable were the inward agonies thou didst undergo for us sinners, when thou didst tread the wine-press of thy Father’s wrath alone; when it pleased thy own beloved Father “to bruise thee, and to put thee to grief;” when the iniquities of the whole world were laid on thee, and my numerous sins increased thy load, and heightened thy torment; when thy own Deity withdrew all consolations from thee; when God, offended by our sins, did “afflict thee in the day of his fierce anger!” (Lam. i. 12.) No sufferings, no love, were ever like unto thine for me; no grief, no love, but thy own, should exceed mine for thee.
+
+For whom, O unutterable Goodness, didst thou suffer the extreme bitterness of sorrow, but for the vilest of all thy creatures, sinful man; and for me, one of the worst of sinners?—and therefore I praise and love thee.
+
+For what end didst thou suffer, but to save sinners from all things that were destructive, the curse of the law, (Gal. iii. 13,) the terrors of death, (Heb. ii. 14, 15,) the tyranny of sin, (Rom. vi. 14,) the powers of darkness, and torments eternal; (1 Thess. i. 10;) and to purchase for us all things conducive to our happiness, (Eph. i. 7, Heb. ix. 12, 15,) pardon and grace, consolation and acceptance, and the everlasting glories of the kingdom of heaven?—and therefore I praise and love thee.
+
+Out of what motive didst thou suffer, but out of thy own preventing love, free mercy, and pure compassion?—and therefore I praise and love thee.
+
+When no other sacrifice could atone, O thou beloved Son of God, and reconcile Divine Justice and Mercy together, but the sacrifice of God incarnate, who as man, was to die, and to suffer in our stead, and as God, was to merit, and make satisfaction for our sins; it was then that thou, O God the Son, didst become Man, the very meanest of men, didst “take upon thee the form of a servant,” and didst on the cross show us the mystery and miracle of love, God crucified for sinners, and sinners redeemed by the blood of God.
+
+O God incarnate, by what names shall I adore thee? All are too scanty to express thee; love only, nothing but love will reach thee; thou art Love. (1 John iv. 8.) O Jesus, thou art all Love; soften, sweeten, refine, love me into all love like thee!
+
+By the love of thy cross, O Jesus, I live; in that I will only glory, that above all things will I study, that before all things will I value. By the love of thy cross I will take up my cross daily, and follow thee; I will persecute, and torment, and crucify my sinful affections, which persecuted, tormented, and crucified thee; and if thy love calls me to it, I will suffer on the cross for thee, as thou hast done for me.
+
+How amiable were thy graces amidst all thy sufferings, O thou afflicted Jesus: I admire and I love thy profound humility, unwearied patience, lamb-like meekness, immaculate innocence, invincible courage, absolute resignation, compassionate love of souls, and perfect love to thy enemies. O my Love, I cannot love thee, but I must desire above all things to be like my beloved: O give me grace to tread in thy steps, and conform me to thy image, that the more I grow like thee, the more I may love thee, and the more I may be loved by thee.
+
+_And buried; he descended into hell._ I believe, O crucified Lord, that thou wast really dead, and that there was a separation of thy body and soul: that thy side was mortally wounded, and pierced with a spear on the cross, and thy sacred body was buried, to assure us of thy death. All love, all glory be to thee.
+
+I believe, O wounded Love, that thy soul, in the state of separation, did descend into the place of spirits.
+
+Glory be to thee, O thou great Champion of Love, who didst for our sakes singly encounter all our ghostly enemies, who didst thyself taste of death, that thou mightest take away the sting of death, who didst wrestle with principalities and powers, and all the force of hell, that we might share in thy victory; for which wonderful salvation I will always praise and love thee.
+
+<< Thomas Ken, _An Exposition on the Church Catechism_
