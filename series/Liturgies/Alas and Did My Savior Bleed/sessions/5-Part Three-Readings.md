@@ -2946,13 +2946,13 @@ To clearer light, vouchsaf'd to me!
 
 ### CONFESSIONAL INSTRUCTION
 
-#### Title From the Text
+#### A High Priest Upon His Throne
 
 We see in Jesus Christ, true God and true Man, and sanctified and glorified, the fulfillment of the types embodied in the royal and unsuccessive Priesthood of Melchizedek, and in the atoning work of the Aaronic High Priest on the Atonement Day. He is now as the High Priest was on the Atonement Day, when, having slain the victim out of doors, he had entered the Holiest Place, bearing and offering the blood as evidence of sacrifice. But one significant difference appears. The great High Priest, in the true Sanctuary, mounts the throne. The true Aaron merges into the true Melchisedek.
 
 In the type, the carrying of the blood into the Holiest was an act single and decisive, the accomplished security for continuous blessing. As the once Crucified He now, not continues a Victim, but wields royal mediatorial power in heaven and earth. The Lord is a High Priest for ever; a High Priest upon His throne; eternally characterized as atoning Sacrificer and Sacrificed, once for ever; now and always doing the high-priestly work no longer of offering but of intercession related to it.
 
-<< Moule, 
+<< H. C. G. Moule, _Outlines of Christian Doctrine_
 
 ### REFLECTIVE PRAYER
 
