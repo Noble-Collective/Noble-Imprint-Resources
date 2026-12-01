@@ -2129,6 +2129,22 @@ My God, my God, why have You forsaken me? Why are You so far from saving me, so 
 
 << Psalm 22:1–31
 
+### REFLECTIVE PRAYER
+
+#### I Grieve and I Love All the Way
+
+O suffering Jesus, when my meditations follow You from the Garden to Mount Calvary, I grieve and I love all the way. I grieve, and I love, when I see You, O incarnate God, who could command more than twelve legions of angels for Your rescue, out of love to sinners, and in particular to me, one of the vilest of all, humbling Yourself to be apprehended and bound by the rude soldiers, as a malefactor. I grieve, and I love, when I see You, O gracious Lord, for my sake, betrayed by the treacherous kiss of Judas, denied by Peter, and forsaken of all Your disciples. I grieve, and I love, when I see You, O spotless Innocence, out of love to me, dragged to Annas and Caiaphas, when I see You accused by false witnesses, arraigned, and condemned. 
+
+I grieve, and I love, when I see You, O Divine Majesty, out of love to me, spit upon, and blindfolded, and buffeted, and mocked, sent to Pilate, then to Herod, who with his men of war put on You a white robe of mockery, and sent You again to Pilate. I grieve, and I love, when I see You, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see the ploughers ploughing on thy back, and making long furrows.
+
+I grieve, and I love, O sorrowful Jesus, when I see You, for my sake, oppressed with the weight of Your own cross, till Your tender body, quite spent with sufferings, sank under it. I grieve, and I love, O You great Martyr of Love, when for my sake I see Your virgin body stripped naked, thy hands and thy feet nailed to the cross. I grieve, and I love, when I see You, O incarnate Deity, hanging on the cross, and for my sake, by Your own people, in the height of Your anguish, derided, reproached, and blasphemed, with wagging of their heads, mocked by the soldiers, and by the impenitent thief. I grieve, and I love, when I see You, O God, blessed for ever, O Fountain of all blessing, hang bleeding on the cross, and made a curse for me. 
+
+Was ever any sorrow, O crucified Lord, like that sorrow which my sins caused to You! Was ever any love, O outraged Mercy, like that love which You did show in dying for sinners! When no other sacrifice could atone, O You beloved Son of God, and reconcile Divine Justice and Mercy together, but the sacrifice of God incarnate, who as man, was to die, and to suffer in our stead, and as God, was to merit, and make satisfaction for our sins and did on the cross show us the mystery and miracle of love, God crucified for sinners, and sinners redeemed by the blood of God. O God incarnate, by what names shall I adore You? All are too scanty to express You; love only, nothing but love will reach You; You art Love. O Jesus, You are all Love; soften, sweeten, refine, love me into all love like You!
+
+By the love of Your cross, O Jesus, I live; in that I will only glory, that above all things will I study, that before all things will I value. By the love of thy cross I will take up my cross daily, and follow You; I will persecute, and torment, and crucify my sinful affections, which persecuted, tormented, and crucified You; and if Your love calls me to it, I will suffer on the cross for You, as You have done for me. Glory be to You, O You great Champion of Love, who did for our sakes singly encounter all our ghostly enemies, who did Yourself taste of death, that You might take away the sting of death, who did wrestle with principalities and powers, and all the force of hell, that we might share in Your victory; for which wonderful salvation I will always praise and love You.
+
+<< Thomas Ken, _An Exposition on the Church Catechism_
+
 ## - Twenty-Seventh Day of Lent
 
 ### SCRIPTURE READING
@@ -3633,14 +3649,4 @@ Prayer text [180–300 words]
 
 << Author, _Book Title_
 
-O suffering Jesus, when my meditations follow You from the Garden to Mount Calvary, I grieve and I love all the way. I grieve, and I love, when I see You, O incarnate God, who could command more than twelve legions of angels for Your rescue, out of love to sinners, and in particular to me, one of the vilest of all, humbling Yourself to be apprehended and bound by the rude soldiers, as a malefactor. I grieve, and I love, when I see You, O gracious Lord, for my sake, betrayed by the treacherous kiss of Judas, denied by Peter, and forsaken of all Your disciples. I grieve, and I love, when I see You, O spotless Innocence, out of love to me, dragged to Annas and Caiaphas, when I see You accused by false witnesses, arraigned, and condemned. 
 
-I grieve, and I love, when I see You, O Divine Majesty, out of love to me, spit upon, and blindfolded, and buffeted, and mocked, sent to Pilate, then to Herod, who with his men of war put on You a white robe of mockery, and sent You again to Pilate. I grieve, and I love, when I see You, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see the ploughers ploughing on thy back, and making long furrows.
-
-I grieve, and I love, O sorrowful Jesus, when I see You, for my sake, oppressed with the weight of Your own cross, till Your tender body, quite spent with sufferings, sank under it. I grieve, and I love, O You great Martyr of Love, when for my sake I see Your virgin body stripped naked, thy hands and thy feet nailed to the cross. I grieve, and I love, when I see You, O incarnate Deity, hanging on the cross, and for my sake, by Your own people, in the height of Your anguish, derided, reproached, and blasphemed, with wagging of their heads, mocked by the soldiers, and by the impenitent thief. I grieve, and I love, when I see You, O God, blessed for ever, O Fountain of all blessing, hang bleeding on the cross, and made a curse for me. 
-
-Was ever any sorrow, O crucified Lord, like that sorrow which my sins caused to You! Was ever any love, O outraged Mercy, like that love which You did show in dying for sinners! When no other sacrifice could atone, O You beloved Son of God, and reconcile Divine Justice and Mercy together, but the sacrifice of God incarnate, who as man, was to die, and to suffer in our stead, and as God, was to merit, and make satisfaction for our sins and did on the cross show us the mystery and miracle of love, God crucified for sinners, and sinners redeemed by the blood of God. O God incarnate, by what names shall I adore You? All are too scanty to express You; love only, nothing but love will reach You; You art Love. O Jesus, You are all Love; soften, sweeten, refine, love me into all love like You!
-
-By the love of Your cross, O Jesus, I live; in that I will only glory, that above all things will I study, that before all things will I value. By the love of thy cross I will take up my cross daily, and follow You; I will persecute, and torment, and crucify my sinful affections, which persecuted, tormented, and crucified You; and if Your love calls me to it, I will suffer on the cross for You, as You have done for me. Glory be to You, O You great Champion of Love, who did for our sakes singly encounter all our ghostly enemies, who did Yourself taste of death, that You might take away the sting of death, who did wrestle with principalities and powers, and all the force of hell, that we might share in Your victory; for which wonderful salvation I will always praise and love You.
-
-<< Thomas Ken, _An Exposition on the Church Catechism_
