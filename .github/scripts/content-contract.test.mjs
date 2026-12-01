@@ -50,6 +50,14 @@ test('the same problem in a hidden book is only a warning', () => {
   assert.equal(r.status, 0, r.stdout + r.stderr);
 });
 
+test('<Poem> is a known tag (0.16.5): a public book with a poem passes; an unclosed one fails', () => {
+  const poem = '# One\n\n<Poem>\n\n        Holinesse on the head,\n    Light and perfections on the breast,\n\n</Poem>\n';
+  const ok = run(tree(book('public', poem)));
+  assert.equal(ok.status, 0, ok.stdout + ok.stderr);
+  const open = run(tree(book('public', '# One\n\n<Poem>\n\n    A line.\n')));
+  assert.equal(open.status, 1, open.stdout + open.stderr);
+});
+
 test('<image name> is a known tag', () => {
   const files = book('public', '# One\n\n<image life spheres>\n');
   files['series/S/B/sessions/images/life spheres.png'] = 'png';

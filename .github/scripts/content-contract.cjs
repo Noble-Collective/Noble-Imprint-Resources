@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// VENDORED — do not edit. @noble-collective/userdata 0.16.4 content contract CLI (Collective-Shared 9b1dcbf, packages/userdata/dist/content/cli.cjs).
+// VENDORED — do not edit. @noble-collective/userdata 0.16.5 content contract CLI (Collective-Shared 7eca6cc, packages/userdata/dist/content/cli.cjs).
 // Refresh: copy the built file again (npm run build in packages/userdata). Rules: Collective-Shared ARCHITECTURE §9h.
 "use strict";
 
@@ -273,7 +273,7 @@ var tags_default = {
     "audiobook pipeline read their tag lists from here: add a tag here (with a case in test/content.cases.json) and in",
     "every product before content may use it. Strictest rule wins: where one product is stricter, everyone follows it.",
     "Fields: attributes {name: {required?, values?, flag?}}; oneLine = opens and closes on one line; ownLine = the tag",
-    "is alone on its line; content = 'digits' when only digits may sit inside; parent = must sit inside that tag;",
+    "is alone on its line; pair = an own-line block that must be closed later by </Tag> on its own line; content = 'digits' when only digits may sit inside; parent = must sit inside that tag;",
     "selfClosing = written <Tag \u2026 />; void = no closing tag (HTML); name = the rest of the tag is a free-form name",
     "(not attributes) that must not be empty, e.g. <image life spheres> = the picture sessions/images/life spheres.*."
   ],
@@ -283,7 +283,8 @@ var tags_default = {
     Accent: { attributes: {} },
     Callout: { attributes: {}, oneLine: true },
     ChapterNum: { attributes: {}, oneLine: true, content: "digits" },
-    Bibliography: { attributes: {}, ownLine: true },
+    Bibliography: { attributes: {}, ownLine: true, pair: true },
+    Poem: { attributes: {}, ownLine: true, pair: true },
     Infographic: {
       attributes: { title: {}, type: { values: ["menu", "sequence", "timeline"] } },
       startsLine: true
@@ -724,7 +725,7 @@ function check(files) {
       if (spec.ownLine && lineText.trim() !== full.trim()) err("R12", `<${name}> at ${file} line ${line} must be alone on its line.`, `Put ${full} on a line by itself.`, line);
       if (spec.startsLine && !lineText.trimStart().startsWith(`<${name}`)) err("R12", `<${name}> at ${file} line ${line} must start its line.`, `Start a new line with <${name} \u2026>.`, line);
       if (spec.selfClosing && !selfClose) err("R12", `<${name}> at ${file} line ${line} must be written <${name} \u2026 />.`, `End it with " />".`, line);
-      if (name === "Bibliography" && !t.slice(m.index).includes("</Bibliography>")) err("R12", `<Bibliography> at ${file} line ${line} is never closed.`, "Add </Bibliography> on its own line after the entries.", line);
+      if (spec.pair && !t.slice(m.index).includes(`</${name}>`)) err("R12", `<${name}> at ${file} line ${line} is never closed.`, `Add </${name}> on its own line where it ends.`, line);
       if (name === "Infographic") stack.push({ type: typeof attrs.type === "string" ? attrs.type : void 0, items: [], line });
       if (spec.parent) {
         const parent = stack[stack.length - 1];
@@ -931,4 +932,3 @@ function main(argv) {
   process.exit(findings.some((f) => f.severity === "error") ? 1 : 0);
 }
 main(process.argv.slice(2));
-//# sourceMappingURL=cli.cjs.map
