@@ -3209,35 +3209,16 @@ Confession text [120–220 words]
 
 #### Title From the Prayer
 
-Eternal and unchangeable Jehovah! Thou great Creator of heaven and earth, and adorable Lord of angels and men! I desire, with the deepest humiliation and abasement of soul, to fall down at this time in Your awful presence, and earnestly pray.
+Eternal and unchangeable Jehovah! Thou great Creator of heaven and earth, and adorable Lord of angels and men! I desire, with the deepest humiliation and abasement of soul, to fall down at this time in Your awful presence, and earnestly pray. What is my nature or descent, my character and desert, that I should speak of this, and desire that I may be one party in a covenant, where You, the King of kings, and the Lord of lords, are the other! I blush, and am confounded, even to mention it before You. But, O Lord, great as is Your majesty, so also is Your mercy. If You will hold converse with any of Your creatures, Your superlatively exalted nature must stoop, must stoop infinitely low. And I know, that in and through Jesus, the Son of Your love, You condescended to visit sinful mortals.
 
-What is my nature or descent, my character and desert, that I should speak of this, and desire that I may be one party in a covenant, where You, the King of kings, and the Lord of lords, are the other! I blush, and am confounded, even to mention it before You. But, O Lord, great as is Your majesty, so also is Your mercy. If You will hold converse with any of Your creatures, Your superlatively exalted nature must stoop, must stoop infinitely low. And I know, that in and through Jesus, the Son of Your love, You condescended to visit sinful mortals.
+To You, therefore, do I now come, invited by the name of Your Son, and trusting in his righteousness and grace. Laying myself at Your feet, with shame and confusion of face, and smiting upon my breast, I say, with the humble publican, “God be merciful to me a sinner!' I acknowledge, O Lord, that I have been a great transgressor. My sins have reached unto heaven, and my iniquities are lifted up unto the skies! But You have graciously called me to return to You, though I have been a wandering sheep, a prodigal son, a backsliding child. Behold, therefore, O Lord, I come unto You. I come, convinced not only of my sin, but of my folly. 
 
-To You, therefore, do I now come, invited by the name of Your Son, and trusting in his righteousness and grace. Laying myself at Your feet, with shame and confusion of face, and smiting upon my breast, I say, with the humble publican, “God be merciful to me a sinner!'* 
-
-I acknowledge, O Lord, that I have been a great transgressor. My sins have reached unto heaven, and my iniquities are lifted up unto the skies!
-
-But You have graciously called me to return to You, though I have been a wandering sheep, a prodigal son, a backsliding child. Behold, therefore, O Lord, I come unto You. I come, convinced not only of my sin, but of my folly. 
-
-
-Hear, O God of heaven, and record it in the book of Your remembrance, that henceforth I am Yours, entirely Yours. I would not merely consecrate unto You some of my powers, or some of my possessions; or give thee a certain proportion of my services, or all I am capable of, for a limited time; but I would be wholly Yours, and Yours for ever. From this day do I solemnly renounce all the former lords which have had dominion over me, every sin and every lust; and bid, in Your name, an eternal defiance to the powers of hell, which have most unjustly usurped the empire over my soul, and to all the corruptions which their fatal temptations have introduced into it. The whole frame of my nature, all the faculties of my mind, and all the members of my body, would I present before You this day, as a living sacrifice, holy and acceptable unto God, 
-
-which I know to be my most “reasonable service.” To thee I consecrate all my worldly possessions: in Your service I desire to spend all the remainder of my time upon earth, and beg thou wouldst instruct and influence me, so that, whether my abode here be longer or shorter, every year and month, every day and hour, may be used in such a manner as shall most effectually promote thine honour, and subserve the schemes of thy wise and gracious providence. 
-
-
-Nor do I only consecrate all that I am, and have, to thy service; but I also most humbly resign, and submit to thine holy and sovereign will, myself, and all that I can call mine. I leave, O Lord, to thy management and direction, all I possess, and all I wish; and set every enjoyment and every interest before thee, to be disposed of as thou pleasest. Continue, or remove, what thou hast given me; bestow, or refuse, what I imagine I want, as thou. Lord, shalt see good. And though I dare not say, I will never repine; yet I hope I may venture to say, that I will labour not only to submit, but to acquiesce; not only to bear what thou dost in thy most afflictive dispensation, but to consent to it, and to praise thee for it; contentedly resolving, in all that thou appointest for me, my will into thine, and looking on myself as nothing, and on thee, O God, as the great eternal All, whose word ought to determine every thing, and whose government ought to be the joy of the whole rational creation.
-
-Use me, O Lord, I beseech thee, as the instrument of thy glory; and honour me so far, as, either by doing or suffering what thou shalt appoint, to bring some revenue of praise to thee, and of benefit to the world in which 1 dwell I And may it please thee, from this day forward, to number me among thy peculiar people, that I may “no more be a stranger and foreigner, but a fellow-citizen with the saints, and of the household of God!” 
+Hear, O God of heaven, and record it in the book of Your remembrance, that henceforth I am Yours, entirely Yours. I would not merely consecrate unto You some of my powers, or some of my possessions; or give thee a certain proportion of my services, or all I am capable of, for a limited time; but I would be wholly Yours, and Yours for ever. From this day do I solemnly renounce all the former lords which have had dominion over me, every sin and every lust; and bid, in Your name, an eternal defiance to the powers of hell, which have most unjustly usurped the empire over my soul, and to all the corruptions which their fatal temptations have introduced into it. The whole frame of my nature, all the faculties of my mind, and all the members of my body, would I present before You this day, as a living sacrifice, holy and acceptable unto God.
 
 Receive, O heavenly Father, Your returning prodigal! Wash me in the blood of Your dear Son; clothe me with his perfect righteousness; and sanctify me throughout by the power of Your Spirit! Destroy, I beseech thee, more and more the power of sin in mine heart! Transform me more into Your own image, and fashion me to the resemblance of Jesus, whom henceforth I would acknowledge as my teacher and sacrifice, my intercessor and my Lord! Amen.
 
-
-
-
-
-
-
-<< Author, _Book Title_
+http://127.0.0.1:8765/#/read/doc-3838?b=976
+<< Philip Doddridge, _The Rise and Progress of Religion in the Soul_
 
 ## - Fortieth Day of Lent
 
