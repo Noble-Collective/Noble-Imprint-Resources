@@ -3366,11 +3366,9 @@ Father, I have sinned against Heaven, and before You, and am not worthy to be ca
 
 O Lord I am clothed with filthy garments, and Satan stands at my right hand to resist me: O be pleased to rebuke him, and pluck me as a brand out of the fire: cause my iniquities to pass from me, and clothe me with the righteousness of thy Son. O my God, I know that no unclean thing can enter into Your kingdom, and I am nothing but pollution; my very righteousnesses are as filthy rags. O wash me and make me white in the blood of the Lamb, so that I may be fit to stand before Your throne.
 
-O dear Jesus, who hast bought me with the precious price of thine own blood, challenge now thy purchase, and let not the malice of Hell pluck me out of thy hand.
+O dear Jesus, who hast bought me with the precious price of thine own blood, let not the malice of Hell pluck me out of Your hand. O blessed High Priest, who are able to save them to the utmost, who come unto God by You: save me I beseech You, who have no hope but in Your merits and intercession.
 
-O blessed High Priest, who art able to save them to the utmost, who come unto God by thee: save me I beseech thee, who have no hope but in thy merits and intercession.
-
-O God, I confess I have defaced that image of thine thou didst imprint upon my soul; yet, O thou faithful Creator, have pity on thy creature.
+O God, I confess I have defaced that image of Yours You did imprint upon my soul; yet, O thou faithful Creator, have pity on Your creature.
 
 O Jesu, I have by my many and grievous sins crucified thee afresh; yet thou who prayedst
 
