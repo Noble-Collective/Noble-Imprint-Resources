@@ -3078,7 +3078,7 @@ Ascend, by Christ, to Thee.
 
 ### CONFESSIONAL INSTRUCTION
 
-#### Title From the Text
+#### In Whose Wounds We Find All Manner of Consolation
 
 We believe that Jesus Christ is ordained with an oath to be an everlasting High Priest, after the order of Melchizedek; and that He has presented Himself in our behalf before the Father, to appease His wrath by His full satisfaction, by offering Himself on the tree of the cross, and pouring out His precious blood to purge away our sins, as the prophets had foretold. For it is written: _He was wounded for our transgressions, he was bruised for our iniquities; the chastisement of our peace was upon him; and with his stripes we are healed. He was led as a lamb to the slaughter, and numbered with the transgressors_; and condemned by Pontius Pilate as a malefactor, though he had first declared Him innocent. Therefore, _He restored that which he took not away, and suffered, the righteous for the unrighteous_, as well in His body as in His soul, feeling the terrible punishment which our sins had merited; insomuch that _his sweat became as it were great drops of blood falling down upon the ground_. He called out: _My God, my God, why hast thou forsaken me?_ and has suffered all this for the remission of our sins.
 
