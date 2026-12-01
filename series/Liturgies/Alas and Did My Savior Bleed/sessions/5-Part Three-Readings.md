@@ -3680,7 +3680,7 @@ And with prostrate soul embrace thee,
 
 Christ suffered not only a common death in the sight of men, but also was touched with the horror of eternal death he fought and wrestled, as it were, hand to hand, with the whole army of hell before the judgment seat of God he put himself under the heavy judgment and grievous severity of God's punishment: he was driven into most hard distress he for us suffered and went through most horrible fears, and most bitter griefs of mind, to satisfy God's just judgment in all things, and to appease his wrath. For to sinners, whose person Christ did here bear, not only the sorrows and pains of present death are due, but also of death to come and everlasting so when he did take upon him and bear both the guiltiness and just judgment of mankind, which was undone, and was already condemned, he was tormented with so great trouble and sorrow of mind, that he cried out, My God, my God, why hast thou forsaken me?
 
-<< Thirty-Nine Articles
+<< Nowell's Catechism
 
 ### REFLECTIVE PRAYER
 
