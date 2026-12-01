@@ -2949,9 +2949,7 @@ Confession text [120–220 words]
 
 I resisted You, O Lord, but I turn to You. I have fallen by mine iniquities, but I take with me words and turn to thee, saying, Take away iniquity, and receive my prayer, and I will render to thee the fruit of my lips.
 
-Spare, spare, O Lord, and give not thine inheritance for a reproach to thine enemy.
-
-Lord, Lord, be merciful; cease, I pray thee, from anger. By whom shall Jacob arise? for he is small. Repent, O Lord, for this, and let it not be.
+Spare, spare, O Lord, and give not Your inheritance for a reproach to Your enemy. Lord, Lord, be merciful; cease, I pray thee, from anger. By whom shall Jacob arise? for he is small. Repent, O Lord, for this, and let it not be.
 
 In choosing lying vanities, I forsook my own mercy, and was cast out of the sight of thine eyes. But when my soul failed within me, I remembered the Lord. I will look again towards his holy temple. Let my life be brought up from corruption.
 
