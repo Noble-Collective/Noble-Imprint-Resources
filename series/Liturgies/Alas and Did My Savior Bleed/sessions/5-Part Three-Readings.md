@@ -3633,21 +3633,13 @@ Prayer text [180–300 words]
 
 << Author, _Book Title_
 
-O suffering Jesus, when my meditations follow You from the Garden to Mount Calvary, I grieve and I love all the way. I grieve, and I love, when I see You, O incarnate God, who could command more than twelve legions of angels for Your rescue, out of love to sinners, and in particular to me, one of the vilest of all, humbling Yourself to be apprehended and bound by the rude soldiers, as a malefactor. I grieve, and I love, when I see You, O gracious Lord, for my sake, betrayed by the treacherous kiss of Judas, denied by Peter, and forsaken of all Your disciples.
+O suffering Jesus, when my meditations follow You from the Garden to Mount Calvary, I grieve and I love all the way. I grieve, and I love, when I see You, O incarnate God, who could command more than twelve legions of angels for Your rescue, out of love to sinners, and in particular to me, one of the vilest of all, humbling Yourself to be apprehended and bound by the rude soldiers, as a malefactor. I grieve, and I love, when I see You, O gracious Lord, for my sake, betrayed by the treacherous kiss of Judas, denied by Peter, and forsaken of all Your disciples. I grieve, and I love, when I see You, O spotless Innocence, out of love to me, dragged to Annas and Caiaphas, when I see You accused by false witnesses, arraigned, and condemned. 
 
-I grieve, and I love, when I see You, O spotless Innocence, out of love to me, dragged to Annas and Caiaphas, when I see You accused by false witnesses, arraigned, and condemned. I grieve, and I love, when I see You, O Divine Majesty, out of love to me, spit upon, and blindfolded, and buffeted, and mocked, sent to Pilate, then to Herod, who with his men of war put on You a white robe of mockery, and sent You again to Pilate.
-
-I grieve, and I love, O injured Goodness, when I see You, though declared innocent by the traitor Judas, though declared innocent by Pilate himself, the Judge to whom Your enemies appealed, yet worried to death by the clamours of the rabble, that cried out, “Crucify, crucify;” and when I see Barabbas, a traitor and a murderer, preferred before You.
-
-I grieve, and I love, when I see You, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see the ploughers ploughing on thy back, and making long furrows.
+I grieve, and I love, when I see You, O Divine Majesty, out of love to me, spit upon, and blindfolded, and buffeted, and mocked, sent to Pilate, then to Herod, who with his men of war put on You a white robe of mockery, and sent You again to Pilate. I grieve, and I love, when I see You, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see the ploughers ploughing on thy back, and making long furrows.
 
 I grieve, and I love, O King of Heaven, when I see You, out of love to me, humbling Yourself to be arrayed in purple, with a reed in Your hand; when I see You crowned with thorns, to multiply Your torments; when I see You mocked by barbarous wretches with Hail, King of the Jews.
 
 I grieve, and I love, when I see You, O Lord God, whom the angels worship, spit upon again, and buffeted, and for my sake made the scorn and sport of Your insolent and insulting enemies; and though still declared innocent by Pilate, yet surrendered to the unrelenting cruelty of the multitude, to be crucified.
-
-My Lord, my God, with all my heart I love and adore thy infinite love to sinners; with all my heart I lament and detest the hatred and outrage of sinners to thee.
-
-_Was crucified._ 
 
 I grieve, and I love, O sorrowful Jesus, when I see You, for my sake, oppressed with the weight of Your own cross, till Your tender body, quite spent with sufferings, sank under it.
 
