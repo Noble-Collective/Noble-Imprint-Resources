@@ -3639,15 +3639,17 @@ I grieve, and I love, when I see You, O spotless Innocence, out of love to me, d
 
 I grieve, and I love, O injured Goodness, when I see You, though declared innocent by the traitor Judas, though declared innocent by Pilate himself, the Judge to whom Your enemies appealed, yet worried to death by the clamours of the rabble, that cried out, “Crucify, crucify;” and when I see Barabbas, a traitor and a murderer, preferred before You.
 
-I grieve, and I love, when I see You, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see “the ploughers ploughing on thy back, and making long furrows.”
+I grieve, and I love, when I see You, O Lover of Souls, for my sake, given up into the hands of soldiers, to be stripped naked, and tied to a pillar, and scourged; when I see the ploughers ploughing on thy back, and making long furrows.
 
-I grieve, and I love, O King of Heaven, when I see thee, out of love to me, humbling thyself to be “arrayed in purple, with a reed in thy hand;” when I see thee “crowned with thorns,” to multiply thy torments; when I see thee mocked by barbarous wretches with “Hail, King of the Jews.”
+I grieve, and I love, O King of Heaven, when I see You, out of love to me, humbling Yourself to be arrayed in purple, with a reed in Your hand; when I see You crowned with thorns, to multiply Your torments; when I see You mocked by barbarous wretches with Hail, King of the Jews.
 
-I grieve, and I love, when I see thee, O Lord God, whom the angels worship, spit upon again, and buffeted, and for my sake made the scorn and sport of thy insolent and insulting enemies; and though still declared innocent by Pilate, yet surrendered to the unrelenting cruelty of the multitude, to be crucified.
+I grieve, and I love, when I see You, O Lord God, whom the angels worship, spit upon again, and buffeted, and for my sake made the scorn and sport of Your insolent and insulting enemies; and though still declared innocent by Pilate, yet surrendered to the unrelenting cruelty of the multitude, to be crucified.
 
 My Lord, my God, with all my heart I love and adore thy infinite love to sinners; with all my heart I lament and detest the hatred and outrage of sinners to thee.
 
-_Was crucified._ I grieve, and I love, O sorrowful Jesus, when I see thee, for my sake, oppressed with the weight of thy own cross, till thy tender body, quite spent with sufferings, sank under it.
+_Was crucified._ 
+
+I grieve, and I love, O sorrowful Jesus, when I see You, for my sake, oppressed with the weight of Your own cross, till thy tender body, quite spent with sufferings, sank under it.
 
 I grieve, and I love, O thou great Martyr of Love, when for my sake I see thy virgin body stripped naked, thy hands and thy feet nailed to the cross; when I see thee “crucified between two thieves,” and “numbered with the transgressors;” when I see gall given thee to eat, and vinegar to drink.
 
