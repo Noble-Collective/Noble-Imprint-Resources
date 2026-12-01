@@ -3207,7 +3207,7 @@ Confession text [120–220 words]
 
 ### REFLECTIVE PRAYER
 
-#### Title From the Prayer
+#### I Solemnly Renounce All the Former Lords
 
 Eternal and unchangeable Jehovah! Thou great Creator of heaven and earth, and adorable Lord of angels and men! I desire, with the deepest humiliation and abasement of soul, to fall down at this time in Your awful presence, and earnestly pray. What is my nature or descent, my character and desert, that I should speak of this, and desire that I may be one party in a covenant, where You, the King of kings, and the Lord of lords, are the other! I blush, and am confounded, even to mention it before You. But, O Lord, great as is Your majesty, so also is Your mercy. If You will hold converse with any of Your creatures, Your superlatively exalted nature must stoop, must stoop infinitely low. And I know, that in and through Jesus, the Son of Your love, You condescended to visit sinful mortals.
 
@@ -3217,7 +3217,6 @@ Hear, O God of heaven, and record it in the book of Your remembrance, that hence
 
 Receive, O heavenly Father, Your returning prodigal! Wash me in the blood of Your dear Son; clothe me with his perfect righteousness; and sanctify me throughout by the power of Your Spirit! Destroy, I beseech thee, more and more the power of sin in mine heart! Transform me more into Your own image, and fashion me to the resemblance of Jesus, whom henceforth I would acknowledge as my teacher and sacrifice, my intercessor and my Lord! Amen.
 
-http://127.0.0.1:8765/#/read/doc-3838?b=976
 << Philip Doddridge, _The Rise and Progress of Religion in the Soul_
 
 ## - Fortieth Day of Lent
