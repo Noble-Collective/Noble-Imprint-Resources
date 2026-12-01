@@ -3469,9 +3469,9 @@ The little word "Lord," in its simplest meaning, signifies as much as "Redeemer"
 
 #### Title From the Prayer
 
-Prayer text [180–300 words]
+Lord, I am Yours much more than my own; receive Your own, take care of Your own. You drew me to consent to Your gracious covenant, and I resigned myself and all I had to You. And You swore to me, and I became Yours. And I stand to the covenant that I made, though I have offended You. I am sinful, but I am thine, and would not forsake thee, and change my Lord and Master, for a world. O know thine own, and own my soul that hath owned thee, though it hath sinned against thee. Thy sheep know thy voice, and follow not a stranger; now know thy poor sheep, and leave them not to the devourer. Thy lambs have been preserved by thee among wolves in the world; preserve me now from the enemy of souls. I am thine, O save me (Psalm 119:94), and lose not that which is thine own! Amen.
 
-<< Author, _Book Title_
+<< Richard Baxter, _The Last Work of a Believer_
 
 ## - Forty-Second Day of Lent
 
