@@ -3649,27 +3649,23 @@ My Lord, my God, with all my heart I love and adore thy infinite love to sinners
 
 _Was crucified._ 
 
-I grieve, and I love, O sorrowful Jesus, when I see You, for my sake, oppressed with the weight of Your own cross, till thy tender body, quite spent with sufferings, sank under it.
+I grieve, and I love, O sorrowful Jesus, when I see You, for my sake, oppressed with the weight of Your own cross, till Your tender body, quite spent with sufferings, sank under it.
 
-I grieve, and I love, O thou great Martyr of Love, when for my sake I see thy virgin body stripped naked, thy hands and thy feet nailed to the cross; when I see thee “crucified between two thieves,” and “numbered with the transgressors;” when I see gall given thee to eat, and vinegar to drink.
+I grieve, and I love, O You great Martyr of Love, when for my sake I see Your virgin body stripped naked, thy hands and thy feet nailed to the cross
 
-I grieve, and I love, when I see thee, O incarnate Deity, hanging on the cross, and for my sake, by thy own people, in the height of thy anguish, derided, reproached, and blasphemed, with wagging of their heads, mocked by the soldiers, and by the impenitent thief.
+I grieve, and I love, when I see You, O incarnate Deity, hanging on the cross, and for my sake, by Your own people, in the height of Your anguish, derided, reproached, and blasphemed, with wagging of their heads, mocked by the soldiers, and by the impenitent thief.
 
-I grieve, and I love, when I see thee, O God, blessed for ever, O Fountain of all blessing, hang bleeding on the cross, and made “a curse for me.” How does my indignation swell against the injustice, and ingratitude, and inhumanity of the Jews, who could thus cruelly treat so irreproachable an innocence, so compassionate a Saviour!
+I grieve, and I love, when I see You, O God, blessed for ever, O Fountain of all blessing, hang bleeding on the cross, and made a curse for me. How does my indignation swell against the injustice, and ingratitude, and inhumanity of the Jews, who could thus cruelly treat so irreproachable an innocence, so compassionate a Saviour!
 
-Alas, alas, it was the Sinner, O Love incarnate, rather than the Jew, that betrayed, and derided, and blasphemed, and tortured, and crucified thee; the sins of lapsed mankind, (Isa. liii. vi.) and particularly my sins, they were thy tormentors; and therefore from my heart I bewail, detest, and abjure them.
 
-My Lord, and my God, instil penitential love into my soul, that I may grieve for my sins, which grieved thee, and that I may love thee for suffering for us sinners, who occasioned all thy griefs: O may I always love thee, O may I never grieve thee more!
+_Dead._ I grieve, and I love, O bleeding Love, when I see You on the cross, quite spent with pain and anguish; when I see You in Your dying pangs, commending Your spirit into the hands of Your heavenly Father
 
-_Dead._ I grieve, and I love, O bleeding Love, when I see thee on the cross, quite spent with pain and anguish; when I see thee in thy dying pangs, commending thy spirit into the hands of thy heavenly Father, bowing thy head, and giving up the ghost. Thou, O Lord of Life, didst for us sinners humble thyself to death, even to the death of the cross, a death of utmost shame, and of torment insupportable: all love, all glory be to thee.
 
-Was ever any sorrow, O crucified Lord, like that sorrow which my sins caused to thee!
 
-Was ever any love, O outraged Mercy, like that love which thou didst show in dying for sinners!
+Was ever any sorrow, O crucified Lord, like that sorrow which my sins caused to You! Was ever any love, O outraged Mercy, like that love which You did show in dying for sinners!
 
-All the frame of nature, O dying Saviour, fell into convulsions at the crucifixion of their great Creator: “the sun was darkened, the veil of the temple was rent from the top to the bottom, the earth quaked, the rocks clave asunder, the bodies of dead saints rose out of their graves;” insomuch that the Centurion and infidel soldiers acknowledged thee to be the Son of God. Thou wast lovely, and glorious, and adorable in thy lowest humiliation: all love, all praise be to thee.
 
-Thy bodily sufferings, O Almighty Love, were intolerable; but yet thy inward were far greater.
+
 
 I grieve, I love, when I hear thee on the cross crying out, “My God, my God, why hast thou forsaken me!” (Matt. xxvii. 46.) Ah! sinful wretch that I am! how infinite and inconceivable were the inward agonies thou didst undergo for us sinners, when thou didst tread the wine-press of thy Father’s wrath alone; when it pleased thy own beloved Father “to bruise thee, and to put thee to grief;” when the iniquities of the whole world were laid on thee, and my numerous sins increased thy load, and heightened thy torment; when thy own Deity withdrew all consolations from thee; when God, offended by our sins, did “afflict thee in the day of his fierce anger!” (Lam. i. 12.) No sufferings, no love, were ever like unto thine for me; no grief, no love, but thy own, should exceed mine for thee.
 
