@@ -3084,7 +3084,7 @@ Confession text [120–220 words]
 
 ### REFLECTIVE PRAYER
 
-#### Title From the Prayer
+#### Though We Be Sinners, Yet He Is Righteous
 
 Dear God, and most meek and merciful Father, we heartily beseech You to be merciful unto us. For this Your Christ’s sake, for his death’s sake, for his resurrection’s sake, for his mediation’s sake, for Your promise, truth, and mercy’s sake, have mercy upon us; pardon and forgive us all our sins, iniquities, and trespasses, whatsoever we have committed against You, in thought, word, or deed, ever or at any time hitherto by any means. Dear Father, dear Father, have mercy upon us. Though we be poor, yet our Christ is rich; though we be sinners, yet he is righteous; though we be foolish, yet is he wise; though we be impure, yet he is pure and holy: for his sake therefore be merciful unto us. Call to mind how thou hast promised that You will pour out of Your clean waters, and wash us from our filth, and cleanse us from our evils. Remember Your covenant, namely, how You will be our God, and we shall be Your people.
 
