@@ -2170,6 +2170,46 @@ Preserve me, O God, for in You I take refuge. I said to the Lord, “You are my 
 
 << Psalm 16:1–11
 
+### DEVOTIONAL HYMN
+
+#### 
+
+##### VERSE 1
+
+’Tis the Day of Resurrection:
+Earth! tell it out abroad!
+The Passover of gladness!
+The Passover of God!
+From Death to Life Eternal,—
+From this world to the sky,
+Our Christ hath brought us over,
+With hymns of victory.
+
+##### VERSE 2
+
+Our hearts be pure from evil,
+That we may see aright
+The Lord in rays eternal
+Of Resurrection-Light:
+And, listening to His accents,
+May hear, so calm and plain,
+His own—All Hail!—and hearing,
+May raise the victor strain!
+
+##### VERSE 3
+
+Now let the Heav’ns be joyful!
+Let earth her song begin!
+Let the round world keep triumph,
+And all that is therein:
+Invisible and visible
+Their notes let all things blend,—
+For Christ the Lord hath risen,—
+Our joy that hath no end.
+
+<< John of Damascus, “’Tis the Day of Resurrection” (tr. John Mason Neale)
+
+
 ### HISTORIC WITNESS
 
 #### He Has Changed Sunset Into Sunrise
