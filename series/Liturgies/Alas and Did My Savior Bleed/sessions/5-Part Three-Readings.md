@@ -2308,6 +2308,8 @@ On the Cross the Son of God enters into the fullest union with man — enters in
 
 << Andrew Murray, _Abide in Christ_
 
+P
+
 ## - Twenty-Eighth Day of Lent
 
 ### SCRIPTURE READING
