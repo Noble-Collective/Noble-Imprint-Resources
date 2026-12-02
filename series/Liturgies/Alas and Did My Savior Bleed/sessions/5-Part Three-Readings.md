@@ -2232,6 +2232,11 @@ Blessed is the one who cares for the poor; the Lord will deliver him in the day 
 
 << Psalm 41:1–13
 
+### DEVOTIONAL HYMN
+#### 
+
+
+
 ### HISTORIC WITNESS
 
 #### Personified Goodness and Consummate Wickedness
