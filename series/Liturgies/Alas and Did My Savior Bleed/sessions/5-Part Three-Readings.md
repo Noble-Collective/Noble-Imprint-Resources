@@ -2065,6 +2065,20 @@ Thus declares the Lord, who stretches out the heavens and lays the foundation of
 
 << Zechariah 12:1–14
 
+### HISTORIC WITNESS
+
+When the Spirit of God really working in the heart, he makes the man look to a pierced Christ. Wherever he goes, this is the prominent object in his eye Christ whom he has pierced. Satan would make a man look anywhere rather than to Christ. There is such a thing as false conversion. Satan sometimes stirs people up to care about their souls. He makes them look to ministers, or books, or meetings, or duties to feelings, enlargement in prayer; he will let them look to anything in the universe except to one object -" the cross of Christ." The only he hides is the thing Gospel, the glorious Gospel of Christ. When it is the
+
+1
+
+he will not let the Spirit of God, soul look to anything else but to Christ a pierced Christ.
+
+What does an awakened soul see there ? 1. That he has pierced the Son of God by his sins. This gives him an awful sense of the infinite greatness of sin. natural man thinks nothing of sin. An oath or a
+
+A
+
+lie is as light as a feather on many of your consciences, You feel it no burden, even if there were a million of them lying upon your soul. You can sleep easily under all your sins. But if your eyes were opened to look at a pierced Christ, you would see that the load is infinite. Ah see there God did not spare Christ. Though he had no sin of his own-J-nothing but imputed sin yet see what infinite wrath was poured upon him! see what arrows pierced his
+
 ## - Twentieth Day of Lent
 
 ### SCRIPTURE READING
