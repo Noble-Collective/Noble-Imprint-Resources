@@ -2081,6 +2081,48 @@ Open your doors, O Lebanon, that the fire may consume your cedars! Wail, O cypre
 
 << Zechariah 11:1–17
 
+### DEVOTIONAL HYMN
+
+#### 
+
+##### VERSE 1
+
+Ah, holy Jesu, how hast thou offended,
+That man to judge thee hath in hate pretended?
+By foes derided, by thine own rejected,
+O most afflicted.
+
+##### VERSE 2
+
+Who was the guilty? Who brought this upon thee?
+Alas, my treason, Jesu, hath undone thee.
+’Twas I, Lord Jesu, I it was denied thee:
+I crucified thee.
+
+##### VERSE 3
+
+Lo, the good Shepherd for the sheep is offered;
+The slave hath sinnèd, and the Son hath suffered;
+For man’s atonement, while he nothing heedeth,
+God intercedeth.
+
+##### VERSE 4
+
+For me, kind Jesu, was thy incarnation,
+Thy mortal sorrow, and thy life’s oblation;
+Thy death of anguish and thy bitter passion,
+For my salvation.
+
+##### VERSE 5
+
+Therefore, kind Jesu, since I cannot pay thee,
+I do adore thee, and will ever pray thee,
+Think on thy pity and thy love unswerving,
+Not my deserving.
+
+<< Johann Heermann, “Ah, Holy Jesu, How Hast Thou Offended” (tr. Robert Bridges)
+
+
 ### HISTORIC WITNESS
 #### There Is Something, O My Soul, in You
 
