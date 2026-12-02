@@ -3745,29 +3745,7 @@ Therefore let us repent in time of our wicked life; for God wills not the death 
 << Hugh Latimer, "Sermon on Repentance"
 
 
-And here is the great point to which we are aiming to bring you— the wonderful love of Jesus in so willingly suffering. Oh, how readily did he humble himself, and become obedient unto death, even the death of the cross! I delight to do thy will, O my God:
-
-yea, thy law is within my heart ;” ‘I have a baptism to be baptized with, and how am I straitened till it be
-
-accomplished !’’ “Who gave himself for us ;’’ “‘ Christ
-
-_also hath loved us, and hath given himself for us.”’ This is the spring of all that he hath done, for “ Christ
-
-14 158
-
-THE
-
-GLORYOF
-
-THE
-
-REDEEMER
-
-hath loved us.” Constrained by this, he gave himself as the Son of God, and as the Son of man, — his soul and body, his life and death: yea, all that he possessed in heaven and on earth, he freely gave for us. What was there above or below,—in his previous state of glory, or subsequent state of humiliation, that he retained.? What part of the price did he withhold? When he could give no less—for all angels and all men would not have sufficed—and when he could give no more, he gave himself. Ah! this made his “ offering and sacrifice to God a sweet-smelling savour.” And still it perfumes the oblation, and sends it up each moment fragrant and acceptable before the throne of the Holy One. Oh, surpassing love of Jesus! With the burden of sin—the fire of justice—the wrath of God —the contumely of man—the malignity of demons — the sorrows of Gethsemane—the pains of Calvary, and the sea of his own blood, all, all in vivid prospect before him, he yet went forward, loving not
-
-his own life unto the death, because he loved ours more.
-
-O let your heart bend low before this amazing love!
+And here is the great point to which we are aiming to bring you— the wonderful love of Jesus in so willingly suffering. Oh, how readily did he humble himself, and become obedient unto death, even the death of the cross! This is the spring of all that he has done, for “Christ has loved us.” Constrained by this, he gave himself as the Son of God, and as the Son of man,—his soul and body, his life and death: yea, all that he possessed in heaven and on earth, he freely gave for us. Oh, surpassing love of Jesus! With the burden of sin—the fire of justice—the wrath of God —the contumely of man—the malignity of demons — the sorrows of Gethsemane—the pains of Calvary, and the sea of his own blood, all, all in vivid prospect before him, he yet went forward, loving not his own life unto the death, because he loved ours more. O let your heart bend low before this amazing love!
 
 Yield to its sweet and attractive influence; let it draw you from yourself, from the creature, from all, to him.
 
