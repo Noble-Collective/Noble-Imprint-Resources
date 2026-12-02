@@ -2178,19 +2178,9 @@ Contemplate a little, if agreeable to you, the divine beneficence. The first man
 
 Receive Christ, receive sight, receive thy light. Had the sun not been in existence, night would have brooded over the universe notwithstanding the other luminaries of heaven; so, had we not known the Word, and been illuminated by Him, we should have been nowise different from fowls that are being fed, fattened in darkness, and nourished for death. Let us then admit the light, that we may admit God; let us admit the light, and become disciples to the Lord. 
 
-Let us put away, then, let us put away oblivion of the truth, ignorance; and removing the darkness which obstructs, as dimness of sight, let us contemplate the only true God, first raising our voice in this hymn of praise: Hail, O light! For in us, buried in darkness, shut up in the shadow of death, light has shone forth from heaven, purer than the sun, sweeter than life here below. That light is eternal life; and whatever partakes of it lives. But night fears the light, and hiding itself in terror, gives place to the day of the Lord. Sleepless light is now over all, and the west has given credence to the east. For this was the end of the new creation. For “the Sun of Righteousness,” who drives His chariot over all, pervades equally all humanity, like “His Father, who makes His sun to rise on all men,” and distils on them the dew of the truth. He hath changed sunset into sunrise, and through the cross brought death to life; and having wrenched man from destruction, He hath raised him to the skies, transplanting mortality into immortality, and translating earth to heaven—He, the husbandman of God,
-
-“Pointing out the favourable signs and rousing the nations
-
-To good works, putting them in mind of the true sustenance;”
-
-having bestowed on us the truly great, divine, and inalienable inheritance of the Father, deifying man by heavenly teaching, putting His laws  into our minds, and writing them on our hearts. What laws does He inscribe? “That all shall know God, from small to great; ”and, “I will be merciful to them,” says God, “and will not remember their sins.” Let us receive the laws of life, let us comply with God’s expostulations; let us become acquainted with Him, that He may be gracious. And though God needs nothing let us render to Him the grateful recompense of a thankful heart and of piety, as a kind of house-rent for our dwelling here below.
-
-“Gold for brass,
-
+Let us put away, then, let us put away oblivion of the truth, ignorance; and removing the darkness which obstructs, as dimness of sight, let us contemplate the only true God, first raising our voice in this hymn of praise: Hail, O light! For in us, buried in darkness, shut up in the shadow of death, light has shone forth from heaven, purer than the sun, sweeter than life here below. That light is eternal life; and whatever partakes of it lives. But night fears the light, and hiding itself in terror, gives place to the day of the Lord. Sleepless light is now over all, and the west has given credence to the east. For this was the end of the new creation. For “the Sun of Righteousness,” who drives His chariot over all, pervades equally all humanity, like “His Father, who makes His sun to rise on all men,” and distils on them the dew of the truth. He hath changed sunset into sunrise, and through the cross brought death to life; and having wrenched man from destruction, He hath raised him to the skies, transplanting mortality into immortality, and translating earth to heaven—He, the husbandman of God.
   
-
- Clement of Alexandria, “[Exhortation to the Heathen](https://ref.ly/logosres/anf02?ref=Clemens_alexandrinus.Prot.+11&off=83&ctx=he+advent+of+christ%0a~Contemplate+a+little),” in _Fathers of the Second Century: Hermas, Tatian, Athenagoras, Theophilus, and Clement of Alexandria (Entire)_, ed. Alexander Roberts, James Donaldson, and A. Cleveland Coxe, vol. 2, The Ante-Nicene Fathers (Buffalo, NY: Christian Literature Company, 1885), 202–4.
+<< Clement of Alexandria, "Exhortation to the Heathen"
 
 ## - Twenty-Third Day of Lent
 
