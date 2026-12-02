@@ -2110,6 +2110,11 @@ Will you trust in your own repentance and amendment? You are very sorry for the 
 
 Where then must a man go for pardon? Where is forgiveness to be found? That way is, simply to trust in the Lord Jesus Christ, the Son of God, as your Saviour. It is to cast your soul, with all its sins, unreservedly on Christ, — to cease completely from any dependence on your own works and doings, either in whole or in part, and to rest on no other work but Christ’s work, no other righteousness but Christ’s righteousness, no other merit but Christ’s merit, as your ground of hope. Take this course, and you are a pardoned soul.
 
+The Lord Jesus Christ, in great love and compassion, has made a full and complete satisfaction for sin, by His own death upon the cross. There He offered Himself as a sacrifice for us, and allowed the wrath of God which we deserved, to fall on His own head. For our sins He gave Himself, suffered, and died,—the just for the unjust, the innocent for the guilty, — that He might deliver us from the curse of a broken law, and provide a complete pardon for all who are willing to receive it.
+
+Christ, in one word, has purchased a full forgiveness, if you and I are willing to receive it. He has done all, paid all, suffered all that was needful to reconcile us to God. He has provided a garment of righteousness to clothe us. He has opened a fountain of living waters to cleanse us. He has removed every barrier between us and God the Father, taken every obstacle out of the way, and made a road by which the vilest may return. All things are now ready, and the sinner has only to believe and be saved, to eat and be satisfied, to ask and receive, to wash and be clean.
+
+J. C. Ryle, 
 ## - Twenty-First Day of Lent
 
 ### SCRIPTURE READING
