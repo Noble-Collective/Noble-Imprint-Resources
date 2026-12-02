@@ -2261,23 +2261,11 @@ God arises. His enemies are scattered, and those who hate Him flee His presence.
 
 Great is Jehovah in his power, in his wisdom, in his mercy; wonderful in the creation of the world; wonderful in the preservation and the government of it; wonderful in its redemption; wonderful in the incarnation, life, death, resurrection, and ascension of Jesus, in the descent of the Spirit, the propagation of the gospel, the sufferings of saints, and the conversion of sinners; most wonderful will he be when he shall raise the dead, judge the world, condemn the wicked, and glorify the righteous. And then shall every tongue confess, "You are God alone!"
 
-It is the and of our
-
-continual subject of the Mediator's intercession above, prayers below^, that we may be " taught the way of Je- 312
-
-A
-
-COMMENTARY
-
-ON
-
-THE
-
-PSALMS.
-
-hovah," the way to life eternal, prepared for us, through faith and love which is in Christ Jesus ; that being so taught, we may hkewise be enabled " to walk in the truth," without error in doctrine, or deviation from duty ; believing all things which God hath revealed, and doing whatsoever he hath commanded us : that the affections of tlie " heart" may be withdrawn from other objects, and, being no longer divided between God and the world, become " united" in the filial '• fear of his name," as the grand principle of action.
+It is the and of our continual subject of the Mediator's intercession above, prayers below, that we may be "taught the way of Jehovah," the way to life eternal, prepared for us, through faith and love which is in Christ Jesus; that being so taught, we may likewise be enabled to walk in the truth, without error in doctrine, or deviation from duty ; believing all things which God hath revealed, and doing whatsoever he hath commanded us : that the affections of tlie " heart" may be withdrawn from other objects, and, being no longer divided between God and the world, become " united" in the filial '• fear of his name," as the grand principle of action.
 
 << George Horne, _A Commentary on the Psalms_
+
+
 ## - Twenty-Ninth Day of Lent
 
 ### SCRIPTURE READING
