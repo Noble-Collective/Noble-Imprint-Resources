@@ -2108,9 +2108,7 @@ When the Spirit is teaching, he gives a full look at Christ—a look to him alon
 
 Will you trust in your own repentance and amendment? You are very sorry for the past. You hope to do better for time to come. You hope God will be merciful. Alas! if you lean on this, you have nothing beneath you but a broken reed. The judge does not pardon the thief because he is sorry for what he did. Today’s sorrow will not wipe off the score of yesterday’s sins. It is not an ocean of tears that will ever cleanse an uneasy conscience, and give it peace.
 
-Where then must a man go for pardon? Where is forgiveness to be found? 
-
-That way is, simply to trust in the Lord Jesus Christ, the Son of God, as your Saviour. It is to cast your soul, with all its sins, unreservedly on Christ, — to cease completely from any dependence on your own works and doings, either in whole or in part, and to rest on no other work but Christ’s work, no other righteousness but Christ’s righteousness, no other merit but Christ’s merit, as your ground of hope. Take this course, and you are a pardoned soul.
+Where then must a man go for pardon? Where is forgiveness to be found? That way is, simply to trust in the Lord Jesus Christ, the Son of God, as your Saviour. It is to cast your soul, with all its sins, unreservedly on Christ, — to cease completely from any dependence on your own works and doings, either in whole or in part, and to rest on no other work but Christ’s work, no other righteousness but Christ’s righteousness, no other merit but Christ’s merit, as your ground of hope. Take this course, and you are a pardoned soul.
 
 ## - Twenty-First Day of Lent
 
