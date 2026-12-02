@@ -2148,6 +2148,20 @@ Behold, the days are coming, declares the Lord, when I will make a new covenant 
 
 << Jeremiah 31:31–40
 
+### HISTORIC WITNESS
+
+#### 
+
+
+
+God’s covenant is everlasting; once in and never out of it again; and the mercies of it are sure mercies. But that covenant of yours is a tottering covenant, never sure, but broken every day. It is a mere servile covenant, giving Christ service for salvation; but God’s covenant is a filial covenant, in which the sinner takes Christ, and his salvation freely offered, and so becomes a son, John 1:12, “But as many as received him, to them gave he power to become the sons of God:” and being become a son, he serves his Father, not that the inheritance may become his, but because it is his, through Jesus Christ. See Gal. 4:24, and onward. To enter into that false covenant, is to buy from Christ with money; but to take hold of God’s covenant, is to buy of him without money and without price, Isa. 55:1, that is to say, to beg of him. In that covenant men work for life; in God’s covenant they come to Christ for life, and work from life. When a person under that covenant fails in his duty, all is gone; the covenant must be made over again. But under God’s covenant, although the man fail in his duty, and for his failure falls under the discipline of the covenant, and lies under the weight of it, till such time as he has recourse anew to the blood of Christ for pardon, and renew his repentance; yet all that he trusted to, for life and salvation, namely, the righteousness of Christ, still stands entire, and the covenant remains firm. See Rom. 7:24, 25; and chap. 8:1.
+
+Now, though some men spend their lives in making and breaking such covenants of their own, the terror on the breaking of them be coming weaker and weaker, by degrees, till at last it creates them little or no uneasiness; yet the man, in whom the good work is carried on, till it be accomplished in cutting him off from the old stock, finds these covenants to be as rotten cords, broken at every touch; and the terror of God being thereupon redoubled on his spirit and, the waters at every turn getting in unto his very soul, he is obliged to cease from catching hold of such covenants and to seek help some other way.
+
+  
+
+ Thomas Boston, [_The Whole Works of Thomas Boston: Human Nature in Its Fourfold State and a View of the Covenant of Grace_](https://ref.ly/logosres/boston08?ref=Page.p+194&off=2342&ctx=ver+and+over+again.%0a~Objection.+Some+perh), ed. Samuel M‘Millan, vol. 8 (Aberdeen: George and Robert King, 1850), 194–95.
+
 ## - Twenty-Second Day of Lent
 
 ### SCRIPTURE READING
