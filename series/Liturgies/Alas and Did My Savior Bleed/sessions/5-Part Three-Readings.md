@@ -2194,7 +2194,7 @@ Blessed is the one who cares for the poor; the Lord will deliver him in the day 
 
 ### HISTORIC WITNESS
 
-#### 
+#### Personified Goodness and Consummate Wickedness
 
 Can there be a more appalling or deeply affecting scene than this treacherous betrayal of his Master? Where did ever personified goodness and consummate wickedness, heaven and hell, meet in more open and awful contrast? Scarcely can we support the overpowering impressions, which we here receive, of the superabundance of divine love and meekness on the one hand, and the fulness of Satanic wickedness on the other! We are witnesses of a parting scene — one of the most melancholy and mysterious the world has ever beheld — Jesus and his disciple Judas, separated for ever.
 
@@ -2202,7 +2202,7 @@ This act is the most profligate and abominable that ever emanated from the dark 
 
 Would that the traitor’s kiss had remained the only one of its kind! But in a spiritual sense, Jesus has still to endure it a thousandfold to this hour. For, hypocritically to confess him with the mouth, whilst the conduct belies him — to exalt the virtues of his humanity to the skies, whilst divesting him of his divine glory, and tearing the crown of universal majesty from his head — to sing enthusiastic hymns and oratorios to him, while, out of the concert-room, men not only blush at his holy name, but trample his gospel by word and deed under foot — what is all this but a Judas-kiss with which they have the audacity to pollute his face? The Saviour does not, indeed, die from such kisses; but those who dare to offer him such insults will not escape. The loss of reputation and honour, wealth and property, health and life, are of no lasting importance. There exists a compensation for all these; but to lose and alienate ourselves from Jesus, is death and perdition; for he is life and happiness, and the living epitome of peace, salvation, and blessing.
 
-“Hail, Master!” exclaims the traitor. These words are like two poisonous daggers in the heart of the Holy One. He calmly accepts them, nor does he refuse even the kiss itself. He knows why he is passive here, seeing that this grief of heart was also a drop of the cup which his Father had apportioned him, and that at the bottom of this horrible act lay the determinate counsel of the Almighty. Angelic meekness would not have stood the test of that flagitious crime; but here is more than angelic meekness, forbearance, and patience. It is a testimony to the divine endurance of the Lord Jesus; for the traitor would not have chosen this as the signal for betraying his Master had he not been aware of the latter’s boundless long-suffering. Thus, with the very kiss with which he delivered Him up’to his captors, Judas was compelled to glorify Him, and only enhance our ideas of the infinite condescension and love with which he had been favoured by the Saviour; for he never would have ventured to -disguise his villany under the mask of intimacy, had he not been emboldened by the infinite and oft-experienced kindness of his Master. So true it is, that in the traitor’s daring to approach Him thus, the Lord manifests it afresh by his passive resignation to the hypocritical salute of the apostate, and by the spirit of compassion and gentleness which pervades the last words He es’er addressed to him.
+<< Friedrich Wilhelm Krummacher, "The Traitor's Kiss"
 
 ## - Twenty-Fourth Day of Lent
 
