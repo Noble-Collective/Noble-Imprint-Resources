@@ -2104,7 +2104,7 @@ When the Spirit is teaching, he gives a full look at Christ—a look to him alon
 << Zechariah 13:1–9
 
 ### HISTORIC WITNESS
-#### 
+#### He Has Opened a Fountain of Living Waters
 
 Will you trust in your own repentance and amendment? You are very sorry for the past. You hope to do better for time to come. You hope God will be merciful. Alas! if you lean on this, you have nothing beneath you but a broken reed. The judge does not pardon the thief because he is sorry for what he did. Today’s sorrow will not wipe off the score of yesterday’s sins. It is not an ocean of tears that will ever cleanse an uneasy conscience, and give it peace.
 
@@ -2114,7 +2114,8 @@ The Lord Jesus Christ, in great love and compassion, has made a full and complet
 
 Christ, in one word, has purchased a full forgiveness, if you and I are willing to receive it. He has done all, paid all, suffered all that was needful to reconcile us to God. He has provided a garment of righteousness to clothe us. He has opened a fountain of living waters to cleanse us. He has removed every barrier between us and God the Father, taken every obstacle out of the way, and made a road by which the vilest may return. All things are now ready, and the sinner has only to believe and be saved, to eat and be satisfied, to ask and receive, to wash and be clean.
 
-J. C. Ryle, 
+<< J. C. Ryle, _Are You Living or Dead_
+
 ## - Twenty-First Day of Lent
 
 ### SCRIPTURE READING
