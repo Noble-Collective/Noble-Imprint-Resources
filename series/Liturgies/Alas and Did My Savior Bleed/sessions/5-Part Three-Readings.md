@@ -3732,3 +3732,11 @@ The life of a Christian man is nothing but a readiness to die, and a remembrance
 
 
 Hugh Latimer
+
+#### It Is Whole Christ
+
+We are in the place of repentance: now is the time to call for mercy, while we are in this world. We all are sinners, even the best of us all; therefore it is good to hear the remedy of sin. It is whole Christ. What with his nativity, what with his circumcision, what with his incarnation and the whole process of his life; what with his preaching, what with his ascending, descending, what with his death, it is all Christ that works our salvation. He sits on the right hand of the Father, and all for us. All this is the work of our salvation. How inestimably are we bound to him! What thanks ought we to give him for it! We must have this continually in remembrance: “For your sake we are dying continually.”
+
+The life of a Christian man is nothing but a readiness to die, and a remembrance of death. All things that Christ did before his suffering on the cross, and after, work our salvation. If he had not been incarnate, he had not died; he was beneficial to us with all things he did. Christian people should have his suffering for them in remembrance. Let your gardens admonish you, your pleasant gardens, what Christ suffered for you in the garden; and what benefit you have by his suffering. It is his will you should so do; he would be had in remembrance. Mix your pleasures with the remembrance of his bitter passion. The whole passion is satisfaction for our sins; and not the bare death, considering it so nakedly by itself.
+
+<< Hugh Latimer, “The Seventh Sermon Preached before King Edward”
