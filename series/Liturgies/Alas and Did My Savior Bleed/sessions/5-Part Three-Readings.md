@@ -3717,3 +3717,8 @@ O Christ, who first suffered many and grievous things, and then entered into You
 
 
 I intend to-day, by God’s grace, to show you the remedy of sin. We are in the place of repentance, now is the time to call for mercy, whilst we are in this world; we all are sinners, even the best of us all. Therefore it is good to hear the remedy of sin.
+
+
+It is whole Christ. What with his nativity, what with his circumcision, what with his incarnation and the whole process of his life; what with his preaching, what with his ascending, descending, what with his death, it is all Christ that works our salvation. He sits on the right hand of the Father, and all for us. All this is the work of our salvation. How inestimably are we bound to him! What thanks ought we to give him for it! We must have this continually in remembrance, “ For thee we are in dying continually.”
+
+The life of a Christian man is nothing but a readiness to die, and a remembrance of death.
