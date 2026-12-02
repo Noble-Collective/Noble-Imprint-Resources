@@ -2231,39 +2231,48 @@ Let us put away, then, let us put away oblivion of the truth, ignorance; and rem
 Blessed is the one who cares for the poor; the Lord will deliver him in the day of trouble. The Lord will protect and preserve him; He will bless him in the land and refuse to surrender him to the will of his foes. The Lord will sustain him on his bed of illness and restore him from his bed of sickness. I said, “O Lord, be gracious to me; heal me, for I have sinned against You.” My enemies say with malice: “When will he die and be forgotten?” My visitor speaks falsehood; he gathers slander in his heart; he goes out and spreads it abroad. All who hate me whisper against me; they imagine the worst for me: “A vile disease has been poured into him; he will never get up from where he lies!” Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me. But You, O Lord, be gracious to me and raise me up, that I may repay them. By this I know that You delight in me, for my enemy does not triumph over me. In my integrity You uphold me and set me in Your presence forever. Blessed be the Lord, the God of Israel, from everlasting to everlasting. Amen and Amen.
 
 << Psalm 41:1–13
-
 ### DEVOTIONAL HYMN
+
 #### 
 
-The wily Judas watches near  
-The Master’s path to-day,  
-That he may into wicked hands  
-The Eternal Lord betray,  
-Who in the desert lone and dread  
-Supplied the multitudes with bread.  
+##### VERSE 1
 
-To-day the wicked one denies  
-His Teacher and his Friend—  
-Once a disciple, he betrays  
-His Master in the end.  
-For silver, see the Lord is sold,  
-Who manna gave in days of old.  
+The wily Judas watches near
+The Master’s path to-day,
+That he may into wicked hands
+The Eternal Lord betray,
+Who in the desert lone and dread
+Supplied the multitudes with bread.
 
-To-day the Jews on Calvary  
-A cruel Cross have raised,  
-And nailed upon that Cross, their Lord  
-Have wickedly abased,  
-Who made a pathway through the sea  
-And led them from captivity.  
+##### VERSE 2
 
-To-day the spear is lifted high  
-And thrust into His side,  
-Who for His people raised His hand  
-And wounded Egypt’s pride;  
-They give Him vinegar and gall,  
-Who showered down manna on them all.  
+To-day the wicked one denies
+His Teacher and his Friend—
+Once a disciple, he betrays
+His Master in the end.
+For silver, see the Lord is sold,
+Who manna gave in days of old.
 
-<< Hymns of the Greek Church, 1900
+##### VERSE 3
+
+To-day the Jews on Calvary
+A cruel Cross have raised,
+And nailed upon that Cross, their Lord
+Have wickedly abased,
+Who made a pathway through the sea
+And led them from captivity.
+
+##### VERSE 4
+
+To-day the spear is lifted high
+And thrust into His side,
+Who for His people raised His hand
+And wounded Egypt’s pride;
+They give Him vinegar and gall,
+Who showered down manna on them all.
+
+<< Anonymous, “The Wily Judas Watches Near” (tr. John Brownlie)
+
 
 ### HISTORIC WITNESS
 
