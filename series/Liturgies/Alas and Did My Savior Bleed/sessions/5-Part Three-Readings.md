@@ -2067,9 +2067,11 @@ Thus declares the Lord, who stretches out the heavens and lays the foundation of
 
 ### HISTORIC WITNESS
 
+#### A Piereced Christ
+
 When the Spirit of God really working in the heart, he makes the man look to a pierced Christ. Wherever he goes, this is the prominent object in his eye Christ whom he has pierced. Satan would make a man look anywhere rather than to Christ. There is such a thing as false conversion. Satan sometimes stirs people up to care about their souls. He makes them look to ministers, or books, or meetings, or duties to feelings, enlargement in prayer; he will let them look to anything in the universe except to one object—"the cross of Christ." The only thing he hides is the Gospel, the glorious Gospel of Christ. When it is the Spirit of God, he will not let soul look to anything else but to Christ—a pierced Christ.
 
-What does an awakened soul see there? 1That he has pierced the Son of God by his sins. This gives him an awful sense of the infinite greatness of sin. natural man thinks nothing of sin. An oath or a
+What does an awakened soul see there? That he has pierced the Son of God by his sins. This gives him an awful sense of the infinite greatness of sin. natural man thinks nothing of sin. An oath or a
 
 A
 
