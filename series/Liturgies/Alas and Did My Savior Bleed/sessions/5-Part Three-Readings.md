@@ -2284,6 +2284,13 @@ In You, O Lord, I have taken refuge; let me never be put to shame; save me by Yo
 
 << Psalm 31:1–24
 
+### HISTORIC WITNESS
+
+#### 
+
+Only when we are planted into the likeness of His death shall we also be in the likeness of His resurrection, partakers of the life and the power there are in Him. In the death of the cross Christ was wounded, and in His opened wounds a place prepared where we might be grafted in
+
+It is in Jesus, the Crucified One, I must abide. I must learn to look upon the Cross as not only an atonement to God, but also a victory over the devil, — not only a deliverance from the guilt, but also from the power of sin. I must gaze on Him on the Cross as wholly mine, offering Himself to receive me into the closest union and fellowship, and to make me partaker of the full power of His death to sin, and the new life of victory to which it is but the gateway. I must yield myself to Him in an undivided surrender, with much prayer and strong desire, imploring to be admitted into the ever closer fellowship and conformity of His death, of the Spirit in which He died that death.
 ## - Twenty-Eighth Day of Lent
 
 ### SCRIPTURE READING
