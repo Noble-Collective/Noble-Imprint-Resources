@@ -3743,3 +3743,38 @@ How can we be so foolish as to set so much by this world, knowing that it shall 
 Therefore let us repent in time of our wicked life; for God wills not the death of a sinner, but rather that he shall turn from his wickedness and live. These are most comfortable words; for now we may be sure, that when we will leave our sins and wickedness, and turn unto him with all our hearts earnestly, then he will turn himself unto us, and will show himself a loving father. And to the intent that we should believe this, he swears an oath—we ought to believe God without an oath, yet he swears to make us more sure. What will he have us to do? Truly, to rise up from this sleep of sin, to leave wickedness, to forsake all hatred and malice, that we have had towards our neighbors, to turn from envying, from stealing, and make restitution; from slothfulness, to diligence and painfulness; from gluttony and drunkenness, to soberness and abstinence; from chambering and filthy living, to an honest and pure life. And so finally from all kinds of vices, to virtue and godliness. And whatsoever has been in times past, to be sorry for it, cry to God for mercy, believe in Christ, and rise up from sleep—do no more wickedly, but live as God would have you to live.
 
 << Hugh Latimer, "Sermon on Repentance"
+
+
+And here is the great point to which we are aiming to bring you— the wonderful love of Jesus in so willingly suffering. Oh, how readily did he humble himself, and become obedient unto death, even the death of the cross! I delight to do thy will, O my God:
+
+yea, thy law is within my heart ;” ‘I have a baptism to be baptized with, and how am I straitened till it be
+
+accomplished !’’ “Who gave himself for us ;’’ “‘ Christ
+
+_also hath loved us, and hath given himself for us.”’ This is the spring of all that he hath done, for “ Christ
+
+14 158
+
+THE
+
+GLORYOF
+
+THE
+
+REDEEMER
+
+hath loved us.” Constrained by this, he gave himself as the Son of God, and as the Son of man, — his soul and body, his life and death: yea, all that he possessed in heaven and on earth, he freely gave for us. What was there above or below,—in his previous state of glory, or subsequent state of humiliation, that he retained.? What part of the price did he withhold? When he could give no less—for all angels and all men would not have sufficed—and when he could give no more, he gave himself. Ah! this made his “ offering and sacrifice to God a sweet-smelling savour.” And still it perfumes the oblation, and sends it up each moment fragrant and acceptable before the throne of the Holy One. Oh, surpassing love of Jesus! With the burden of sin—the fire of justice—the wrath of God —the contumely of man—the malignity of demons — the sorrows of Gethsemane—the pains of Calvary, and the sea of his own blood, all, all in vivid prospect before him, he yet went forward, loving not
+
+his own life unto the death, because he loved ours more.
+
+O let your heart bend low before this amazing love!
+
+Yield to its sweet and attractive influence; let it draw you from yourself, from the creature, from all, to him.
+
+Are you wounded?
+
+Does your heart bleed?
+
+Is your
+
+soul cast down within you? Is your spirit within you desolate? Still Jesus is love, is loving, and loves you. He has suffered and died for you; and, were it necessary, he would suffer and die for you yet again. Whatever blessing he sees good to take from you, himself he will never take. Whatever stream of creature love he sees fit to dry, hzs own love will never fail.
