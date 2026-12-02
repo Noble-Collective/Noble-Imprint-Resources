@@ -2296,7 +2296,7 @@ God arises. His enemies are scattered, and those who hate Him flee His presence.
 
 ### HISTORIC WITNESS
 
-#### 
+#### He Triumphed First in the Cross and Then in His Ascension
 
 No kingdom has such defence, so potent and so numerous armies to fight their battles, as the church has. The defence of angels is made fast to his church, and their power made sure to be for her, because God is in his church, even the Lord whom all angels serve and attend upon, is in his church, as appeared at his giving of the law upon mount Sinai. The Lord is no less terrible against his foes in Zion, than in Sinai; and whatsoever terror the Lord showed to his church in Sinai against the violators of his law, he will manifest it for the comfort and defense of his people, who heartily embrace his gospel. The ark was not more gloriously conveyed from the house of Obed-edom unto the city of David, than God,—that is, Christ, who is God, who descended to assume human nature, that he might therein perfect the work of redemption,—ascended gloriously into heaven, after the price of redemption was paid by him. 
 
