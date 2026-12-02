@@ -2196,6 +2196,7 @@ Blessed is the one who cares for the poor; the Lord will deliver him in the day 
 
 #### 
 
+Can there be a more appalling or deeply affecting scene than this treacherous betrayal of his Master? Where did ever personified goodness and consummate wickedness, heaven and hell, meet in more open and awful contrast? Scarcely can we support the overpowering impressions, which we here receive, of the superabundance of divine love and meekness on the one hand, and the fulness of Satanic wickedness on the other! We are witnesses of a parting scene — one of the most melancholy and mysterious the world has ever beheld — Jesus and his disciple Judas, separated for ever.
 
 ## - Twenty-Fourth Day of Lent
 
