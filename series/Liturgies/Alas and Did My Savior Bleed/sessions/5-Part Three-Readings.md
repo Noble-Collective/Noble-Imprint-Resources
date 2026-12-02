@@ -3737,7 +3737,8 @@ Hugh Latimer
 
 We are in the place of repentance: now is the time to call for mercy, while we are in this world. We all are sinners, even the best of us all; therefore it is good to hear the remedy of sin. It is whole Christ. What with his nativity, what with his circumcision, what with his incarnation and the whole process of his life; what with his preaching, what with his ascending, descending, what with his death, it is all Christ that works our salvation. He sits on the right hand of the Father, and all for us. All this is the work of our salvation. How inestimably are we bound to him! What thanks ought we to give him for it! We must have this continually in remembrance: “For your sake we are dying continually.”
 
-Such a part our Saviour Christ acted for us. If he had not suffered this, I for my part should have suffered, accord¬ ing to the gravity and quantity of my sins, damnation. For the greater the sin is, the greater is the punishment in hell. He suffered for you and me, in such a degree as is due to all the sins of the whole world. It was as if you would imagine, that one man had committed all the sins since Adam: you may be sure he should be punished with the same horror of death, in such a sort as all men in the world should have suffered.
+
+He suffered for you and me, in such a degree as is due to all the sins of the whole world. It was as if you would imagine, that one man had committed all the sins since Adam: you may be sure he should be punished with the same horror of death, in such a sort as all men in the world should have suffered.
 
 Among the stipends of sin, this was one, to tremble at the cross: this is a punishment for our sin.
 
