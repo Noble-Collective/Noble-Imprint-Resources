@@ -2255,6 +2255,11 @@ God arises. His enemies are scattered, and those who hate Him flee His presence.
 
 << Psalm 68:1–35
 
+### CONFESSIONAL INSTRUCTION
+
+Great is Jehovah in his power, in his wisdom, in his mercy; wonderful in the creation of the world ; wonderful in the preservation and the government of it; wonderful in its redemption; wonderful in the incarnation, life, death, resurrection, and ascension of Jesus, in the descent of the Spirit, the propagation of the gospel, the sufferings of saints, and the conversion of sinners; most wonderful will he be when he shall raise the dead, judge the world, condemn the wicked, and glorify the righteous. And then shall every tongue confess, "Thou art God alone !"
+
+<< A Commentary 
 ## - Twenty-Ninth Day of Lent
 
 ### SCRIPTURE READING
