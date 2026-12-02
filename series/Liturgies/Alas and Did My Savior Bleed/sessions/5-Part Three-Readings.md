@@ -3714,3 +3714,6 @@ O Christ, who first suffered many and grievous things, and then entered into You
 
 << Richard Allestree, _The Whole Duty of Man_
 
+
+
+I intend to-day, by God’s grace, to show you the remedy of sin. We are in the place of repentance, now is the time to call for mercy, whilst we are in this world; we all are sinners, even the best of us all. Therefore it is good to hear the remedy of sin.
