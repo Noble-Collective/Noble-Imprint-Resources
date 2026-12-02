@@ -2286,7 +2286,7 @@ In You, O Lord, I have taken refuge; let me never be put to shame; save me by Yo
 
 ### HISTORIC WITNESS
 
-#### 
+#### Take His Cross as My Own
 
 Only when we are planted into the likeness of His death shall we also be in the likeness of His resurrection, partakers of the life and the power there are in Him. In the death of the cross Christ was wounded, and in His opened wounds a place prepared where we might be grafted in. Abide in the wounds of Jesus; there is the place of union, and life, and growth. There thou shalt see how His heart was opened to receive thee ; how His flesh was rent that he way might be opened for thy being made one with Him, and having access to all the blessings flowing from His Divine nature.
 
