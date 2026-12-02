@@ -2120,17 +2120,15 @@ Save me, O God, for the waters are up to my neck. I have sunk into the miry dept
 
 ### HISTORIC WITNESS
 
-
 #### It Is Whole Christ
 
-We are in the place of repentance: now is the time to call for mercy, while we are in this world. We all are sinners, even the best of us all; therefore it is good to hear the remedy of sin. It is whole Christ. What with his nativity, what with his circumcision, what with his incarnation and the whole process of his life; what with his preaching, what with his ascending, descending, what with his death, it is all Christ that works our salvation. He sits on the right hand of the Father, and all for us. All this is the work of our salvation. How inestimably are we bound to him! What thanks ought we to give him for it! We must have this continually in remembrance: “For your sake we are dying continually.”
+We are in the place of repentance: now is the time to call for mercy, while we are in this world. We all are sinners, even the best of us all; therefore it is good to hear the remedy of sin. He suffered for you and me, in such a degree as is due to all the sins of the whole world. It was as if you would imagine, that one man had committed all the sins since Adam: you may be sure he should be punished with the same horror of death, in such a sort as all men in the world should have suffered. He suffered for our sins, and not for any sins he himself committed; for we all should have suffered, every man according to his own deserts. This he did of his goodness, partly to purge and cleanse our sins, partly because he would taste and feel our miseries, and partly he suffered to give us an example to behave ourselves as he did. He did not suffer, to discharge us wholly from death, not to taste of it. Nay, nay, you must not take it so. We shall feel it ourselves. Yet our Saviour Christ did suffer, to signify to us, that death may be overcome. We shall indeed overcome it, if we repent, and acknowledge that our Saviour Jesus Christ pacified with his pangs and pains the wrath of the Father.
 
-He suffered for you and me, in such a degree as is due to all the sins of the whole world. It was as if you would imagine, that one man had committed all the sins since Adam: you may be sure he should be punished with the same horror of death, in such a sort as all men in the world should have suffered. He suffered for our sins, and not for any sins he himself committed; for we all should have suffered, every man according to his own deserts. This he did of his goodness, partly to purge and cleanse our sins, partly because he would taste and feel our miseries, and partly he suffered to give us an example to behave ourselves as he did. He did not suffer, to discharge us wholly from death, not to taste of it. Nay, nay, you must not take it so. We shall feel it ourselves. Yet our Saviour Christ did suffer, to signify to us, that death may be overcome. We shall indeed overcome it, if we repent, and acknowledge that our Saviour Jesus Christ pacified with his pangs and pains the wrath of the Father.
+It is whole Christ. What with his nativity, what with his circumcision, what with his incarnation and the whole process of his life; what with his preaching, what with his ascending, descending, what with his death, it is all Christ that works our salvation. He sits on the right hand of the Father, and all for us. All this is the work of our salvation. How inestimably are we bound to him! What thanks ought we to give him for it! We must have this continually in remembrance: “For your sake we are dying continually.”
 
 The life of a Christian man is nothing but a readiness to die, and a remembrance of death. All things that Christ did before his suffering on the cross, and after, work our salvation. If he had not been incarnate, he had not died; he was beneficial to us with all things he did. Christian people should have his suffering for them in remembrance. Let your gardens admonish you, your pleasant gardens, what Christ suffered for you in the garden; and what benefit you have by his suffering. It is his will you should so do; he would be had in remembrance. Mix your pleasures with the remembrance of his bitter passion. The whole passion is satisfaction for our sins; and not the bare death, considering it so nakedly by itself.
 
 << Hugh Latimer, “The Seventh Sermon Preached before King Edward”
-
 
 ## - Twenty-Fifth Day of Lent
 
@@ -3736,26 +3734,6 @@ O dear Jesus, who has bought me with the precious price of Your own blood, let n
 O Christ, who first suffered many and grievous things, and then entered into Your Glory; make me to suffer with You, that I may also be glorified with You. Dear Jesus, who humbled Yourself to the death of the cross for me, let that death of Yours sweeten the bitterness of mine. When You had overcome the sharpness of death, You did open the kingdom of Heaven to all believers. I believe that thou shall come to be my Judge. I pray therefore help Your servant, whom You have redeemed with Your most precious blood. Make me to be numbered with Your saints in glory everlasting. Amen.
 
 << Richard Allestree, _The Whole Duty of Man_
-
-
-#### It Is Whole Christ
-
-We are in the place of repentance, now is the time to call for mercy, while we are in this world; we all are sinners, even the best of us all. Therefore it is good to hear the remedy of sin. It is whole Christ. What with his nativity, what with his circumcision, what with his incarnation and the whole process of his life; what with his preaching, what with his ascending, descending, what with his death, it is all Christ that works our salvation. He sits on the right hand of the Father, and all for us. All this is the work of our salvation. How inestimably are we bound to him! 
-
-The life of a Christian man is nothing but a readiness to die, and a remembrance of death. For all things that Christ did before his suffering on the cross, and after, work our salvation. If he had not been incarnate, he had not died; he was beneficial to us with all things he did. Christian people should have his suffering for them in remembrance. Let your gardens admonish you, your pleasant gardens, what Christ suffered for you in the garden; and what benefit you have by his suffering. It is his will you should so do; he would be had in remembrance. Mix your pleasures with the remembrance of his bitter passion. The whole passion is satisfaction for our sins; and not the bare death, considering it so nakedly by itself.
-
-
-Hugh Latimer
-
-#### It Is Whole Christ
-
-We are in the place of repentance: now is the time to call for mercy, while we are in this world. We all are sinners, even the best of us all; therefore it is good to hear the remedy of sin. It is whole Christ. What with his nativity, what with his circumcision, what with his incarnation and the whole process of his life; what with his preaching, what with his ascending, descending, what with his death, it is all Christ that works our salvation. He sits on the right hand of the Father, and all for us. All this is the work of our salvation. How inestimably are we bound to him! What thanks ought we to give him for it! We must have this continually in remembrance: “For your sake we are dying continually.”
-
-He suffered for you and me, in such a degree as is due to all the sins of the whole world. It was as if you would imagine, that one man had committed all the sins since Adam: you may be sure he should be punished with the same horror of death, in such a sort as all men in the world should have suffered. He suffered for our sins, and not for any sins he himself committed; for we all should have suffered, every man according to his own deserts. This he did of his goodness, partly to purge and cleanse our sins, partly because he would taste and feel our miseries, and partly he suffered to give us an example to behave ourselves as he did. He did not suffer, to discharge us wholly from death, not to taste of it. Yet our Saviour Christ did suffer, to signify to us, that death may be overcome. We shall indeed overcome it, if we repent, and acknowledge that our Saviour Jesus Christ pacified with his pangs and pains the wrath of the Father.
-
-The life of a Christian man is nothing but a readiness to die, and a remembrance of death. All things that Christ did before his suffering on the cross, and after, work our salvation. If he had not been incarnate, he had not died; he was beneficial to us with all things he did. Christian people should have his suffering for them in remembrance. Let your gardens admonish you, your pleasant gardens, what Christ suffered for you in the garden; and what benefit you have by his suffering. It is his will you should so do; he would be had in remembrance. Mix your pleasures with the remembrance of his bitter passion. The whole passion is satisfaction for our sins; and not the bare death, considering it so nakedly by itself.
-
-<< Hugh Latimer, “The Seventh Sermon Preached before King Edward”
 
 
 #### Make Yourselves Ready
