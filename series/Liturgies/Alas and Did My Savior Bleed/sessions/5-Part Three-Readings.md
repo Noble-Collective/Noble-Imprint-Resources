@@ -2279,6 +2279,56 @@ Thus declares the Lord, who stretches out the heavens and lays the foundation of
 
 << Zechariah 12:1–14
 
+### DEVOTIONAL HYMN
+
+#### 
+
+##### VERSE 1
+
+Lo, He comes with clouds descending,
+Once for favored sinners slain;
+Thousand thousand saints attending,
+Swell the triumph of His train;
+Hallelujah!
+Jesus comes, and comes to reign!
+
+##### VERSE 2
+
+Every eye shall now behold Him,
+Robed in dreadful majesty;
+Those who set at naught and sold Him,
+Pierced and nailed Him to the tree,
+Deeply wailing,
+Shall the true Messiah see.
+
+##### VERSE 3
+
+When the solemn trump has sounded,
+Heaven and earth shall flee away;
+All who hate Him must, confounded,
+Hear the summons of that day—
+Come to Judgment!
+Come to Judgment, come away!
+
+##### VERSE 4
+
+Now redemption, long expected,
+See in solemn pomp appear!
+All His saints, by men rejected,
+Now shall meet Him in the air:
+Hallelujah!
+See the day of God appear!
+
+##### VERSE 5
+
+Yea, Amen! let all adore Thee,
+High on Thine eternal throne;
+Savior, take the power and glory,
+Claim the kingdom for Thine own!
+Oh, come quickly!
+Hallelujah! come, Lord, come!
+
+<< John Cennick and Charles Wesley, “Lo, He Comes with Clouds Descending”
 
 
 ### HISTORIC WITNESS
