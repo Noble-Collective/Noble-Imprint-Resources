@@ -3154,6 +3154,8 @@ And wipe the latest tear away!
 
 << Sir Robert Grant, “When Gathering Clouds Around I View”
 
+
+
 ## - Twenty-Fourth Day of Lent
 
 ### SCRIPTURE READING
