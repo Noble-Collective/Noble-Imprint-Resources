@@ -2064,6 +2064,48 @@ Behold here an Infant without stain! Behold the Lamb without spot, the Lamb of G
 << Bernard, _Sermons_
 
 
+### POETICAL VERSE
+
+#### Until I Saw the Thieves
+
+  Beneath Thy cross I stand,
+Jesus, my Savior, turn and look on me,
+Oh! who are these, that one on either hand
+  Are crucified with Thee?
+
+  The one that turns away
+With sullen, scoffing lip,—and one whose eyes
+Close o’er the words,—“Yet shalt thou be this day
+  With me in Paradise.”
+
+  Here would I fain behold
+This twofold mystery! Love’s battle won;
+Its warfare ended, and its ransom told,
+  Its conquest but begun!
+
+  I say not to Thee now,
+“Come from the cross, and then will I believe;”
+Oh, lift me up to Thee, and teach me how
+  To love and how to grieve.
+
+  Stay on the cross, until
+Thou art of all confess’d, of all adored;
+Be there each ling’ring heart, each wav’ring will,
+  Made fast unto its Lord.
+
+  I track’d Thy footsteps long,
+For where Thou wert, there would Thy servant be;
+But now methought the silence, now the throng,
+  Would part me still from Thee.
+
+  I sought Thee ’mid the leaves,
+I find Thee on the dry and blasted tree;
+I saw Thee not, until I saw the thieves
+  There crucified with Thee!
+
+<< Dora Greenwell, “Schola Crucis, Schola Lucis”
+
+
 ## - Sixteenth Day of Lent
 
 ### SCRIPTURE READING
