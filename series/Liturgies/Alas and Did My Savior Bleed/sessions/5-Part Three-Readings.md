@@ -2115,6 +2115,17 @@ We undoubtedly believe that, in so much as it was impossible that the dolours of
 
 << Scots Confession, Article IX, “Of Christ’s Death, Passion, and Burial” and Article X, “Of the Resurrection”
 
+### REFLECTIVE PRAYER
+
+#### May I Bear a Part in That Bright and Glad Assemblage
+
+Thou knowest, Lord, all my failings, errors, infirmities, and negligences; but Thou art all goodness and forbearance towards me. If I do not feel grateful to Thee, oh how guilty must I be brought in by my own judgment! But, O Lord, I have found too fatally my own stupidity; do Thou take charge of me, and tune my heart to sing Thy praises, and make me wholly Thine.
+
+When I look back and see how little, all taken together, I have duly adorned the doctrine of God my Saviour, I am ashamed and humbled in the dust; may any time which remains, Lord, be better employed. Meanwhile I come to the cross with all my sins, negligences, and ignorances, and cast myself on the free mercy of God in Christ as my only hope and refuge. Lord, receive and pardon me, and give me Thy renewing grace. Oh how inexpressibly valuable are the promises of Holy Scripture! Thy ways, O Lord, are not as our ways; Thou art infinite in love, as in wisdom, and in power. O may I never forsake Thee; guide me, guard me, purify me, strengthen me, keep me from falling, and at length present me faultless before the presence of Thy glory with exceeding joy.
+
+There is something so stupendously great in the salvation of God, that when we are enabled to have some realizing sense of it, one is ready to cry out, “Not unto me, O Lord, not unto me”; surely I am utterly unworthy of all Thy goodness and love. So thou art, but Christ is worthy; and He shall see of the travail of His soul, and shall be satisfied. And all the company of the redeemed, with the holy angels, and surely with myriads of myriads of beings, according to their several ranks, and orders, and faculties, and powers, shall join in adoring the infinite love of the Redeemer, and shall make up the chorus of that heavenly song, “Worthy is the Lamb that was slain, to receive honour, and glory, and blessing.” Oh may I bear a part in that bright and glad assemblage! Who will, who among them all can, have more cause than myself for gratitude and love? Meanwhile may I prove my gratitude on earth, by giving up myself to Thy service, and living universally to Thy glory. O Lord, enable me to be thus wholly Thine.
+
+<< William Wilberforce, Journal (1807)
 
 ## - Sixteenth Day of Lent
 
