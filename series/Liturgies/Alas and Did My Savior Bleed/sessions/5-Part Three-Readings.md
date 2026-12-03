@@ -2146,6 +2146,44 @@ This is the burden of the word of the Lord against the land of Hadrach and Damas
 
 << Zechariah 9:1–17
 
+### DEVOTIONAL HYMN
+
+#### Thou Good and Gracious King
+
+##### VERSE 1
+
+All glory, laud, and honor,
+To Thee, Redeemer, King,
+To Whom the lips of children
+Made sweet hosannas ring.
+Thou art the King of Israel,
+Thou David’s royal Son,
+Who in the Lord’s Name comest,
+The King and Blessed One.
+
+##### VERSE 2
+
+The company of angels
+Are praising Thee on high,
+And mortal men and all things
+Created make reply.
+The people of the Hebrews
+With palms to meet Thee went;
+Our praise and prayer and anthems
+Before Thee we present.
+
+##### VERSE 3
+
+To Thee before Thy Passion
+They sang their hymns of praise;
+To Thee now high exalted
+Our melody we raise.
+Thou didst accept their praises,
+Accept the prayers we bring,
+Who in all good delightest,
+Thou good and gracious King.
+
+<< Theodulph of Orléans, “All Glory, Laud, and Honor” (tr. John Mason Neale)
 
 
 ### HISTORIC WITNESS
