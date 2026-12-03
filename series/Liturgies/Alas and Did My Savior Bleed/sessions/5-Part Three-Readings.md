@@ -2392,7 +2392,7 @@ Behold, the days are coming, declares the Lord, when I will make a new covenant 
 
 ### DEVOTIONAL HYMN
 
-#### 
+#### In Its Matchless Grace
 
 ##### VERSE 1
 
