@@ -3569,6 +3569,33 @@ Christ as mediator and king of his church, was fully furnished with all things n
 
 << David Dickson, _A Brief Explication of the Psalms_
 
+### POETICAL VERSE
+
+#### 
+
+Lord, when Thou didst ascend on high,
+Ten thousand angels filled the sky;
+Those heavenly guards around Thee wait,
+Like chariots that attend Thy state.
+
+Not Sinai’s mountain could appear
+More glorious when the Lord was there;
+While He pronounced His dreadful law,
+And struck the chosen tribes with awe.
+
+How bright the triumph none can tell,
+When the rebellious powers of hell,
+That thousand souls had captive made,
+Were all in chains like captives led.
+
+Raised by His Father to the throne,
+He sent the promised Spirit down,
+With gifts and grace for rebel men,
+That God might dwell on earth again.
+
+<< Isaac Watts, “Lord, When Thou Didst Ascend on High”
+
+
 ### CONFESSIONAL INSTRUCTION
 
 #### You Are God Alone
