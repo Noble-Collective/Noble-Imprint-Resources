@@ -2047,6 +2047,8 @@ This is the burden of the word of the Lord against the land of Hadrach and Damas
 
 << Zechariah 9:1–17
 
+
+
 ### HISTORIC WITNESS
 
 #### Infinite Highness and Infinite Condescension
