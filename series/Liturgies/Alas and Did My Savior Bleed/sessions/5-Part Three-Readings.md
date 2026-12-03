@@ -3153,7 +3153,23 @@ Then point to realms of cloudless day,
 And wipe the latest tear away!
 
 << Sir Robert Grant, “When Gathering Clouds Around I View”
+### CONFESSIONAL INSTRUCTION
 
+#### 
+
+Thirdly, as it is a chastisement, a trial of one’s faith, as martyrdom; or propitiation for sin; as the death and passion of Christ: where although the giving of Christ to the death of the cross be attributed in the same words to God and Christ, to Judas, Pilate, and the Jews: yet diversely, and in several respects, they are declared to meet in one and the same action; whereby there appeareth no less difference between God and Christ’s purpose, and theirs, than between light and darkness.
+
+*Declare how God can have a hand in these things, and yet be free from sin.*
+
+He is a cunning workman, which with an ill tool will work cunningly. And as a most excellent apothecary maketh a medicine of the mixture of poison in it, which is not yet poisonous, but rather medicinal; so the Lord in guiding and managing the poison of sin, draweth treacle from the sins of men, as it were poison, in such sort as they turn to His glory and good of His Church: and cannot be charged with sin, no more than the apothecary with poisoning, in so ordering the poison, as it doth the contrary, by His skill, unto that which by nature it would do. And as in painting, the black colour giveth grace to other beautiful colours, in making them show better: so it is in this work of God, in which the sin and untruth of men (as by a black and dark colour) causeth the truth and righteousness of God (as the white) to be more commended, and to appear better.
+
+*But how are these actions of the wicked discerned from the work of God in them?*
+
+First, by the cause from whence the action cometh. For Joseph’s brethren of envy sent him into Egypt, but God in mercy. Shimei cursed David of malice; but God of justice against David’s murder and adultery. Rehoboam out of the unadvisedness of his heart refused the request of his people; but God by His wise counsel did so dispose of it. The devil from hate to Ahab was a lying spirit in the mouth of all his prophets; but God in justice against his idolatry. Pilate of ambition and fear, the Jews of malicious envy and ignorance, Judas of covetousness; but God of love gave Christ, and Christ Himself in obedience to His Father: and therefore that action, as it was from God and Christ, was most just and righteous; as from the other, most wretched and abominable.
+
+Secondly, by the end whither they tend. For Joseph’s brethren sent him, to the end he should not come to the honour he foretold out of his dream: but God sent him to provide for His Church, and to fulfil that which was foretold. Shimei cursed, to drive David to despair: but God directed him for exercise of David’s patience. The devil lied in the false prophets, to ruin Ahab: but God justly to punish him for his idolatry. Rehoboam, to satisfy the desire of his young beardless counsellors: but God to perform the word that He had spoken by His prophet. Pilate to please the people, and to keep his credit with Caesar; Judas for obtaining of the money he desired; and the Jews, that our Saviour Christ should not reign over them: but God and Christ to save His people.
+
+<< James Ussher, _A Body of Divinity, or the Sum and Substance of Christian Religion_
 
 
 ## - Twenty-Fourth Day of Lent
