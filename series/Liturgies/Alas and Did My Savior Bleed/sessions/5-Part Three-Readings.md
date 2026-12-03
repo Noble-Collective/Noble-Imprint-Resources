@@ -2856,6 +2856,8 @@ In You, O Lord, I have taken refuge; let me never be put to shame; save me by Yo
 
 << Psalm 31:1–24
 
+
+
 ### HISTORIC WITNESS
 
 #### Take His Cross as My Own
