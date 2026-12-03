@@ -2242,7 +2242,6 @@ Such a conjunction of infinite highness and low condescension, in the same perso
 
 << Jonathan Edwards, “The Excellency of Christ”
 
-
 ### POETICAL VERSE
 
 #### He Was a Lamb, Yet Lion Too
@@ -2684,6 +2683,7 @@ Let us put away, then, let us put away oblivion of the truth, ignorance; and rem
 Blessed is the one who cares for the poor; the Lord will deliver him in the day of trouble. The Lord will protect and preserve him; He will bless him in the land and refuse to surrender him to the will of his foes. The Lord will sustain him on his bed of illness and restore him from his bed of sickness. I said, “O Lord, be gracious to me; heal me, for I have sinned against You.” My enemies say with malice: “When will he die and be forgotten?” My visitor speaks falsehood; he gathers slander in his heart; he goes out and spreads it abroad. All who hate me whisper against me; they imagine the worst for me: “A vile disease has been poured into him; he will never get up from where he lies!” Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me. But You, O Lord, be gracious to me and raise me up, that I may repay them. By this I know that You delight in me, for my enemy does not triumph over me. In my integrity You uphold me and set me in Your presence forever. Blessed be the Lord, the God of Israel, from everlasting to everlasting. Amen and Amen.
 
 << Psalm 41:1–13
+
 ### DEVOTIONAL HYMN
 
 #### 
@@ -2726,7 +2726,6 @@ Who showered down manna on them all.
 
 << Anonymous, “The Wily Judas Watches Near” (tr. John Brownlie)
 
-
 ### HISTORIC WITNESS
 
 #### Personified Goodness and Consummate Wickedness
@@ -2738,6 +2737,8 @@ This act is the most profligate and abominable that ever emanated from the dark 
 Would that the traitor’s kiss had remained the only one of its kind! But in a spiritual sense, Jesus has still to endure it a thousandfold to this hour. For, hypocritically to confess him with the mouth, whilst the conduct belies him — to exalt the virtues of his humanity to the skies, whilst divesting him of his divine glory, and tearing the crown of universal majesty from his head — to sing enthusiastic hymns and oratorios to him, while, out of the concert-room, men not only blush at his holy name, but trample his gospel by word and deed under foot — what is all this but a Judas-kiss with which they have the audacity to pollute his face? The Saviour does not, indeed, die from such kisses; but those who dare to offer him such insults will not escape. The loss of reputation and honour, wealth and property, health and life, are of no lasting importance. There exists a compensation for all these; but to lose and alienate ourselves from Jesus, is death and perdition; for he is life and happiness, and the living epitome of peace, salvation, and blessing.
 
 << Friedrich Wilhelm Krummacher, "The Traitor's Kiss"
+
+
 
 ## - Twenty-Fourth Day of Lent
 
