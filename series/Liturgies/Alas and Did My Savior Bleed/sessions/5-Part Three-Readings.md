@@ -2697,6 +2697,58 @@ I waited patiently for the Lord; He inclined to me and heard my cry. He lifted m
 
 << Psalm 40:1–17
 
+### DEVOTIONAL HYMN
+
+#### His Precious Blood, to Plead
+
+##### VERSE 1
+
+Arise, my soul, arise,
+Shake off thy guilty fears;
+The bleeding Sacrifice
+In my behalf appears;
+Before the throne my Surety stands;
+My name is written on His hands.
+
+##### VERSE 2
+
+He ever lives above,
+For me to intercede,
+His all-redeeming love,
+His precious blood, to plead;
+His blood atoned for all our race,
+And sprinkles now the throne of grace.
+
+##### VERSE 3
+
+Five bleeding wounds He bears,
+Received on Calvary;
+They pour effectual prayers,
+They strongly speak for me;
+“Forgive him, O forgive,” they cry,
+“Nor let that ransomed sinner die!”
+
+##### VERSE 4
+
+The Father hears Him pray,
+His dear Anointed One;
+He cannot turn away
+The presence of His Son:
+His Spirit answers to the blood,
+And tells me I am born of God.
+
+##### VERSE 5
+
+My God is reconciled,
+His pardoning voice I hear,
+He owns me for His child,
+I can no longer fear;
+With confidence I now draw nigh,
+And, Father, Abba, Father, cry!
+
+<< Charles Wesley, “Arise, My Soul, Arise”
+
+
 ### HISTORIC WITNESS
 
 #### Love Prompted the Gift
