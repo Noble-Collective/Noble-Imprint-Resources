@@ -2260,6 +2260,7 @@ We confess that Christ was partaker of flesh and blood, as the rest His brethren
 << Belgic Confession, Articles 17–21 and 37
 
 
+
 ## - Seventeenth Day of Lent
 
 ### SCRIPTURE READING
