@@ -2340,6 +2340,15 @@ Commix; He was a Lamb, yet Lion too.
 
 << Francis Quarles, “The Mount of Olives”
 
+### CONFESSIONAL INSTRUCTION
+
+#### Beautify It With All Sorts of Ornaments of Virtues
+
+Also, we believe that our Saviour Jesus Christ, being true God, was also made true man, His natures not being confounded, but so united in one and the same person, that they shall never hereafter be dissolved. Neither do we differ any thing in those points, which the Church, being taught out of the holy Gospels, doth believe, concerning our Saviour Jesus Christ, conceived of the Holy Ghost, born of the Virgin Mary, and who, at the length, after He had discharged the office of preaching the Gospel, died on the cross, and was buried, and descended into hell, and the third day was called back from the dead unto life eternal: the which life when He had by divers arguments proved unto witnesses, hereunto appointed, He was carried up into heaven, to the right hand of His Father, from whence we look that He should come to judge the quick and the dead. In the mean time, let us acknowledge, that He is nevertheless present with His Church; that He doth renew and sanctify it, and, as His only beloved spouse, beautify it with all sorts of ornaments of virtues. And in these things, we do nothing vary from the fathers, nor from the common consent of Christians. We think it sufficient, after this sort to testify our faith.
+
+<< Tetrapolitan Confession, Article 2
+
+
 ### REFLECTIVE PRAYER
 
 #### Enter Into My Soul With Triumph
