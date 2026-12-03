@@ -2777,6 +2777,8 @@ The life of a Christian man is nothing but a readiness to die, and a remembrance
 
 << Hugh Latimer, “The Seventh Sermon Preached before King Edward”
 
+
+
 ## - Twenty-Fifth Day of Lent
 
 ### SCRIPTURE READING
