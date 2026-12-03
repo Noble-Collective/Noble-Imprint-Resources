@@ -2761,31 +2761,15 @@ Is now by one man caught, beguiled with his own guile.
 
 ### CONFESSIONAL INSTRUCTION
 
-#### 
+#### Our Entire and Perfect Washing
 
 We believe, that whatsoever is requisite to our salvation, is offered and communicated unto us now at length, in that one Jesus Christ, as in Him who, being given to save us, is also “made unto us wisdom, righteousness, sanctification, and redemption”; insomuch that whosoever doth swerve from Him, doth renounce the mercy of the Father, that is, our only refuge.
-
-We believe, that Jesus Christ, being the wisdom and eternal Son of the Father, took upon Him our nature; so that He is one person, God and man: man, I say, that might suffer both in soul and also in body, and “made like unto us in all things, sin only excepted;” for that His flesh was indeed the seed of Abraham and David, howbeit, by the secret and incomprehensible power of the Holy Ghost, it was conceived in due time in the womb of that blessed Virgin. And therefore we detest, as contrary to that truth, all those heresies wherewith the churches were troubled in times past: and specially, we detest those devilish imaginations of Servetus, who gave to our Lord Jesus Christ an imaginary Deity, whom he said to be the idea and pattern of all things, and the counterfeit or figurative Son of God; to conclude, he framed Him a body compacted of three elements uncreated, and therefore he did mingle and overthrow both His natures.
-
-We believe, that in one and the same person, which is Jesus Christ, those two natures are truly and inseparably so conjoined, that they be also united; either of those natures, nevertheless, retaining its distinct propriety: so that, even as in this divine conjunction, the nature of the Word, retaining its proprieties, remained uncreate, infinite, and filling all places; so also, the human nature remained, and shall remain for ever, finite, having its natural form, dimension, and also propriety; as from the which, the resurrection and glorification, or taking up to the right hand of the Father, hath not taken away the truth of the human nature. Therefore, we do so consider Christ in His Deity, that we do not spoil Him of His humanity.
 
 We believe, that God did declare His infinite love and goodness towards us in this, that He hath sent His Son, who should die, and rise again, and fulfil all righteousness, that He might purchase eternal life for us.
 
 We believe, that by that only sacrifice, which Jesus Christ offered on the cross, we are reconciled to God, that we may be taken for just before Him; because we cannot be acceptable to Him, nor enjoy the fruit of our adoption, but so far forth as He doth forgive us our sins. Therefore we affirm, that Jesus Christ is our entire and perfect washing; in whose death we obtain full satisfaction; whereby we are delivered from all those sins, whereof we are guilty, and from the which we could not be acquitted by any other remedy.
 
 << French Confession of Faith, Articles 13–17
-
-### CONFESSIONAL INSTRUCTION
-
-#### By His Death Did Triumph
-
-We believe and confess constantly, that Christ in the time hereunto appointed, according to the promise of God, was given to us of the Father; and that so the Eternal Word of God was made flesh; that is, that this Son of God, being united to our nature in one person, was made our brother, that we, through Him, might be made partakers of the inheritance of God.
-
-We believe, that this Jesus Christ was conceived of the Holy Ghost; born of the pure and undefiled Virgin Mary; that He suffered under Pontius Pilate, was crucified, and died for our sins; and that so, by the one oblation of Himself, He did satisfy God our heavenly Father for us, and reconcile us to Him; and thus by His death did triumph, and overcome the world, death, and hell. Moreover, that according to the flesh He was buried, descended into hell, and the third day rose again from the dead. These things being sufficiently approved, that He in His soul and body ascended into heaven, and sitteth there at the right hand, that is, in the glory of God the Father Almighty; and from thence shall come to judge the quick and the dead. Moreover, that He sent to His disciples, according to His promise, the Holy Ghost, in whom we believe, even as we do believe in the Father, and in the Son.
-
-We believe, that the last Judgment shall be, wherein our flesh shall rise again, and every man, according as he hath done in this life, shall receive of Christ the Judge: to wit, eternal life, if he hath shewed forth the fruits of faith, which are the works of righteousness, out of a true faith, and unfeigned love; and eternal fire, if he hath committed good or evil, without faith and love.
-
-<< Confession of Basel, Articles 4 and 9
 
 
 ## - Twenty-First Day of Lent
@@ -3484,6 +3468,19 @@ To such a death He stoopeth!
   ’Twas suffered all for me!
 
 << Joseph Stammers, “O Head, So Full of Bruises!”
+
+
+### CONFESSIONAL INSTRUCTION
+
+#### By His Death Did Triumph
+
+We believe and confess constantly, that Christ in the time hereunto appointed, according to the promise of God, was given to us of the Father; and that so the Eternal Word of God was made flesh; that is, that this Son of God, being united to our nature in one person, was made our brother, that we, through Him, might be made partakers of the inheritance of God.
+
+We believe, that this Jesus Christ was conceived of the Holy Ghost; born of the pure and undefiled Virgin Mary; that He suffered under Pontius Pilate, was crucified, and died for our sins; and that so, by the one oblation of Himself, He did satisfy God our heavenly Father for us, and reconcile us to Him; and thus by His death did triumph, and overcome the world, death, and hell. Moreover, that according to the flesh He was buried, descended into hell, and the third day rose again from the dead. These things being sufficiently approved, that He in His soul and body ascended into heaven, and sitteth there at the right hand, that is, in the glory of God the Father Almighty; and from thence shall come to judge the quick and the dead. Moreover, that He sent to His disciples, according to His promise, the Holy Ghost, in whom we believe, even as we do believe in the Father, and in the Son.
+
+We believe, that the last Judgment shall be, wherein our flesh shall rise again, and every man, according as he hath done in this life, shall receive of Christ the Judge: to wit, eternal life, if he hath shewed forth the fruits of faith, which are the works of righteousness, out of a true faith, and unfeigned love; and eternal fire, if he hath committed good or evil, without faith and love.
+
+<< Confession of Basel, Articles 4 and 9
 
 
 ### REFLECTIVE PRAYER
