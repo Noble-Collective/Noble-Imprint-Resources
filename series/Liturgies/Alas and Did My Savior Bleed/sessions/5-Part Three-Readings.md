@@ -2107,11 +2107,7 @@ I saw Thee not, until I saw the thieves
 
 ### CONFESSIONAL INSTRUCTION
 
-#### 
-
-### CONFESSIONAL INSTRUCTION
-
-#### 
+#### Sepultures Did Open
 
 That our Lord Jesus offered Himself a voluntary sacrifice unto His Father for us, that He suffered contradiction of sinners, that He was wounded and plagued for our transgressions, that He, being the clean innocent Lamb of God, was damned in the presence of an earthly judge, that we should be absolved before the tribunal seat of our God; that He suffered not only the cruel death of the cross, which was accursed by the sentence of God, but also that He suffered for a season the wrath of His Father, which sinners had deserved. But yet we avow that He remained the only well-beloved and blessed Son of His Father, even in the midst of His anguish and torment, which He suffered in body and soul, to make the full satisfaction for the sins of the people. After the which we confess and avow, that there remains no other sacrifice for sin; which if any affirm, we nothing doubt to avow that they are blasphemous against Christ’s death, and the everlasting purgation and satisfaction purchased to us by the same.
 
