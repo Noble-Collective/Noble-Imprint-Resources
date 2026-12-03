@@ -2074,6 +2074,8 @@ Behold here an Infant without stain! Behold the Lamb without spot, the Lamb of G
 
 << Isaiah 40:1–11
 
+
+
 ### HISTORIC WITNESS
 #### Hail the Redeemer
 
