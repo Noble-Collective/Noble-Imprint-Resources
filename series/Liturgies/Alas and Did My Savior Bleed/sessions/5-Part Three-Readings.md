@@ -2168,8 +2168,64 @@ When the Spirit is teaching, he gives a full look at Christ—a look to him alon
 << Zechariah 13:1–9
 
 ### DEVOTIONAL HYMN
-#### 
 
+#### In Thy Once Opened Fount
+
+##### VERSE 1
+
+I bring my sins to Thee,
+The sins I cannot count,
+That all may cleansèd be
+In Thy once opened Fount.
+I bring them, Saviour, all to Thee,
+The burden is too great for me.
+
+##### VERSE 2
+
+My heart to Thee I bring,
+The heart I cannot read;
+A faithless, wandering thing,
+An evil heart indeed.
+I bring it, Saviour, now to Thee,
+That fixed and faithful it may be.
+
+##### VERSE 3
+
+To thee I bring my care,
+The care I cannot flee;
+Thou wilt not only share,
+But bear it all for me.
+O loving Saviour, now to Thee
+I bring the load that wearies me.
+
+##### VERSE 4
+
+I bring my grief to Thee,
+The grief I cannot tell;
+No words shall needed be,
+Thou knowest all so well.
+I bring the sorrow laid on me,
+O suffering Saviour, now to Thee.
+
+##### VERSE 5
+
+My joys to Thee I bring,
+The joys Thy love hath given,
+That each may be a wing
+To lift me nearer heaven.
+I bring them, Saviour, all to Thee,
+For Thou hast purchased all for me.
+
+##### VERSE 6
+
+My life I bring to Thee,
+I would not be my own;
+O Saviour, let me be
+Thine ever, Thine alone.
+My heart, my life, my all I bring
+To Thee, my Saviour and my King!
+
+<< Frances Ridley Havergal, “I Bring My Sins to Thee”
 
 
 ### HISTORIC WITNESS
