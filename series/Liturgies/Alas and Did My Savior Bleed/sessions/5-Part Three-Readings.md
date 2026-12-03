@@ -2570,8 +2570,53 @@ God arises. His enemies are scattered, and those who hate Him flee His presence.
 
 ### DEVOTIONAL HYMN
 
-#### 
+#### He by Death Has Spoil’d His Foes
 
+##### VERSE 1
+
+See the Conqueror mounts in triumph,
+See the King in royal state,
+Riding on the clouds His chariot,
+To His heavenly Palace gate;
+Hark, the quires of angel voices
+Joyful Hallelujahs sing,
+And the portals high are lifted,
+To receive their heavenly King.
+
+##### VERSE 2
+
+Who is this that comes in glory,
+With the trump of jubilee?
+Lord of battles, God of armies,
+He has gain’d the victory;
+He who on the Cross did suffer,
+He who from the grave arose,
+He has vanquish’d Sin and Satan,
+He by death has spoil’d His foes.
+
+##### VERSE 3
+
+While He raised His hands in blessing,
+He was parted from His friends;
+While their eager eyes behold Him,
+He upon the clouds ascends;
+He who walk’d with God, and pleased Him,
+Preaching truth and doom to come,
+He, our Enoch, is translated
+To His everlasting home.
+
+##### VERSE 4
+
+Lift us up from earth to heaven;
+Give us wings of faith and love,
+Gales of holy aspirations
+Wafting us to realms above;
+That with hearts and minds uplifted
+We with Christ our Lord may dwell,
+Where He sits enthron’d in glory
+In His heavenly Citadel.
+
+<< Christopher Wordsworth, “See the Conqueror Mounts in Triumph”
 
 
 ### HISTORIC WITNESS
