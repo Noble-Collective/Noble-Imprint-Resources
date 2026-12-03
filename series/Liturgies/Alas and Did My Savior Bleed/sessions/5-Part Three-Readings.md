@@ -2390,6 +2390,48 @@ Behold, the days are coming, declares the Lord, when I will make a new covenant 
 
 << Jeremiah 31:31–40
 
+### DEVOTIONAL HYMN
+
+#### 
+
+##### VERSE 1
+
+My God, the covenant of Thy love
+Abides for ever sure,
+And in its matchless grace I feel
+My happiness secure.
+
+##### VERSE 2
+
+What though my house be not with Thee,
+As nature could desire;
+To nobler joys than nature gives
+Thy servants all aspire.
+
+##### VERSE 3
+
+Since Thou, the everlasting God,
+My Father art become;
+Jesus my guardian, and my friend,
+And heaven my final home:
+
+##### VERSE 4
+
+I welcome all Thy sovereign will,
+For all that will is love;
+And when I know not what Thou dost,
+I wait the light above.
+
+##### VERSE 5
+
+Thy covenant in the darkest gloom
+Shall heavenly rays impart;
+Which, when my eyelids close in death,
+Shall warm my chilling heart.
+
+<< Philip Doddridge, “My God, the Covenant of Thy Love”
+
+
 ### HISTORIC WITNESS
 
 #### Christ Will Not Do a Part for Him, if He Do Not All
