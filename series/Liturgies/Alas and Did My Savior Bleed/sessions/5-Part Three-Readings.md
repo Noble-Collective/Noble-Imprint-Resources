@@ -2290,7 +2290,7 @@ Open your doors, O Lebanon, that the fire may consume your cedars! Wail, O cypre
 
 ### DEVOTIONAL HYMN
 
-#### 
+#### By Thine Own Rejected
 
 ##### VERSE 1
 
