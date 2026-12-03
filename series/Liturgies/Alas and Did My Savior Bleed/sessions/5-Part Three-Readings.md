@@ -3067,7 +3067,7 @@ Blessed is the one who cares for the poor; the Lord will deliver him in the day 
 
 ### DEVOTIONAL HYMN
 
-#### 
+#### For Silver, See the Lord Is Sold
 
 ##### VERSE 1
 
@@ -3119,7 +3119,6 @@ Would that the traitor’s kiss had remained the only one of its kind! But in a 
 
 << Friedrich Wilhelm Krummacher, "The Traitor's Kiss"
 
-
 ### POETICAL VERSE
 
 #### Who Felt on Earth Severer Woe
@@ -3167,6 +3166,7 @@ Then point to realms of cloudless day,
 And wipe the latest tear away!
 
 << Sir Robert Grant, “When Gathering Clouds Around I View”
+
 
 
 ## - Twenty-Fourth Day of Lent
