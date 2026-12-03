@@ -2914,10 +2914,6 @@ God’s covenant is everlasting; once in and never out of it again; and the merc
 
 << Thomas Boston, _Human Nature in Its Fourfold State_
 
-
-### POETICAL VERSE
-
-#### 
 ### POETICAL VERSE
 
 #### In Our Lives Show Forth Our Creed
@@ -2970,6 +2966,13 @@ It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, His
 
 << Savoy Declaration, Chapter VII, "Of God's Covenant with Man" Chapter VIII, “Of Christ the Mediator”
 
+### REFLECTIVE PRAYER
+
+#### 
+
+To know Christ, and God in Christ as love, is true light and life; he that has this, has enough. O the excellency of the knowledge of Christ! O Lord, teach me to know Thee as the Bridegroom of my soul, that the law may not rush into my conscience, now Thy bridechamber, and condemn me any more. I am devoted to none but Thee. Grant therefore that my whole heart and life, all my words and actions, may be governed only by a living faith on Thee, that Thou hast loved and given Thyself for me.
+
+<< Carl Heinrich von Bogatzky, _A Golden Treasury for the Children of God_
 
 ## - Twenty-Second Day of Lent
 
