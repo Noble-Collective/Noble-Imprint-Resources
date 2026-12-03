@@ -2568,6 +2568,12 @@ God arises. His enemies are scattered, and those who hate Him flee His presence.
 
 << Psalm 68:1–35
 
+### DEVOTIONAL HYMN
+
+#### 
+
+
+
 ### HISTORIC WITNESS
 
 #### He Triumphed First in the Cross and Then in His Ascension
