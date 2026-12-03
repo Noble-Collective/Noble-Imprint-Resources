@@ -2777,6 +2777,38 @@ The life of a Christian man is nothing but a readiness to die, and a remembrance
 
 << Hugh Latimer, “The Seventh Sermon Preached before King Edward”
 
+### POETICAL VERSE
+
+#### With His Sorrow Crowned
+
+Behold your King! Though the moonlight steals
+  Through the silvery shade of the olive-tree,
+No star-gemmed sceptre or crown it reveals
+  In the solemn shades of Gethsemane;
+    Only a form of prostrate grief,
+    Fallen, crushed, like a broken leaf.
+  Oh, think of this sorrow, that we may know
+  The depth of love in the depth of woe!
+
+Behold your King! Is it nothing to you,
+  That the crimson tokens of agony
+From the kingly brow must fall like dew,
+  Through the shuddering shades of Gethsemane?
+    Jesus Himself, the Prince of life,
+    Bows in mysterious mortal strife.
+  Oh, think of this sorrow, that we may know
+  The unknown love in the unknown woe!
+
+Behold your King, with His sorrow crowned!
+  Alone, alone in the valley is He!
+The shadows of death are gathering round,
+  And the Cross must follow Gethsemane.
+    Darker and darker the gloom must fall.
+    Filled is the cup,—He must drink it all!
+  Oh, think of His sorrow, that we may know
+  His wondrous love in His wondrous woe!
+
+<< Frances Ridley Havergal, “Behold Your King!”
 
 
 ## - Twenty-Fifth Day of Lent
