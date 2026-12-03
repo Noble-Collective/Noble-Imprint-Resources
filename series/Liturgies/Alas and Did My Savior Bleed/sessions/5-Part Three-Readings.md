@@ -3167,6 +3167,15 @@ And wipe the latest tear away!
 
 << Sir Robert Grant, “When Gathering Clouds Around I View”
 
+### CONFESSIONAL INSTRUCTION
+
+#### Judas Was First an Unbeliever, and Then a Traitor
+
+Unbelief is a leading sin. It is the breeder of sin. Unbelief is a root-sin, and the devil labours to water this root, that the branches may be fruitful. Unbelief breeds hardness of heart: therefore they are put together; Christ upbraided them with their unbelief and hardness of heart. Unbelief breeds the stone of the heart. He who believes not in Christ is not affected with His sufferings; he melts not in tears of love. Unbelief freezeth the heart; first it defiles, and then it hardens. Unbelief breeds profaneness. An unbeliever will stick at no sin, neither at false weights nor false oaths. He will swallow down treason. Judas was first an unbeliever, and then a traitor. He who hath no faith in his heart will have no fear of God before his eyes.
+
+Unbelief is a wrath-procuring sin. He that believeth not on the Son, the wrath of God abideth on him. He who believes not in the blood of the Lamb must feel the wrath of the Lamb. The Gentiles that believe not in Christ will be as well damned as the Jews who blaspheme Him. And if unbelief be so fearful and damnable a sin, shall we not be afraid to live in it?
+
+<< Thomas Watson, _A Body of Practical Divinity_
 
 
 ## - Twenty-Fourth Day of Lent
