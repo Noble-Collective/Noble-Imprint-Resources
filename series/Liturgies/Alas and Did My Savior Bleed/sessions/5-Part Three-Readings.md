@@ -2804,50 +2804,48 @@ God’s covenant is everlasting; once in and never out of it again; and the merc
 ### POETICAL VERSE
 
 #### 
+### POETICAL VERSE
 
-He comes, no royal vesture wearing,
-An humble beast the Monarch bearing;
-  Receive thy King, Jerusalem!
-Go forth with palms, His triumph showing,
-With branches green the pathway strewing,
-  And shout hosannas to His name.
+#### In Our Lives Show Forth Our Creed
 
-O Sovereign, by no host attended!
-Strong Champion, by no spear defended!
-  O Prince of Peace, and David’s Son!—
-Thy throne, from whose approach for ever
-The kings of earth Thy step would sever,
-  Is by Thee, without battle, won.
+Father of Lights! to Thee we pray,
+Guide us and cheer us on our way;
+Lift up Thy countenance divine,
+And on our heavenward journey shine:
+The joys of earth are brief and vain,
+Her glistening spangles quickly wane,
+Thy Light no change or shadow knows,
+But with eternal splendour glows.
 
-Unto the empire Thou hast founded,
-Though not of earth, nor by earth bounded,
-  All earthly realms shall subject be:
-Forth into every land and nation,
-Thy servants, armed with Thy salvation,
-  March to prepare a way for Thee.
+Thou, Lord, who didst on Sinai’s hill
+In cloud and thunder speak Thy will,
+And didst with Thine Almighty hand
+Inscribe on stone Thy dread command;
+Write now the Law, which Love imparts,
+Upon the tables of our hearts;
+With Thy free Spirit us inspire,
+Illume with light, and warm with fire.
 
-And at Thy coming, clothed with power,
-The sullen storm forgets to lower,
-  And waves grow calm beneath Thy tread;
-The bonds, by man’s rebellion blighted,
-In a new covenant are united,
-  And sin and death in fetters led.
+No Mirror, where with flickering ray
+The evanescent shadows play,
+No, but a faithful Chart, O Lord,
+To us is Thine unerring Word;
+Where with eyes riveted we trace
+The roads and rivers of Thy Grace,
+Which bear the pilgrim on his way
+To realms of everlasting day.
 
-O Lord of grace and truth unending,
-And love all reach of thought transcending,
-  Revisit us, so sorely tried!
-Thine Advent once again is needed,
-To form anew Thy peace, unheeded
-  By worldly haughtiness and pride.
+Help us with faith Thy Word to read,
+And in our lives show forth our Creed;
+Like Christ, to visit in distress
+The widow and the fatherless;
+Not by the lures of sin beguiled,
+Not by the stains of sin defiled;
+But walking in the light of love
+To Thy Jerusalem above.
 
-Oh, let Thy light, which ne’er shall vanish,
-From earth the power of darkness banish!
-  The lurid flames of discord quell;
-That we, the thrones and people loyal,
-As brethren ’neath Thy sceptre royal,
-  In Thy great Father’s house may dwell.
+<< Christopher Wordsworth, “Father of Lights! To Thee We Pray”
 
-<< Friedrich Rückert, “He Comes, No Royal Vesture Wearing” (tr. Thomas C. Porter)
 
 ## - Twenty-Second Day of Lent
 
