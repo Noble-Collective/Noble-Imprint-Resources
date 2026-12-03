@@ -3759,7 +3759,7 @@ doth on the Lord depend.
 
 ### CONFESSIONAL INSTRUCTION
 
-#### 
+#### A Consideration of These Great and Secret Things
 
 The Son of God, our Lord Jesus Christ, who is the Image of the Eternal Father, is appointed our Mediator, Reconciler, Redeemer, Justifier, and Saviour. By the obedience and merit of Him alone, the wrath of God is pacified. And although we do not see as yet, in this our infirmity, the causes of this wonderful counsel, why mankind was to be redeemed after this sort (but we shall learn them hereafter in all eternity), yet these principles are now to be learned.
 
