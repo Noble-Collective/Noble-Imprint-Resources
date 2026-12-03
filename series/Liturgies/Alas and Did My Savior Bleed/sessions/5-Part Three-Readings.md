@@ -3029,7 +3029,49 @@ In Jesus’ kingdom live.
 
 << Johann Peter Lange, “The Lord of Life Is Risen!” (tr. Henry Harbaugh)
 
-Te Deum
+### CONFESSIONAL INSTRUCTION
+
+#### 
+
+We praise Thee, O God, we knowledge Thee to be the Lord.
+All the earth doth worship Thee, the Father everlasting.
+To Thee all Angels cry aloud, the heavens and all the powers therein.
+To Thee Cherubim and Seraphim continually do cry,
+Holy, holy, holy, Lord God of Sabaoth.
+Heaven and earth are replenished with the majesty of Thy glory.
+The glorious company of the Apostles praise Thee.
+The goodly fellowship of the Prophets praise Thee.
+The noble army of Martyrs praise Thee.
+The holy church throughout all the world doth knowledge Thee:
+The Father of an infinite majesty;
+Thy honourable, true, and only Son;
+The Holy Ghost also being the Comforter.
+Thou art the King of Glory, O Christ.
+Thou art the everlasting Son of the Father.
+When Thou tookest upon Thee to deliver man, Thou didst not abhor the virgin’s womb.
+When Thou hadst overcomed the sharpness of death, Thou didst open the kingdom of heaven to all believers.
+Thou sittest on the right hand of God, in the glory of the Father.
+We believe that Thou shalt come to be our judge.
+We therefore pray Thee, help Thy servants, whom Thou hast redeemed with Thy precious blood.
+Make them to be numbered with Thy saints, in glory everlasting.
+O Lord, save Thy people, and bless Thine heritage.
+
+Govern them and lift them up for ever.
+
+Day by day we magnify Thee,
+
+And we worship Thy name ever world without end.
+
+Vouchsafe, O Lord, to keep us this day without sin.
+
+O Lord, have mercy upon us, have mercy upon us.
+
+O Lord, let Thy mercy lighten upon us, as our trust is in Thee.
+
+O Lord, in Thee have I trusted, let me never be confounded.
+
+<< Te Deum Laudamus, The Book of Common Prayer (1549)
+
 ## - Twenty-Third Day of Lent
 
 ### SCRIPTURE READING
