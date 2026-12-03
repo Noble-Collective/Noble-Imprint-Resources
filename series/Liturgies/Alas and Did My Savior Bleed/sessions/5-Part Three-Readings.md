@@ -2856,6 +2856,89 @@ In You, O Lord, I have taken refuge; let me never be put to shame; save me by Yo
 
 << Psalm 31:1–24
 
+### DEVOTIONAL HYMN
+
+#### 
+
+##### VERSE 1
+
+A Lamb goes forth our griefs to share,
+In spirit meek and lowly;
+He deigns our sin and guilt to bear,
+This Lamb of God most holy.
+He goes His way, grows weak and faint,
+To death is led without complaint,
+His precious life to offer.
+He gladly suffers pain and death,
+And tells us with His dying breath:
+For you all this I proffer.
+
+##### VERSE 2
+
+This gentle Lamb, our dearest Friend,
+Before the world’s foundation
+Was chosen all our woes to end,
+To merit our salvation.
+Said God: My Son, the Savior be
+Of those who are condemned by Me
+Because of their transgression.
+Great is My wrath and sore their loss;
+Go, die for them upon the cross,
+Make heaven their possession.
+
+##### VERSE 3
+
+The Son replied: O Father mine,
+To suffer I am willing;
+My will is in accord with Thine,
+All righteousness fulfilling.—
+O wondrous Love, what hast Thou done!
+God offers up His only Son,
+And He to earth descendeth.
+Here, Love, Thy strength is manifest:
+He suffers death at Thy behest
+Whose word the mountains rendeth.
+
+##### VERSE 4
+
+Suspended on the tree of shame,
+He suffers mortal anguish;
+For all our sins He takes the blame,
+In grief His soul must languish.
+His sighs are proof of mortal pain,
+And opened up is ev’ry vein,
+His blood in mercy flowing.
+O gentle Lamb, what shall it be
+That I in turn may offer Thee,
+My grateful spirit showing?
+
+##### VERSE 5
+
+As long as I my breath retain,
+Thy tender love beholding,
+I faithful shall to Thee remain
+And rest in Thine enfolding.
+Thy love within my heart shall shine,
+And I shall prize that light divine
+Till death mine eyelids closeth;
+Thou shalt my very being own,
+And I shall live to Thee alone;
+My all in Thee reposeth.
+
+##### VERSE 6
+
+When I at last Thy kingdom see,
+With all its boundless treasure,
+Thy blood my purple robe shall be,
+My source of joy and pleasure.
+It shall become my royal crown
+When I before God’s throne kneel down,
+In deepest homage bending.
+Then He will place me at Thy side,
+Bedecked and jeweled as a bride,
+With angel hosts attending.
+
+<< Paul Gerhardt, “A Lamb Goes Forth Our Griefs to Share” (tr. Herman Brueckner)
 
 
 ### HISTORIC WITNESS
