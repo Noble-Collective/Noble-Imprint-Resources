@@ -3212,6 +3212,39 @@ Accordingly that which false witnesses, cruel leaders of the people, wicked prie
 
 <<  Leo the Great, _Sermons_
 
+### POETICAL VERSE
+
+#### 
+
+O Head, so full of bruises!
+Brow, that its life-blood loses!
+  Oh! great humility!
+Across His face are flying
+The shadows of the dying:
+  ’Twas suffered all for me!
+
+O Back, by scourges ploughèd!
+O Soul, by sorrow bowèd
+  Upon the accursèd tree!
+He hears the bitter scorning;
+’Tis night, without a dawning:
+  ’Twas suffered all for me!
+
+Eye, that in darkness sinketh!
+Lip, that the red cup drinketh!
+  Hands, bound to misery!
+See, from His feet forth streameth
+The fountain that redeemeth!
+  ’Twas suffered all for me!
+
+And now He speaks: oh, hearken,
+While clouds all nature darken!
+  “Lama sabachthani?”
+His head is bent, and droopeth!
+To such a death He stoopeth!
+  ’Twas suffered all for me!
+
+<< Joseph Stammers, “O Head, So Full of Bruises!”
 
 
 ### REFLECTIVE PRAYER
