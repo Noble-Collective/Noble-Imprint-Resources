@@ -3220,6 +3220,25 @@ The shadows of death are gathering round,
 
 << Frances Ridley Havergal, “Behold Your King!”
 
+### CONFESSIONAL INSTRUCTION
+
+#### 
+
+We believe, that Jesus Christ, the only Son of the eternal Father (as long before it was determined, before all beginnings), when the fulness of time was come, did take of that blessed and pure Virgin, both flesh, and all the nature of man; that He might declare to the world the secret and hid will of His Father (which will had been laid up from before all ages and generations); and that He might finish in His human body the mystery of our redemption, and might fasten our sins to the cross, and also that hand-writing which was made against us.
+
+We believe, that for our sakes He died, and was buried; descended into hell; the third day, by the power of His Godhead, returned to life, and rose again; and that the fortieth day after His resurrection, whilst His disciples beheld and looked upon Him, He ascended into heaven to fulfil all things, and did place in majesty and glory the self-same body, wherewith He was born, wherein He lived on earth, wherein He was jested at, wherein He had suffered most painful torments, and a cruel kind of death, wherein He rose again, and wherein He ascended to the right hand of the Father, above all rule, above all power, all force, all dominion, and above every name that is named, not only in this world, but also in the world to come: and that there He now sitteth, and shall sit till all things be fully perfected. And although the majesty and Godhead of Christ be everywhere abundantly dispersed, yet we believe that His body, as St. Augustine saith, “must needs be still in one place”: and that Christ hath given majesty unto His own body, but yet hath not taken away from it the nature of a body: and that we must not so affirm Christ to be God, that we deny Him to be man: and, as the martyr Vigilius saith, that “Christ hath left us, touching His human nature, but hath not left us, touching His Divine nature”: and that the same Christ, though He be absent from us, concerning His manhood, yet is ever present with us, concerning His Godhead.
+
+From that place also we believe that Christ shall come again to execute that general judgment, as well of them whom He shall find alive in the body as of them that shall be ready dead.
+
+And therefore, that our only succour and refuge is to fly to the mercy of our Father by Jesus Christ, and assuredly to persuade our minds, that He is the obtainer of forgiveness for our sins; and that, by His blood, all our spots of sin be washed clean: that He hath pacified, and set at one, all things by the blood of His cross: that He, by the same one only sacrifice, which He once offered upon the cross, hath brought to effect, and fulfilled all things: and that for that cause He said, when He gave up the Ghost, “It is finished”; as though He would signify, that the price and ransom was now fully paid for the sin of mankind.
+
+If there be any, that think this sacrifice not sufficient, let them go, in God’s name, and seek a better. We verily, because we know this to be the only sacrifice, are well content with it alone, and look for none other: and, forasmuch as it was to be offered but once, we command it not to be renewed again; and, because it was full, and perfect in all points and parts, we do not ordain, in place thereof, any continual succession of offerings.
+
+To conclude, we believe that this our selfsame flesh, wherein we live, although it die, and come to dust, yet, at the last, shall return again unto life, by the means of Christ’s Spirit, which dwelleth in us: and that then, verily, whatsoever we suffer here in the meanwhile for His sake, Christ will wipe away all tears and heaviness from our eyes; and that we through Him shall enjoy everlasting life, and shall for ever be with Him in glory: so be it.
+
+<< John Jewel, Apology of the Church of England, Articles 2, 18, 19, and 21
+
+
 ## - Twenty-Fifth Day of Lent
 
 ### SCRIPTURE READING
