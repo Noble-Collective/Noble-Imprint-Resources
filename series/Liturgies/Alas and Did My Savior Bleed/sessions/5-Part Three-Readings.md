@@ -2801,6 +2801,53 @@ God’s covenant is everlasting; once in and never out of it again; and the merc
 << Thomas Boston, _Human Nature in Its Fourfold State_
 
 
+### POETICAL VERSE
+
+#### 
+
+He comes, no royal vesture wearing,
+An humble beast the Monarch bearing;
+  Receive thy King, Jerusalem!
+Go forth with palms, His triumph showing,
+With branches green the pathway strewing,
+  And shout hosannas to His name.
+
+O Sovereign, by no host attended!
+Strong Champion, by no spear defended!
+  O Prince of Peace, and David’s Son!—
+Thy throne, from whose approach for ever
+The kings of earth Thy step would sever,
+  Is by Thee, without battle, won.
+
+Unto the empire Thou hast founded,
+Though not of earth, nor by earth bounded,
+  All earthly realms shall subject be:
+Forth into every land and nation,
+Thy servants, armed with Thy salvation,
+  March to prepare a way for Thee.
+
+And at Thy coming, clothed with power,
+The sullen storm forgets to lower,
+  And waves grow calm beneath Thy tread;
+The bonds, by man’s rebellion blighted,
+In a new covenant are united,
+  And sin and death in fetters led.
+
+O Lord of grace and truth unending,
+And love all reach of thought transcending,
+  Revisit us, so sorely tried!
+Thine Advent once again is needed,
+To form anew Thy peace, unheeded
+  By worldly haughtiness and pride.
+
+Oh, let Thy light, which ne’er shall vanish,
+From earth the power of darkness banish!
+  The lurid flames of discord quell;
+That we, the thrones and people loyal,
+As brethren ’neath Thy sceptre royal,
+  In Thy great Father’s house may dwell.
+
+<< Friedrich Rückert, “He Comes, No Royal Vesture Wearing” (tr. Thomas C. Porter)
 
 ## - Twenty-Second Day of Lent
 
