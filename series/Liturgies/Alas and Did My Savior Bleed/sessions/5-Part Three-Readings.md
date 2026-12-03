@@ -2858,11 +2858,7 @@ To Thy Jerusalem above.
 
 ### CONFESSIONAL INSTRUCTION
 
-#### 
-
-### CONFESSIONAL INSTRUCTION
-
-#### 
+#### The Mediator Between God and Man
 
 The distance between God and the creature is so great, that although reasonable creatures do owe obedience unto Him as their Creator, yet they could never have attained the reward of life but by some voluntary condescension on God’s part, which He hath been pleased to express by way of covenant. The first covenant made with man was a Covenant of Works, wherein life was promised to Adam, and in him to his posterity, upon condition of perfect and personal obedience. Man by his fall having made himself incapable of life by that covenant, the Lord was pleased to make a second, commonly called the Covenant of Grace; wherein He freely offereth unto sinners life and salvation by Jesus Christ, requiring of them faith in Him that they may be saved, and promising to give unto all those that are ordained unto life His Holy Spirit, to make them willing and able to believe. This Covenant of Grace is frequently set forth in the Scripture by the name of a Testament, in reference to the death of Jesus Christ the Testator, and to the everlasting inheritance, with all things belonging to it, therein bequeathed.
 
