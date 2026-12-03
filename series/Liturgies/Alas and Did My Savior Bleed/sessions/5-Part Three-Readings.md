@@ -2827,6 +2827,15 @@ We believe, that by that only sacrifice, which Jesus Christ offered on the cross
 
 << French Confession of Faith, Articles 13–17
 
+### REFLECTIVE PRAYER
+
+#### Wash Me in That Fountain That Was Opened
+
+This is a time of shame and sorrow with me; but help me, gracious God, that my sins may be blotted out, and that a time of refreshing may come to me from the presence of the Lord. For Thy name’s sake, O Lord, pardon my sin, for it is great; too great for any but the God of infinite goodness and love to pardon. And that Thou mayest have the glory, and my soul the blessed fruit of Thy mercy, O Lord, prepare me for it, by such a deep and serious repentance as Thy holy word requires, and such as Thy goodness in Christ Jesus will mercifully accept. What is past I cannot recall; but Thou, Lord, canst remit it, and give me grace to repent of it. O strike my rocky heart, that the tears of penitence may flow down like a river; and enable me so to humble myself for my sins, that they may be blotted out from the book of Thy remembrance. O blot them out as a morning cloud: blot them in the blood of Thy beloved Son, who came to seek and to save that which was lost; and who suffered and died once that we might not suffer and die eternally. Wash me thoroughly from my iniquity, and cleanse me from my sin; wash me in that fountain that was opened for sin and for uncleanness, even in the precious blood of that Lamb of God, that was slain to take away the sins of the world.
+
+My soul is exceeding sorrowful, even unto death; O most gracious Lord! grant that my sorrow may be a godly sorrow. Let me not merely sorrow for the bitter consequences of my sin, but for my sin itself, and for all the offences which I have ever committed against Thy divine Majesty. O blessed Jesus, who camest to call sinners to repentance, and Thyself didst hang upon the cross, and show compassion to the poor malefactor, who suffered with Thee; remember me now in my last hours, and shew mercy unto me for Thy own mercy’s sake. O Son of David, have mercy upon me. Both now and ever vouchsafe to hear me, O Christ; graciously hear me, O Lord Christ. And let Thy mercy be showed upon me, as I do put my trust in Thee; O glorify Thy mercy in my salvation, and not Thy justice in my destruction.
+
+<< Benjamin Jenks, _Prayers and Offices of Devotion_
 
 ## - Twenty-First Day of Lent
 
