@@ -2512,13 +2512,7 @@ Secondly, by the end whither they tend. For Joseph’s brethren sent him, to the
 
 << James Ussher, _A Body of Divinity, or the Sum and Substance of Christian Religion_
 
-### REFLECTIVE PRAYER
 
-#### 
-
-Grant, Almighty God, that as thou hast hitherto so kindly showed thyself to be our shepherd, and even our Father, and hast carefully provided for our safety,—O grant that we may not, by our ingratitude, deprive ourselves of thy favors, so as to provoke thine extreme vengeance ; but, on the contrary, suffer ourselves to be gently ruled by thee, and render thee due obedience ; and as thine only-begotten Son has been set over us by thee as our only true Shepherd, may we hear his voice and willingly obey him, so that we may be able to triumph with thy prophet, that thy staff is sufhcient for us, so as to enable us to walk without fear through the valley of the shadow of death, until we shall at length reach that blessed and eternal rest which has been obtained for us by the blood of thine only Son. Amen,
-
-<< John Calvin, Commentary
 
 ## - Nineteenth Day of Lent
 
