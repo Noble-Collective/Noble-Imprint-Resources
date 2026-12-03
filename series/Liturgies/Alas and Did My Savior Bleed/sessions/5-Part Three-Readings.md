@@ -2259,6 +2259,19 @@ We confess that Christ was partaker of flesh and blood, as the rest His brethren
 
 << Belgic Confession, Articles 17–21 and 37
 
+### REFLECTIVE PRAYER
+
+#### A Hearty Reliance on Thee
+
+Eternal God, Thou dost teach me, and ask of me a hearty reliance on Thee in all things. It is Thine earnest desire to be my God. As such I must regard Thee, or suffer the loss of eternal salvation. My heart shall neither build nor rely on anything else, whether it be property, honor, wisdom, power, purity, or any other creature.
+
+I thank Thee for Thine infinite mercy that Thou dost condescend to me, a lost person, in such a fatherly way. Unbidden, unsought, and undeserved by me, Thou dost offer Thyself to be my God, and wilt accept me. Thou wilt be my comfort, help, protection and strength in every time of need. Although we poor, blind creatures have sought many gods elsewhere, and would still have to seek, if Thou hadst not openly made Thyself known and presented Thyself to us as our God. Who is able forever and ever to thank Thee sufficiently for this blessing?
+
+I own and confess my great sin of ingratitude, that throughout my entire life I have so shamefully despised this precious precept and gift. I am sorry and pray for pardon because I have so grievously provoked Thine anger with my countless idolatries.
+
+I pray Thee, O my God and Lord, help me by Thy grace daily to learn and understand this commandment better, and with hearty confidence act accordingly. Guard my heart that I may no more become so forgetful and ungrateful as to seek other gods on earth, or comfort in any other creature. My own God, enable me to remain pure, graceful, and wholly Thine. Amen.
+
+<< Martin Luther, “A Simple Way to Pray”
 
 
 ## - Seventeenth Day of Lent
