@@ -2730,7 +2730,6 @@ Our joy that hath no end.
 
 << John of Damascus, “’Tis the Day of Resurrection” (tr. John Mason Neale)
 
-
 ### HISTORIC WITNESS
 
 #### He Has Changed Sunset Into Sunrise
@@ -2742,6 +2741,61 @@ Receive Christ, receive sight, receive thy light. Had the sun not been in existe
 Let us put away, then, let us put away oblivion of the truth, ignorance; and removing the darkness which obstructs, as dimness of sight, let us contemplate the only true God, first raising our voice in this hymn of praise: Hail, O light! For in us, buried in darkness, shut up in the shadow of death, light has shone forth from heaven, purer than the sun, sweeter than life here below. That light is eternal life; and whatever partakes of it lives. But night fears the light, and hiding itself in terror, gives place to the day of the Lord. Sleepless light is now over all, and the west has given credence to the east. For this was the end of the new creation. For “the Sun of Righteousness,” who drives His chariot over all, pervades equally all humanity, like “His Father, who makes His sun to rise on all men,” and distils on them the dew of the truth. He has changed sunset into sunrise, and through the cross brought death to life; and having wrenched man from destruction, He has raised him to the skies, transplanting mortality into immortality, and translating earth to heaven—He, the husbandman of God.
   
 << Clement of Alexandria, "Exhortation to the Heathen"
+
+### POETICAL VERSE
+
+#### 
+
+The Lord of life is risen!
+Sing, Easter heralds, sing!
+He burst His rocky prison:
+Wide let the triumph ring!
+Tell how the graves are quaking,
+The saints their fetters breaking:
+Sing, heralds! Jesus lives!
+
+In death no longer lying,
+He rose, the Prince, to-day,—
+Life of the dead and dying,
+He triumphed o’er decay.
+The Lord of life is risen:
+In ruin lies death’s prison,
+Its keeper bound in chains.
+
+We hear in Thy blest greeting,
+Salvation’s work is done!
+We worship Thee, repeating,—
+Life for the dead is won!
+O Head of all believing!
+O Joy of all the grieving!
+Unite us, Lord, to Thee.
+
+Here at Thy tomb, O Jesus,
+How sweet the morning’s breath!
+We hear in all the breezes,—
+Where is thy sting, O Death?
+Dark hell flies in commotion:
+While, far o’er earth and ocean,
+Loud hallelujahs ring!
+
+Oh, publish this salvation,
+Ye heralds, through the earth!
+To every buried nation
+Proclaim the day of birth!
+Till, rising from their slumbers,
+The countless heathen numbers
+Shall hail the risen light.
+
+Hail, hail, our Jesus risen!
+Sing, ransomed brethren, sing!
+Through death’s dark, gloomy prison
+Let Easter chorals ring;
+Haste, haste, ye captive legions!
+Come forth from sin’s dark regions;
+In Jesus’ kingdom live.
+
+<< Johann Peter Lange, “The Lord of Life Is Risen!” (tr. Henry Harbaugh)
+
 
 ## - Twenty-Third Day of Lent
 
