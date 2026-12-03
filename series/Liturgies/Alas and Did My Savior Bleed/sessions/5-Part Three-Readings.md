@@ -2512,6 +2512,43 @@ Secondly, by the end whither they tend. For Joseph’s brethren sent him, to the
 
 << James Ussher, _A Body of Divinity, or the Sum and Substance of Christian Religion_
 
+### REFLECTIVE PRAYER
+
+#### 
+
+Lord, we come to Thee as a Father, by Jesus Christ the Mediator, and earnestly desire by repentance and faith to turn from the world and the flesh to God, in Jesus Christ, as our ruler and portion. We are sorry that we have offended Thee, we are ashamed to think of our treacherous and ungrateful carriage towards Thee. We desire that we may have no more to do with sin, and pray as earnestly that the power of sin may be broken in us, as that the guilt of sin may be removed from us: And we rely only upon the righteousness of Jesus Christ, and upon the merit of His death, for the procuring of Thy favour. O look upon us in Him, and for His sake receive us graciously; heal our backslidings, and love us freely, and let not our iniquity be our ruin.
+
+We beg, that being justified by faith, we may have peace with God through our Lord Jesus Christ, whom God hath set forth to be a propitiation for sin, that He may be just, and the justifier of them which believe in Jesus. Through Him who was made sin for us, though He knew no sin, let us, who know no righteousness of our own, be accepted as righteous.
+
+And the God of peace sanctify us wholly, begin and carry on that good work in our souls, renew us in the spirit of our minds, and make us in every thing such as Thou wouldest have us to be. Set up Thy throne in our hearts, write Thy law there, plant Thy fear there, and fill us with all the graces of Thy Spirit, that we may be fruitful in the fruits of righteousness, to the glory and the praise of God.
+
+Mortify our pride, and clothe us with humility, mortify our passion, and put upon us the ornament of a meek and quiet spirit, which is in the sight of God of great price. Save us from the power of a vain mind
+
+ and let Thy grace be mighty in us to make us serious and sober-minded. Let the flesh be crucified in us, with all its affections and lusts, and give us grace to keep under our body, and to bring it into subjection to the laws of religion and right reason, and always to possess our vessel in sanctification and honour.
+
+Let the love of the world be rooted out of us, and that covetousness which is idolatry: and let the love of God in Christ be rooted in us. Shed abroad that love in our hearts by the Holy Ghost, and give us to love Thee the Lord our God with all our heart, and soul, and mind, and might; and to do all we do in religion from a principle of love to Thee.
+
+Mortify in us all envy, hatred, malice, and uncharitableness: pluck up these roots of bitterness out of our minds, and give us grace to love one another with a pure heart fervently, as becomes the followers of the Lord Jesus, who has given us this as His new commandment. O that brotherly love may continue among us, love without dissimulation.
+
+We pray Thee rectify all our mistakes; if in any thing we be in an error, discover it to us, and let the Spirit of truth lead us into all truth, the truth as it is in Jesus, the truth which is according to godliness, and give us that good understanding which they have that do Thy commandments; let our love and all good affections abound in us yet more and more in knowledge and in all judgement.
+
+Convince us, we pray Thee, of the vanity of this world, and its utter insufficiency to make us happy, that we may never set our hearts upon it, nor raise our expectation from it: and convince us of the vileness of sin, and its certain tendency to make us miserable, that we may hate it, and dread it and every thing that looks like it, or leads to it.
+
+Convince us we pray Thee, of the worth of our own souls, and the weight of eternity, and the awfulness of that everlasting state which we are standing upon the
+
+ brink of, and make us diligent and serious in our preparation for it, labouring less for the meat that perisheth, and more for that which endures to eternal life, as those who have set their affections on things above, and not on things that are on the earth, which are trifling and transitory.
+
+O that time and the things of time may be as nothing to us in comparison with eternity, and the things of eternity; that eternity may be much upon our heart, and ever in our eye; that we may be governed by that faith which is the substance of things hoped for, and the evidence of things not seen; looking continually at the things that are not seen, that are eternal.
+
+Give us grace, we pray Thee, to look up to the other world with such a holy concern, as that we may look down upon this world with a holy contempt and indifferency, as those that must be here but a very little while, and must be somewhere for ever; that we may rejoice as though we rejoiced not, and weep as though we wept not, and buy as though we possessed not, and may use this world as not abusing it, because the fashion of this world passeth away, and we are passing away with it.
+
+O let Thy grace be mighty in us, and sufficient for us, to prepare us for that great change which will come certainly and shortly, and may come very suddenly, which will remove us from a world of sense to a world of spirits; from our state of trial and probation to that of recompence and retribution; and to make us meet for the inheritance of the saints in light; that when we fail, we may be received into everlasting habitations.
+
+Prepare us, we beseech Thee, for whatever we may meet with betwixt us and the grave: We know not what is before us, and therefore know not what particular provision to make; but Thou dost, and therefore we beg of Thee to fit us by Thy grace for all the services and all the sufferings which Thou shalt at any time call us out to: and arm us against every temptation
+
+ which we may at any time be assaulted with, that we may at all times and in all conditions glorify God, keep a good conscience, and be found in the way of our duty, and may keep up our hope and joy in Christ, and a believing prospect of eternal life, and then welcome the holy will of God.
+
+<< Matthew Henry, _A Method for Prayer_
 
 
 ## - Nineteenth Day of Lent
