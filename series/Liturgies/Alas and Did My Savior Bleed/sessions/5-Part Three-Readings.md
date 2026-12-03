@@ -3571,7 +3571,7 @@ Christ as mediator and king of his church, was fully furnished with all things n
 
 ### POETICAL VERSE
 
-#### 
+#### With Gifts and Grace for Rebel Men
 
 Lord, when Thou didst ascend on high,
 Ten thousand angels filled the sky;
