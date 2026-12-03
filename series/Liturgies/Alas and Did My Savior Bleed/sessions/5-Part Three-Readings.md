@@ -2693,7 +2693,7 @@ Preserve me, O God, for in You I take refuge. I said to the Lord, “You are my 
 
 ### DEVOTIONAL HYMN
 
-#### 
+#### Raise the Victor Strain
 
 ##### VERSE 1
 
