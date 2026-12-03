@@ -2744,7 +2744,7 @@ Let us put away, then, let us put away oblivion of the truth, ignorance; and rem
 
 ### POETICAL VERSE
 
-#### 
+#### He Triumphed O’er Decay
 
 The Lord of life is risen!
 Sing, Easter heralds, sing!
