@@ -2810,7 +2810,6 @@ The shadows of death are gathering round,
 
 << Frances Ridley Havergal, “Behold Your King!”
 
-
 ## - Twenty-Fifth Day of Lent
 
 ### SCRIPTURE READING
