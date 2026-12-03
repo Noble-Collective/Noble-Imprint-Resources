@@ -3258,7 +3258,7 @@ Unbelief is a wrath-procuring sin. He that believeth not on the Son, the wrath o
 
 ### REFLECTIVE PRAYER
 
-#### 
+#### A Treacherous Heart Within
 
 O blessed Jesus! the hope of the Gentiles, the salvation of the ends of the earth, the great Messiah, the promised Saviour, who doth answer these glorious titles in their utmost signification, to Thee, my certain, my experienced refuge, I fly: O Son of God, hear me; O Lamb of God, who takest away the sins of the world, have mercy on me. Oh! come with Thy reviving light, and dispel the darkness that beclouds my soul; break in like the sun after a melancholy night. One beam of Thine would melt this frozen, this obdurate heart, and kindle in my soul the spark of holy love; breathe upon my cold affections, and raise them to a sacred flame.
 
