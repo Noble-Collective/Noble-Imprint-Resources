@@ -2866,6 +2866,19 @@ It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, His
 
 << Savoy Declaration, Chapter VII, "Of God's Covenant with Man" Chapter VIII, “Of Christ the Mediator”
 
+### CONFESSIONAL INSTRUCTION
+
+#### 
+
+And though man by this fault was adjudged to damnation, and had incurred most just wrath, yet God the Father never ceased to have a care over him; the which is manifested by the first promises, by the whole law (which as it is holy, and good, teaching us the will of God, righteousness, and truth, so doth it work anger, and stir up, not extinguish, sins in us, not through its own fault, but by ours), and by Christ, ordained and exhibited for this purpose.
+
+This Christ, the true Son of God, being true God and true man, was made our brother, when, according to the time appointed, He had taken upon Him whole man (that is, consisting of soul and body), and in one indivisible person united two natures (yet were not these natures confounded), that He might restore us, being dead, to life, and make us fellow-heirs with Himself. He, taking flesh of the most pure Virgin Mary, the Holy Ghost working together, flesh (I say) sacred by the union of the Godhead, and like unto ours in all things, sin only excepted (because it behoved our sacrifice to be unspotted), gave the same flesh to death, for the purgation of all sin.
+
+The same Christ, as He is to us the full and perfect hope and trust of our immortality, so He placed His flesh, being raised up from death into heaven, at the right hand of His Almighty Father. This Conqueror, having triumphed over death, sin, and all the infernal devils, sitting as our Captain, Head, and chief High Priest, doth defend and plead our cause continually, till He do reform us to that image after which we were created, and bring us to the fruition of life everlasting. And we look for Him to come in the end of the world, a true and upright Judge, and to give sentence upon all flesh (being first raised up to that judgment), and to advance the godly above the sky, and to condemn the wicked, both in soul and body, to eternal destruction.
+
+Who, as He is the only Mediator, Intercessor, sacrifice, and also our High Priest, Lord, and King; so we do acknowledge, and with the whole heart believe, that He alone is our atonement, redemption, sanctification, expiation, wisdom, protection, and deliverance: simply herein rejecting all means of our life and salvation, beside this Christ alone.
+
+<< First Helvetic Confession, Articles 10–11, “Of Jesus Christ, and Those Benefits Which We Reap by Him”
 
 
 ## - Twenty-Second Day of Lent
