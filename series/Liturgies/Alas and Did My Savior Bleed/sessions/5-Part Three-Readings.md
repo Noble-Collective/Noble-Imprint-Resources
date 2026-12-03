@@ -2866,6 +2866,8 @@ It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, His
 
 << Savoy Declaration, Chapter VII, "Of God's Covenant with Man" Chapter VIII, “Of Christ the Mediator”
 
+
+
 ## - Twenty-Second Day of Lent
 
 ### SCRIPTURE READING
