@@ -3757,6 +3757,17 @@ doth on the Lord depend.
 
 << The Scottish Psalter (1650), Psalm 31
 
+### CONFESSIONAL INSTRUCTION
+
+#### 
+
+The Son of God, our Lord Jesus Christ, who is the Image of the Eternal Father, is appointed our Mediator, Reconciler, Redeemer, Justifier, and Saviour. By the obedience and merit of Him alone, the wrath of God is pacified. And although we do not see as yet, in this our infirmity, the causes of this wonderful counsel, why mankind was to be redeemed after this sort (but we shall learn them hereafter in all eternity), yet these principles are now to be learned.
+
+In this sacrifice, there are to be seen, justice in the wrath of God against sin, infinite mercy towards us, and love in His Son towards mankind. The severity of His justice was so great, that there could be no reconciliation, before the punishment was accomplished. His mercy was so great, that His Son was given for us. There was so great love in the Son towards us, that He derived unto Himself this true and exceeding great anger. O Son of God, kindle in our hearts, by Thy Holy Spirit, a consideration of these great and secret things, that, by the knowledge of this true wrath, we may be sore afraid, and that again, by true comfort, we may be lifted up, that we may praise Thee for ever.
+
+<< Saxon Confession, Article 3
+
+
 ## - Twenty-Eighth Day of Lent
 
 ### SCRIPTURE READING
