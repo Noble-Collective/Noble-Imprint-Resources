@@ -2858,7 +2858,7 @@ In You, O Lord, I have taken refuge; let me never be put to shame; save me by Yo
 
 ### DEVOTIONAL HYMN
 
-#### 
+#### Tells Us With His Dying Breath
 
 ##### VERSE 1
 
