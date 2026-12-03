@@ -2243,6 +2243,33 @@ Such a conjunction of infinite highness and low condescension, in the same perso
 << Jonathan Edwards, “The Excellency of Christ”
 
 
+### POETICAL VERSE
+
+#### He Was a Lamb, Yet Lion Too
+
+He’s humble; and that humbleness will show
+By th’ emblem: nature plants the olive low.
+But as presaging that from hence should be
+The starting of a great ascension, she
+Set those upon a hill, as if she meant
+They should have theirs where He had His ascent.
+
+He’s a King, and His majesty will show
+By th’ emblem: oil anoints the royal brow.
+Not liquors, unguents, nor rich palms we try,
+But oil; for oil denoteth sovereignty.
+Blended with other liquors it will move
+In an ambition till it flows above.
+
+In the compounding of a majesty,
+A chief ingredient is humility.
+The heightened spirits would be too elate
+If humbleness should not attemper state.
+In Him like friended elements they do
+Commix; He was a Lamb, yet Lion too.
+
+<< Francis Quarles, “The Mount of Olives”
+
 ### REFLECTIVE PRAYER
 
 #### Enter Into My Soul With Triumph
