@@ -2349,7 +2349,7 @@ When the Spirit is teaching, he gives a full look at Christ—a look to him alon
 
 ### POETICAL VERSE
 
-#### 
+#### O Savior, as Thou Hang’st Upon the Tree
 
 Let man’s soul be a sphere, and then in this
 The intelligence that moves, devotion is;
