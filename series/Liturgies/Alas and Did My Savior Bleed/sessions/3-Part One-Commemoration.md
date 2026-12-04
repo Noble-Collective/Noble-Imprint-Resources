@@ -226,7 +226,7 @@ Thy glory now to see,
 Beside thy cross expiring,  
 I’d breathe my soul to thee.
 
-Paul Gerhardt, “O Sacred Head, Now Wounded!”
+<< Paul Gerhardt, “O Sacred Head, Now Wounded!”
 
 ### “Alas! and Did My Savior Bleed?”
 #### VERSE 1
@@ -278,25 +278,36 @@ And ever faithful be;
 And when thou sittest on thy throne.  
 O Lord, remember me.
 
-Isaac Watts, “Alas! and Did My Savior Bleed?”
+<< Isaac Watts, “Alas! and Did My Savior Bleed?”
 
-#### VER 1
-1 Just as I am, without one plea,  
-but that thy blood was shed for me,  
-and that thou bidd'st me come to thee,  
+
+### Just as I am,
+#### VERSE 1
+
+Just as I am, without one plea,  
+But that thy blood was shed for me,  
+And that thou bidd'st me come to thee,  
 O Lamb of God, I come, I come.  
 
-2 Just as I am, and waiting not  
-to rid my soul of one dark blot,  
-to thee, whose blood can cleanse each spot,  
+#### VERSE 2
+
+Just as I am, and waiting not  
+To rid my soul of one dark blot,  
+To thee, whose blood can cleanse each spot,  
 O Lamb of God, I come, I come.  
 
-3 Just as I am, though tossed about  
-with many a conflict, many a doubt,  
-fightings and fears within, without,  
+#### VERSE 3
+
+Just as I am, though tossed about  
+With many a conflict, many a doubt,  
+Fightings and fears within, without,  
 O Lamb of God, I come, I come.  
 
-4 Just as I am, thou wilt receive,  
-wilt welcome, pardon, cleanse, relieve;  
-because thy promise I believe,  
+#### VERSE 4
+
+Just as I am, thou wilt receive,  
+Wilt welcome, pardon, cleanse, relieve;  
+Because thy promise I believe,  
 O Lamb of God, I come, I come.
+
+<< Charlotte Elliott, "Just As I Am"
