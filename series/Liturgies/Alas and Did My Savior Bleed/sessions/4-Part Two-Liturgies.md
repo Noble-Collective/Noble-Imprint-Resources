@@ -2,8 +2,17 @@
 
 ## Week One: Foreshadowings
 
+<!-- Theme: Victory and rescue (Saturday: Genesis 14) · Parable: Luke 14:15–24 · Gospel narrative: Mark 5:1–20 -->
+
 ### LENT PRELUDE
 
+> Scripture epigraph [no more than 30 words]
+
+<< Book 0:0–0
+
+> Historic quote [no more than 90 words]
+
+<< Author, _Book Title_
 
 The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse, condemnation, and corruption. Since then, sorrow, sadness, and grief have tormented God’s good creation. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Paradise will be regained. The world will be reclaimed. Goodness will be restored. And condemned sinners will experience gracious emancipation. In the end, all that is wrong will be set right. Even before the foundations of the world were laid, God had orchestrated such a promised plan—to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. The spectacular goodness of God in creation is only magnified as we consider his unmerited favor in salvation. During Lent, we remember how sin has deeply marred and painfully ruined all that God has made. But our sober reflections of this catastrophic fall are met with a steel hope in God’s deliverance—a deliverance foreshadowed by saints of old, whose true and timeless stories prefigure and intimate the full and final relief that God’s one and only Son could exclusively bring.
 
@@ -19,6 +28,10 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 
 ##### READER
 
+When one of those reclining with Him heard this, he said to Jesus, “Blessed is everyone who will eat at the feast in the kingdom of God.” But Jesus replied, “A certain man prepared a great banquet and invited many guests. When it was time for the banquet, he sent his servant to tell those who had been invited, ‘Come, for everything is now ready.’ But one after another they all began to make excuses. The first one said, ‘I have bought a field, and I need to go see it. Please excuse me.’ Another said, ‘I have bought five yoke of oxen, and I am going to try them out. Please excuse me.’ Still another said, ‘I have married a wife, so I cannot come.’ The servant returned and reported all this to his master. Then the owner of the house became angry and said to his servant, ‘Go out quickly into the streets and alleys of the city, and bring in the poor, the crippled, the blind, and the lame.’ ‘Sir,’ the servant replied, ‘what you ordered has been done, and there is still room.’ So the master told his servant, ‘Go out to the highways and hedges and compel them to come in, so that my house will be full. For I tell you, not one of those men who were invited will taste my banquet.’”
+
+<< Luke 14:15–24
+
 ### SACRED SONG
 
 #### 
@@ -26,6 +39,16 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 ##### VERSE 1
 
 ##### VERSE 2
+
+### GOSPEL NARRATIVE
+
+#### 
+
+##### READER
+
+On the other side of the sea, they arrived in the region of the Gerasenes. As soon as Jesus got out of the boat, He was met by a man with an unclean spirit, who was coming from the tombs. This man had been living in the tombs and could no longer be restrained, even with chains. Though he was often bound with chains and shackles, he had broken the chains and shattered the shackles. Now there was no one with the strength to subdue him. Night and day in the tombs and in the mountains he kept crying out and cutting himself with stones. When the man saw Jesus from a distance, he ran and fell on his knees before Him. And he shouted in a loud voice, “What do You want with me, Jesus, Son of the Most High God? I beg You before God not to torture me!” For Jesus had already declared, “Come out of this man, you unclean spirit!” “What is your name?” Jesus asked. “My name is Legion,” he replied, “for we are many.” And he begged Jesus repeatedly not to send them out of that region. There on the nearby hillside a large herd of pigs was feeding. So the demons begged Jesus, “Send us to the pigs, so that we may enter them.” He gave them permission, and the unclean spirits came out and went into the pigs, and the herd of about two thousand rushed down the steep bank into the sea and drowned in the water. Those tending the pigs ran off and reported this in the town and countryside, and the people went out to see what had happened. When they came to Jesus, they saw the man who had been possessed by the legion of demons sitting there, clothed and in his right mind; and they were afraid. Those who had seen it described what had happened to the demon-possessed man and also to the pigs. And the people began to beg Jesus to leave their region. As He was getting into the boat, the man who had been possessed by the demons begged to go with Him. But Jesus would not allow him. “Go home to your own people,” He said, “and tell them how much the Lord has done for you, and what mercy He has shown you.” So the man went away and began to proclaim throughout the Decapolis how much Jesus had done for him. And everyone was amazed.
+
+<< Mark 5:1–20
 
 ### COMMUNITY DECLARATION
 
@@ -51,12 +74,13 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 
 ##### LEADER
 
-
-
 ## Week Two: Offerings
 
+<!-- Theme: Pardon (Saturday: Leviticus 16) · Parable: Luke 15:11–32 · Gospel narrative: Mark 2:1–12 -->
+
 ### LENT PRELUDE
-The Deliverer will come from Zion; He will remove godlessness from Jacob. And this is My covenant with them when I take away their sins.
+
+> The Deliverer will come from Zion; He will remove godlessness from Jacob. And this is My covenant with them when I take away their sins.
 
 << Romans 11:26–27
 
@@ -70,18 +94,21 @@ There must be an offering for sin—payment for human rebellion, substitution, g
 
 During Lent, we remember how payment for sin.
 
-
 ### LENT PREAMBLE
 
 #### 
 
 ##### LEADER
 
-### FIGURES AND FULFILLMENTS
+### OFFERINGS AND FULFILLMENTS
 
 #### 
 
 ##### READER
+
+Then Jesus said, “There was a man who had two sons. The younger son said to him, ‘Father, give me my share of the estate.’ So he divided his property between them. After a few days, the younger son got everything together and journeyed to a distant country, where he squandered his wealth in wild living. After he had spent all he had, a severe famine swept through that country, and he began to be in need. So he went and hired himself out to a citizen of that country, who sent him into his fields to feed the pigs. He longed to fill his belly with the pods the pigs were eating, but no one would give him a thing. Finally he came to his senses and said, ‘How many of my father’s hired servants have plenty of food, but here I am, starving to death! I will get up and go back to my father and say to him, “Father, I have sinned against heaven and against you. I am no longer worthy to be called your son. Make me like one of your hired servants.”’ So he got up and went to his father. But while he was still in the distance, his father saw him and was filled with compassion. He ran to his son, embraced him, and kissed him. The son declared, ‘Father, I have sinned against heaven and against you. I am no longer worthy to be called your son.’ But the father said to his servants, ‘Quick! Bring the best robe and put it on him. Put a ring on his finger and sandals on his feet. Bring the fattened calf and kill it. Let us feast and celebrate. For this son of mine was dead and is alive again! He was lost and is found!’ So they began to celebrate. Meanwhile the older son was in the field, and as he approached the house, he heard music and dancing. So he called one of the servants and asked what was going on. ‘Your brother has returned,’ he said, ‘and your father has killed the fattened calf, because he has him back safe and sound.’ The older son became angry and refused to go in. So his father came out and pleaded with him. But he answered his father, ‘Look, all these years I have served you and never disobeyed a commandment of yours. Yet you never gave me even a young goat so I could celebrate with my friends. But when this son of yours returns from squandering your wealth with prostitutes, you kill the fattened calf for him!’ ‘Son, you are always with me,’ the father said, ‘and all that is mine is yours. But it was fitting to celebrate and be glad, because this brother of yours was dead and is alive again; he was lost and is found.’”
+
+<< Luke 15:11–32
 
 ### SACRED SONG
 
@@ -90,6 +117,16 @@ During Lent, we remember how payment for sin.
 ##### VERSE 1
 
 ##### VERSE 2
+
+### GOSPEL NARRATIVE
+
+#### 
+
+##### READER
+
+A few days later Jesus went back to Capernaum. And when the people heard that He was home, they gathered in such large numbers that there was no more room, not even outside the door, as Jesus spoke the word to them. Then a paralytic was brought to Him, carried by four men. Since they were unable to get to Jesus through the crowd, they uncovered the roof above Him, made an opening, and lowered the paralytic on his mat. When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.” But some of the scribes were sitting there and thinking in their hearts, “Why does this man speak like this? He is blaspheming! Who can forgive sins but God alone?” At once Jesus knew in His spirit that they were thinking this way within themselves. “Why are you thinking these things in your hearts?” He asked. “Which is easier: to say to a paralytic, ‘Your sins are forgiven,’ or to say, ‘Get up, pick up your mat, and walk’? But so that you may know that the Son of Man has authority on earth to forgive sins...” He said to the paralytic, “I tell you, get up, pick up your mat, and go home.” And immediately the man got up, picked up his mat, and walked out in front of them all. As a result, they were all astounded and glorified God, saying, “We have never seen anything like this!”
+
+<< Mark 2:1–12
 
 ### COMMUNITY DECLARATION
 
@@ -115,8 +152,21 @@ During Lent, we remember how payment for sin.
 
 ##### LEADER
 
-
 ## Week Three: Foretellings
+
+<!-- Theme: Relationship and covenant (Saturday: Jeremiah 31:31–40) · Parable: Luke 13:22–30 · Gospel narrative: Mark 7:24–30 -->
+
+### LENT PRELUDE
+
+> Scripture epigraph [no more than 30 words]
+
+<< Book 0:0–0
+
+> Historic quote [no more than 90 words]
+
+<< Author, _Book Title_
+
+Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310 words.
 
 ### LENT PREAMBLE
 
@@ -124,11 +174,15 @@ During Lent, we remember how payment for sin.
 
 ##### LEADER
 
-### FIGURES AND FULFILLMENTS
+### FORETELLINGS AND FULFILLMENTS
 
 #### 
 
 ##### READER
+
+Then Jesus traveled throughout the towns and villages, teaching as He made His way toward Jerusalem. “Lord,” someone asked Him, “will only a few people be saved?” Jesus answered, “Make every effort to enter through the narrow door. For many, I tell you, will try to enter and will not be able. After the master of the house gets up and shuts the door, you will stand outside knocking and saying, ‘Lord, open the door for us.’ But he will reply, ‘I do not know where you are from.’ Then you will say, ‘We ate and drank with you, and you taught in our streets.’ And he will answer, ‘I tell you, I do not know where you are from. Depart from me, all you evildoers.’ There will be weeping and gnashing of teeth when you see Abraham, Isaac, Jacob, and all the prophets in the kingdom of God, but you yourselves are thrown out. People will come from east and west and north and south, and will recline at the table in the kingdom of God. And indeed, some who are last will be first, and some who are first will be last.”
+
+<< Luke 13:22–30
 
 ### SACRED SONG
 
@@ -137,6 +191,16 @@ During Lent, we remember how payment for sin.
 ##### VERSE 1
 
 ##### VERSE 2
+
+### GOSPEL NARRATIVE
+
+#### 
+
+##### READER
+
+Jesus left that place and went to the region of Tyre. Not wanting anyone to know He was there, He entered a house, but was unable to escape their notice. Instead, a woman whose little daughter had an unclean spirit soon heard about Jesus, and she came and fell at His feet. Now she was a Greek woman of Syrophoenician origin, and she kept asking Jesus to drive the demon out of her daughter. “First let the children have their fill,” He said. “For it is not right to take the children’s bread and toss it to the dogs.” “Yes, Lord,” she replied, “even the dogs under the table eat the children’s crumbs.” Then Jesus told her, “Because of this answer, you may go. The demon has left your daughter.” And she went home and found her child lying on the bed, and the demon was gone.
+
+<< Mark 7:24–30
 
 ### COMMUNITY DECLARATION
 
@@ -164,17 +228,35 @@ During Lent, we remember how payment for sin.
 
 ## Week Four: Longings
 
+<!-- Theme: Honor and exaltation (Saturday: Psalm 68) · Parable: Luke 14:7–14 · Gospel narrative: Mark 10:35–45 -->
+
+### LENT PRELUDE
+
+> Scripture epigraph [no more than 30 words]
+
+<< Book 0:0–0
+
+> Historic quote [no more than 90 words]
+
+<< Author, _Book Title_
+
+Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310 words.
+
 ### LENT PREAMBLE
 
 #### 
 
 ##### LEADER
 
-### FIGURES AND FULFILLMENTS
+### LONGINGS AND FULFILLMENTS
 
 #### 
 
 ##### READER
+
+When Jesus noticed how the guests chose the places of honor, He told them a parable: “When you are invited to a wedding banquet, do not sit in the place of honor, in case someone more distinguished than you has been invited. Then the host who invited both of you will come and tell you, ‘Give this man your seat.’ And in humiliation, you will have to take the last place. But when you are invited, go and sit in the last place, so that your host will come and tell you, ‘Friend, move up to a better place.’ Then you will be honored in front of everyone at the table with you. For everyone who exalts himself will be humbled, and the one who humbles himself will be exalted.” Then Jesus said to the man who had invited Him, “When you host a dinner or a banquet, do not invite your friends or brothers or relatives or rich neighbors. Otherwise, they may invite you in return, and you will be repaid. But when you host a banquet, invite the poor, the crippled, the lame, and the blind, and you will be blessed. Since they cannot repay you, you will be repaid at the resurrection of the righteous.”
+
+<< Luke 14:7–14
 
 ### SACRED SONG
 
@@ -183,6 +265,16 @@ During Lent, we remember how payment for sin.
 ##### VERSE 1
 
 ##### VERSE 2
+
+### GOSPEL NARRATIVE
+
+#### 
+
+##### READER
+
+Then James and John, the sons of Zebedee, came to Jesus and declared, “Teacher, we want You to do for us whatever we ask.” “What do you want Me to do for you?” He inquired. They answered, “Grant that one of us may sit at Your right hand and the other at Your left in Your glory.” “You do not know what you are asking,” Jesus replied. “Can you drink the cup I will drink, or be baptized with the baptism I will undergo?” “We can,” the brothers answered. “You will drink the cup that I drink,” Jesus said, “and you will be baptized with the baptism that I undergo. But to sit at My right or left is not Mine to grant. These seats belong to those for whom they have been prepared.” When the ten heard about this, they became indignant with James and John. So Jesus called them together and said, “You know that those regarded as rulers of the Gentiles lord it over them, and their superiors exercise authority over them. But it shall not be this way among you. Instead, whoever wants to become great among you must be your servant, and whoever wants to be first must be the slave of all. For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”
+
+<< Mark 10:35–45
 
 ### COMMUNITY DECLARATION
 
@@ -210,6 +302,8 @@ During Lent, we remember how payment for sin.
 
 ## Week Five: Teachings
 
+<!-- Theme: Salvation (Saturday: Ephesians 2) · Parable: Luke 16:19–31 · Gospel narrative: Luke 19:1–10 -->
+
 ### LENT PRELUDE
 
 > Scripture epigraph [no more than 30 words]
@@ -220,10 +314,7 @@ During Lent, we remember how payment for sin.
 
 << Hugh of St. Victor, _Explanation of the Rule of St. Augustine_
 
-
 Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310 words.
-
-
 
 ### LENT PREAMBLE
 
@@ -231,11 +322,15 @@ Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310
 
 ##### LEADER
 
-### FIGURES AND FULFILLMENTS
+### TEACHINGS AND FULFILLMENTS
 
 #### 
 
 ##### READER
+
+“Now there was a rich man dressed in purple and fine linen, who lived each day in joyous splendor. And a beggar named Lazarus lay at his gate, covered with sores and longing to be fed with the crumbs that fell from the rich man’s table. Even the dogs came and licked his sores. One day the beggar died and was carried by the angels to Abraham’s side. And the rich man also died and was buried. In Hades, where he was in torment, he looked up and saw Abraham from afar, with Lazarus by his side. So he cried out, ‘Father Abraham, have mercy on me and send Lazarus to dip the tip of his finger in water and cool my tongue. For I am in agony in this fire.’ But Abraham answered, ‘Child, remember that during your lifetime you received your good things, while Lazarus received bad things. But now he is comforted here, while you are in agony. And besides all this, a great chasm has been fixed between us and you, so that even those who wish cannot cross from here to you, nor can anyone cross from there to us.’ ‘Then I beg you, father,’ he said, ‘send Lazarus to my father’s house, for I have five brothers. Let him warn them, so that they will not also end up in this place of torment.’ But Abraham replied, ‘They have Moses and the Prophets; let your brothers listen to them.’ ‘No, father Abraham,’ he said, ‘but if someone is sent to them from the dead, they will repent.’ Then Abraham said to him, ‘If they do not listen to Moses and the Prophets, they will not be persuaded even if someone rises from the dead.’”
+
+<< Luke 16:19–31
 
 ### SACRED SONG
 
@@ -244,6 +339,16 @@ Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310
 ##### VERSE 1
 
 ##### VERSE 2
+
+### GOSPEL NARRATIVE
+
+#### 
+
+##### READER
+
+Then Jesus entered Jericho and was passing through. And there was a man named Zacchaeus, a chief tax collector, who was very wealthy. He was trying to see who Jesus was, but could not see over the crowd because he was small in stature. So he ran on ahead and climbed a sycamore tree to see Him, since Jesus was about to pass that way. When Jesus came to that place, He looked up and said, “Zacchaeus, hurry down, for I must stay at your house today.” So Zacchaeus hurried down and welcomed Him joyfully. And all who saw this began to grumble, saying, “He has gone to be the guest of a sinful man!” But Zacchaeus stood up and said to the Lord, “Look, Lord, half of my possessions I give to the poor, and if I have cheated anyone, I will repay it fourfold.” Jesus said to him, “Today salvation has come to this house, because this man too is a son of Abraham. For the Son of Man came to seek and to save the lost.”
+
+<< Luke 19:1–10
 
 ### COMMUNITY DECLARATION
 
@@ -271,6 +376,8 @@ Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310
 
 ## Week Six: Festivals
 
+<!-- Theme: Love and belonging (Saturday: John 13:1–35) · Parable: Matthew 22:1–14 · Gospel narrative: Mark 3:31–35 -->
+
 ### LENT PRELUDE
 
 > Scripture epigraph [no more than 30 words]
@@ -289,11 +396,15 @@ Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310
 
 ##### LEADER
 
-### FIGURES AND FULFILLMENTS
+### FESTIVALS AND FULFILLMENTS
 
 #### 
 
 ##### READER
+
+Once again, Jesus spoke to them in parables: “The kingdom of heaven is like a king who prepared a wedding banquet for his son. He sent his servants to call those he had invited to the banquet, but they refused to come. Again, he sent other servants and said, ‘Tell those who have been invited that I have prepared my dinner. My oxen and fattened cattle have been killed, and everything is ready. Come to the wedding banquet.’ But they paid no attention and went away, one to his field, another to his business. The rest seized his servants, mistreated them, and killed them. The king was enraged, and he sent his troops to destroy those murderers and burn their city. Then he said to his servants, ‘The wedding banquet is ready, but those I invited were not worthy. Go therefore to the crossroads and invite to the banquet as many as you can find.’ So the servants went out into the streets and gathered everyone they could find, both evil and good, and the wedding hall was filled with guests. But when the king came in to see the guests, he spotted a man who was not dressed in wedding clothes. ‘Friend,’ he asked, ‘how did you get in here without wedding clothes?’ But the man was speechless. Then the king told the servants, ‘Tie him hand and foot, and throw him into the outer darkness, where there will be weeping and gnashing of teeth.’ For many are called, but few are chosen.”
+
+<< Matthew 22:1–14
 
 ### SACRED SONG
 
@@ -302,6 +413,16 @@ Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310
 ##### VERSE 1
 
 ##### VERSE 2
+
+### GOSPEL NARRATIVE
+
+#### 
+
+##### READER
+
+Then Jesus’ mother and brothers came and stood outside. They sent someone in to summon Him, and a crowd was sitting around Him. “Look,” He was told, “Your mother and brothers are outside, asking for You.” But Jesus replied, “Who are My mother and My brothers?” Looking at those seated in a circle around Him, He said, “Here are My mother and My brothers! For whoever does the will of God is My brother and sister and mother.”
+
+<< Mark 3:31–35
 
 ### COMMUNITY DECLARATION
 
@@ -326,6 +447,8 @@ Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310
 #### 
 
 ##### LEADER
+
+# NOTES (TO BE REMOVED LATER)
 
 Leviticus 23
 
