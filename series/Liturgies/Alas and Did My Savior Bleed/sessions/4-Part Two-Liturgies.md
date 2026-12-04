@@ -327,6 +327,9 @@ Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310
 
 ##### LEADER
 
-
-
+Leviticus 23
+John 2:1-25: wedding feast/passover; death and resurrection
+John 6: Passover: Bread of Life
+John 7: Tabernacles:
+John 10:22–42: Dedication, temple, true shepherd
 John 13:1–20: Passover, service/love
