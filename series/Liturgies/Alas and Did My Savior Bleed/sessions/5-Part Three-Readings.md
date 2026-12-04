@@ -3965,18 +3965,18 @@ John 18:28–19:16: Passover: trial, Pilate, crucifixion
 
 ### Holy Week
 
-1. **Resurrection**: Matthew 28:1–15/20 (Matt. 28:1–8; Mark 16:1–8; Luke 24:1–8, 12; John 20:1–10)
-2. **Emmaus**: Luke 24:13–35 (cf. Mark 16:12-13??)
-3. **Mary Magdalene/Weeping**: John 20:11–18
-4. **Appears to Disciples in House/HOUSE**: Luke 24:36–53
-5. **Appears to Disciples in House/That Evening**: John 20:19–23
-6. **Thomas Believe/SAME DAY AND EIGHT DAYS LATER**: John 20:24–31
-7. **Breakfast at Sea/Reinstatement/Commission**: John 21:1–25
+1.
 
-**Commission**: Matthew 28:16-20
 ### Resurrection Week
 
-
+1. **Resurrection**: Matthew 28:1–15/20 (Matt. 28:1–8; Mark 16:1–8; Luke 24:1–8, 12; John 20:1–10)
+2. **Mary Magdalene/Weeping**: John 20:11–18
+3. **Emmaus**: Luke 24:13–35 (cf. Mark 16:12-13??)
+4. **Appears to Disciples in House/That Evening**: John 20:19–23
+5. **Appears to Disciples in House/HOUSE**: Luke 24:36–53
+6. **Thomas Believe/SAME DAY AND EIGHT DAYS LATER**: John 20:24–31
+7. **Breakfast at Sea/Reinstatement/Commission**: John 21:1–25
+8. **Commission**: Matthew 28:16-20??? (or fold into 1)
 
 ## - Twenty-Eighth Day of Lent
 
