@@ -334,6 +334,5 @@ John 5:1-18: Unnamed Feast/Sabbath: healing
 John 6:1-15/40: Passover: Bread of Life: believe, Jesus life
 John 7:1-24/52: Tabernacles: teaching, sent by God
 John 10:22–42: Dedication: temple, true shepherd
+John 11:45–57/12:8: Passover: death and belief; anointing
 John 13:1–20/35: Passover: service/love
-
-John 11:45–57: Passover: death and belief
