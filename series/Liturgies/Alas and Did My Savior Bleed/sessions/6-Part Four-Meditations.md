@@ -11,9 +11,9 @@
 
 << 1 John 4:2–3
 
-> He came when all things were growing old, and made them new. As a made, created, perishing thing, the world was now declining to its fall. It could not but be that it should abound in troubles; He came both to console you in the midst of present troubles, and to promise you everlasting rest. Choose not then to cleave to this aged world, and to be unwilling to grow young in Christ.
+> He is thy King, O Zion! Shout, to think that thou hast such a Lord! Where the sceptre is love, and the crown is lowliness, the homage should be peculiarly bright with rejoicing. None shall groan beneath such a sway; but the people shall willingly offer themselves; they shall find their liberty in his service, their rest in obedience to him, their honour in his glory.
 
-<< Augustine, _Sermons_
+<< Charles Spurgeon, "The Lowly King"
 
 On this day, the Savior was born into the world. We celebrate his coming, a humble entrance into a preoccupied and clamorous cosmos. Born of a virgin, the eternal Son of God took on human flesh, fulfilling God’s plan to bring salvation to a cursed creation. Ancient promises came to reality in the birth of a newborn baby. But while this baby was fully human, he was also fully God. Born on this day was the God-Man, Jesus Christ. This long-awaited promised child would make new the aged world, long ago fallen into painful disrepair. What God was bringing to fruition, humanity was not quite ready to fully understand, let alone ready to fully embrace. In sending his Son into the world, a Savior was born for humanity. With bustling speed, the Roman empire was absorbed with its official business—imperial edicts, detailed registries, legal enforcements, and an empire-wide census—unaware that a divine in-breaking was taking place. Yet God was not silent about the coming of his one and only Son. Bypassing the elites and the powerful, God’s angelic hosts appeared to simple shepherds, announcing Christ’s coming with refrains of praise. Within a lowly town, inside a humble stable, and to ordinary commoners, God’s eternal Son was born. Praise the Lord! The Savior has come! God has visited his people! God has come in the flesh! Truly, this day is a day of good news of great joy!
 
