@@ -3,7 +3,7 @@
 <!-- page 3 -->
 ## Commemoration Liturgy
 
-### ADVENT PREAMBLE
+### LENT PREAMBLE
 
 #### Coming and Waiting
 
