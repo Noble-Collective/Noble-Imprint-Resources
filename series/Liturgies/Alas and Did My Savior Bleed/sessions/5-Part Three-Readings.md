@@ -3943,6 +3943,9 @@ We put our life into Your care day by day. We know not when its last breathings 
 
 << Joseph Parker, _These Sayings of Mine_
 
+John 2:1–12: Wedding; general feast
+John 2:13–25: Passover; resurrection
+
 ## - Twenty-Eighth Day of Lent
 
 ### SCRIPTURE READING
