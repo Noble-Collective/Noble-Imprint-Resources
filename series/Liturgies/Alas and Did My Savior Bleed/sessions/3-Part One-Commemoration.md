@@ -449,3 +449,37 @@ Hope shall change to glad fruition,
 Faith to sight, and prayer to praise.
 
 << Henry Francis Lyte, “Jesus, I My Cross Have Taken”
+
+### Amazing Grace
+
+#### VERSE 1
+
+Amazing grace! how sweet the sound,  
+That saved a wretch like me!  
+I once was lost, but now am found,  
+Was blind, but now I see.
+
+#### VERSE 2
+
+’Twas grace that taught my heart to fear,  
+And grace my fears relieved:  
+How precious did that grace appear,  
+The hour I first believed!
+
+#### VERSE 3
+
+Through many dangers, toils, and snares  
+I have already come;  
+’Tis grace has brought me safe thus far,  
+And grace will lead me home.
+
+#### VERSE 4
+
+The Lord has promised good to me,  
+His word my hope secures;  
+He will my shield and portion be,  
+As long as life endures.
+
+<< John Newton, "Amazing Grace"
+
+### There Is a
