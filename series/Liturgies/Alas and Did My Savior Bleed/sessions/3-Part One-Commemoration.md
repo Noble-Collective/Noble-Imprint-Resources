@@ -482,4 +482,146 @@ As long as life endures.
 
 << John Newton, "Amazing Grace"
 
-### There Is a
+### There Is a Fountain
+
+#### VERSE 1
+
+There is a fountain filled with blood,  
+Drawn from Immanuel’s veins,  
+And sinners plunged beneath that flood,  
+Lose all their guilty stains.
+
+#### REFRAIN
+
+Oh, glorious fountain!  
+Here will I stay,  
+And in thee ever  
+Wash my sins away.
+
+#### VERSE 2
+
+The dying thief rejoiced to see,  
+That fountain in his day,  
+And there may I, though vile as he,  
+Wash all my sins away.
+
+#### VERSE 3
+
+Thou dying Lamb, thy precious blood,  
+Shall never lose its power,  
+Till all the ransomed church of God,  
+Are saved to sin no more.
+
+#### VERSE 4
+
+E’er since by faith I saw the stream  
+Thy flowing wounds supply,  
+Redeeming love has been my theme,  
+And shall be till I die.
+
+#### VERSE 5
+
+And when this feeble, faltering tongue  
+Lies silent in the grave,  
+Then in a nobler, sweeter song,  
+I’ll sing thy power to save.
+
+<< William Cowper, “There Is a Fountain Filled with Blood”
+
+### Jesus Paid It All
+
+#### VERSE 1
+
+I hear the Savior say,  
+Thy strength indeed is small;  
+Child of weakness, watch and pray,  
+Find in me thine all in all.
+
+#### REFRAIN
+
+Jesus paid it all,  
+All to him I owe;  
+Sin had left a crimson stain,  
+He washed it white as snow.
+
+#### VERSE 2
+
+Lord, now indeed I find  
+Thy power, and thine alone,  
+Can change the leper’s spots,  
+And melt the heart of stone.
+
+#### VERSE 3
+
+For nothing good have I  
+Whereby thy grace to claim--  
+I’ll wash my garment white  
+In the blood of Calvary’s Lamb.
+
+#### VERSE 4
+
+When from my dying bed  
+My ransomed soul shall rise,  
+Then “Jesus paid it all”  
+Shall rend the vaulted skies.
+
+#### VERSE 5
+
+And when before the throne  
+I stand in him complete,  
+I’ll lay my trophies down,  
+All down at Jesus’ feet.
+
+Elvina M. Hall, “I Hear the Savior Say”
+
+### What Can Wash Away My Sin
+
+#### VERSE 1
+
+What can wash away my stain?  
+Nothing but the blood of Jesus;  
+What can make me whole again?  
+Nothing but the blood of Jesus.
+
+#### CHORUS
+
+Oh, precious is the flow,  
+That makes me white as snow;  
+No other fount I know,  
+Nothing but the blood of Jesus.
+
+#### VERSE 2
+
+For my cleansing this I see,  
+Nothing but the blood of Jesus;  
+For my pardon this my plea,  
+Nothing but the blood of Jesus.
+
+#### VERSE 3
+
+Nothing can for sin atone,  
+Nothing but the blood of Jesus;  
+Naught of good that I have done,  
+Nothing but the blood of Jesus.
+
+#### VERSE 4
+
+This is all my hope and peace,  
+Nothing but the blood of Jesus;  
+This is all my righteousness,  
+Nothing but the blood of Jesus.
+
+#### VERSE 5
+
+Now by this I’ll overcome,  
+Nothing but the blood of Jesus;  
+Now by this I’ll reach my home,  
+Nothing but the blood of Jesus.
+
+#### VERSE 6
+
+Glory! glory! this I sing,  
+Nothing but the blood of Jesus;  
+All my praise for this I bring,  
+Nothing but the blood of Jesus.
+
