@@ -152,6 +152,7 @@ For the grace of God has appeared, bringing salvation to everyone. It instructs 
 
 
 
+# KNOWN HYMNS (TO BE REMOVED LATER)
 
 ### “When I Survey the Wondrous Cross”
 
@@ -348,3 +349,103 @@ Here’s my heart, oh, take and seal it;
 Seal it for thy courts above.
 
 << Robert Robinson, “Come, Thou Fount of Ev'ry Blessing”
+
+### Take My Life, and Let It Be
+
+#### VERSE 1
+
+Take my life, and let it be  
+Consecrated, Lord, to thee;  
+Take my hands and let them move  
+At the impulse of thy love.
+
+#### REFRAIN
+
+Wash me in the Savior’s precious blood, the precious blood,  
+Cleanse me in its purifying flood, the healing flood,  
+Lord, I give to thee my life and all, to be  
+Thine, henceforth, eternally.
+
+#### VERSE 2
+
+Take my feet, and let them be  
+Swift and beautiful for thee;  
+Take my voice, and let me sing  
+Always, only for my King
+
+#### VERSE 3
+
+Take my lips, and let them be  
+Filled with messages for thee;  
+Take my silver and my gold--  
+Not a mite would I withhold.
+
+#### VERSE 4
+
+Take my moments and my days,  
+Let them flow in endless praise;  
+Take my intellect, and use  
+Ev’ry pow’r as thou shalt choose.
+
+#### VERSE 5
+
+Take my will, and make it thine;  
+It shall be no longer mine;  
+Take my heart,--it is thine own,--  
+It shall be thy royal throne.
+
+#### VERSE 6
+
+Take my love,--my Lord, I pour  
+At thy feet its treasure-store!  
+Take myself, and I will be  
+Ever, only, all for thee!
+
+<< Frances R. Havergal, “Take My Life, and Let It Be”
+
+### Jesus, I My Cross Have Taken
+#### VERSE 1
+
+Jesus, I my cross have taken,  
+All to leave and follow thee;  
+Naked, poor, despised, forsaken,  
+Thou, from hence, my all shalt be!  
+Perish, every fond ambition,  
+All I’ve sought, or hoped, or known,  
+Yet how rich is my condition,  
+God and heaven are still my own!
+
+#### VERSE 2
+
+Let the world despise and leave me--  
+They have left my Savior too;  
+Human hearts and looks deceive me--  
+Thou art not, like them, untrue.  
+And while thou shalt smile upon me,  
+God of wisdom, love, and might,  
+Foes may hate and friends disown me,  
+Show thy face and all is bright.
+
+#### VERSE 3
+
+Go, then, earthly fame and treasure;  
+Come, disaster, scorn, and pain!  
+In thy service pain is pleasure,  
+With thy favor, loss is gain.  
+I have called thee, Abba, Father,  
+I have set my heart on thee;  
+Storms may howl, and clouds may gather--  
+All must work for good to thee.
+
+#### VERSE 4
+
+Haste thee on from grace to glory,  
+Armed by faith, and winged by prayer;  
+Heaven’s eternal day’s before thee,  
+God’s own hand shall guide thee there.  
+Soon shall close thy earthly mission,  
+Soon shall pass thy pilgrim days;  
+Hope shall change to glad fruition,  
+Faith to sight, and prayer to praise.
+
+<< Henry Francis Lyte, “Jesus, I My Cross Have Taken”
