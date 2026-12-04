@@ -3943,49 +3943,6 @@ We put our life into Your care day by day. We know not when its last breathings 
 
 << Joseph Parker, _These Sayings of Mine_
 
-
-### John and Feasts
-
-John 2:1–12: Wedding; general feast
-John 2:13–25: Passover; resurrection
-
-John 5:1–18: Sabbath/feast of Jews; healing; equal to God
-
-John 6:1–15: Passover; bread of life
-
-John 7:1–39: Booths; Christ is Christ
-
-John 10:22–42: Dedication: I am Father are one
-
-John 11: Passover; annointing; cleansing
-John 12: Passover; triumphal entry
-John 13: Passover: service
-
-John 18:28–19:16: Passover: trial, Pilate, crucifixion
-
-### Holy Week
-
-1. **Palm Sunday/Triumphal Entry**: Luke 19:28–44: entry into Jerusalem; weeping over Jerusalem (Matt. 21:1–12, 14–17; Mark 11:1–11; Luke 19:29–44; John 12:12–19) ==SUNDAY==
-2. **Fig Tree**: Mark 11:12–19: fig tree cursed; temple cleansed (Matt. 21:18, 19, 12, 13; Mark 11:12–18; Luke 19:45–48) ==MONDAY==
-3. **Controversy/Parables**: Luke 20:1-8: Jesus and the religious leaders / Olivet Discourse (Matt. 21:23–27; Mark 11:27–33; Luke 20:1–8; **parables**: Matt. 21:28–32; Matt. 21:33–46; Mark 12:1–12; Luke 20:9–19; Matt. 22:1–14; **controversy**: Matt. 22:15–22; Mark 12:13–17; Luke 20:20–26; **controversy**: Matt. 22:23–33; Mark 12:18–27; Luke 20:27–39; **controversy**: Matt. 22:34–40; Mark 12:28–34; Luke 20:40; **controversy**: Matt. 22:41–46; Mark 12:35–37; Luke 20:41–44; **teaching**: Matt. 23:1–39; Mark 12:38–40; Luke 20:45–47; **widow's mite**: Mark 12:41–44; Luke 21:1–4; **teaching**: ==John 12:20–50==; **teaching/end times**: Matt. 24:1–28; Mark 13:1–23; Luke 21:5–24; Matt. 24:29–51; Mark 13:24–37; Luke 21:25–36; Matt. 25:1–46) ==TUESDAY== or seeing Fig Tree next day (Matt. 21:20–22; Mark 11:19–25; Luke 21:37, 38)
-4. **Plot**: Luke 21:37–22:13: the plot; Judas agrees to betray; preparations (Matt. 26:1–5, 14–16; Mark 14:1, 2, 10, 11; Luke 22:1–6) ==WEDNESDAY==
-5. **Passover**: Matthew 26:20–46: Last Supper; Gethsemane; betrayal ==THURSDAY==
-6. **Trial, Crucifixion**: Open: arrest; Jewish and Roman trials; crucifixion; burial ==FRIDAY==
-7. **Guarded Tomb**: Matthew 27:62–66: the guarded tomb ==SATURDAY== (Matt. 27:57–66; Mark 15:42–47; Luke 23:50–56; John 19:31–42)
-
-Anointing (John 11:55–57; 12:1–11; Matt. 26:6–13; Mark 14:3–9)???
-
-### Resurrection Week
-
-1. **Resurrection**: Matthew 28:1–15/20 (Matt. 28:1–8; Mark 16:1–8; Luke 24:1–8, 12; John 20:1–10)
-2. **Mary Magdalene/Weeping**: John 20:11–18
-3. **Emmaus**: Luke 24:13–35 (cf. Mark 16:12-13??)
-4. **Appears to Disciples in House/That Evening**: John 20:19–23
-5. **Appears to Disciples in House/HOUSE**: Luke 24:36–53
-6. **Thomas Believe/SAME DAY AND EIGHT DAYS LATER**: John 20:24–31
-7. **Breakfast at Sea/Reinstatement/Commission**: John 21:1–25
-8. **Commission**: Matthew 28:16-20??? (or fold into 1)
-
 ## - Twenty-Eighth Day of Lent
 
 ### SCRIPTURE READING
