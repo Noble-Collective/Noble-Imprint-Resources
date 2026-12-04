@@ -153,7 +153,7 @@ For the grace of God has appeared, bringing salvation to everyone. It instructs 
 
 
 
-
+### “When I Survey the Wondrous Cross”
 
 #### VERSE 1
 
@@ -191,3 +191,39 @@ Love so amazing, so divine,
 Demands my soul, my life, my all.
 
 Isaac Watts, “When I Survey the Wondrous Cross”
+
+### “O Sacred Head, Now Wounded!”
+#### VERSE 1
+
+O sacred head, now wounded!  
+With grief and shame weighed down,  
+Now scornfully surrounded  
+With thorns, thine only crown;  
+O sacred head, what glory,  
+What bliss, till now, was thine!  
+Yet tho’ despised and gory,  
+I joy to call thee mine.
+
+#### VERSE 2
+
+What thou, my Lord! hast suffered  
+Was all for sinners’ gain;  
+Mine, mine was the transgression,  
+But thine the deadly pain;  
+Lo! here I fall, my Savior!  
+’Tis I deserve thy place;  
+Look on me with thy favor;  
+Vouchsafe to me thy grace.
+
+#### VERSE 3
+
+The joy can ne’er be spoken,  
+Above all joys beside,  
+When in thy body broken,  
+I thus with safety hide;  
+My Lord of life! desiring  
+Thy glory now to see,  
+Beside thy cross expiring,  
+I’d breathe my soul to thee.
+
+Paul Gerhardt, “O Sacred Head, Now Wounded!”
