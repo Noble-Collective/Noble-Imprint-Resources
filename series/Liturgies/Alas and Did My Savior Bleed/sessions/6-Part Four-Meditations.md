@@ -25,9 +25,10 @@ On this day, the Savior was born into the world. We celebrate his coming, a humb
 
 ### SCRIPTURE READING (360 words)
 
-Now in those days a decree went out from Caesar Augustus that a census should be taken of the whole empire. This was the first census to take place while Quirinius was governor of Syria. And everyone went to his own town to register. So Joseph also went up from Nazareth in Galilee to Judea, to the city of David called Bethlehem, since he was from the house and line of David. He went there to register with Mary, who was pledged to him in marriage and was expecting a child. While they were there, the time came for her Child to be born. And she gave birth to her firstborn, a Son. She wrapped Him in swaddling cloths and laid Him in a manger, because there was no room for them in the inn. And there were shepherds residing in the fields nearby, keeping watch over their flocks by night. Just then an angel of the Lord stood before them, and the glory of the Lord shone around them, and they were terrified. But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy that will be for all the people: Today in the city of David a Savior has been born to you. He is Christ the Lord! And this will be a sign to you: You will find a baby wrapped in swaddling cloths and lying in a manger.” And suddenly there appeared with the angel a great multitude of the heavenly host, praising God and saying: “Glory to God in the highest, and on earth peace to men on whom His favor rests!” When the angels had left them and gone into heaven, the shepherds said to one another, “Let us go to Bethlehem and see this thing that has happened, which the Lord has made known to us.” So they hurried off and found Mary and Joseph and the Baby, who was lying in the manger. After they had seen the Child, they spread the message they had received about Him. And all who heard it were amazed at what the shepherds said to them. But Mary treasured up all these things and pondered them in her heart. The shepherds returned, glorifying and praising God for all they had heard and seen, which was just as the angel had told them.
 
-<< Luke 2:1–20
+
+<< Luke 19:28–40
+<< Matthew 21:1–11
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
@@ -43,7 +44,5 @@ Hail our majestic Lord! The donkey
 
 ### REFLECTION QUESTIONS
 
-1. Who is Jesus, and why did he come to earth? Which descriptions of Jesus most excite and encourage you?
-2. What responses to Jesus’ birth most strike you?
-3. What surprises you about the circumstances of Jesus’ birth? How does his birth show him as a humble baby and a promised king?
+1. Who is Jesus?
 
