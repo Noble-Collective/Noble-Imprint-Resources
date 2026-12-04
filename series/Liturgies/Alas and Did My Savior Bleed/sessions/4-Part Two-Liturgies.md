@@ -326,3 +326,7 @@ Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310
 #### 
 
 ##### LEADER
+
+
+
+John 13:1–20: Passover, service/love
