@@ -793,3 +793,12 @@ To You, O Lord, I called, and I begged my Lord for mercy: “What gain is there 
 Then the maidens will rejoice with dancing, young men and old as well. I will turn their mourning into joy, and give them comfort and joy for their sorrow. I will fill the souls of the priests abundantly, and will fill My people with My goodness,” declares the Lord.
 
 << Jeremiah 31:13–14
+
+Joy has left our hearts; our dancing has turned to mourning. The crown has fallen from our head. Woe to us, for we have sinned! Because of this, our hearts are faint; because of these, our eyes grow dim—
+
+<< Lamentations 5:15–17
+
+“Yet even now,” declares the Lord, “return to Me with all your heart, with fasting, weeping, and mourning.” So rend your hearts and not your garments, and return to the Lord your God. For He is gracious and compassionate, slow to anger, abounding in loving devotion. And He relents from sending disaster.
+
+<< Joel 2:12–13
+
