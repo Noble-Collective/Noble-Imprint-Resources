@@ -3965,8 +3965,11 @@ John 18:28–19:16: Passover: trial, Pilate, crucifixion
 
 ### Holy Week
 
-1. Matthew 28:1–20 (AMatt. 28:1–8; BMark 16:1–8; CLuke 24:1–8, 12; DJohn 20:1–10)
-2. 
+1. **Resurrection**: Matthew 28:1–20 (AMatt. 28:1–8; Mark 16:1–8; Luke 24:1–8, 12; John 20:1–10)
+2. **Emmaus**: Luke 24:13–35
+3. **Appears to Disciples in House/Bread**: Luke 24:36–53
+4. John 20:11–18
+5. **Breakfast at Sea/Reinstatement/Commission**: John 21:1–25
 
 
 ### Resurrection Week
