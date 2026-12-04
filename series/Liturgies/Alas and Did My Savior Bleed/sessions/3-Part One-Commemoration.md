@@ -802,3 +802,10 @@ Joy has left our hearts; our dancing has turned to mourning. The crown has falle
 
 << Joel 2:12–13
 
+And in that day, declares the Lord God, I will make the sun go down at noon, and I will darken the earth in the daytime. I will turn your feasts into mourning and all your songs into lamentation. I will cause everyone to wear sackcloth and every head to be shaved. I will make it like a time of mourning for an only son, and its outcome like a bitter day.
+
+<< Amos 8:9–10
+
+Submit yourselves, then, to God. Resist the devil, and he will flee from you. Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded. Grieve, mourn, and weep. Turn your laughter to mourning, and your joy to gloom. Humble yourselves before the Lord, and He will exalt you.
+
+<< James 4:7–10
