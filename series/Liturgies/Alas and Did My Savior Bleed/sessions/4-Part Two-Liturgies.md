@@ -329,9 +329,9 @@ Prelude paragraph [no more than 190 words]. Whole prelude page: no more than 310
 
 Leviticus 23
 
-John 2:1-25: wedding feast/passover; death and resurrection
+John 2:1-25: Wedding Feast/Passover: death and resurrection
 John 5:1-18: Unnamed Feast/Sabbath: healing
-John 6:1-15/40: Passover: Bread of Life: 
-John 7:1-24/52: Tabernacles:
-John 10:22–42: Dedication, temple, true shepherd
-John 13:1–20: Passover, service/love
+John 6:1-15/40: Passover: Bread of Life: believe, Jesus life
+John 7:1-24/52: Tabernacles: teaching, sent by God
+John 10:22–42: Dedication: temple, true shepherd
+John 13:1–20/35: Passover: service/love
