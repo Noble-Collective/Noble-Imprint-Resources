@@ -3134,6 +3134,13 @@ We therefore pray Thee, help Thy servants, whom Thou hast redeemed with Thy prec
 
 << Te Deum Laudamus, The Book of Common Prayer (1549)
 
+### REFLECTIVE PRAYER
+
+#### Raised to a Glorious Immortality at the Last Day
+
+Blessed are You, Lord Jesus Christ, Almighty and Everlasting Son of God, that You have through the perfect sacrifice of Your body and blood, offered once and for all, perfected them that are sanctified, and have ordained this holy Supper as a memorial and a seal, in which You give us Your body to eat and Your blood to drink, that we, being in You, as You are in us, may have everlasting life and be raised to a glorious immortality at the last day. Gracious and Exalted Savior, we are not worthy to receive the mercy and goodness which You give us, and on account of our sins are far too unclean and weak rightly to receive this salutary gift. Sanctify us therefore in body and soul by Your Holy Spirit; prepare us and adorn us with grace to draw near Your holy Table. Whatever through our weakness we lack in repentance for sin and unshaken faith in Your merits and earnest purpose to amend our life, with the richness of the merit of Your bitter sufferings unto death do You fulfil, so that we who on our pilgrimage partake of You, our only Consolation and Saviour, may at last see You face to face in the Fatherland above, and with all believers abide in You forever. Amen.
+
+<< Wilhelm Löhe, _Liturgy for Christian Congregations of the Lutheran Faith_
 
 
 ## - Twenty-Third Day of Lent
