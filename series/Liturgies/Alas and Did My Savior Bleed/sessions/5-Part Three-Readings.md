@@ -4069,540 +4069,6 @@ We ought, however, to follow our heavenly Bridegroom not only in ardent desires,
 
 ### SCRIPTURE READING
 
-#### Title From the Passage
-
-On the third day a wedding took place at Cana in Galilee. Jesus’ mother was there, and Jesus and His disciples had also been invited to the wedding. When the wine ran out, Jesus’ mother said to Him, “They have no more wine.” “Woman, what is that to you and to Me?” Jesus replied. “My hour has not yet come.” His mother said to the servants, “Do whatever He tells you.” Now six stone water jars had been set there for the Jewish rites of purification. Each could hold from twenty to thirty gallons. Jesus told the servants, “Fill the jars with water.” So they filled them to the brim. “Now draw some out,” He said, “and take it to the master of the banquet.” They did so, and the master of the banquet tasted the water that had been turned into wine. He did not know where it was from, but the servants who had drawn the water knew. Then he called the bridegroom aside and said, “Everyone serves the fine wine first, and then the cheap wine after the guests are drunk. But you have saved the fine wine until now!” Jesus performed this, the first of His signs, at Cana in Galilee. He thus revealed His glory, and His disciples believed in Him. After this, He went down to Capernaum with His mother and brothers and His disciples, and they stayed there a few days. When the Jewish Passover was near, Jesus went up to Jerusalem. In the temple courts He found men selling cattle, sheep, and doves, and money changers seated at their tables. So He made a whip out of cords and drove all from the temple courts, both sheep and cattle. He poured out the coins of the money changers and overturned their tables. To those selling doves He said, “Get these out of here! How dare you turn My Father’s house into a marketplace!” His disciples remembered that it is written: “Zeal for Your house will consume Me.” On account of this, the Jews demanded, “What sign can You show us to prove Your authority to do these things?” Jesus answered, “Destroy this temple, and in three days I will raise it up again.” “This temple took forty-six years to build,” the Jews replied, “and You are going to raise it up in three days?” But Jesus was speaking about the temple of His body. After He was raised from the dead, His disciples remembered that He had said this. Then they believed the Scripture and the word that Jesus had spoken. While He was in Jerusalem at the Passover Feast, many people saw the signs He was doing and believed in His name. But Jesus did not entrust Himself to them, for He knew them all. He did not need any testimony about man, for He knew what was in a man.
-
-<< John 2:1–25
-
-### DEVOTIONAL HYMN
-
-#### Title From the Hymn
-
-##### VERSE 1
-
-Line
-Line
-Line
-Line
-
-##### VERSE 2
-
-Line
-Line
-Line
-Line
-
-[3–5 stanzas, no more than 25 lines]
-
-<< Author, “Hymn Title”
-
-### HISTORIC WITNESS
-
-#### Title From the Excerpt
-
-
-#### A Star-Light of Christ
-
-Such ceremonies were unto them as an ABC, to learn to spell and read; and as a nurse, to feed them with milk and pap, and to speak unto them after their own capacity, and to lisp the words unto them, according as the babes and children of that age might sound them again. For all that were before Christ were in the infancy and childhood of the world, and saw that sun, which we see openly, but through a cloud, and had but feeble and weak imaginations of Christ, as children have of men’s deeds, a few prophets except, which yet described him unto others in sacrifices and ceremonies, likenesses, riddles, proverbs, and dark and strange speaking, until the full age were come, that God would show him openly unto the whole world, and deliver them from their shadows and cloud-light, and the heathen out of their dead sleep of stark blind ignorance. And as the shadow vanishes away at the coming of the light, even so do the ceremonies and sacrifices at the coming of Christ; and are henceforth no more necessary than a token left in remembrance of a bargain is necessary when the bargain is fulfilled.
-
-All the ceremonies and sacrifices have, as it were, a star-light of Christ, yet some there be that have, as it were, the light of the broad day, a little before the sun-rising; and express him, and the circumstances and virtue of his death so plainly, as if we should play his passion on a scaffold, or in a stage-play, openly before the eyes of the people; as the scape-goat, the brazen serpent, the ox burnt without the host, the passover lamb. I am fully persuaded, and cannot but believe, that God had showed Moses the secrets of Christ, and the very manner of his death beforehand, and commanded him to ordain them for the confirmation of our faith, which are now in the clear day-light.
-
-For as those murmurers against God, as soon as they repented, were healed of their deadly wounds, through looking on the brazen serpent only, without medicine or any other help; and not to murmur again, but to leave their murmuring: even so all that repent, and believe in Christ, are saved from everlasting death, of pure grace, without, and before, their good works; and not to sin again, but to fight against sin, and henceforth to sin no more.
-
-Even so with the ceremonies of Leviticus you can prove nothing, save describe and declare only the putting away of our sins through the death of Christ. For Christ is Aaron and Aaron’s sons, and all that offer the sacrifice to purge sin. And Christ is all manner offering that is offered: he is the ox, the sheep, the goat, the kid, and lamb; he is the ox that is burnt without the host, and the scape-goat that carried all the sin of the people away into the wilderness: for as they purged the people from their worldly uncleannesses through blood of the sacrifices, even so does Christ purge us from the uncleannesses of everlasting death with his own blood; and as their worldly sins could no otherwise be purged, than by blood of sacrifices, even so can our sins be no otherwise forgiven than through the blood of Christ. All the deeds in the world, save the blood of Christ, can purchase no forgiveness of sins; for our deeds do but help our neighbor, and mortify the flesh, and help that we sin no more: but and if we have sinned, it must be freely forgiven through the blood of Christ, or remain for ever.
-
-<< William Tyndale, “A Prologue into the Third Book of Moses Called Leviticus”
-
-### POETICAL VERSE
-
-#### Title From the Poem
-
-<Poem>
-
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
-
-Confession text [120–220 words]
-
-<< Confession or Catechism Name
-
-### REFLECTIVE PRAYER
-
-#### Inestimable Love in the Redemption of the World ?????
-
-Almighty God, Father of all mercies, we Your unworthy servants do give You most humble and hearty thanks for all Your goodness and loving-kindness to us and to all men particularly to those who desire now to offer up their praises and thanksgivings for Your late mercies vouchsafed unto them. We bless You for our creation, preservation, and all the blessings of this life; but above all for Your inestimable love in the redemption of the world by our Lord Jesus Christ, for the means of grace, and for the hope of glory. And we beseech You, give us that due sense of all Your mercies, that our hearts may be unfeignedly thankful, and that we show forth Your praise, not only with our lips, but in our lives, by giving up ourselves to Your service, and by walking before You in holiness and righteousness all our days; through Jesus Christ our Lord, to whom with You and the Holy Ghost be all honour and glory, world without end. Amen.
-
-<< _The Book of Common Prayer_, “A General Thanksgiving”
-
-## - Thirtieth Day of Lent
-
-### SCRIPTURE READING
-
-#### Title From the Passage
-
-Some time later there was a feast of the Jews, and Jesus went up to Jerusalem. Now there is in Jerusalem near the Sheep Gate a pool with five covered colonnades, which in Hebrew is called Bethesda. On these walkways lay a great number of the sick, the blind, the lame, and the paralyzed. One man there had been an invalid for thirty-eight years. When Jesus saw him lying there and realized that he had spent a long time in this condition, He asked him, “Do you want to get well?” “Sir,” the invalid replied, “I have no one to help me into the pool when the water is stirred. While I am on my way, someone else goes in before me.” Then Jesus told him, “Get up, pick up your mat, and walk.” Immediately the man was made well, and he picked up his mat and began to walk. Now this happened on the Sabbath day, so the Jews said to the man who had been healed, “This is the Sabbath! It is unlawful for you to carry your mat.” But he answered, “The man who made me well told me, ‘Pick up your mat and walk.’” “Who is this man who told you to pick it up and walk?” they asked. But the man who was healed did not know who it was, for Jesus had slipped away while the crowd was there. Afterward, Jesus found the man at the temple and said to him, “See, you have been made well. Stop sinning, or something worse may happen to you.” And the man went away and told the Jews that it was Jesus who had made him well. Now because Jesus was doing these things on the Sabbath, the Jews began to persecute Him. But Jesus answered them, “To this very day My Father is at His work, and I too am working.” Because of this, the Jews tried all the harder to kill Him. Not only was He breaking the Sabbath, but He was even calling God His own Father, making Himself equal with God.
-
-<< John 5:1–18
-
-### DEVOTIONAL HYMN
-
-#### Title From the Hymn
-
-##### VERSE 1
-
-Line
-Line
-Line
-Line
-
-##### VERSE 2
-
-Line
-Line
-Line
-Line
-
-[3–5 stanzas, no more than 25 lines]
-
-<< Author, “Hymn Title”
-
-### HISTORIC WITNESS
-
-#### Title From the Excerpt
-
-Excerpt text [250–450 words; the one to lengthen or shorten]
-
-<< Author, _Book Title_
-
-### POETICAL VERSE
-
-#### Title From the Poem
-
-<Poem>
-
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
-
-Confession text [120–220 words]
-
-<< Confession or Catechism Name
-
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
-
-Prayer text [180–300 words]
-
-<< Author, _Book Title_
-
-## - Thirty-First Day of Lent
-
-### SCRIPTURE READING
-
-#### Title From the Passage
-
-After this, Jesus crossed to the other side of the Sea of Galilee (that is, the Sea of Tiberias). A large crowd followed Him because they saw the signs He was performing on the sick. Then Jesus went up on the mountain and sat down with His disciples. Now the Jewish Feast of the Passover was near. When Jesus looked up and saw a large crowd coming toward Him, He said to Philip, “Where can we buy bread for these people to eat?” But He was asking this to test him, for He knew what He was about to do. Philip answered, “Two hundred denarii would not buy enough bread for each of them to have a small piece.” One of His disciples, Andrew, Simon Peter’s brother, said to Him, “Here is a boy with five barley loaves and two small fish. But what difference will these make among so many?” “Have the people sit down,” Jesus said. Now there was plenty of grass in that place, so the men sat down, about five thousand of them. Then Jesus took the loaves and the fish, gave thanks, and distributed to those who were seated as much as they wanted. And when everyone was full, He said to His disciples, “Gather the pieces that are left over, so that nothing will be wasted.” So they collected them and filled twelve baskets with the pieces of the five barley loaves left over by those who had eaten. When the people saw the sign that Jesus had performed, they began to say, “Truly this is the Prophet who is to come into the world.” Then Jesus, realizing that they were about to come and make Him king by force, withdrew again to a mountain by Himself. When evening came, His disciples went down to the sea, got into a boat, and started across the sea to Capernaum. It was already dark, and Jesus had not yet gone out to them. A strong wind was blowing, and the sea grew agitated. When they had rowed about three or four miles, they saw Jesus approaching the boat, walking on the sea—and they were terrified. But Jesus spoke up: “It is I; do not be afraid.” Then they were willing to take Him into the boat, and at once the boat reached the shore where they were heading. The next day, the crowd that had remained on the other side of the sea realized that only one boat had been there, and that Jesus had not boarded it with His disciples, but they had gone away alone. However, some boats from Tiberias landed near the place where the people had eaten the bread after the Lord had given thanks. So when the crowd saw that neither Jesus nor His disciples were there, they got into the boats and went to Capernaum to look for Him. When they found Him on the other side of the sea, they asked Him, “Rabbi, when did You get here?” Jesus replied, “Truly, truly, I tell you, it is not because you saw these signs that you are looking for Me, but because you ate the loaves and had your fill. Do not work for food that perishes, but for food that endures to eternal life, which the Son of Man will give you. For on Him God the Father has placed His seal of approval.” Then they inquired, “What must we do to perform the works of God?” Jesus replied, “The work of God is this: to believe in the One He has sent.” So they asked Him, “What sign then will You perform, so that we may see it and believe You? What will You do? Our fathers ate the manna in the wilderness, as it is written: ‘He gave them bread from heaven to eat.’” Jesus said to them, “Truly, truly, I tell you, it was not Moses who gave you the bread from heaven, but it is My Father who gives you the true bread from heaven. For the bread of God is He who comes down from heaven and gives life to the world.” “Sir,” they said, “give us this bread at all times.” Jesus answered, “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst. But as I stated, you have seen Me and still you do not believe. Everyone the Father gives Me will come to Me, and the one who comes to Me I will never drive away. For I have come down from heaven, not to do My own will, but to do the will of Him who sent Me. And this is the will of Him who sent Me, that I shall lose none of those He has given Me, but raise them up at the last day. For it is My Father’s will that everyone who looks to the Son and believes in Him shall have eternal life, and I will raise him up at the last day.”
-
-<< John 6:1–40
-
-### DEVOTIONAL HYMN
-
-#### Title From the Hymn
-
-##### VERSE 1
-
-Line
-Line
-Line
-Line
-
-##### VERSE 2
-
-Line
-Line
-Line
-Line
-
-[3–5 stanzas, no more than 25 lines]
-
-<< Author, “Hymn Title”
-
-### HISTORIC WITNESS
-
-#### Title From the Excerpt
-
-Excerpt text [250–450 words; the one to lengthen or shorten]
-
-<< Author, _Book Title_
-
-### POETICAL VERSE
-
-#### Title From the Poem
-
-<Poem>
-
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
-
-Confession text [120–220 words]
-
-<< Confession or Catechism Name
-
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
-
-Prayer text [180–300 words]
-
-<< Author, _Book Title_
-
-## - Thirty-Second Day of Lent
-
-### SCRIPTURE READING
-
-#### Title From the Passage
-
-After this, Jesus traveled throughout Galilee. He did not want to travel in Judea, because the Jews there were trying to kill Him. However, the Jewish Feast of Tabernacles was near. So Jesus’ brothers said to Him, “Leave here and go to Judea, so that Your disciples there may see the works You are doing. For no one who wants to be known publicly acts in secret. Since You are doing these things, show Yourself to the world.” For even His own brothers did not believe in Him. Therefore Jesus told them, “Although your time is always at hand, My time has not yet come. The world cannot hate you, but it hates Me, because I testify that its works are evil. Go up to the feast on your own. I am not going up to this feast, because My time has not yet come.” Having said this, Jesus remained in Galilee. But after His brothers had gone up to the feast, He also went—not publicly, but in secret. So the Jews were looking for Him at the feast and asking, “Where is He?” Many in the crowds were whispering about Him. Some said, “He is a good man.” But others replied, “No, He deceives the people.” Yet no one would speak publicly about Him for fear of the Jews. About halfway through the feast, Jesus went up to the temple courts and began to teach. The Jews were amazed and asked, “How did this man attain such learning without having studied?” “My teaching is not My own,” Jesus replied. “It comes from Him who sent Me. If anyone desires to do His will, he will know whether My teaching is from God or whether I speak on My own. He who speaks on his own authority seeks his own glory, but He who seeks the glory of the One who sent Him is a man of truth; in Him there is no falsehood. Has not Moses given you the law? Yet not one of you keeps it. Why are you trying to kill Me?” “You have a demon,” the crowd replied. “Who is trying to kill You?” Jesus answered them, “I did one miracle, and you are all amazed. But because Moses gave you circumcision, you circumcise a boy on the Sabbath (not that it is from Moses, but from the patriarchs.) If a boy can be circumcised on the Sabbath so that the law of Moses will not be broken, why are you angry with Me for making the whole man well on the Sabbath? Stop judging by outward appearances, and start judging justly.” Then some of the people of Jerusalem began to say, “Isn’t this the man they are trying to kill? Yet here He is, speaking publicly, and they are not saying anything to Him. Have the rulers truly recognized that this is the Christ? But we know where this man is from. When the Christ comes, no one will know where He is from.” Then Jesus, still teaching in the temple courts, cried out, “You know Me, and you know where I am from. I have not come of My own accord, but He who sent Me is true. You do not know Him, but I know Him, because I am from Him and He sent Me.” So they tried to seize Him, but no one laid a hand on Him, because His hour had not yet come. Many in the crowd, however, believed in Him and said, “When the Christ comes, will He perform more signs than this man?” When the Pharisees heard the crowd whispering these things about Jesus, they and the chief priests sent officers to arrest Him. So Jesus said, “I am with you only a little while longer, and then I am going to the One who sent Me. You will look for Me, but you will not find Me; and where I am, you cannot come.” At this, the Jews said to one another, “Where does He intend to go that we will not find Him? Will He go where the Jews are dispersed among the Greeks, and teach the Greeks? What does He mean by saying, ‘You will look for Me, but you will not find Me,’ and, ‘Where I am, you cannot come’?” On the last and greatest day of the feast, Jesus stood up and called out in a loud voice, “If anyone is thirsty, let him come to Me and drink. Whoever believes in Me, as the Scripture has said: ‘Streams of living water will flow from within him.’” He was speaking about the Spirit, whom those who believed in Him were later to receive. For the Spirit had not yet been given, because Jesus had not yet been glorified.
-
-<< John 7:1–39
-
-### DEVOTIONAL HYMN
-
-#### Title From the Hymn
-
-##### VERSE 1
-
-Line
-Line
-Line
-Line
-
-##### VERSE 2
-
-Line
-Line
-Line
-Line
-
-[3–5 stanzas, no more than 25 lines]
-
-<< Author, “Hymn Title”
-
-### HISTORIC WITNESS
-
-#### Title From the Excerpt
-
-Excerpt text [250–450 words; the one to lengthen or shorten]
-
-<< Author, _Book Title_
-
-### POETICAL VERSE
-
-#### Title From the Poem
-
-<Poem>
-
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
-
-Confession text [120–220 words]
-
-<< Confession or Catechism Name
-
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
-
-Prayer text [180–300 words]
-
-<< Author, _Book Title_
-
-## - Thirty-Third Day of Lent
-
-### SCRIPTURE READING
-
-#### Title From the Passage
-
-“Truly, truly, I tell you, whoever does not enter the sheepfold by the gate, but climbs in some other way, is a thief and a robber. But the one who enters by the gate is the shepherd of the sheep. The gatekeeper opens the gate for him, and the sheep listen for his voice. He calls his own sheep by name and leads them out. When he has brought out all his own, he goes on ahead of them, and his sheep follow him because they know his voice. But they will never follow a stranger; in fact, they will flee from him because they do not recognize his voice.” Jesus spoke to them using this illustration, but they did not understand what He was telling them. So He said to them again, “Truly, truly, I tell you, I am the gate for the sheep. All who came before Me were thieves and robbers, but the sheep did not listen to them. I am the gate. If anyone enters through Me, he will be saved. He will come in and go out and find pasture. The thief comes only to steal and kill and destroy. I have come that they may have life, and have it in all its fullness. I am the good shepherd. The good shepherd lays down His life for the sheep. The hired hand is not the shepherd, and the sheep are not his own. When he sees the wolf coming, he abandons the sheep and runs away. Then the wolf pounces on them and scatters the flock. The man runs away because he is a hired servant and is unconcerned for the sheep. I am the good shepherd. I know My sheep and My sheep know Me, just as the Father knows Me and I know the Father. And I lay down My life for the sheep. I have other sheep that are not of this fold. I must bring them in as well, and they will listen to My voice. Then there will be one flock and one shepherd. The reason the Father loves Me is that I lay down My life in order to take it up again. No one takes it from Me, but I lay it down of My own accord. I have authority to lay it down and authority to take it up again. This charge I have received from My Father.” Again there was division among the Jews because of Jesus’ message. Many of them said, “He is demon-possessed and insane. Why would you listen to Him?” But others replied, “These are not the words of a man possessed by a demon. Can a demon open the eyes of the blind?” At that time the Feast of Dedication took place in Jerusalem. It was winter, and Jesus was walking in the temple courts in Solomon’s Colonnade. So the Jews gathered around Him and demanded, “How long will You keep us in suspense? If You are the Christ, tell us plainly.” “I already told you,” Jesus replied, “but you did not believe. The works I do in My Father’s name testify on My behalf. But because you are not My sheep, you refuse to believe. My sheep listen to My voice; I know them, and they follow Me. I give them eternal life, and they will never perish. No one can snatch them out of My hand. My Father who has given them to Me is greater than all. No one can snatch them out of My Father’s hand. I and the Father are one.” At this, the Jews again picked up stones to stone Him. But Jesus responded, “I have shown you many good works from the Father. For which of these do you stone Me?” “We are not stoning You for any good work,” said the Jews, “but for blasphemy, because You, who are a man, make Yourself out to be God.” Jesus replied, “Is it not written in your Law: ‘I have said you are gods’? If he called them gods to whom the word of God came—and the Scripture cannot be broken—then what about the One whom the Father sanctified and sent into the world? How then can you accuse Me of blasphemy for stating that I am the Son of God? If I am not doing the works of My Father, then do not believe Me. But if I am doing them, even though you do not believe Me, believe the works themselves, so that you may know and understand that the Father is in Me, and I am in the Father.” At this, they tried again to seize Him, but He escaped their grasp. Then Jesus went back across the Jordan to the place where John had first been baptizing, and He stayed there. Many came to Him and said, “Although John never performed a sign, everything he said about this man was true.” And many in that place believed in Jesus.
-
-<< John 10:1–42
-
-### DEVOTIONAL HYMN
-
-#### Title From the Hymn
-
-##### VERSE 1
-
-Line
-Line
-Line
-Line
-
-##### VERSE 2
-
-Line
-Line
-Line
-Line
-
-[3–5 stanzas, no more than 25 lines]
-
-<< Author, “Hymn Title”
-
-### HISTORIC WITNESS
-
-#### Title From the Excerpt
-
-Excerpt text [250–450 words; the one to lengthen or shorten]
-
-<< Author, _Book Title_
-
-### POETICAL VERSE
-
-#### Title From the Poem
-
-<Poem>
-
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
-
-Confession text [120–220 words]
-
-<< Confession or Catechism Name
-
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
-
-Prayer text [180–300 words]
-
-<< Author, _Book Title_
-
-## - Thirty-Fourth Day of Lent
-
-### SCRIPTURE READING
-
-#### Title From the Passage
-
-Therefore many of the Jews who had come to Mary, and had seen what Jesus did, believed in Him. But some of them went to the Pharisees and told them what Jesus had done. Then the chief priests and Pharisees convened the Sanhedrin and said, “What are we to do? This man is performing many signs. If we let Him go on like this, everyone will believe in Him, and then the Romans will come and take away both our place and our nation.” But one of them, named Caiaphas, who was high priest that year, said to them, “You know nothing at all! You do not realize that it is better for you that one man die for the people than that the whole nation perish.” Caiaphas did not say this on his own. Instead, as high priest that year, he was prophesying that Jesus would die for the nation, and not only for the nation, but also for the scattered children of God, to gather them together into one. So from that day on they plotted to kill Him. As a result, Jesus no longer went about publicly among the Jews, but He withdrew to a town called Ephraim in an area near the wilderness. And He stayed there with the disciples. Now the Jewish Passover was near, and many people went up from the country to Jerusalem to purify themselves before the Passover. They kept looking for Jesus and asking one another as they stood in the temple courts, “What do you think? Will He come to the feast at all?” But the chief priests and Pharisees had given orders that anyone who knew where He was must report it, so that they could arrest Him. Six days before the Passover, Jesus came to Bethany, the hometown of Lazarus, whom He had raised from the dead. So they hosted a dinner for Jesus there. Martha served, and Lazarus was among those reclining at the table with Him. Then Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus’ feet and wiped them with her hair. And the house was filled with the fragrance of the perfume. But one of His disciples, Judas Iscariot, who was going to betray Him, asked, “Why wasn’t this perfume sold for three hundred denarii and the money given to the poor?” Judas did not say this because he cared about the poor, but because he was a thief. As keeper of the money bag, he used to take from what was put into it. “Leave her alone,” Jesus replied. “She has kept this perfume in preparation for the day of My burial. The poor you will always have with you, but you will not always have Me.”
-
-<< John 11:45–12:8
-
-### DEVOTIONAL HYMN
-
-#### Title From the Hymn
-
-##### VERSE 1
-
-Line
-Line
-Line
-Line
-
-##### VERSE 2
-
-Line
-Line
-Line
-Line
-
-[3–5 stanzas, no more than 25 lines]
-
-<< Author, “Hymn Title”
-
-### HISTORIC WITNESS
-
-#### Title From the Excerpt
-
-Excerpt text [250–450 words; the one to lengthen or shorten]
-
-<< Author, _Book Title_
-
-### POETICAL VERSE
-
-#### Title From the Poem
-
-<Poem>
-
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
-
-Confession text [120–220 words]
-
-<< Confession or Catechism Name
-
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
-
-Prayer text [180–300 words]
-
-<< Author, _Book Title_
-
-## - Thirty-Fifth Day of Lent
-
-### SCRIPTURE READING
-
-#### Title From the Passage
-
-It was now just before the Passover Feast, and Jesus knew that His hour had come to leave this world and return to the Father. Having loved His own who were in the world, He loved them to the very end. The evening meal was underway, and the devil had already put into the heart of Judas, the son of Simon Iscariot, to betray Jesus. Jesus knew that the Father had delivered all things into His hands, and that He had come from God and was returning to God. So He got up from the supper, laid aside His outer garments, and wrapped a towel around His waist. After that, He poured water into a basin and began to wash the disciples’ feet and dry them with the towel that was around Him. He came to Simon Peter, who asked Him, “Lord, are You going to wash my feet?” Jesus replied, “You do not realize now what I am doing, but later you will understand.” “Never shall You wash my feet!” Peter told Him. Jesus answered, “Unless I wash you, you have no part with Me.” “Then, Lord,” Simon Peter replied, “not only my feet, but my hands and my head as well!” Jesus told him, “Whoever has already bathed needs only to wash his feet, and he will be completely clean. And you are clean, though not all of you.” For He knew who would betray Him. That is why He said, “Not all of you are clean.” When Jesus had washed their feet and put on His outer garments, He reclined with them again and asked, “Do you know what I have done for you? You call Me Teacher and Lord, and rightly so, because I am. So if I, your Lord and Teacher, have washed your feet, you also should wash one another’s feet. I have set you an example so that you should do as I have done for you. Truly, truly, I tell you, no servant is greater than his master, nor is a messenger greater than the one who sent him. If you know these things, you will be blessed if you do them. I am not speaking about all of you; I know whom I have chosen. But this is to fulfill the Scripture: ‘The one who shares My bread has lifted up his heel against Me.’ I am telling you now before it happens, so that when it comes to pass, you will believe that I am He. Truly, truly, I tell you, whoever receives the one I send receives Me, and whoever receives Me receives the One who sent Me.” After Jesus had said this, He became troubled in spirit and testified, “Truly, truly, I tell you, one of you will betray Me.” The disciples looked at one another, perplexed as to which of them He meant. One of His disciples, the one whom Jesus loved, was reclining at His side. So Simon Peter motioned to him to ask Jesus which one He was talking about. Leaning back against Jesus, he asked, “Lord, who is it?” Jesus answered, “It is the one to whom I give this morsel after I have dipped it.” Then He dipped the morsel and gave it to Judas son of Simon Iscariot. And when Judas had taken the morsel, Satan entered into him. Then Jesus said to Judas, “What you are about to do, do quickly.” But no one at the table knew why Jesus had said this to him. Since Judas kept the money bag, some thought that Jesus was telling him to buy what was needed for the feast, or to give something to the poor. As soon as he had received the morsel, Judas went out into the night. When Judas had gone out, Jesus said, “Now the Son of Man is glorified, and God is glorified in Him. If God is glorified in Him, God will also glorify the Son in Himself—and will glorify Him at once. Little children, I am with you only a little while longer. You will look for Me, and as I said to the Jews, so now I say to you: ‘Where I am going, you cannot come.’ A new commandment I give you: Love one another. As I have loved you, so you also must love one another. By this everyone will know that you are My disciples, if you love one another.”
-
-<< John 13:1–35
-
-### DEVOTIONAL HYMN
-
-#### Title From the Hymn
-
-##### VERSE 1
-
-Line
-Line
-Line
-Line
-
-##### VERSE 2
-
-Line
-Line
-Line
-Line
-
-[3–5 stanzas, no more than 25 lines]
-
-<< Author, “Hymn Title”
-
-### HISTORIC WITNESS
-
-#### Title From the Excerpt
-
-Excerpt text [250–450 words; the one to lengthen or shorten]
-
-<< Author, _Book Title_
-
-### POETICAL VERSE
-
-#### Title From the Poem
-
-<Poem>
-
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
-
-Confession text [120–220 words]
-
-<< Confession or Catechism Name
-
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
-
-Prayer text [180–300 words]
-
-<< Author, _Book Title_
-
-## - Thirty-Sixth Day of Lent
-
-### SCRIPTURE READING
-
 #### You Were Redeemed From the Empty Way of Life
 
 Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead, and into an inheritance that is imperishable, undefiled, and unfading, reserved in heaven for you, who through faith are shielded by God’s power for the salvation that is ready to be revealed in the last time. In this you greatly rejoice, though now for a little while you may have had to suffer grief in various trials so that the proven character of your faith—more precious than gold, which perishes even though refined by fire—may result in praise, glory, and honor at the revelation of Jesus Christ. Though you have not seen Him, you love Him; and though you do not see Him now, you believe in Him and rejoice with an inexpressible and glorious joy, now that you are receiving the goal of your faith, the salvation of your souls. Concerning this salvation, the prophets who foretold the grace to come to you searched and investigated carefully, trying to determine the time and setting to which the Spirit of Christ in them was pointing when He predicted the sufferings of Christ and the glories to follow. It was revealed to them that they were not serving themselves, but you, when they foretold the things now announced by those who preached the gospel to you by the Holy Spirit sent from heaven. Even angels long to look into these things. Therefore prepare your minds for action. Be sober-minded. Set your hope fully on the grace to be given you at the revelation of Jesus Christ. As obedient children, do not conform to the passions of your former ignorance. But just as He who called you is holy, so be holy in all you do, for it is written: “Be holy, because I am holy.” Since you call on a Father who judges each one’s work impartially, conduct yourselves in reverent fear during your stay as foreigners. For you know that it was not with perishable things such as silver or gold that you were redeemed from the empty way of life you inherited from your forefathers, but with the precious blood of Christ, a lamb without blemish or spot. He was known before the foundation of the world, but was revealed in the last times for your sake. Through Him you believe in God, who raised Him from the dead and glorified Him; and so your faith and hope are in God.
@@ -4730,7 +4196,7 @@ O God, strengthen our weak faith in the resurrection of Your beloved Son; that b
 
 << Myles Coverdale, _Fruitful Lessons_
 
-## - Thirty-Seventh Day of Lent
+## - Thirtieth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -4876,7 +4342,7 @@ Lord, lay not their sins to the charge of my enemies. Lord, lay not my own sins 
 
 << Lancelot Andrewes, _Private Devotions_
 
-## - Thirty-Eighth Day of Lent
+## - Thirty-First Day of Lent
 
 ### SCRIPTURE READING
 
@@ -4996,7 +4462,7 @@ Forgive us our sins, forgive us our iniquities, cleanse us from our filthiness, 
 
 << John Bradford, “Prayer on the Wrath of God Against Sin”
 
-## - Thirty-Ninth Day of Lent
+## - Thirty-Second Day of Lent
 
 ### SCRIPTURE READING
 
@@ -5174,7 +4640,7 @@ Receive, O heavenly Father, Your returning prodigal! Wash me in the blood of You
 
 << Philip Doddridge, _The Rise and Progress of Religion in the Soul_
 
-## - Fortieth Day of Lent
+## - Thirty-Third Day of Lent
 
 ### SCRIPTURE READING
 
@@ -5310,7 +4776,7 @@ O Christ! You are my sin, in being made sin for me, and You are my curse, in bei
 
 << Thomas Brooks, _A Cabinet of Jewels_
 
-## - Forty-First Day of Lent
+## - Thirty-Fourth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -5442,7 +4908,7 @@ Lord, I am Yours much more than my own; receive Your own, take care of Your own.
 
 << Richard Baxter, _The Last Work of a Believer_
 
-## - Forty-Second Day of Lent
+## - Thirty-Fifth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -5610,5 +5076,539 @@ How can we be so foolish as to set so much by this world, knowing that it shall 
 Therefore let us repent in time of our wicked life; for God wills not the death of a sinner, but rather that he shall turn from his wickedness and live. These are most comfortable words; for now we may be sure, that when we will leave our sins and wickedness, and turn unto him with all our hearts earnestly, then he will turn himself unto us, and will show himself a loving father. And to the intent that we should believe this, he swears an oath—we ought to believe God without an oath, yet he swears to make us more sure. What will he have us to do? Truly, to rise up from this sleep of sin, to leave wickedness, to forsake all hatred and malice, that we have had towards our neighbors, to turn from envying, from stealing, and make restitution; from slothfulness, to diligence and painfulness; from gluttony and drunkenness, to soberness and abstinence; from chambering and filthy living, to an honest and pure life. And so finally from all kinds of vices, to virtue and godliness. And whatsoever has been in times past, to be sorry for it, cry to God for mercy, believe in Christ, and rise up from sleep—do no more wickedly, but live as God would have you to live.
 
 << Hugh Latimer, "Sermon on Repentance"
+
+## - Thirty-Sixth Day of Lent
+
+### SCRIPTURE READING
+
+#### Title From the Passage
+
+On the third day a wedding took place at Cana in Galilee. Jesus’ mother was there, and Jesus and His disciples had also been invited to the wedding. When the wine ran out, Jesus’ mother said to Him, “They have no more wine.” “Woman, what is that to you and to Me?” Jesus replied. “My hour has not yet come.” His mother said to the servants, “Do whatever He tells you.” Now six stone water jars had been set there for the Jewish rites of purification. Each could hold from twenty to thirty gallons. Jesus told the servants, “Fill the jars with water.” So they filled them to the brim. “Now draw some out,” He said, “and take it to the master of the banquet.” They did so, and the master of the banquet tasted the water that had been turned into wine. He did not know where it was from, but the servants who had drawn the water knew. Then he called the bridegroom aside and said, “Everyone serves the fine wine first, and then the cheap wine after the guests are drunk. But you have saved the fine wine until now!” Jesus performed this, the first of His signs, at Cana in Galilee. He thus revealed His glory, and His disciples believed in Him. After this, He went down to Capernaum with His mother and brothers and His disciples, and they stayed there a few days. When the Jewish Passover was near, Jesus went up to Jerusalem. In the temple courts He found men selling cattle, sheep, and doves, and money changers seated at their tables. So He made a whip out of cords and drove all from the temple courts, both sheep and cattle. He poured out the coins of the money changers and overturned their tables. To those selling doves He said, “Get these out of here! How dare you turn My Father’s house into a marketplace!” His disciples remembered that it is written: “Zeal for Your house will consume Me.” On account of this, the Jews demanded, “What sign can You show us to prove Your authority to do these things?” Jesus answered, “Destroy this temple, and in three days I will raise it up again.” “This temple took forty-six years to build,” the Jews replied, “and You are going to raise it up in three days?” But Jesus was speaking about the temple of His body. After He was raised from the dead, His disciples remembered that He had said this. Then they believed the Scripture and the word that Jesus had spoken. While He was in Jerusalem at the Passover Feast, many people saw the signs He was doing and believed in His name. But Jesus did not entrust Himself to them, for He knew them all. He did not need any testimony about man, for He knew what was in a man.
+
+<< John 2:1–25
+
+### DEVOTIONAL HYMN
+
+#### Title From the Hymn
+
+##### VERSE 1
+
+Line
+Line
+Line
+Line
+
+##### VERSE 2
+
+Line
+Line
+Line
+Line
+
+[3–5 stanzas, no more than 25 lines]
+
+<< Author, “Hymn Title”
+
+### HISTORIC WITNESS
+
+#### Title From the Excerpt
+
+
+#### A Star-Light of Christ
+
+Such ceremonies were unto them as an ABC, to learn to spell and read; and as a nurse, to feed them with milk and pap, and to speak unto them after their own capacity, and to lisp the words unto them, according as the babes and children of that age might sound them again. For all that were before Christ were in the infancy and childhood of the world, and saw that sun, which we see openly, but through a cloud, and had but feeble and weak imaginations of Christ, as children have of men’s deeds, a few prophets except, which yet described him unto others in sacrifices and ceremonies, likenesses, riddles, proverbs, and dark and strange speaking, until the full age were come, that God would show him openly unto the whole world, and deliver them from their shadows and cloud-light, and the heathen out of their dead sleep of stark blind ignorance. And as the shadow vanishes away at the coming of the light, even so do the ceremonies and sacrifices at the coming of Christ; and are henceforth no more necessary than a token left in remembrance of a bargain is necessary when the bargain is fulfilled.
+
+All the ceremonies and sacrifices have, as it were, a star-light of Christ, yet some there be that have, as it were, the light of the broad day, a little before the sun-rising; and express him, and the circumstances and virtue of his death so plainly, as if we should play his passion on a scaffold, or in a stage-play, openly before the eyes of the people; as the scape-goat, the brazen serpent, the ox burnt without the host, the passover lamb. I am fully persuaded, and cannot but believe, that God had showed Moses the secrets of Christ, and the very manner of his death beforehand, and commanded him to ordain them for the confirmation of our faith, which are now in the clear day-light.
+
+For as those murmurers against God, as soon as they repented, were healed of their deadly wounds, through looking on the brazen serpent only, without medicine or any other help; and not to murmur again, but to leave their murmuring: even so all that repent, and believe in Christ, are saved from everlasting death, of pure grace, without, and before, their good works; and not to sin again, but to fight against sin, and henceforth to sin no more.
+
+Even so with the ceremonies of Leviticus you can prove nothing, save describe and declare only the putting away of our sins through the death of Christ. For Christ is Aaron and Aaron’s sons, and all that offer the sacrifice to purge sin. And Christ is all manner offering that is offered: he is the ox, the sheep, the goat, the kid, and lamb; he is the ox that is burnt without the host, and the scape-goat that carried all the sin of the people away into the wilderness: for as they purged the people from their worldly uncleannesses through blood of the sacrifices, even so does Christ purge us from the uncleannesses of everlasting death with his own blood; and as their worldly sins could no otherwise be purged, than by blood of sacrifices, even so can our sins be no otherwise forgiven than through the blood of Christ. All the deeds in the world, save the blood of Christ, can purchase no forgiveness of sins; for our deeds do but help our neighbor, and mortify the flesh, and help that we sin no more: but and if we have sinned, it must be freely forgiven through the blood of Christ, or remain for ever.
+
+<< William Tyndale, “A Prologue into the Third Book of Moses Called Leviticus”
+
+### POETICAL VERSE
+
+#### Title From the Poem
+
+<Poem>
+
+Line
+Line
+    Indented line
+
+Line
+Line
+
+</Poem>
+
+[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+
+<< Author, “Poem Title”
+
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Confession text [120–220 words]
+
+<< Confession or Catechism Name
+
+### REFLECTIVE PRAYER
+
+#### Inestimable Love in the Redemption of the World ?????
+
+Almighty God, Father of all mercies, we Your unworthy servants do give You most humble and hearty thanks for all Your goodness and loving-kindness to us and to all men particularly to those who desire now to offer up their praises and thanksgivings for Your late mercies vouchsafed unto them. We bless You for our creation, preservation, and all the blessings of this life; but above all for Your inestimable love in the redemption of the world by our Lord Jesus Christ, for the means of grace, and for the hope of glory. And we beseech You, give us that due sense of all Your mercies, that our hearts may be unfeignedly thankful, and that we show forth Your praise, not only with our lips, but in our lives, by giving up ourselves to Your service, and by walking before You in holiness and righteousness all our days; through Jesus Christ our Lord, to whom with You and the Holy Ghost be all honour and glory, world without end. Amen.
+
+<< _The Book of Common Prayer_, “A General Thanksgiving”
+
+## - Thirty-Seventh Day of Lent
+
+### SCRIPTURE READING
+
+#### Title From the Passage
+
+Some time later there was a feast of the Jews, and Jesus went up to Jerusalem. Now there is in Jerusalem near the Sheep Gate a pool with five covered colonnades, which in Hebrew is called Bethesda. On these walkways lay a great number of the sick, the blind, the lame, and the paralyzed. One man there had been an invalid for thirty-eight years. When Jesus saw him lying there and realized that he had spent a long time in this condition, He asked him, “Do you want to get well?” “Sir,” the invalid replied, “I have no one to help me into the pool when the water is stirred. While I am on my way, someone else goes in before me.” Then Jesus told him, “Get up, pick up your mat, and walk.” Immediately the man was made well, and he picked up his mat and began to walk. Now this happened on the Sabbath day, so the Jews said to the man who had been healed, “This is the Sabbath! It is unlawful for you to carry your mat.” But he answered, “The man who made me well told me, ‘Pick up your mat and walk.’” “Who is this man who told you to pick it up and walk?” they asked. But the man who was healed did not know who it was, for Jesus had slipped away while the crowd was there. Afterward, Jesus found the man at the temple and said to him, “See, you have been made well. Stop sinning, or something worse may happen to you.” And the man went away and told the Jews that it was Jesus who had made him well. Now because Jesus was doing these things on the Sabbath, the Jews began to persecute Him. But Jesus answered them, “To this very day My Father is at His work, and I too am working.” Because of this, the Jews tried all the harder to kill Him. Not only was He breaking the Sabbath, but He was even calling God His own Father, making Himself equal with God.
+
+<< John 5:1–18
+
+### DEVOTIONAL HYMN
+
+#### Title From the Hymn
+
+##### VERSE 1
+
+Line
+Line
+Line
+Line
+
+##### VERSE 2
+
+Line
+Line
+Line
+Line
+
+[3–5 stanzas, no more than 25 lines]
+
+<< Author, “Hymn Title”
+
+### HISTORIC WITNESS
+
+#### Title From the Excerpt
+
+Excerpt text [250–450 words; the one to lengthen or shorten]
+
+<< Author, _Book Title_
+
+### POETICAL VERSE
+
+#### Title From the Poem
+
+<Poem>
+
+Line
+Line
+    Indented line
+
+Line
+Line
+
+</Poem>
+
+[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+
+<< Author, “Poem Title”
+
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Confession text [120–220 words]
+
+<< Confession or Catechism Name
+
+### REFLECTIVE PRAYER
+
+#### Title From the Prayer
+
+Prayer text [180–300 words]
+
+<< Author, _Book Title_
+
+## - Thirty-Eighth Day of Lent
+
+### SCRIPTURE READING
+
+#### Title From the Passage
+
+After this, Jesus crossed to the other side of the Sea of Galilee (that is, the Sea of Tiberias). A large crowd followed Him because they saw the signs He was performing on the sick. Then Jesus went up on the mountain and sat down with His disciples. Now the Jewish Feast of the Passover was near. When Jesus looked up and saw a large crowd coming toward Him, He said to Philip, “Where can we buy bread for these people to eat?” But He was asking this to test him, for He knew what He was about to do. Philip answered, “Two hundred denarii would not buy enough bread for each of them to have a small piece.” One of His disciples, Andrew, Simon Peter’s brother, said to Him, “Here is a boy with five barley loaves and two small fish. But what difference will these make among so many?” “Have the people sit down,” Jesus said. Now there was plenty of grass in that place, so the men sat down, about five thousand of them. Then Jesus took the loaves and the fish, gave thanks, and distributed to those who were seated as much as they wanted. And when everyone was full, He said to His disciples, “Gather the pieces that are left over, so that nothing will be wasted.” So they collected them and filled twelve baskets with the pieces of the five barley loaves left over by those who had eaten. When the people saw the sign that Jesus had performed, they began to say, “Truly this is the Prophet who is to come into the world.” Then Jesus, realizing that they were about to come and make Him king by force, withdrew again to a mountain by Himself. When evening came, His disciples went down to the sea, got into a boat, and started across the sea to Capernaum. It was already dark, and Jesus had not yet gone out to them. A strong wind was blowing, and the sea grew agitated. When they had rowed about three or four miles, they saw Jesus approaching the boat, walking on the sea—and they were terrified. But Jesus spoke up: “It is I; do not be afraid.” Then they were willing to take Him into the boat, and at once the boat reached the shore where they were heading. The next day, the crowd that had remained on the other side of the sea realized that only one boat had been there, and that Jesus had not boarded it with His disciples, but they had gone away alone. However, some boats from Tiberias landed near the place where the people had eaten the bread after the Lord had given thanks. So when the crowd saw that neither Jesus nor His disciples were there, they got into the boats and went to Capernaum to look for Him. When they found Him on the other side of the sea, they asked Him, “Rabbi, when did You get here?” Jesus replied, “Truly, truly, I tell you, it is not because you saw these signs that you are looking for Me, but because you ate the loaves and had your fill. Do not work for food that perishes, but for food that endures to eternal life, which the Son of Man will give you. For on Him God the Father has placed His seal of approval.” Then they inquired, “What must we do to perform the works of God?” Jesus replied, “The work of God is this: to believe in the One He has sent.” So they asked Him, “What sign then will You perform, so that we may see it and believe You? What will You do? Our fathers ate the manna in the wilderness, as it is written: ‘He gave them bread from heaven to eat.’” Jesus said to them, “Truly, truly, I tell you, it was not Moses who gave you the bread from heaven, but it is My Father who gives you the true bread from heaven. For the bread of God is He who comes down from heaven and gives life to the world.” “Sir,” they said, “give us this bread at all times.” Jesus answered, “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst. But as I stated, you have seen Me and still you do not believe. Everyone the Father gives Me will come to Me, and the one who comes to Me I will never drive away. For I have come down from heaven, not to do My own will, but to do the will of Him who sent Me. And this is the will of Him who sent Me, that I shall lose none of those He has given Me, but raise them up at the last day. For it is My Father’s will that everyone who looks to the Son and believes in Him shall have eternal life, and I will raise him up at the last day.”
+
+<< John 6:1–40
+
+### DEVOTIONAL HYMN
+
+#### Title From the Hymn
+
+##### VERSE 1
+
+Line
+Line
+Line
+Line
+
+##### VERSE 2
+
+Line
+Line
+Line
+Line
+
+[3–5 stanzas, no more than 25 lines]
+
+<< Author, “Hymn Title”
+
+### HISTORIC WITNESS
+
+#### Title From the Excerpt
+
+Excerpt text [250–450 words; the one to lengthen or shorten]
+
+<< Author, _Book Title_
+
+### POETICAL VERSE
+
+#### Title From the Poem
+
+<Poem>
+
+Line
+Line
+    Indented line
+
+Line
+Line
+
+</Poem>
+
+[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+
+<< Author, “Poem Title”
+
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Confession text [120–220 words]
+
+<< Confession or Catechism Name
+
+### REFLECTIVE PRAYER
+
+#### Title From the Prayer
+
+Prayer text [180–300 words]
+
+<< Author, _Book Title_
+
+## - Thirty-Ninth Day of Lent
+
+### SCRIPTURE READING
+
+#### Title From the Passage
+
+After this, Jesus traveled throughout Galilee. He did not want to travel in Judea, because the Jews there were trying to kill Him. However, the Jewish Feast of Tabernacles was near. So Jesus’ brothers said to Him, “Leave here and go to Judea, so that Your disciples there may see the works You are doing. For no one who wants to be known publicly acts in secret. Since You are doing these things, show Yourself to the world.” For even His own brothers did not believe in Him. Therefore Jesus told them, “Although your time is always at hand, My time has not yet come. The world cannot hate you, but it hates Me, because I testify that its works are evil. Go up to the feast on your own. I am not going up to this feast, because My time has not yet come.” Having said this, Jesus remained in Galilee. But after His brothers had gone up to the feast, He also went—not publicly, but in secret. So the Jews were looking for Him at the feast and asking, “Where is He?” Many in the crowds were whispering about Him. Some said, “He is a good man.” But others replied, “No, He deceives the people.” Yet no one would speak publicly about Him for fear of the Jews. About halfway through the feast, Jesus went up to the temple courts and began to teach. The Jews were amazed and asked, “How did this man attain such learning without having studied?” “My teaching is not My own,” Jesus replied. “It comes from Him who sent Me. If anyone desires to do His will, he will know whether My teaching is from God or whether I speak on My own. He who speaks on his own authority seeks his own glory, but He who seeks the glory of the One who sent Him is a man of truth; in Him there is no falsehood. Has not Moses given you the law? Yet not one of you keeps it. Why are you trying to kill Me?” “You have a demon,” the crowd replied. “Who is trying to kill You?” Jesus answered them, “I did one miracle, and you are all amazed. But because Moses gave you circumcision, you circumcise a boy on the Sabbath (not that it is from Moses, but from the patriarchs.) If a boy can be circumcised on the Sabbath so that the law of Moses will not be broken, why are you angry with Me for making the whole man well on the Sabbath? Stop judging by outward appearances, and start judging justly.” Then some of the people of Jerusalem began to say, “Isn’t this the man they are trying to kill? Yet here He is, speaking publicly, and they are not saying anything to Him. Have the rulers truly recognized that this is the Christ? But we know where this man is from. When the Christ comes, no one will know where He is from.” Then Jesus, still teaching in the temple courts, cried out, “You know Me, and you know where I am from. I have not come of My own accord, but He who sent Me is true. You do not know Him, but I know Him, because I am from Him and He sent Me.” So they tried to seize Him, but no one laid a hand on Him, because His hour had not yet come. Many in the crowd, however, believed in Him and said, “When the Christ comes, will He perform more signs than this man?” When the Pharisees heard the crowd whispering these things about Jesus, they and the chief priests sent officers to arrest Him. So Jesus said, “I am with you only a little while longer, and then I am going to the One who sent Me. You will look for Me, but you will not find Me; and where I am, you cannot come.” At this, the Jews said to one another, “Where does He intend to go that we will not find Him? Will He go where the Jews are dispersed among the Greeks, and teach the Greeks? What does He mean by saying, ‘You will look for Me, but you will not find Me,’ and, ‘Where I am, you cannot come’?” On the last and greatest day of the feast, Jesus stood up and called out in a loud voice, “If anyone is thirsty, let him come to Me and drink. Whoever believes in Me, as the Scripture has said: ‘Streams of living water will flow from within him.’” He was speaking about the Spirit, whom those who believed in Him were later to receive. For the Spirit had not yet been given, because Jesus had not yet been glorified.
+
+<< John 7:1–39
+
+### DEVOTIONAL HYMN
+
+#### Title From the Hymn
+
+##### VERSE 1
+
+Line
+Line
+Line
+Line
+
+##### VERSE 2
+
+Line
+Line
+Line
+Line
+
+[3–5 stanzas, no more than 25 lines]
+
+<< Author, “Hymn Title”
+
+### HISTORIC WITNESS
+
+#### Title From the Excerpt
+
+Excerpt text [250–450 words; the one to lengthen or shorten]
+
+<< Author, _Book Title_
+
+### POETICAL VERSE
+
+#### Title From the Poem
+
+<Poem>
+
+Line
+Line
+    Indented line
+
+Line
+Line
+
+</Poem>
+
+[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+
+<< Author, “Poem Title”
+
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Confession text [120–220 words]
+
+<< Confession or Catechism Name
+
+### REFLECTIVE PRAYER
+
+#### Title From the Prayer
+
+Prayer text [180–300 words]
+
+<< Author, _Book Title_
+
+## - Fortieth Day of Lent
+
+### SCRIPTURE READING
+
+#### Title From the Passage
+
+“Truly, truly, I tell you, whoever does not enter the sheepfold by the gate, but climbs in some other way, is a thief and a robber. But the one who enters by the gate is the shepherd of the sheep. The gatekeeper opens the gate for him, and the sheep listen for his voice. He calls his own sheep by name and leads them out. When he has brought out all his own, he goes on ahead of them, and his sheep follow him because they know his voice. But they will never follow a stranger; in fact, they will flee from him because they do not recognize his voice.” Jesus spoke to them using this illustration, but they did not understand what He was telling them. So He said to them again, “Truly, truly, I tell you, I am the gate for the sheep. All who came before Me were thieves and robbers, but the sheep did not listen to them. I am the gate. If anyone enters through Me, he will be saved. He will come in and go out and find pasture. The thief comes only to steal and kill and destroy. I have come that they may have life, and have it in all its fullness. I am the good shepherd. The good shepherd lays down His life for the sheep. The hired hand is not the shepherd, and the sheep are not his own. When he sees the wolf coming, he abandons the sheep and runs away. Then the wolf pounces on them and scatters the flock. The man runs away because he is a hired servant and is unconcerned for the sheep. I am the good shepherd. I know My sheep and My sheep know Me, just as the Father knows Me and I know the Father. And I lay down My life for the sheep. I have other sheep that are not of this fold. I must bring them in as well, and they will listen to My voice. Then there will be one flock and one shepherd. The reason the Father loves Me is that I lay down My life in order to take it up again. No one takes it from Me, but I lay it down of My own accord. I have authority to lay it down and authority to take it up again. This charge I have received from My Father.” Again there was division among the Jews because of Jesus’ message. Many of them said, “He is demon-possessed and insane. Why would you listen to Him?” But others replied, “These are not the words of a man possessed by a demon. Can a demon open the eyes of the blind?” At that time the Feast of Dedication took place in Jerusalem. It was winter, and Jesus was walking in the temple courts in Solomon’s Colonnade. So the Jews gathered around Him and demanded, “How long will You keep us in suspense? If You are the Christ, tell us plainly.” “I already told you,” Jesus replied, “but you did not believe. The works I do in My Father’s name testify on My behalf. But because you are not My sheep, you refuse to believe. My sheep listen to My voice; I know them, and they follow Me. I give them eternal life, and they will never perish. No one can snatch them out of My hand. My Father who has given them to Me is greater than all. No one can snatch them out of My Father’s hand. I and the Father are one.” At this, the Jews again picked up stones to stone Him. But Jesus responded, “I have shown you many good works from the Father. For which of these do you stone Me?” “We are not stoning You for any good work,” said the Jews, “but for blasphemy, because You, who are a man, make Yourself out to be God.” Jesus replied, “Is it not written in your Law: ‘I have said you are gods’? If he called them gods to whom the word of God came—and the Scripture cannot be broken—then what about the One whom the Father sanctified and sent into the world? How then can you accuse Me of blasphemy for stating that I am the Son of God? If I am not doing the works of My Father, then do not believe Me. But if I am doing them, even though you do not believe Me, believe the works themselves, so that you may know and understand that the Father is in Me, and I am in the Father.” At this, they tried again to seize Him, but He escaped their grasp. Then Jesus went back across the Jordan to the place where John had first been baptizing, and He stayed there. Many came to Him and said, “Although John never performed a sign, everything he said about this man was true.” And many in that place believed in Jesus.
+
+<< John 10:1–42
+
+### DEVOTIONAL HYMN
+
+#### Title From the Hymn
+
+##### VERSE 1
+
+Line
+Line
+Line
+Line
+
+##### VERSE 2
+
+Line
+Line
+Line
+Line
+
+[3–5 stanzas, no more than 25 lines]
+
+<< Author, “Hymn Title”
+
+### HISTORIC WITNESS
+
+#### Title From the Excerpt
+
+Excerpt text [250–450 words; the one to lengthen or shorten]
+
+<< Author, _Book Title_
+
+### POETICAL VERSE
+
+#### Title From the Poem
+
+<Poem>
+
+Line
+Line
+    Indented line
+
+Line
+Line
+
+</Poem>
+
+[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+
+<< Author, “Poem Title”
+
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Confession text [120–220 words]
+
+<< Confession or Catechism Name
+
+### REFLECTIVE PRAYER
+
+#### Title From the Prayer
+
+Prayer text [180–300 words]
+
+<< Author, _Book Title_
+
+## - Forty-First Day of Lent
+
+### SCRIPTURE READING
+
+#### Title From the Passage
+
+Therefore many of the Jews who had come to Mary, and had seen what Jesus did, believed in Him. But some of them went to the Pharisees and told them what Jesus had done. Then the chief priests and Pharisees convened the Sanhedrin and said, “What are we to do? This man is performing many signs. If we let Him go on like this, everyone will believe in Him, and then the Romans will come and take away both our place and our nation.” But one of them, named Caiaphas, who was high priest that year, said to them, “You know nothing at all! You do not realize that it is better for you that one man die for the people than that the whole nation perish.” Caiaphas did not say this on his own. Instead, as high priest that year, he was prophesying that Jesus would die for the nation, and not only for the nation, but also for the scattered children of God, to gather them together into one. So from that day on they plotted to kill Him. As a result, Jesus no longer went about publicly among the Jews, but He withdrew to a town called Ephraim in an area near the wilderness. And He stayed there with the disciples. Now the Jewish Passover was near, and many people went up from the country to Jerusalem to purify themselves before the Passover. They kept looking for Jesus and asking one another as they stood in the temple courts, “What do you think? Will He come to the feast at all?” But the chief priests and Pharisees had given orders that anyone who knew where He was must report it, so that they could arrest Him. Six days before the Passover, Jesus came to Bethany, the hometown of Lazarus, whom He had raised from the dead. So they hosted a dinner for Jesus there. Martha served, and Lazarus was among those reclining at the table with Him. Then Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus’ feet and wiped them with her hair. And the house was filled with the fragrance of the perfume. But one of His disciples, Judas Iscariot, who was going to betray Him, asked, “Why wasn’t this perfume sold for three hundred denarii and the money given to the poor?” Judas did not say this because he cared about the poor, but because he was a thief. As keeper of the money bag, he used to take from what was put into it. “Leave her alone,” Jesus replied. “She has kept this perfume in preparation for the day of My burial. The poor you will always have with you, but you will not always have Me.”
+
+<< John 11:45–12:8
+
+### DEVOTIONAL HYMN
+
+#### Title From the Hymn
+
+##### VERSE 1
+
+Line
+Line
+Line
+Line
+
+##### VERSE 2
+
+Line
+Line
+Line
+Line
+
+[3–5 stanzas, no more than 25 lines]
+
+<< Author, “Hymn Title”
+
+### HISTORIC WITNESS
+
+#### Title From the Excerpt
+
+Excerpt text [250–450 words; the one to lengthen or shorten]
+
+<< Author, _Book Title_
+
+### POETICAL VERSE
+
+#### Title From the Poem
+
+<Poem>
+
+Line
+Line
+    Indented line
+
+Line
+Line
+
+</Poem>
+
+[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+
+<< Author, “Poem Title”
+
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Confession text [120–220 words]
+
+<< Confession or Catechism Name
+
+### REFLECTIVE PRAYER
+
+#### Title From the Prayer
+
+Prayer text [180–300 words]
+
+<< Author, _Book Title_
+
+## - Forty-Second Day of Lent
+
+### SCRIPTURE READING
+
+#### Title From the Passage
+
+It was now just before the Passover Feast, and Jesus knew that His hour had come to leave this world and return to the Father. Having loved His own who were in the world, He loved them to the very end. The evening meal was underway, and the devil had already put into the heart of Judas, the son of Simon Iscariot, to betray Jesus. Jesus knew that the Father had delivered all things into His hands, and that He had come from God and was returning to God. So He got up from the supper, laid aside His outer garments, and wrapped a towel around His waist. After that, He poured water into a basin and began to wash the disciples’ feet and dry them with the towel that was around Him. He came to Simon Peter, who asked Him, “Lord, are You going to wash my feet?” Jesus replied, “You do not realize now what I am doing, but later you will understand.” “Never shall You wash my feet!” Peter told Him. Jesus answered, “Unless I wash you, you have no part with Me.” “Then, Lord,” Simon Peter replied, “not only my feet, but my hands and my head as well!” Jesus told him, “Whoever has already bathed needs only to wash his feet, and he will be completely clean. And you are clean, though not all of you.” For He knew who would betray Him. That is why He said, “Not all of you are clean.” When Jesus had washed their feet and put on His outer garments, He reclined with them again and asked, “Do you know what I have done for you? You call Me Teacher and Lord, and rightly so, because I am. So if I, your Lord and Teacher, have washed your feet, you also should wash one another’s feet. I have set you an example so that you should do as I have done for you. Truly, truly, I tell you, no servant is greater than his master, nor is a messenger greater than the one who sent him. If you know these things, you will be blessed if you do them. I am not speaking about all of you; I know whom I have chosen. But this is to fulfill the Scripture: ‘The one who shares My bread has lifted up his heel against Me.’ I am telling you now before it happens, so that when it comes to pass, you will believe that I am He. Truly, truly, I tell you, whoever receives the one I send receives Me, and whoever receives Me receives the One who sent Me.” After Jesus had said this, He became troubled in spirit and testified, “Truly, truly, I tell you, one of you will betray Me.” The disciples looked at one another, perplexed as to which of them He meant. One of His disciples, the one whom Jesus loved, was reclining at His side. So Simon Peter motioned to him to ask Jesus which one He was talking about. Leaning back against Jesus, he asked, “Lord, who is it?” Jesus answered, “It is the one to whom I give this morsel after I have dipped it.” Then He dipped the morsel and gave it to Judas son of Simon Iscariot. And when Judas had taken the morsel, Satan entered into him. Then Jesus said to Judas, “What you are about to do, do quickly.” But no one at the table knew why Jesus had said this to him. Since Judas kept the money bag, some thought that Jesus was telling him to buy what was needed for the feast, or to give something to the poor. As soon as he had received the morsel, Judas went out into the night. When Judas had gone out, Jesus said, “Now the Son of Man is glorified, and God is glorified in Him. If God is glorified in Him, God will also glorify the Son in Himself—and will glorify Him at once. Little children, I am with you only a little while longer. You will look for Me, and as I said to the Jews, so now I say to you: ‘Where I am going, you cannot come.’ A new commandment I give you: Love one another. As I have loved you, so you also must love one another. By this everyone will know that you are My disciples, if you love one another.”
+
+<< John 13:1–35
+
+### DEVOTIONAL HYMN
+
+#### Title From the Hymn
+
+##### VERSE 1
+
+Line
+Line
+Line
+Line
+
+##### VERSE 2
+
+Line
+Line
+Line
+Line
+
+[3–5 stanzas, no more than 25 lines]
+
+<< Author, “Hymn Title”
+
+### HISTORIC WITNESS
+
+#### Title From the Excerpt
+
+Excerpt text [250–450 words; the one to lengthen or shorten]
+
+<< Author, _Book Title_
+
+### POETICAL VERSE
+
+#### Title From the Poem
+
+<Poem>
+
+Line
+Line
+    Indented line
+
+Line
+Line
+
+</Poem>
+
+[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+
+<< Author, “Poem Title”
+
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Confession text [120–220 words]
+
+<< Confession or Catechism Name
+
+### REFLECTIVE PRAYER
+
+#### Title From the Prayer
+
+Prayer text [180–300 words]
+
+<< Author, _Book Title_
 
 
