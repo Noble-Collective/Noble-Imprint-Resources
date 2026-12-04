@@ -3142,7 +3142,6 @@ Blessed Lord Jesus Christ, almighty and victorious Prince, who burst the bands o
 
 << Wilhelm Löhe, _Liturgy for Christian Congregations of the Lutheran Faith_
 
-
 ## - Twenty-Third Day of Lent
 
 ### SCRIPTURE READING
