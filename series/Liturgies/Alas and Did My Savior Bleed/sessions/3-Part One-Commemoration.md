@@ -36,7 +36,7 @@ I waited patiently for the Lord; He inclined to me and heard my cry. He lifted m
 
 << Psalm 40:1–3
 
-### FIRST CANDLE
+### FIRST ACT
 
 #### Peace Restored
 
@@ -50,7 +50,7 @@ Come, see the works of the Lord, who brings devastation upon the earth. He makes
 
 << Psalm 46:8–11
 
-### SECOND CANDLE
+### SECOND ACT
 
 #### Hope Fulfilled
 
@@ -64,7 +64,7 @@ Here is My Servant, whom I have chosen, My beloved, in whom My soul delights. I 
 << Matthew 12:18–21
 
 
-### THIRD CANDLE
+### THIRD ACT
 
 #### Joy Abundant
 
@@ -79,7 +79,7 @@ Sing to the Lord, for He has done glorious things. Let this be known in all the 
 
 << Isaiah 12:6
 
-### FOURTH CANDLE
+### FOURTH ACT
 
 #### Love Consummated
 
@@ -93,7 +93,7 @@ For God so loved the world that He gave His one and only Son, that everyone who 
 
 << John 3:16
 
-### FIFTH CANDLE
+### FIFTH ACT
 
 #### Truth Victorious
 
