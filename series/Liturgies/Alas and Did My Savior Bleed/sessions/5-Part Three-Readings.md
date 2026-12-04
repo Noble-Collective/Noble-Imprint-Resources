@@ -3945,6 +3945,8 @@ We put our life into Your care day by day. We know not when its last breathings 
 
 John 2:1–12: Wedding; general feast
 John 2:13–25: Passover; resurrection
+John 5:1–18: Sabbath/feast of Jews; healing; equal to God
+John 6:1–15: Passover; bread of life
 
 ## - Twenty-Eighth Day of Lent
 
