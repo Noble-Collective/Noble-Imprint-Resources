@@ -19,6 +19,11 @@ And in that day it will be said, “Surely this is our God; we have waited for H
 
 << Isaiah 25:9
 
+
+
+To You, O Lord, I called,and I begged my Lord for mercy: “What gain is there in my bloodshed, in my descent to the Pit? Will the dust praise You? Will it proclaim Your faithfulness? Hear me, O Lord, and have mercy; O Lord, be my helper.” You turned my mourning into dancing;
+You peeled off my sackcloth and clothed me with joy, that my heart may sing Your praises and not be silent. O Lord my God, I will give thanks forever.
+
 ### ==RITUAL ACT==
 
 #### Waiting Patiently
