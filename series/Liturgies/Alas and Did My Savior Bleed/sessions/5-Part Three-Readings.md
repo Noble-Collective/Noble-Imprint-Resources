@@ -3971,8 +3971,7 @@ John 18:28–19:16: Passover: trial, Pilate, crucifixion
 4. **Thomas Believe**: John 20:24–31
 5. **Emmaus**: Luke 24:13–35
 6. **Appears to Disciples in House/Bread**: Luke 24:36–53
-7. John 20:11–18
-8. **Breakfast at Sea/Reinstatement/Commission**: John 21:1–25
+7. **Breakfast at Sea/Reinstatement/Commission**: John 21:1–25
 
 
 ### Resurrection Week
