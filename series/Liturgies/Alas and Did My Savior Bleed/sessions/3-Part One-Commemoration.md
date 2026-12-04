@@ -7,7 +7,7 @@
 
 #### Mourning and Looking
 
-self-discipillne, 
+self-discipline, fasting, humility, mourning, repentance, sorrow, grief, lament
 
 ##### LEADER
 
@@ -19,14 +19,13 @@ And in that day it will be said, “Surely this is our God; we have waited for H
 
 << Isaiah 25:9
 
-<!-- page 4 -->
-### CANDLE LIGHTING
+### ==RITUAL ACT==
 
 #### Waiting Patiently
 
 ##### LEADER
 
-The sorrow of Lent eventually gives way to the jubilee of Easter. 
+The sorrow of Lent eventually gives way to the jubilee of Easter. Ash Wednesday
 
 The waiting of Advent eventually gives way to the joy of Christmas. But we cannot experience the true joy of Christ’s coming without encountering the reality of sin—the tragedy of paradise lost. The ruined world writhes under the curse until it is redeemed in Christ. The world is burdened under darkness until it is set free by the eternal Son— the Light of the World. Broken humanity suffers the loss of sin until it is restored by the God–Man, Christ the Lord. The Advent wreath and its candles help us remember these truths. As we set up the candles, we get ourselves ready to celebrate anew the coming of God’s Son. We prepare ourselves to receive him afresh, commemorating his coming as good news to mankind. Because of Jesus, peace triumphs over evil’s tyranny. In Christ, hope overcomes despair. The promised Messiah is joy to the aching human heart. The God-Man is the full expression of God’s love to sinners.
 
