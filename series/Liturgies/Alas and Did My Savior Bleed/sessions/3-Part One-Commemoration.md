@@ -42,7 +42,6 @@ I waited patiently for the Lord; He inclined to me and heard my cry. He lifted m
 
 At Eden’s fall, God’s good and ordered world was ruined by sin. Beauty was marred. Dignity was defaced. Hostility and enmity ravaged the world. Humanity was separated from God. We gaze ahead to the coming of Christ, when all unrest is finally undone. The first candle of Advent reminds us that we wait for Christ as the restorer of peace on earth.
 
-<!-- page 5 -->
 ##### ALL
 
 Come, see the works of the Lord, who brings devastation upon the earth. He makes wars to cease throughout the earth; He breaks the bow and shatters the spear; He burns the shields in the fire. “Be still and know that I am God; I will be exalted among the nations, I will be exalted over the earth.” The Lord of Hosts is with us; the God of Jacob is our fortress.
