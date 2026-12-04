@@ -3949,8 +3949,10 @@ John 5:1–18: Sabbath/feast of Jews; healing; equal to God
 John 6:1–15: Passover; bread of life
 John 7:1–39: Booths; Christ is Christ
 John 10:22–42: Dedication: I am Father are one
+John 11: Passover; annointing; cleansing
 John 12: Passover; triumphal entry
 John 13: Passover: service
+John 18:28–19:16: Passover: trial, Pilate, crucifixion
 ## - Twenty-Eighth Day of Lent
 
 ### SCRIPTURE READING
