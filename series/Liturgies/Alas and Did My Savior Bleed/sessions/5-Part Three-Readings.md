@@ -3967,7 +3967,7 @@ John 18:28–19:16: Passover: trial, Pilate, crucifixion
 
 1. **Palm Sunday/Triumphal Entry**: Luke 19:28–44: entry into Jerusalem; weeping over Jerusalem (Matt. 21:1–12, 14–17; Mark 11:1–11; Luke 19:29–44; John 12:12–19) ==SUNDAY==
 2. **Fig Tree**: Mark 11:12–19: fig tree cursed; temple cleansed (Matt. 21:18, 19, 12, 13; Mark 11:12–18; Luke 19:45–48) ==MONDAY==
-3. Open: Jesus and the religious leaders / Olivet Discourse
+3. **Controversy**: Luke 20:1-8: Jesus and the religious leaders / Olivet Discourse (Matt. 21:23–27; Mark 11:27–33; Luke 20:1–8) ==TUESDAY== or seeing Fig Tree next day (Matt. 21:20–22; Mark 11:19–25; Luke 21:37, 38)
 4. Luke 21:37–22:13: the plot; Judas agrees to betray; preparations
 5. Matthew 26:20–46: Last Supper; Gethsemane; betrayal
 6. Open: arrest; Jewish and Roman trials; crucifixion; burial
