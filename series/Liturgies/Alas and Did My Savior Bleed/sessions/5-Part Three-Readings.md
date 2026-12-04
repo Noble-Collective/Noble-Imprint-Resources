@@ -3967,7 +3967,9 @@ John 18:28–19:16: Passover: trial, Pilate, crucifixion
 
 1. **Palm Sunday/Triumphal Entry**: Luke 19:28–44: entry into Jerusalem; weeping over Jerusalem (Matt. 21:1–12, 14–17; Mark 11:1–11; Luke 19:29–44; John 12:12–19) ==SUNDAY==
 2. **Fig Tree**: Mark 11:12–19: fig tree cursed; temple cleansed (Matt. 21:18, 19, 12, 13; Mark 11:12–18; Luke 19:45–48) ==MONDAY==
-3. **Controversy**: Luke 20:1-8: Jesus and the religious leaders / Olivet Discourse (Matt. 21:23–27; Mark 11:27–33; Luke 20:1–8) ==TUESDAY== or seeing Fig Tree next day (Matt. 21:20–22; Mark 11:19–25; Luke 21:37, 38)
+3. **Controversy/Parables**: Luke 20:1-8: Jesus and the religious leaders / Olivet Discourse (Matt. 21:23–27; Mark 11:27–33; Luke 20:1–8; **parables**: Matt. 21:28–32; Matt. 21:33–46; Mark 12:1–12; Luke 20:9–19; Matt. 22:1–14; **controversy**: Matt. 22:15–22; Mark 12:13–17; Luke 20:20–26; controversy: Matt. 22:23–33; BMark 12:18–27; CLuke 20:27–39
+
+ John William McGarvey and Philip Y. Pendleton, [_The Four-Fold Gospel_](https://ref.ly/logosres/mcgarffg?ref=Bible.Mt22.23-33&off=144&ctx=+the+Resurrection.%0aA~Matt.+22%3a23%E2%80%9333%3b+BMar) (Cincinnati, OH: The Standard Publishing Company, 1914), 600.) ==TUESDAY== or seeing Fig Tree next day (Matt. 21:20–22; Mark 11:19–25; Luke 21:37, 38)
 4. Luke 21:37–22:13: the plot; Judas agrees to betray; preparations
 5. Matthew 26:20–46: Last Supper; Gethsemane; betrayal
 6. Open: arrest; Jewish and Roman trials; crucifixion; burial
