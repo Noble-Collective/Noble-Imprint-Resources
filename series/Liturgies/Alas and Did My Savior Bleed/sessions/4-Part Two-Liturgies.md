@@ -2,7 +2,7 @@
 
 ## Week One: Foreshadowings
 
-<!-- Theme: Victory and rescue (Saturday: Genesis 14) · Parable: Luke 14:15–24 · Gospel narrative: Mark 5:1–20 -->
+<!-- Theme: Victory and rescue (Saturday: Genesis 14) · Response (Mon–Thu): Humility · Parable: Luke 14:15–24 · Gospel narrative: Mark 5:1–20 -->
 
 ### LENT PRELUDE
 
@@ -76,7 +76,7 @@ On the other side of the sea, they arrived in the region of the Gerasenes. As so
 
 ## Week Two: Offerings
 
-<!-- Theme: Pardon (Saturday: Leviticus 16) · Parable: Luke 15:11–32 · Gospel narrative: Mark 2:1–12 -->
+<!-- Theme: Pardon (Saturday: Leviticus 16) · Response (Mon–Thu): Confession · Parable: Luke 15:11–32 · Gospel narrative: Mark 2:1–12 -->
 
 ### LENT PRELUDE
 
@@ -154,7 +154,7 @@ A few days later Jesus went back to Capernaum. And when the people heard that He
 
 ## Week Three: Foretellings
 
-<!-- Theme: Relationship and covenant (Saturday: Jeremiah 31:31–40) · Parable: Luke 13:22–30 · Gospel narrative: Mark 7:24–30 -->
+<!-- Theme: Relationship and covenant (Saturday: Jeremiah 31:31–40) · Response (Mon–Thu): Repentance · Parable: Luke 13:22–30 · Gospel narrative: Mark 7:24–30 -->
 
 ### LENT PRELUDE
 
@@ -228,7 +228,7 @@ Jesus left that place and went to the region of Tyre. Not wanting anyone to know
 
 ## Week Four: Longings
 
-<!-- Theme: Honor and exaltation (Saturday: Psalm 68) · Parable: Luke 14:7–14 · Gospel narrative: Mark 10:35–45 -->
+<!-- Theme: Honor and exaltation (Saturday: Psalm 68) · Response (Mon–Thu): Lament · Parable: Luke 14:7–14 · Gospel narrative: Mark 10:35–45 -->
 
 ### LENT PRELUDE
 
@@ -302,7 +302,7 @@ Then James and John, the sons of Zebedee, came to Jesus and declared, “Teacher
 
 ## Week Five: Teachings
 
-<!-- Theme: Salvation (Saturday: Ephesians 2) · Parable: Luke 16:19–31 · Gospel narrative: Luke 19:1–10 -->
+<!-- Theme: Salvation (Saturday: Ephesians 2) · Response (Mon–Thu): Self-examination · Parable: Luke 16:19–31 · Gospel narrative: Luke 19:1–10 -->
 
 ### LENT PRELUDE
 
@@ -376,7 +376,7 @@ Then Jesus entered Jericho and was passing through. And there was a man named Za
 
 ## Week Six: Festivals
 
-<!-- Theme: Love and belonging (Saturday: John 13:1–35) · Parable: Matthew 22:1–14 · Gospel narrative: Mark 3:31–35 -->
+<!-- Theme: Love and belonging (Saturday: John 13:1–35) · Response (Mon–Thu): Self-denial · Parable: Matthew 22:1–14 · Gospel narrative: Mark 3:31–35 -->
 
 ### LENT PRELUDE
 
