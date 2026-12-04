@@ -143,7 +143,7 @@ Ye have seen his natal star.
 
 ##### LEADER
 
-As we wait and remember the first coming of Christ, we acknowledge that we eagerly wait for his second coming. Let us come and worship the newborn King in anticipation of his future <!-- page 8 -->return—the final advent of our reigning Lord. In unison, our anthem this season is: Come, Lord Jesus.
+
 
 ##### ALL
 
@@ -782,3 +782,5 @@ Let me hide myself in thee,
 Let me hide myself in thee.
 
 << Augustus M. Toplady, “Rock of Ages, Cleft for Me!”
+
+
