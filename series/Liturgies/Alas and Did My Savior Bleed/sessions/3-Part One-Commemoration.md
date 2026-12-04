@@ -15,14 +15,10 @@ Christ has come. The Son of God took on human flesh. God dwelt among men. The Sa
 
 ##### ALL
 
-And in that day it will be said, “Surely this is our God; we have waited for Him, and He has saved us. This is the Lord for whom we have waited. Let us rejoice and be glad in His salvation.” 
 
-<< Isaiah 25:9
+To You, O LORD, I called, and I begged my Lord for mercy: “What gain is there in my bloodshed, in my descent to the Pit? Will the dust praise You? Will it proclaim Your faithfulness? Hear me, O LORD, and have mercy; O LORD, be my helper.” You turned my mourning into dancing; You peeled off my sackcloth and clothed me with joy, that my heart may sing Your praises and not be silent. O LORD my God, I will give thanks forever.
 
-
-
-To You, O Lord, I called,and I begged my Lord for mercy: “What gain is there in my bloodshed, in my descent to the Pit? Will the dust praise You? Will it proclaim Your faithfulness? Hear me, O Lord, and have mercy; O Lord, be my helper.” You turned my mourning into dancing;
-You peeled off my sackcloth and clothed me with joy, that my heart may sing Your praises and not be silent. O Lord my God, I will give thanks forever.
+<< Psalm 30:8–12
 
 ### ==RITUAL ACT==
 
