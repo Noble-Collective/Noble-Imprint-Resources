@@ -7,11 +7,11 @@
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> By this you will know the Spirit of God: Every spirit that confesses that Jesus Christ has come in the flesh is from God, and every spirit that does not confess Jesus is not from God.
+> Come to Me, all you who are weary and burdened, and I will give you rest. Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls. For My yoke is easy and My burden is light.
 
-<< 1 John 4:2–3
+<< Matthew 11:28–30
 
-> He is thy King, O Zion! Shout, to think that you have such a Lord! Where the scepter is love, and the crown is lowliness, the homage should be peculiarly bright with rejoicing. None shall groan beneath such a sway; but the people shall willingly offer themselves; they shall find their liberty in his service, their rest in obedience to him, their honour in his glory.
+> He is your King, O Zion! Shout, to think that you have such a Lord! Where the scepter is love, and the crown is lowliness, the homage should be peculiarly bright with rejoicing. None shall groan beneath such a sway; but the people shall willingly offer themselves; they shall find their liberty in his service, their rest in obedience to him, their honor in his glory.
 
 << Charles Spurgeon, "The Lowly King"
 
