@@ -3943,6 +3943,9 @@ We put our life into Your care day by day. We know not when its last breathings 
 
 << Joseph Parker, _These Sayings of Mine_
 
+
+### John and Feasts
+
 John 2:1–12: Wedding; general feast
 John 2:13–25: Passover; resurrection
 
@@ -3959,6 +3962,17 @@ John 12: Passover; triumphal entry
 John 13: Passover: service
 
 John 18:28–19:16: Passover: trial, Pilate, crucifixion
+
+### Holy Week
+
+1. Matthew 28:1–20 (AMatt. 28:1–8; BMark 16:1–8; CLuke 24:1–8, 12; DJohn 20:1–10)
+2. 
+
+
+### Resurrection Week
+
+
+
 ## - Twenty-Eighth Day of Lent
 
 ### SCRIPTURE READING
