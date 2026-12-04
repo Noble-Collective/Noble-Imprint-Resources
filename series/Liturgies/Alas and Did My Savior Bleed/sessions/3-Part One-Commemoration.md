@@ -809,3 +809,11 @@ And in that day, declares the Lord God, I will make the sun go down at noon, and
 Submit yourselves, then, to God. Resist the devil, and he will flee from you. Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded. Grieve, mourn, and weep. Turn your laughter to mourning, and your joy to gloom. Humble yourselves before the Lord, and He will exalt you.
 
 << James 4:7–10
+
+O daughter of my people, dress yourselves in sackcloth and roll in ashes. Mourn with bitter wailing, as you would for an only son, for suddenly the destroyer will come upon us.
+
+<< Jeremiah 6:26
+
+So I turned my attention to the Lord God to seek Him by prayer and petition, with fasting, sackcloth, and ashes. And I prayed to the Lord my God and confessed, “O, Lord, the great and awesome God, who keeps His covenant of loving devotion to those who love Him and keep His commandments,
+
+<< Daniel 9:3–4
