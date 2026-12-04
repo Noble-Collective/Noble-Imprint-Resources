@@ -3965,15 +3965,15 @@ John 18:28–19:16: Passover: trial, Pilate, crucifixion
 
 ### Holy Week
 
-1. Luke 19:28–44: entry into Jerusalem; weeping over Jerusalem (Matt. 21:1–12, 14–17; BMark 11:1–11; Luke 19:29–44; John 12:12–19)
-
- John William McGarvey and Philip Y. Pendleton, [_The Four-Fold Gospel_](https://ref.ly/logosres/mcgarffg?ref=Bible.Mt21.1-12&off=105&ctx=+April+2%2c+a.d.+30.\)%0a~AMatt.+21%3a1%E2%80%9312%2c+14%E2%80%931) (Cincinnati, OH: The Standard Publishing Company, 1914), 572.
-2. Mark 11:12–19: fig tree cursed; temple cleansed
+1. **Palm Sunday/Triumphal Entry**: Luke 19:28–44: entry into Jerusalem; weeping over Jerusalem (Matt. 21:1–12, 14–17; Mark 11:1–11; Luke 19:29–44; John 12:12–19) ==SUNDAY==
+2. **Fig Tree**: Mark 11:12–19: fig tree cursed; temple cleansed (Matt. 21:18, 19, 12, 13; Mark 11:12–18; Luke 19:45–48) ==MONDAY==
 3. Open: Jesus and the religious leaders / Olivet Discourse
 4. Luke 21:37–22:13: the plot; Judas agrees to betray; preparations
 5. Matthew 26:20–46: Last Supper; Gethsemane; betrayal
 6. Open: arrest; Jewish and Roman trials; crucifixion; burial
 7. Matthew 27:62–66: the guarded tomb
+
+Anointing (John 11:55–57; 12:1–11; Matt. 26:6–13; Mark 14:3–9)???
 
 ### Resurrection Week
 
