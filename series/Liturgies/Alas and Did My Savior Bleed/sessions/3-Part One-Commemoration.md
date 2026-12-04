@@ -694,3 +694,51 @@ Lives again our glorious King:
 Where, O death, is now thy sting?  
 Once he died our souls to save:  
 Where’s thy victory, boasting grave?
+
+### Crown Him With Many Crowns
+
+#### VERSE 1
+
+Crown Him with many crowns,  
+The Lamb upon His throne;  
+Hark, how the heavenly anthem drowns  
+All music but its own:  
+Awake, my soul, and sing  
+Of Him who died for thee,  
+And hail Him as thy matchless King  
+Through all eternity.
+
+#### VERSE 2
+
+Crown Him the Lord of love:  
+Behold His hands and side,  
+Rich wounds, yet visible above,  
+In beauty glorified:  
+No angel in the sky  
+Can fully bear that sight,  
+But downward bends his burning eye  
+At mysteries so bright.
+
+#### VERSE 3
+
+Crown Him the Lord of peace;  
+Whose power a sceptre sways  
+From pole to pole, that wars may cease,  
+Absorbed in prayer and praise:  
+His reign shall know no end;  
+And round His piercèd feet  
+Fair flowers of Paradise extend  
+Their fragrance ever sweet.
+
+#### VERSE 4
+
+Crown Him the Lord of years,  
+The Potentate of time;  
+Creator of the rolling spheres,  
+Ineffably sublime:  
+All hail, Redeemer, hail!  
+For Thou hast died for me;  
+Thy praise shall never, never fail  
+Throughout eternity.
+
+<< Matthew Bridges, “Crown Him with Many Crowns”
