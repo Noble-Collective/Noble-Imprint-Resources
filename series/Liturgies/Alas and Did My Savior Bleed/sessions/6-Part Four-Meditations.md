@@ -3,7 +3,7 @@
 <!-- page 269 -->
 ## First Day of Holy Week
 
-**Behold Your King**
+**Behold, Your King!**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -14,6 +14,8 @@
 > He is your King, O Zion! Shout, to think that you have such a Lord! Where the scepter is love, and the crown is lowliness, the homage should be peculiarly bright with rejoicing. None shall groan beneath such a sway; but the people shall willingly offer themselves; they shall find their liberty in his service, their rest in obedience to him, their honor in his glory.
 
 << Charles Spurgeon, "The Lowly King"
+
+We remember how he entered into Jerusalem. Zion's king borrowed
 
 On this day, the Savior was born into the world. We celebrate his coming, a humble entrance into a preoccupied and clamorous cosmos. Born of a virgin, the eternal Son of God took on human flesh, fulfilling God’s plan to bring salvation to a cursed creation. Ancient promises came to reality in the birth of a newborn baby. But while this baby was fully human, he was also fully God. Born on this day was the God-Man, Jesus Christ. This long-awaited promised child would make new the aged world, long ago fallen into painful disrepair. What God was bringing to fruition, humanity was not quite ready to fully understand, let alone ready to fully embrace. In sending his Son into the world, a Savior was born for humanity. With bustling speed, the Roman empire was absorbed with its official business—imperial edicts, detailed registries, legal enforcements, and an empire-wide census—unaware that a divine in-breaking was taking place. Yet God was not silent about the coming of his one and only Son. Bypassing the elites and the powerful, God’s angelic hosts appeared to simple shepherds, announcing Christ’s coming with refrains of praise. Within a lowly town, inside a humble stable, and to ordinary commoners, God’s eternal Son was born. Praise the Lord! The Savior has come! God has visited his people! God has come in the flesh! Truly, this day is a day of good news of great joy!
 
