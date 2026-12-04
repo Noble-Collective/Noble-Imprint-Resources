@@ -149,3 +149,45 @@ For the grace of God has appeared, bringing salvation to everyone. It instructs 
 
 << Titus 2:11–13
 
+
+
+
+
+
+
+#### VERSE 1
+
+When I survey the wondrous cross  
+On which the Prince of Glory dy’d,  
+My richest gain I count but loss,  
+And pour contempt on all my pride.
+
+#### VERSE 2
+
+Forbid it, Lord, that I should boast,  
+Save in the death of Christ my God;  
+All the vain things that charm me most,  
+I sacrifice them to his blood.
+
+#### VERSE 3
+
+See from his head, his hands, his feet,  
+Sorrow and love flow mingled down;  
+Did e’er such love and sorrow meet?  
+Or thorns compose so rich a crown?
+
+#### VERSE 4
+
+His dying crimson like a robe  
+Spreads o’er his body on the tree;  
+Then am I dead to all the globe,  
+And all the globe is dead to me.
+
+#### VERSE 5
+
+Were the whole realm of nature mine,  
+That were a present far too small;  
+Love so amazing, so divine,  
+Demands my soul, my life, my all.
+
+Isaac Watts, “When I Survey the Wondrous Cross”
