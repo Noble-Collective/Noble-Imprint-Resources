@@ -625,3 +625,42 @@ Nothing but the blood of Jesus;
 All my praise for this I bring,  
 Nothing but the blood of Jesus.
 
+### My Hope Is Built on Nothing Less
+
+#### VERSE 1
+
+My hope is built on nothing less  
+Than Jesus’ blood and righteousness;  
+I dare not trust the sweetest frame,  
+But wholly lean on Jesus’ Name.  
+On Christ, the solid Rock, I stand;  
+All other ground is sinking sand.
+
+#### VERSE 2
+
+When darkness veils His lovely face,  
+I rest upon unchanging grace;  
+In every rough and stormy gale  
+My anchor holds within the veil.  
+On Christ, the solid Rock, I stand;  
+All other ground is sinking sand.
+
+#### VERSE 3
+
+His oath, His covenant, and His blood  
+Support me in the sinking flood;  
+When all around my soul gives way,  
+He then is all my Hope and Stay.  
+On Christ, the solid Rock, I stand;  
+All other ground is sinking sand.
+
+#### VERSE 4
+
+When I shall launch in worlds unseen,  
+O may I then be found in Him;  
+Dressed in His righteousness alone,  
+Faultless to stand before the throne.  
+On Christ, the solid Rock, I stand;  
+All other ground is sinking sand.
+
+<< Edward Mote, “My Hope Is Built on Nothing Less”
