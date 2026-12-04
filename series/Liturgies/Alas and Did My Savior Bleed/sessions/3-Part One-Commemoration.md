@@ -227,3 +227,76 @@ Beside thy cross expiring,
 I’d breathe my soul to thee.
 
 Paul Gerhardt, “O Sacred Head, Now Wounded!”
+
+### “Alas! and Did My Savior Bleed?”
+#### VERSE 1
+
+Alas! and did my Savior bleed?  
+And did my Sovereign die?  
+Would he devote that sacred head  
+For such a worm as I?
+
+#### VERSE 2
+
+Was it for crimes that I have done  
+He groaned upon the tree?  
+Amazing pity! grace unknown!  
+And love beyond degree!
+
+#### VERSE 3
+
+Well might the sun in darkness hide,  
+And shut his glories in,  
+When Christ, the mighty Maker, died  
+For man, the creature’s sin!
+
+#### VERSE 4
+
+Thus might I hide my blushing face  
+While his dear cross appears;  
+Dissolve my heart in thankfulness,  
+And melt mine eyes to tears.
+
+#### VERSE 5
+
+But drops of grief can ne’er repay  
+The debt of love I owe;  
+Here, Lord, I give myself away;  
+’Tis all that I can do.
+
+#### REFRAIN
+
+Jesus died for you,  
+And Jesus died for me,  
+Yes, Jesus died for all mankind;  
+Bless God, salvation’s free.
+
+#### REFRAIN
+
+Help me, dear Savior, thee to own,  
+And ever faithful be;  
+And when thou sittest on thy throne.  
+O Lord, remember me.
+
+Isaac Watts, “Alas! and Did My Savior Bleed?”
+
+#### VER 1
+1 Just as I am, without one plea,  
+but that thy blood was shed for me,  
+and that thou bidd'st me come to thee,  
+O Lamb of God, I come, I come.  
+
+2 Just as I am, and waiting not  
+to rid my soul of one dark blot,  
+to thee, whose blood can cleanse each spot,  
+O Lamb of God, I come, I come.  
+
+3 Just as I am, though tossed about  
+with many a conflict, many a doubt,  
+fightings and fears within, without,  
+O Lamb of God, I come, I come.  
+
+4 Just as I am, thou wilt receive,  
+wilt welcome, pardon, cleanse, relieve;  
+because thy promise I believe,  
+O Lamb of God, I come, I come.
