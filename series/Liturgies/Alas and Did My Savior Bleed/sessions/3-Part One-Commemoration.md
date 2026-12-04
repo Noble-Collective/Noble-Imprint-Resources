@@ -5,7 +5,9 @@
 
 ### LENT PREAMBLE
 
-#### Coming and Waiting
+#### Mourning and Looking
+
+self-discipillne, 
 
 ##### LEADER
 
