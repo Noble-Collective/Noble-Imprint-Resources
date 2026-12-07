@@ -56,7 +56,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 << Charles Spurgeon, "The Lowly King"
 
-d
+In Jerusalem, Jesus' kingly entrance 
 
 
 
@@ -68,7 +68,9 @@ Then Jesus entered Jerusalem and went into the temple courts. He looked around a
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
+Judgment
 
+True Faith
 ### RESPONSIVE PRAYER (75 words)
 
 Holy Jesus
