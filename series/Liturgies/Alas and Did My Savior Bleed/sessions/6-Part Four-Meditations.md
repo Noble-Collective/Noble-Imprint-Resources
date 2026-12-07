@@ -21,13 +21,14 @@ foal
 young donkey
 his coronation 
 
+Today, we meet Jesus on the road to 
+
 On this day, the Savior was born into the world. We celebrate his coming, a humble entrance into a preoccupied and clamorous cosmos. Born of a virgin, the eternal Son of God took on human flesh, fulfilling God’s plan to bring salvation to a cursed creation. Ancient promises came to reality in the birth of a newborn baby. But while this baby was fully human, he was also fully God. Born on this day was the God-Man, Jesus Christ. This long-awaited promised child would make new the aged world, long ago fallen into painful disrepair. What God was bringing to fruition, humanity was not quite ready to fully understand, let alone ready to fully embrace. In sending his Son into the world, a Savior was born for humanity. With bustling speed, the Roman empire was absorbed with its official business—imperial edicts, detailed registries, legal enforcements, and an empire-wide census—unaware that a divine in-breaking was taking place. Yet God was not silent about the coming of his one and only Son. Bypassing the elites and the powerful, God’s angelic hosts appeared to simple shepherds, announcing Christ’s coming with refrains of praise. Within a lowly town, inside a humble stable, and to ordinary commoners, God’s eternal Son was born. Praise the Lord! The Savior has come! God has visited his people! God has come in the flesh! Truly, this day is a day of good news of great joy!
 
 ### SCRIPTURE READING (360 words)
 
+As they approached Jerusalem and came to Bethphage on the Mount of Olives, Jesus sent out two disciples, saying to them, “Go into the village ahead of you, and at once you will find a donkey tied there, with her colt beside her. Untie them and bring them to Me. If anyone questions you, tell him that the Lord needs them, and he will send them right away.” This took place to fulfill what was spoken through the prophet: “Say to the Daughter of Zion, ‘See, your King comes to you, gentle and riding on a donkey, on a colt, the foal of a donkey.’” So the disciples went and did as Jesus had directed them. They brought the donkey and the colt and laid their cloaks on them, and Jesus sat on them. A massive crowd spread their cloaks on the road, while others cut branches from the trees and spread them on the road. The crowds that went ahead of Him and those that followed were shouting: “Hosanna to the Son of David!” “Blessed is He who comes in the name of the Lord!” “Hosanna in the highest!” When Jesus had entered Jerusalem, the whole city was stirred and asked, “Who is this?” The crowds replied, “This is Jesus, the prophet from Nazareth in Galilee.”
 
-
-<< Luke 19:28–40
 << Matthew 21:1–11
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
