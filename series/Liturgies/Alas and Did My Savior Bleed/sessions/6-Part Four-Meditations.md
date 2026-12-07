@@ -36,12 +36,15 @@ Worldly pomp could not compete with the grandeur of his humility.
 
 Salvation
 
-Our unassuming royal paved the road for all his own. 
+Our unassuming royal paved the road for all his own. But most of all faith
 
 eminence
 ceremony
 carried on the beast of burden, you would carry our burdens away
 
+Look at the young donkey! This humble beast of burden was the transport of our King!
+Hear the shouts! These gospel messengers, young and old, 
+ See the cloaks
 
 ### RESPONSIVE PRAYER (75 words)
 
