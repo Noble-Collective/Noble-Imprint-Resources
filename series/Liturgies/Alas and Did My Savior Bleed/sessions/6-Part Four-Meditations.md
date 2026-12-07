@@ -42,12 +42,14 @@ eminence
 ceremony
 carried on the beast of burden, you would carry our burdens away
 
-Christ's coronation commands our attention. Look at the foal! This humble beast of burden was the transport of our heavenly King! His royaly
-See the cloaks, laid on the colt and spread on the road! The 
+Christ's coronation commands our attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Jesus' lowliness put on display with a borrowed 
+See the cloaks, laid on the colt and spread on the road! These garments of honor were offered 
 Witness the multitude!
 Hear the shouts! TheThese gospel messengers, young and old, announcing our Savior!
 Listen for the stones
+consider
 
+see yourself
 ### RESPONSIVE PRAYER (75 words)
 
 Hail our majestic Lord! The donkey
