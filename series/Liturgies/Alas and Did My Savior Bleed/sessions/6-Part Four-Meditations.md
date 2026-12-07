@@ -84,3 +84,38 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 2. What are the stern warnings that this passage gives? What hope does this passage offer?
 3. What would it look like for Jesus to stand guard in your heart as he did in the temple courts? What would it look like to bear fruit in your life as evidence of genuine faith? 
 
+## Third Day of Holy Week
+
+**Have Faith in God**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< Matthew 3:10
+
+> d
+
+<< John Calvin, _Commentary on Isaiah_
+
+d
+
+### SCRIPTURE READING (360 words)
+
+d
+
+<< Mark 11:11–25
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+
+
+### RESPONSIVE PRAYER (75 words)
+
+Merciful Lord
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
