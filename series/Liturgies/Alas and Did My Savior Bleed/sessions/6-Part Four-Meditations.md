@@ -149,7 +149,9 @@ Every day Jesus taught at the temple, but every evening He went out to spend the
 
 Keep watch
 
-Depravity had reached a deplorable depth! The chief priests and the scribes conspired against the Christ. Sinister men plotted against the Son of Man. Unbelievers schemed against the Son of God. The fear of men had caused the sp elite to kill the   the Son of God. 
+Depravity had reached a deplorable depth! The chief priests and the scribes conspired against the Christ. Sinister men plotted against the Son of Man. Unbelievers schemed against the Son of God. How could this be? Despite their religious They could not see his sterling innocence or eternal majesty. Instead, they feared his sovereignty—his rivalry to their miniature kingdoms and personal empires.
+
+Pride, jealously, fear, greed. The fear of men had caused the sp elite to kill the   the Son of God. 
 
 Betrayal
 
