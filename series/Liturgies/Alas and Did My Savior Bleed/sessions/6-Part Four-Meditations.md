@@ -42,9 +42,9 @@ eminence
 ceremony
 carried on the beast of burden, you would carry our burdens away
 
-Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to his glory and majesty. Behold, the One worthy of all our praise and laud.
+Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to his glory and majesty. Behold, the One worthy of all praise and laud.
 
-Witness the multitude, gathered 
+Witness the gathering multitude! The pathway to Jerusalem was lined with  
 
 Hear the shouts! TheThese gospel messengers, young and old, announcing our Savior!
 Listen for the stones
