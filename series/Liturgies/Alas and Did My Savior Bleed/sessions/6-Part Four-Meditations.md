@@ -131,15 +131,15 @@ Merciful Lord
 
 << Matthew 3:10
 
-> d
+> We are to "watch." We are to live on our guard like men in an enemy’s country. We are to remember that evil is about us, and near us, and in us,—that we have to contend daily with a treacherous heart, an ensnaring world, and a busy devil
 
-<< John Calvin, _Commentary on Isaiah_
+<< J. C. Ryle, _Expository Thoughts on Luke_
 
 d
 
 ### SCRIPTURE READING (360 words)
 
-"But watch yourselves, or your hearts will be weighed down by dissipation, drunkenness, and the worries of life—and that day will spring upon you suddenly like a snare. For it will come upon all who dwell on the face of all the earth. So keep watch at all times, and pray that you may have the strength to escape all that is about to happen and to stand before the Son of Man.” 
+"But watch yourselves, or your hearts will be weighed down by dissipation, drunkenness, and the worries of life—and that day will spring upon you suddenly like a snare. For it will come upon all who dwell on the face of all the earth. So keep watch at all times, and pray that you may have the strength to escape all that is about to happen and to stand before the Son of Man."
 
 Every day Jesus taught at the temple, but every evening He went out to spend the night on the Mount of Olives. And early in the morning all the people would come to hear Him at the temple. Now the Feast of Unleavened Bread, called the Passover, was approaching, and the chief priests and scribes were looking for a way to put Jesus to death, for they feared the people. Then Satan entered Judas Iscariot, who was one of the Twelve. And Judas went to discuss with the chief priests and temple officers how he might betray Jesus to them. They were delighted and agreed to give him money. Judas consented, and began to look for an opportunity to betray Jesus to them in the absence of a crowd.
 
