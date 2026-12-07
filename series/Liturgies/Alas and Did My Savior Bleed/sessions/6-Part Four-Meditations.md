@@ -15,13 +15,13 @@
 
 << Charles Spurgeon, "The Lowly King"
 
-Today, we remember how Jesus entered into Jerusalem. His final week  Zion's king borrowed
+Today, we remember how Jesus entered into Jerusalem. His final week of earthly ministry   Zion's king borrowed borrowed donkeys, 
 colt
 foal
 young donkey
 his coronation 
 
-Today, we meet Jesus on the road to 
+Today, we meet Jesus on the road to Jerusalem. We was his final week o 
 
 On this day, the Savior was born into the world. We celebrate his coming, a humble entrance into a preoccupied and clamorous cosmos. Born of a virgin, the eternal Son of God took on human flesh, fulfilling God’s plan to bring salvation to a cursed creation. Ancient promises came to reality in the birth of a newborn baby. But while this baby was fully human, he was also fully God. Born on this day was the God-Man, Jesus Christ. This long-awaited promised child would make new the aged world, long ago fallen into painful disrepair. What God was bringing to fruition, humanity was not quite ready to fully understand, let alone ready to fully embrace. In sending his Son into the world, a Savior was born for humanity. With bustling speed, the Roman empire was absorbed with its official business—imperial edicts, detailed registries, legal enforcements, and an empire-wide census—unaware that a divine in-breaking was taking place. Yet God was not silent about the coming of his one and only Son. Bypassing the elites and the powerful, God’s angelic hosts appeared to simple shepherds, announcing Christ’s coming with refrains of praise. Within a lowly town, inside a humble stable, and to ordinary commoners, God’s eternal Son was born. Praise the Lord! The Savior has come! God has visited his people! God has come in the flesh! Truly, this day is a day of good news of great joy!
 
