@@ -32,13 +32,13 @@ On this day, the Savior was born into the world. We celebrate his coming, a humb
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers were unmanned by the might of his formidable gentleness. Imperial treasuries  were as meager mites compared to the riches of his unhurried patience. Human prestige and manly preeminence were but hollow and frail when met with the glory of this noble lowliness. The strongest warriors and mightiest militants were feeble and frail in contest against the courage of of Christ's self-denying 
+Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers were unmanned by the might of his formidable gentleness. Imperial treasuries  were as meager mites compared to the riches of his unhurried patience. Human prestige and manly preeminence were but hollow and frail when met with the glory of this noble lowliness. The strongest warriors and mightiest militants were feeble and frail in contest against the courage of of Christ's self-denying power.
 
 Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by this spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him foreshadowing the universal reign of the promised Messiah. Behold, the display: disciples making ready the way for the Lord. Remember the branches! The limbs of trees mimic outstretched human arms in celebration of our triumphant Lord. Behold, the fulfillment: daughters of Zion and sons of Israel prophesying release, redemption, and conquest. Hear the shouts! Exclamations of praise and blessing to our gracious Savior. Behold, the wonder: sinners redeemed by Jesus from Nazareth. 
 
 
 
-On this day, our unassuming royal paved the road for all true disciples. Salvation entered Jerusalem—and marched into the world—on the back of a donkey's foal. The One carried on the beast of burden, road to in the Royal City to carry our burdens away. His estimable parade into Zion's city would lead him to Calvary's hill.
+On this day, our unassuming Royal paved the road for all true disciples. Salvation entered Jerusalem—and marched into the world—on the back of a donkey's foal. The One carried on the beast of burden, road to in the Royal City to carry our burdens away. His estimable parade into Zion's city would lead him to Calvary's hill. His humble entrance into Israel's capital would make a way for sinners to heavenly home.
 entrance access
 
 The 
