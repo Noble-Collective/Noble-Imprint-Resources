@@ -1,6 +1,6 @@
 # Part Three: Meditations
 
-## First Day of Holy Week
+## First Day of Holy Week (Sunday)
 
 **Behold, Your King!**
 
@@ -42,7 +42,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 2. What is most surprising or unexpected about Jesus' triumphal entry? How does this stir you to wonder and worship?
 3. How did people respond to Jesus in this scene? How do you think you would have responded if you were there?
 
-## Second Day of Holy Week
+## Second Day of Holy Week (Monday)
 
 **Have Faith in God**
 
@@ -84,7 +84,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 2. What are the stern warnings that this passage gives? What hope does this passage offer?
 3. What would it look like for Jesus to stand guard in your heart as he did in the temple courts? What would it look like to bear fruit in your life as evidence of genuine faith? 
 
-## Third Day of Holy Week
+## Third Day of Holy Week (Tuesday)
 
 **Have Faith in God**
 
@@ -119,3 +119,41 @@ Merciful Lord
 1. d
 2. d
 3. d
+
+
+## Fourth Day of Holy Week (Wednesday)
+
+**Have Faith in God**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< Matthew 3:10
+
+> d
+
+<< John Calvin, _Commentary on Isaiah_
+
+d
+
+### SCRIPTURE READING (360 words)
+
+But watch yourselves, or your hearts will be weighed down by dissipation, drunkenness, and the worries of life—and that day will spring upon you suddenly like a snare. For it will come upon all who dwell on the face of all the earth. So keep watch at all times, and pray that you may have the strength to escape all that is about to happen and to stand before the Son of Man.” Every day Jesus taught at the temple, but every evening He went out to spend the night on the Mount of Olives. And early in the morning all the people would come to hear Him at the temple. Now the Feast of Unleavened Bread, called the Passover, was approaching, and the chief priests and scribes were looking for a way to put Jesus to death, for they feared the people. Then Satan entered Judas Iscariot, who was one of the Twelve. And Judas went to discuss with the chief priests and temple officers how he might betray Jesus to them. They were delighted and agreed to give him money. Judas consented, and began to look for an opportunity to betray Jesus to them in the absence of a crowd.
+
+<< Luke 21:34–22:6
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+
+
+### RESPONSIVE PRAYER (75 words)
+
+Merciful Lord
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
+
