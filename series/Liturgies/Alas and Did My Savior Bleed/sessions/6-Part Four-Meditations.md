@@ -89,7 +89,7 @@ Do not remain far away from this scene. Do not be a stranger to Christ's tutelag
 
 The fruitless tree is your stern warning: "Bear fruit in keeping with repentance." The withered roots are your cautionary parable: "It is time for judgment to begin with the household of God." The wilted leaves are your prophetic oracle: "Repent, for the kingdom of God is at hand." The den of robbers is your holy admonishment: "Rend your hearts and turn to the Lord." The cursed tree and the cleansed temple are your gospel invitation: "Have faith in God." 
 
-Make your heart a house of prayer and plead to the Lord for forgiveness. His grace is rich toward those who heed his exacting judgment. Plead to the Lord to move a mountain and throw it into the sea—to heal your stony heart with his cleansing tide. Jesus is extravagant t
+Make your heart a house of prayer and plead to the Lord for forgiveness. His grace is rich toward those who heed his exacting judgment. Plead to the Lord to move a mountain and throw it into the sea—to heal your stony heart with his cleansing tide. Jesus is extravagant in his kindness if we are willing to pray with even the smallest seed of a faith. Extend the grace of Christ to others. Do not withhold from your fellow man what God has given to you in abundance. Do not be meager with God's grace when he has be generous with you.
 
 
 your  sullied waters of your infernal 
