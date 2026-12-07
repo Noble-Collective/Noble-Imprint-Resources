@@ -148,7 +148,7 @@ Every day Jesus taught at the temple, but every evening He went out to spend the
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
 
-plotting against the Son of M
+Sinister men plotted against the Son of Man. The chief priests
 
 Betrayal
 
