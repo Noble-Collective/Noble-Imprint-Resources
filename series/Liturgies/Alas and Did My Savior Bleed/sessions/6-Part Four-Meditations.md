@@ -285,7 +285,8 @@ With bones unbroken, his body was taken down from the cross. With side pierced, 
 
 It iwas a Sabbath. The world could hardly prepare for what had taken place. His body did not remain  on the cross during the Sabbath, a sign that his death would give way to resurrection life. 
 
-The tree on Calvary undid the curs
+The tree on Calvary undid the curse in the garden of Eden.
+Christ's tree of crucifixion reversed the corruption brought about by Adam's tree. A new garden had been planted. Sabbath rest could be enjoyed once again. God rested on the last day of creation; Jesus rested in 
 
 What happened
 the world was longing but was unprepared.
