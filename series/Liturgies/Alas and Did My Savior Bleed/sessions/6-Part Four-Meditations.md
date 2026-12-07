@@ -15,7 +15,7 @@
 
 << Charles Spurgeon, "The Lowly King"
 
-Today, we remember how Jesus entered into Jerusalem. His final week of earthly ministry   Zion's king borrowed borrowed donkeys, 
+Today, we remember how Jesus entered into Jerusalem. Forever etched in human history, the events of this day foreshadowed Jesus' person and purpose. The proclamations of the crowd were true beyond what they knew at the time. The  purpose and His final week of earthly ministry   Zion's king borrowed borrowed donkeys, spread garments, lain branches 
 colt
 foal
 young donkey
