@@ -42,7 +42,7 @@ Our King paved the path for our eternal salvation, but he has also pioneered the
 
 ### RESPONSIVE PRAYER (75 words)
 
-Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to the Israel's King, Zion's Lord, and the world's Savior.  
+Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to the Israel's King, Zion's Lord, and the world's Savior. Thanks be to God that our King has come to us. Jesus, we trust you as our Savior. 
 
 ### REFLECTION QUESTIONS
 
