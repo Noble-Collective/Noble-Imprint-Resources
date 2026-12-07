@@ -60,9 +60,9 @@ d
 
 ### SCRIPTURE READING (360 words)
 
-d
+Then Jesus entered Jerusalem and went into the temple courts. He looked around at everything, but since it was already late, He went out to Bethany with the Twelve. The next day, when they had left Bethany, Jesus was hungry. Seeing in the distance a fig tree in leaf, He went to see if there was any fruit on it. But when He reached it, He found nothing on it except leaves, since it was not the season for figs. Then He said to the tree, “May no one ever eat of your fruit again.” And His disciples heard this statement. When they arrived in Jerusalem, Jesus entered the temple courts and began to drive out those who were buying and selling there. He overturned the tables of the money changers and the seats of those selling doves. And He would not allow anyone to carry merchandise through the temple courts. Then Jesus began to teach them, and He declared, “Is it not written: ‘My house will be called a house of prayer for all the nations’? But you have made it ‘a den of robbers.’” When the chief priests and scribes heard this, they looked for a way to kill Him. For they were afraid of Him, because the whole crowd was astonished at His teaching. And when evening came, Jesus and His disciples went out of the city. As they were walking back in the morning, they saw the fig tree withered from its roots. Peter remembered it and said, “Look, Rabbi! The fig tree You cursed has withered.” “Have faith in God,” Jesus said to them. “Truly I tell you that if anyone says to this mountain, ‘Be lifted up and thrown into the sea,’ and has no doubt in his heart but believes that it will happen, it will be done for him. Therefore I tell you, whatever you ask for in prayer, believe that you have received it, and it will be yours. And when you stand to pray, if you hold anything against another, forgive it, so that your Father in heaven will forgive your trespasses as well.”
 
-<< Matthew 21:1–11
+<< Mark 11:11–25
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
