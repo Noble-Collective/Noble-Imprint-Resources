@@ -48,9 +48,9 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> d
+> The axe lies ready at the root of the trees, and every tree that does not produce good fruit will be cut down and thrown into the fire.
 
-<< Matthew 11:28–30
+<< Matthew 3:10
 
 > d
 
