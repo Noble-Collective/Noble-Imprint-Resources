@@ -66,46 +66,17 @@ Then Jesus entered Jerusalem and went into the temple courts. He looked around a
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Judgment
-
-cursing
-teaching
-have faith in God
-
-True Faith
-
-fig tree
-leaves
-fruit
-roots
-tables
-money changers
-
-Heed the warning of his judgment
-
-What Jesus saw at a distance is nearer to us that we c
-
 This was no ill-tempered moment of our ever-patient Lord. He did not fall to irritability or impatience. His hunger pangs did no violence to his poised righteousness or abundant grace. To tree and temple, Christ spoke with judgment and mercy in perfect matrimony. Truly, it was not the season for figs, but surely the leafy branches could have yielded some fruit for our Lord. But not even an early fig was found. Leafy but fruitless, this tree was under a divine curse. Surely, the temple stones that housed Israel's sacred worship would remain undefiled and uncontaminated. But depraved human hearts had brought impurity into the temple courts. Noisy with the world's business, this house of prayer fell subject to Christ's banishment.
 
 Do not remain far away from this scene. Do not be a stranger to Christ's tutelage. Do not rush to our remedy on Good Friday until you have heeded his piercing words of Holy Monday. Visit the roadside travesty of the shriveled tree and consider the darkness of your own heart. Examine its shrunken life. Touch its wilted leaves. Feel its dried veins. Consider the lifeless eternity faced for a fruitless life that feigns faith or remains dead in unbelief. Step into the noise and clamor of the temple turned marketplace. Come close. Do not stay far off. Lament the desecration of this most holy place. Rebuke the spiritual fraud. Expose the grievous corruption. Then, point these words to your own heart, so prone to a mercantile and mercenary way. Turn over the tables and drive out the money changers that have defiled your heart with the commotion of sin. Evict the robbers from your inner den. Cast away the depraved merchants who desire to purchase your love outside of Christ. Let Jesus stand guard and prevent the business of the world from continuing within you. Make yourself an advocate, 
 
 The fruitless tree is your stern warning: "Bear fruit in keeping with repentance." The withered roots are your cautionary parable: "It is time for judgment to begin with the household of God." The wilted leaves are your prophetic oracle: "Repent, for the kingdom of God is at hand." The den of robbers is your holy admonishment: "Rend your hearts and turn to the Lord." The cursed tree and the cleansed temple are your gospel invitations: "Have faith in God." We cannot remain at a distance, mistaking appearance for reality. We must come close and examine our lives. We must draw near and inspect our hearts. We must discover what truly lies behind the leafy appearances and spiritual facades. Has our religion a genuine belief? Have we true faith in our Lord, a faith that bears fruit? Do we truly trust in Jesus, allowing him to tabernacle in us? Infernal judgment or eternal life hang in the balance.
 
-Do not let the strictness of his words cause you to flee. Come to the one who speaks justice and judgment. Come to him humbly and without pretense, for he is far more ready to forgive than we are ready to receive. Make your heart a house of prayer and plead to the Lord for forgiveness. His grace is rich toward those who heed his exacting judgment. Plead to the Lord to move a mountain and throw it into the sea—to heal your stony heart with his cleansing tide. Jesus is extravagant in his kindness if we are willing to pray with even the smallest seed of a faith. Extend the grace of Christ to others. Practice the forgiveness you have received. Do not withhold from your fellow man what God has given to you in abundance. Do not be meager with divine grace; God has been generous and bountiful with you!
-
-
-your  sullied waters of your infernal 
-
-prayer
-
-visited the roadside sight or seen the temple courts.
-
-season
-distance
+Do not let the strictness of his words cause you to flee. Come to the one who speaks justice and judgment. Come to him humbly and without pretense, for he is far more ready to forgive than we are ready to receive. Make your heart a house of prayer and plead to the Lord for forgiveness. His grace is rich toward those who heed his exacting judgment. Plead to the Lord to move a mountain and throw it into the sea—to heal your stony heart with his cleansing tide. He is able and willing to purify our sullied hearts and take up residence with his people. Jesus is extravagant in his kindness if we are willing to pray with even the smallest seed of a faith. Extend the grace of Christ to others. Practice the forgiveness you have received. Do not withhold from your fellow man what God has given to you in abundance. Do not be meager with divine grace; God has been generous and bountiful with you!
 
 ### RESPONSIVE PRAYER (75 words)
 
-Holy Jesus
+Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleanse me and make we whiter than snow. My inward person is pulled and shackled by the business of the world. Make for youreslf a sanc
 
 ### REFLECTION QUESTIONS
 
