@@ -151,9 +151,11 @@ Keep watch
 
 Depravity had reached a deplorable depth! The chief priests and the scribes conspired against the Christ. Sinister men plotted against the Son of Man. Unbelievers schemed against the Son of God. How could this be? Despite their religious post, they could not see his sterling innocence and were blind to his eternal majesty. Surreptitious spiritual leaders became secret spies against the all-knowing Lord.
 
-What they concocted in word the worse they harbored in their hearts. Devious plans to kill Jesus   Instead, they feared his sovereignty—his rivalry to their miniature kingdoms and personal empires. So 
+What they concocted in word they harbored the worse in their hearts. Devious plans to kill Jesus were conceived by the seeds of pride, jealousy, greed, and   Instead, they feared his sovereignty—his rivalry to their miniature kingdoms and personal empires. So 
 
 Pride, jealously, fear, greed. The fear of men had caused the sp elite to kill the   the Son of God. 
+
+But Christ had the first word.
 
 Betrayal
 
