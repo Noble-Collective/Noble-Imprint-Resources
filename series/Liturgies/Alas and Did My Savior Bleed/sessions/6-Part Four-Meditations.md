@@ -76,11 +76,11 @@ Do not let the strictness of his words cause you to flee. Come to the one who sp
 
 ### RESPONSIVE PRAYER (75 words)
 
-Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleanse me and make room for you alone. My inward person is pulled and shackled by the business of the world. Drive out the godless merchants and vain merchandise I have grown to love. Make my love for you singular, exclusive, and unmixed. Help me not to hide behind mere appearances of external religion. Grant me genuine faith 
+Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleanse me and make room for you alone. My inward person is pulled and shackled by the business of the world. Drive out the godless merchants and vain merchandise I have grown to love. Make my love for you singular, exclusive, and unmixed. Help me not to hide behind mere appearances of external religion. Grant me genuine faith. Lavish forgiveness on me. Take up residence within me. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. d
-2. d
+1. How do the cursing of the fig tree and the cleansing of the temple illustrate the idea of God's righteous judgment?
+2. What are the stern warnings that this passage offers? What are the 
 3. d
 
