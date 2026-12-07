@@ -252,9 +252,9 @@ Merciful Lord
 
 << Hebrews 4:9–10
 
-> Our Lord, too, following the example of his Father, when he had finished the work which it had been given him to do, rested on the Sabbath—in the peace of his grave. But he had work yet to do, and, when the first day of the new week, which was the first day of a new era, the era of salvation, dawned, he rose from the Sabbath rest of the grave, and made all things new. As C. F. Keil beautifully puts it; “Christ is Lord of the Sabbath, and after the completion of his work, he also rested on the Sabbath. But he rose again on the Sabbath; and through his resurrection, which is the pledge to the world of the fruit of his redeeming work, he made this day the Lord’s Day for his Church, to be observed by it till the Captain of its salvation shall return, and having finished the judgment upon all his foes to the very last, shall lead it to the rest of that eternal Sabbath which God prepared for the whole creation through his own resting after the completion of the heaven and the earth.” Christ took the Sabbath into the grave with him and brought the Lord’s Day out of the grave with him on the resurrection morn.
+> Our Lord, too, following the example of his Father, when he had finished the work which it had been given him to do, rested on the Sabbath—in the peace of his grave. But he had work yet to do, and, when the first day of the new week, which was the first day of a new era, the era of salvation, dawned, he rose from the Sabbath rest of the grave, and made all things new ... Christ took the Sabbath into the grave with him and brought the Lord’s Day out of the grave with him on the resurrection morn.
 
-<< John Calvin, _Commentary on Isaiah_
+<< Benjamin B. Warfield, "The Foundations of the Sabbath"
 
 d
 
