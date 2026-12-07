@@ -123,19 +123,19 @@ Merciful Lord
 
 ## Fourth Day of Holy Week (Wednesday)
 
-**Have Faith in God**
+**Watch Yourselves**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> d
+> Be sober-minded and alert. Your adversary the devil prowls around like a roaring lion, seeking someone to devour.
 
-<< Matthew 3:10
+<< 1 Peter 5:8
 
 > We are to "watch." We are to live on our guard like men in an enemy’s country. We are to remember that evil is about us, and near us, and in us,—that we have to contend daily with a treacherous heart, an ensnaring world, and a busy devil
 
 << J. C. Ryle, _Expository Thoughts on Luke_
 
-d
+Jesus words of warning
 
 ### SCRIPTURE READING (360 words)
 
