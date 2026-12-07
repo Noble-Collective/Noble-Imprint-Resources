@@ -43,9 +43,10 @@ ceremony
 carried on the beast of burden, you would carry our burdens away
 
 Look at the foal! This humble beast of burden was the transport of our heavenly King!
-Hear the shouts! TheThese gospel messengers, young and old, announcing our Savior!
-See the cloaks, on the colt
+See the cloaks, laid on the colt and spread on the road! The 
 Witness the multitude!
+Hear the shouts! TheThese gospel messengers, young and old, announcing our Savior!
+Listen for the stones
 
 ### RESPONSIVE PRAYER (75 words)
 
