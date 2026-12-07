@@ -56,7 +56,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 << John Calvin, _Commentary on Isaiah_
 
-Jesus' entrance into Jerusalem was a confrontation of human sin as much as a coronation of his sovereign reign. The joy of his royal procession turned into a roadside teaching that displayed the severity of divine judgment. Although branches had earlier been laid along the road to honor Jesus, leafy branches would feel the inescapable effects of divine curse. Honorific praise to the Savior soon gave way to prophetic rebuke in the temple courts. On this day, Christ cursed the fig tree because of its fruitlessness. On this day, Christ cleansed the temple from its opportunists and religious frauds. What
+Jesus' entrance into Jerusalem was a confrontation of human sin as much as a coronation of his sovereign reign. The joy of his royal procession turned into a roadside teaching that displayed the severity of divine judgment. Although branches had earlier been laid along the road to honor Jesus, leafy branches would feel the inescapable effects of divine curse. Honorific praise to the Savior soon gave way to prophetic rebuke in the temple courts. On this day, Christ cursed the fig tree because of its fruitlessness. On this day, Christ cleansed the temple from its opportunists and religious frauds. What he spoke on on the roadside and in the sanctuary he addresses to each of our hearts. If we hide behind appearances of religion, we ignore divine condemnation we justly deserve and will certainly face. If we drown ourselves in the clamor of a 
 
 ### SCRIPTURE READING (360 words)
 
