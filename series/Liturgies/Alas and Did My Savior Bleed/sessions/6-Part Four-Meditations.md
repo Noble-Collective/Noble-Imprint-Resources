@@ -135,8 +135,7 @@ Merciful Lord
 
 << J. C. Ryle, _Expository Thoughts on Luke_
 
-Jesus words of warning are followed by words of conspiracy. On this day, mankind conspired against the Lord. Their plans were sinister as their hearts were sinful. Giving birth to a wicked plot, cadre
-
+Jesus words of warning are followed by words of conspiracy. On this day, mankind conspired against the Lord. Their plans were sinister as their hearts were sinful. Rather than mediating between God and man, the priests connived against God's one and only Son. Instead of being caretakers of God's Word, the scribes planned violence against the Word of Life. No longer sharing intimate fellowship with his Master, Judas took mone  Giving birth to a wicked plot, cadre
 
 
 ### SCRIPTURE READING (360 words)
