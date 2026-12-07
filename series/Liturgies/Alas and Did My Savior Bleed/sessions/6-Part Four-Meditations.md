@@ -285,7 +285,7 @@ With bones unbroken, his body was taken down from the cross. With side pierced, 
 
 Do you see him dead on the tree? Can you find the body, lifeless and still? It will be only for a short time. It was a Sabbath—the day of Jewish rest. But this Sabbath God accomplished hopeful rest for sinful humanity. The world could hardly prepare for what had taken place. Not even the day of Preparation could allow mankind to fully understand what was won that Sabbath day. His body did not remain on the cross during the Sabbath, a sign that his death would give way to resurrection life. 
 
-Here they come, Joseph and Nicodemus! They 
+Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, but Joseph and Nicodemus get Jesus' body. 
 
 What happened
 the world was longing but was unprepared.
