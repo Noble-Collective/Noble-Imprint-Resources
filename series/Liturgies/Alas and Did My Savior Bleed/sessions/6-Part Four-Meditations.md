@@ -76,7 +76,7 @@ Do not let the strictness of his words cause you to flee. Come to the one who sp
 
 ### RESPONSIVE PRAYER (75 words)
 
-Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleanse me and make we whiter than snow. My inward person is pulled and shackled by the business of the world. Make for youreslf a sanc
+Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleanse me and make room for you alone. My inward person is pulled and shackled by the business of the world. Drive out the godless merchants and vain merchandise I have grown to love. Make my love for you singular, exclusive, and unmixed. Help me not to hide behind mere appearances of external religion. Grant me genuine faith 
 
 ### REFLECTION QUESTIONS
 
