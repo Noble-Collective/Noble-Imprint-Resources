@@ -48,10 +48,11 @@ disrobed One worthy of all praise and laud.
 
 Behold, the admiration: disciples
 
+daughters of Zion
 
 The pathway to Jerusalem was lined with 
 
-Hear the shouts! Exclamations of praise and blessing to our gracious Savior. Behold, the wonder: sinners redeemed by this   to the TheThese gospel messengers, young and old, announcing our Savior!
+Hear the shouts! Exclamations of praise and blessing to our gracious Savior. Behold, the wonder: sinners redeemed by Jesus from Nazareth.  to the TheThese gospel messengers, young and old, announcing our Savior!
 Listen for the stones
 consider
 
