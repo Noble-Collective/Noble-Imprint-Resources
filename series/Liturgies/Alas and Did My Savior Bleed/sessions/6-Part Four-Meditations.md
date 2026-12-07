@@ -87,7 +87,7 @@ What Jesus saw at a distance is nearer to us that we c
 
 The fruitless tree is your stern warning: "Bear fruit in keeping with repentance." The withered roots are your cautionary parable: "It is time for judgment to begin with the household of God." The wilted leaves are your prophetic oracle: "Repent, for the kingdom of God is at hand." The den of robbers is your holy admonishment: "Rend your hearts and turn to the Lord." The cursed tree and the cleansed temple are your gospel invitation: "Have faith in God." 
 
-Do Do not rush to our remedy on Good Friday until you have heeded his piercing words of Holy Monday. Visit the roadside travesty of the shriveled tree and consider the darkness of your own heart. Examine its shrunken life. Touch its wilted leaves. Feel its dried veins. Consider the lifeless eternity faced if a fruitless life feigns faith or  and Step into the noise and clamor of the  visited the roadside sight or seen the temple courts.
+Do not remain far away from this scene. Do not Do not rush to our remedy on Good Friday until you have heeded his piercing words of Holy Monday. Visit the roadside travesty of the shriveled tree and consider the darkness of your own heart. Examine its shrunken life. Touch its wilted leaves. Feel its dried veins. Consider the lifeless eternity faced for a fruitless life that feigns faith or remains dead in unbelief. Step into the noise and clamor of the temple turned marketplace. visited the roadside sight or seen the temple courts.
 
 season
 distance
