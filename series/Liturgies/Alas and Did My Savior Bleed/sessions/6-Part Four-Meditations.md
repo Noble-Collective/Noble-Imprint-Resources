@@ -157,11 +157,11 @@ But if you find conspiracy and betrayal in your heart, pay close attention. If y
 
 ### RESPONSIVE PRAYER (75 words)
 
-Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and intention, I have betrayed the Son of God. I see the wicked 
+Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and intention, I have betrayed the Son of God. I see the wickedness of the plotting priests and the covetous of the betraying Judas in my own heart. Forgive me. Cleanse me. Pardon me. May your own willing sacrifice, offering yourself to the hands of sinful men, be my remedy and cure, for your mercy is wider than my wickedness, your grace is deep than my sin. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. d
+1. What is important about Jesus' words of watchfulness? Why do we need to adopt a vigilant and watchful spirit?
 2. d
 3. d
 
