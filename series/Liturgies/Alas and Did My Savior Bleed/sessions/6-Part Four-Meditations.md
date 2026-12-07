@@ -153,7 +153,7 @@ Keep watch
 
 Depravity had reached a deplorable depth! The chief priests and the scribes conspired against the Christ. Sinister men plotted against the Son of Man. Unbelievers schemed against the Son of God. How could this be? Despite their religious post, they could not see his sterling innocence and were blind to his eternal majesty. Surreptitious spiritual leaders became secret spies against the all-knowing Lord. Is it true: priests as conspirators and scribes as traitors? They betrayed the sacred calling with their hateful eye on the loving Messiah. Israel's elite took up murderous intent against the Only Begotten. But what they concocted in word they harbored the worse in their hearts. Devious plans to kill Jesus were conceived by the seeds of pride, jealousy, greed, and unbelief. In these men, the fear of the people was greater than the fear of God. In a way, they did fear Christ's sovereignty, viewing him as a threatening rival to their miniature kingdoms and personal empires. 
 
-But the circle of Christ's enemies gets closer and more intimate. Who is it there in the cabal? It is Judas, one of Jesus' friends. A disciple of the Lord was complicit in this intrigue against our Savior. He shares in the plans. He discusses the scheme. He becomes a tool of Satan to betray his Lord.
+But the circle of Christ's enemies gets closer and more intimate. Who is it there in the cabal? Who has joined this league of the murderous? It is Judas, one of Jesus' friends. A disciple of the Lord was complicit in this intrigue against our Savior. He shares in the plans. He discusses the scheme. He becomes a tool of Satan to betray his Lord. Lust for lucre 
 
 All these plots and plans But Christ had the first word.
 
