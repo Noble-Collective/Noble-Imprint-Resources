@@ -81,6 +81,10 @@ roots
 tables
 money changers
 
+Heed the warning of his judgment
+
+The cursed fig t
+
 season
 distance
 ### RESPONSIVE PRAYER (75 words)
