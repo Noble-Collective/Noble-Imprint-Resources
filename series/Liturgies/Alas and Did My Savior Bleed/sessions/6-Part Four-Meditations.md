@@ -283,7 +283,7 @@ resurrection hope
 
 ### RESPONSIVE PRAYER (75 words)
 
-Merciful Lord
+Gracious King
 
 ### REFLECTION QUESTIONS
 
