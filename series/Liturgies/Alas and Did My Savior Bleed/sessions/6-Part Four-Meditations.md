@@ -42,7 +42,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 2. What is most surprising or unexpected about Jesus' triumphal entry? How does this stir you to wonder and worship?
 3. How did people respond to Jesus in this scene? How do you think you would have responded if you were there?
 
-## First Day of Holy Week
+## Second Day of Holy Week
 
 **Behold, Your King!**
 
