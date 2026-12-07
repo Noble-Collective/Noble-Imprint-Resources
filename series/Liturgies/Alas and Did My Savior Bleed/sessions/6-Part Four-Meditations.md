@@ -87,7 +87,12 @@ What Jesus saw at a distance is nearer to us that we c
 
 Do not remain far away from this scene. Do not be a stranger to Christ's tutelage. Do not rush to our remedy on Good Friday until you have heeded his piercing words of Holy Monday. Visit the roadside travesty of the shriveled tree and consider the darkness of your own heart. Examine its shrunken life. Touch its wilted leaves. Feel its dried veins. Consider the lifeless eternity faced for a fruitless life that feigns faith or remains dead in unbelief. Step into the noise and clamor of the temple turned marketplace. Come close. Do not stay far off. Lament the desecration of this most holy place. Rebuke the spiritual fraud. Expose the grievous corruption. Then, point these words to your own heart, so prone to a mercantile and mercenary way. Turn over the tables and drive out the money changers that have defiled your heart with the commotion of sin. Evict the robbers from your inner den. Cast away the depraved merchants who desire to purchase your love outside of Christ. Let Jesus stand guard and prevent the business of the world from continuing within you. Make yourself an advocate, 
 
-The fruitless tree is your stern warning: "Bear fruit in keeping with repentance." The withered roots are your cautionary parable: "It is time for judgment to begin with the household of God." The wilted leaves are your prophetic oracle: "Repent, for the kingdom of God is at hand." The den of robbers is your holy admonishment: "Rend your hearts and turn to the Lord." The cursed tree and the cleansed temple are your gospel invitation: "Have faith in God." Make your heart a house of prayer and plead to the Lord for forgiveness. His grace is rich toward those who heed his exacting judgment. Plead to the Lord to move a mountain 
+The fruitless tree is your stern warning: "Bear fruit in keeping with repentance." The withered roots are your cautionary parable: "It is time for judgment to begin with the household of God." The wilted leaves are your prophetic oracle: "Repent, for the kingdom of God is at hand." The den of robbers is your holy admonishment: "Rend your hearts and turn to the Lord." The cursed tree and the cleansed temple are your gospel invitation: "Have faith in God." 
+
+Make your heart a house of prayer and plead to the Lord for forgiveness. His grace is rich toward those who heed his exacting judgment. Plead to the Lord to move a mountain and throw it into the sea—to heal your stony heart with his cleansing tide. 
+
+
+your  sullied waters of your infernal 
 
 prayer
 
