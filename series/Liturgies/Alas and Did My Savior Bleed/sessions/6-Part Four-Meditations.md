@@ -281,7 +281,9 @@ not remain on cross
 garden
 resurrection hope
 
-With bones unbroken, his body was taken down from the cross. With side pierced, he was removed from the tree of cursing. His body did not hang on the cross during the Sabbath, a sign that his death would give way to resurrection life. 
+With bones unbroken, his body was taken down from the cross. With side pierced, he was removed from the tree of cursing. Already dead, his breathless body did not remain on the cross. For crucifixion would give way to resurrection, death to life, earthly grave to eternal rest. 
+
+It iwas a Sabbath. The world could hardly prepare for what had taken place. His body did not remain  on the cross during the Sabbath, a sign that his death would give way to resurrection life. 
 
 What happened
 the world was longing but was unprepared.
