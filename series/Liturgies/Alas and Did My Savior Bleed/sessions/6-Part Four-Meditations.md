@@ -41,5 +41,5 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 1. Who is Jesus, and how did his entrance into Jerusalem reveal his true person and redemptive work in the world?
 2. What is most surprising or unexpected about Jesus' triumphal entry? How does this stir you to wonder and worship?
-3. 
+3. How did people respond to Jesus in this scene? How do you think you would have responded if you were there?
 
