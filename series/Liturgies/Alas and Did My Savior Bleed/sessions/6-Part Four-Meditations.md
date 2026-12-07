@@ -155,11 +155,9 @@ Depravity had reached a deplorable depth! The chief priests and the scribes cons
 
 But the circle of Christ's enemies gets closer and more intimate. Who is it there in the cabal? Who has joined this league of the murderous? It is Judas, one of Jesus' friends. A disciple of the Lord was complicit in this intrigue against our Savior. He shares in the plans. He discusses the scheme. He becomes a tool of Satan to betray his Lord. His lust for lucre made him loveless for his Lord. For a meager payment, Judas gave up the inestimable One. Opposed by the priests, and betrayed by a close friend, Jesus was the target of a misguided and evil alliance.
 
-All these plots and plans were devised in secret meetings and unholy conclaves. Their plotting words became wicked tools of our devilish foe. But Christ had the first word. He remained sovereign Lord of all even when these machinations were carefully measured. He warned us to keep watch: be alert, stay awake, get ready, remain vigilant, and be on guard. The ways of the world weigh heavy upon the human heart. Sin seeks to fatally ensnare those already its slaves. Wickedness would try to dethrone God's Son, but it will not prevail. Leave the guild of the betraying priests. Part ways with unfaithful Judas. Renounce Satan and his deceitful schemes. No longer become an instrument of wickedness. Escape
+All these plots and plans were devised in secret meetings and unholy conclaves. Their plotting words became wicked tools of our devilish foe. But Christ had the first word. He remained sovereign Lord of all even when these machinations were carefully measured. He warned us to keep watch: be alert, stay awake, get ready, remain vigilant, and be on guard. The ways of the world weigh heavy upon the human heart. Sin seeks to fatally ensnare those already its slaves. Wickedness would try to dethrone God's Son, but it will not prevail. Leave the guild of the betraying priests. Part ways with unfaithful Judas. Renounce Satan and his deceitful schemes. No longer become an instrument of wickedness. Stand beside the Son of Man. 
 
-Betrayal
-
-Self watch
+But if you find conspiracy and betrayal in your heart, pay close attention. The Christ  the conspiratorsAlthough his path is cruciform, rest in the peace of willing self-surrender. Offering himself into the hands of sinful men, he purchased salvation for the most vile sinner.
 
 ### RESPONSIVE PRAYER (75 words)
 
