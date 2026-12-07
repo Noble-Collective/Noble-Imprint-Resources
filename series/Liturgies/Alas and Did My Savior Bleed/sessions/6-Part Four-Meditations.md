@@ -42,3 +42,38 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 2. What is most surprising or unexpected about Jesus' triumphal entry? How does this stir you to wonder and worship?
 3. How did people respond to Jesus in this scene? How do you think you would have responded if you were there?
 
+## First Day of Holy Week
+
+**Behold, Your King!**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< Matthew 11:28–30
+
+> d
+
+<< Charles Spurgeon, "The Lowly King"
+
+d
+
+### SCRIPTURE READING (360 words)
+
+d
+
+<< Matthew 21:1–11
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+
+### RESPONSIVE PRAYER (75 words)
+
+Holy Jesus
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
+
