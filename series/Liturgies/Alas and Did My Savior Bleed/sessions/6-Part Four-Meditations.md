@@ -165,3 +165,115 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 2. What are the dangers of be unwatchful? If we are not careful, how could we fall into similar traps of the chief priests, scribes, and Judas?
 3. How does Jesus' willing surrender to the plans of man show the sovereign plan of God? How does this betrayal serve as a means for my own reconciliation with God?
 
+
+## Fifth Day of Holy Week (Thursday)
+
+**Have Faith in God**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< Matthew 3:10
+
+> d
+
+<< John Calvin, _Commentary on Isaiah_
+
+d
+
+### SCRIPTURE READING (360 words)
+
+d
+
+<< Mark 11:11–25
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+
+
+### RESPONSIVE PRAYER (75 words)
+
+Merciful Lord
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
+
+
+
+## Sixth Day of Holy Week (Friday)
+
+**Have Faith in God**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< Matthew 3:10
+
+> d
+
+<< John Calvin, _Commentary on Isaiah_
+
+d
+
+### SCRIPTURE READING (360 words)
+
+d
+
+<< Mark 11:11–25
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+
+
+### RESPONSIVE PRAYER (75 words)
+
+Merciful Lord
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
+
+
+
+## Seventh Day of Holy Week (Saturday)
+
+**Have Faith in God**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< Matthew 3:10
+
+> d
+
+<< John Calvin, _Commentary on Isaiah_
+
+d
+
+### SCRIPTURE READING (360 words)
+
+d
+
+<< Mark 11:11–25
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+
+
+### RESPONSIVE PRAYER (75 words)
+
+Merciful Lord
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
