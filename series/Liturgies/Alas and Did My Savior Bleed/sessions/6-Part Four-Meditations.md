@@ -15,7 +15,10 @@
 
 << Charles Spurgeon, "The Lowly King"
 
-Today, we remember how Jesus entered into Jerusalem. Forever etched in human history, the events of this day foreshadowed Jesus' person and purpose. The proclamations of the crowd were true beyond what they knew at the time. The  purpose and His final week of earthly ministry   Zion's king borrowed borrowed donkeys, spread garments, lain branches 
+Today, we remember how Jesus entered into Jerusalem. Forever etched in human history, the events of this day foreshadowed Jesus' person and purpose. On this day, prophecies were fulfilled, garments were spread, donkeys were borrowed, branches were lain, a city stirred, and Jesus road into Zion's city as Israel's Mess prophetic fulfillment, borrowed donkeys, spread garments, lain branches, stirring city
+
+
+The proclamations of the crowd were true beyond what they knew at the time. The  purpose and His final week of earthly ministry   Zion's king borrowed 
 colt
 foal
 young donkey
