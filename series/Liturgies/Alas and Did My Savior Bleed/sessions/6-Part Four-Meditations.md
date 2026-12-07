@@ -285,11 +285,7 @@ With bones unbroken, his body was taken down from the cross. With side pierced, 
 
 Do you see him dead on the tree? Can you find the body, lifeless and still? It will be only for a short time. It was a Sabbath—the day of Jewish rest. But this Sabbath God accomplished hopeful rest for sinful humanity. The world could hardly prepare for what had taken place. Not even the day of Preparation could allow mankind to fully understand what was won that Sabbath day. Christ's body did not remain on the cross during the Sabbath, a sign that his death would give way to resurrection life. 
 
-Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, but Joseph and Nicodemus finally Jesus' body. Here they honor their Lord. They wrap his body, and apply the spices. And where do they put him? These faithful ones place Jesus in a new tomb in a garden. Planted in this garden grave, Christ would bring about a new garden paradise for God's people. Laid to rest in this borrowed tomb, Jesus would give all saints the hope of resurrection life. Bound for a moment by linen, Jesus would break the bonds of death with a  it possible for all the saints to 
-
-What happened
-the world was longing but was unprepared.
-The world Preparation for the Sabbath
+Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, but Joseph and Nicodemus finally Jesus' body. Here they honor their Lord. They wrap his body, and apply the spices. And where do they put him? These faithful ones place Jesus in a new tomb in a garden. Planted in this garden grave, Christ would bring about a new garden paradise for God's people. Laid to rest in this borrowed tomb, Jesus would give all saints the hope of resurrection life. Bound for a moment by linen, Jesus would break the bonds of death with a resurrection finale.
 
 ### RESPONSIVE PRAYER (75 words)
 
