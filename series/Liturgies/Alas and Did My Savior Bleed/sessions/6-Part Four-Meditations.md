@@ -39,5 +39,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 ### REFLECTION QUESTIONS
 
-1. Who is Jesus?
+1. Who is Jesus, and how did his entrance into Jerusalem reveal his true person and redemptive work in the world?
+2. What is most surprising or unexpected about Jesus' triumphal entry? How does this stir you to wonder and worship?
+3. 
 
