@@ -42,9 +42,10 @@ eminence
 ceremony
 carried on the beast of burden, you would carry our burdens away
 
-Look at the young donkey! This humble beast of burden was the transport of our King!
-Hear the shouts! These gospel messengers, young and old, 
- See the cloaks
+Look at the foal! This humble beast of burden was the transport of our heavenly King!
+Hear the shouts! TheThese gospel messengers, young and old, announcing our Savior!
+See the cloaks, on the colt
+Witness the multitude!
 
 ### RESPONSIVE PRAYER (75 words)
 
