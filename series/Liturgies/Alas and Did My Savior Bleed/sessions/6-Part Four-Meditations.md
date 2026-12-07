@@ -42,9 +42,9 @@ eminence
 ceremony
 carried on the beast of burden, you would carry our burdens away
 
-Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by this spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him foreshadowing the universal reign of our loving Lord. Behold, the display: disciples making ready the way for the Lord. 
+Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by this spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him foreshadowing the universal reign of the promised Messiah. Behold, the display: disciples making ready the way for the Lord. 
 
-Remember the branches! The limbs of trees mimic human arms outstretched in celebration of our victorioius 
+Remember the branches! The limbs of trees mimic human arms outstretched in celebration of our triumphant Lord. Behold, the fulfillment: daughters of Zion and sons of Israel anticipating release, redemption, and 
 
 disrobed One worthy of all praise and laud.
 
