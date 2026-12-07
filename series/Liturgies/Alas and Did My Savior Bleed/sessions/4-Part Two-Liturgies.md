@@ -3,7 +3,7 @@
 ## Week One: Foreshadowings
 
 <!-- Theme: Victory and rescue (Saturday: Genesis 14) · Response (Mon–Thu): Humility · Parable: Luke 14:15–24 · Gospel narrative: Mark 5:1–20 -->
-
+[[No Text in Clipboard]]
 ### LENT PRELUDE
 
 > Scripture epigraph [no more than 30 words]
