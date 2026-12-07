@@ -32,32 +32,17 @@ On this day, the Savior was born into the world. We celebrate his coming, a humb
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers were unmanned by the might of his formidable gentleness. Imperial treasuries  were as meager mites compared to the riches of his unhurried patience. Human prestige and manly preeminence were but hollow and frail when met with the glory of this noble lowliness. The strongest warriors and mightiest militants were feeble and frail in contest against the courage of of Christ's self-denying power. Can you see yourself along the road? Can you hear yourself among the shouts? Can you 
+Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers were unmanned by the might of his formidable gentleness. Imperial treasuries  were as meager mites compared to the riches of his unhurried patience. Human prestige and manly preeminence were but hollow and frail when met with the glory of this noble lowliness. The strongest warriors and mightiest militants were feeble and frail in contest against the courage of of Christ's self-denying power. Can you see yourself along the road? Can you hear yourself among the shouts? Do you sense what your heart says of this Jesus of Nazareth?
 
 Our King has come! And Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by this spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him foreshadowing the universal reign of the promised Messiah. Behold, the display: disciples making ready the way for the Lord. Remember the branches! The limbs of trees mimic outstretched human arms in celebration of our triumphant Lord. Behold, the fulfillment: daughters of Zion and sons of Israel prophesying release, redemption, and conquest. Hear the shouts! Exclamations of praise and blessing to our gracious Savior. Behold, the wonder: sinners redeemed by Jesus from Nazareth. 
 
 On this day, our unassuming Royal paved the road for all true disciples. Salvation entered Jerusalem—and marched into the world—on the back of a donkey's foal. The One carried on the beast of burden, road into the Royal City to carry our burdens away. His estimable parade into Zion's city would lead him to Calvary's hill. His humble entrance into Israel's capital would make a way for sinners to inhabit a heavenly home. In sincere faith, take up the shout of the crowd, "Hosanna to the Son of David!" With great joy, believe the report from the prophet, "See, your King comes to you!" With homage and devotion, echo the cry from the multitude, "Hosanna in the highest!" Join the guild of gospel harbingers and spread the news, "This is Jesus!" Find your place in the choir of earthly and heavenly vocalists with the exclamation, "Hosanna in the highest!"
 
-Our King paved the path for our eternal salvation, but he has also pioneered the way for a self-denying life. Entrust yourself to Christ the King, and embrace his meek and mild way. Commit your well-being to Christ the Lord, and learn to live in obscurity and selflessness. Surrender your life to Christ the Savior, and take up the mantle of godliness and patience. Give not into the applause of the world or the brittle displays of worldly eminence. Fall not prey to their malicious summons or empty appeal. Line not your way with garments of earthly glory, but tread on the cloaks of lowliness and humility. The one who has made an entrance for you into heavenly paradise has become your exemplar for a life of enduring worth. Behold, your King has come!
+Our King paved the path for our eternal salvation, but he has also pioneered the way for a self-denying life. Entrust yourself to Christ the King, and embrace his meek and mild way. Commit your well-being to Christ the Lord, and learn to live in obscurity and selflessness. Surrender your life to Christ the Savior, and take up the mantle of godliness and patience. Serve our Lord like the borrowed colt, and carry Jesus to the world's end. Give not into the applause of the world or the brittle displays of worldly eminence. Fall not prey to their malicious summons or empty appeal. Line not your way with garments of earthly glory, but tread on the cloaks of lowliness and humility. The one who has made an entrance for you into heavenly paradise has become your exemplar for a life of enduring worth. Behold, your King has come!
 
-entrance access
-
-The 
-
-
-own. But most of all faith
-The pathway to Jerusalem was lined with 
-
-
-
-to the TheThese gospel messengers/harbinger , young and old, announcing our Savior!
-
-consider
-
-see yourself
 ### RESPONSIVE PRAYER (75 words)
 
-Hail our majestic Lord! The donkey
+Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to the Israel's King, Zion's Lord, and the world's Savior.  
 
 ### REFLECTION QUESTIONS
 
