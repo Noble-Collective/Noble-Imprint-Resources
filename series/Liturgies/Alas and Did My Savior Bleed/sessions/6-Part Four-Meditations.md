@@ -32,7 +32,7 @@ On this day, the Savior was born into the world. We celebrate his coming, a humb
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Worldly pomp could not compete with the grandeur of his humility.
+Worldly pomp could not compete with the grandeur of his humility. 
 
 Salvation
 
@@ -42,7 +42,9 @@ eminence
 ceremony
 carried on the beast of burden, you would carry our burdens away
 
-Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by this spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him foreshadowing the universal reign of the promised Messiah. Behold, the display: disciples making ready the way for the Lord. Remember the branches! The limbs of trees mimic outstretched human arms in celebration of our triumphant Lord. Behold, the fulfillment: daughters of Zion and sons of Israel prophesying release, redemption, and conquest. Hear the shouts! Exclamations of praise and blessing to our gracious Savior. Behold, the wonder: sinners redeemed by Jesus from Nazareth.  
+Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by this spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him foreshadowing the universal reign of the promised Messiah. Behold, the display: disciples making ready the way for the Lord. Remember the branches! The limbs of trees mimic outstretched human arms in celebration of our triumphant Lord. Behold, the fulfillment: daughters of Zion and sons of Israel prophesying release, redemption, and conquest. Hear the shouts! Exclamations of praise and blessing to our gracious Savior. Behold, the wonder: sinners redeemed by Jesus from Nazareth. 
+
+
 
 On this day, our unassuming royal paved the road for all true disciples. The 
 
