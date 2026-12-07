@@ -15,7 +15,7 @@
 
 << Charles Spurgeon, "The Lowly King"
 
-Today, we remember how Jesus entered into Jerusalem: humble and majestic, lowly and glorious, meek and mighty, gentle and powerful, patience and most worthy. Forever etched in human history, the events of this day foreshadowed Jesus' person and purpose. On this day, prophecies were fulfilled, garments were spread, donkeys were borrowed, a multitude exclaimed, branches were lain, and a whole city stirred. On the road from Bethphage to Jerusalem, Christ's coronation unfolded. The proclamations of the crowd were true beyond what they knew at the time. Jesus road into Zion's city as Israel's Messiah and the world's Savior. This His earthly transport made the way open for our eternal  
+Today, we remember how Jesus entered into Jerusalem: humble and majestic, lowly and glorious, meek and mighty, gentle and powerful, patience and most worthy. Forever etched in human history, the events of this day foreshadowed Jesus' person and purpose. On this day, prophecies were fulfilled, garments were spread, donkeys were borrowed, a multitude exclaimed, branches were lain, and a whole city stirred. On the road from Bethphage to Jerusalem, Christ's coronation unfolded. The proclamations of the crowd were true beyond what they knew at the time. Jesus road into Zion's city as Israel's Messiah and the world's Savior. This humble road to Israel's capital was the Redeemer's path to secure salvation for sinful mankind. His earthly transport made the way open for our eternal  
 
 
  The  purpose and His final week of earthly ministry   Zion's king borrowed 
