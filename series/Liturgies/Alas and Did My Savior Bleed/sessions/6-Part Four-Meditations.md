@@ -32,7 +32,7 @@ On this day, the Savior was born into the world. We celebrate his coming, a humb
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-worldly pomp could not compete with the grandeur of his humlity.
+Worldly pomp could not compete with the grandeur of his humlity.
 eminence
 ceremony
 carried on the beast of burden, you would carry our burdens away
