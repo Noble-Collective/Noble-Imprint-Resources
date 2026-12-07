@@ -42,7 +42,7 @@ eminence
 ceremony
 carried on the beast of burden, you would carry our burdens away
 
-Look at the foal! This humble beast of burden was the transport of our heavenly King!
+Christ's coronation commands our attention. Look at the foal! This humble beast of burden was the transport of our heavenly King! His royaly
 See the cloaks, laid on the colt and spread on the road! The 
 Witness the multitude!
 Hear the shouts! TheThese gospel messengers, young and old, announcing our Savior!
