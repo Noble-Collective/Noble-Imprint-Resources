@@ -56,7 +56,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 << John Calvin, _Commentary on Isaiah_
 
-Jesus' entrance into Jerusalem Royal procession turned into roadside classroom.
+Jesus' entrance into Jerusalem was a confrontation of human sin as much as a coronation of his sovereign reign. His royal procession turned into roadside teaching that displayed the severity of divine judgment. Honorific praise to the Savior soon gave way to .
 
 ### SCRIPTURE READING (360 words)
 
