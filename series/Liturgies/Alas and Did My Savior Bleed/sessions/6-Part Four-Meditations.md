@@ -244,7 +244,7 @@ Merciful Lord
 
 ## Seventh Day of Holy Week (Saturday)
 
-**Have Faith in God**
+**High Sabbath**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -267,7 +267,19 @@ It was the day of Preparation, and the next day was a High Sabbath. In order tha
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
+rest
+day of preparation
 
+no broken bones
+pierced
+
+death
+
+burial
+
+not remain on cross
+garden
+resurrection hope
 
 ### RESPONSIVE PRAYER (75 words)
 
