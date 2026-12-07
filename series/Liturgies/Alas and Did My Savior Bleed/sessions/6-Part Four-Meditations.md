@@ -32,7 +32,7 @@ On this day, the Savior was born into the world. We celebrate his coming, a humb
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Worldly pomp could not compete with the grandeur of his humility. 
+Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit for the immensity of his 
 
 Salvation
 
