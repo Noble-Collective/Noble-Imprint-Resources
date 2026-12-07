@@ -83,7 +83,7 @@ money changers
 
 Heed the warning of his judgment
 
-The cursed fig tree is your stern warning. The withered roots are your cautionary parable. It wilted leaves are your prophetic oracle
+The cursed fig tree is your stern warning: "Bear fruit in keeping with repentance." The withered roots are your cautionary parable: "It is time for judgment to begin with the household of God." The wilted leaves are your prophetic oracle: "Repent, for the king from your sins and God will turn to you." 
 
 season
 distance
