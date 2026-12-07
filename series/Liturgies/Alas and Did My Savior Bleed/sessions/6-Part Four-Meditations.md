@@ -36,9 +36,9 @@ Behold, your King has come! Worldly pomp could not compete with the grandeur of 
 
 Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by this spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him foreshadowing the universal reign of the promised Messiah. Behold, the display: disciples making ready the way for the Lord. Remember the branches! The limbs of trees mimic outstretched human arms in celebration of our triumphant Lord. Behold, the fulfillment: daughters of Zion and sons of Israel prophesying release, redemption, and conquest. Hear the shouts! Exclamations of praise and blessing to our gracious Savior. Behold, the wonder: sinners redeemed by Jesus from Nazareth. 
 
+On this day, our unassuming Royal paved the road for all true disciples. Salvation entered Jerusalem—and marched into the world—on the back of a donkey's foal. The One carried on the beast of burden, road into the Royal City to carry our burdens away. His estimable parade into Zion's city would lead him to Calvary's hill. His humble entrance into Israel's capital would make a way for sinners to inhabit heavenly home. Take up the shout of the crowd, "Hosanna to the Son of David!" 
 
 
-On this day, our unassuming Royal paved the road for all true disciples. Salvation entered Jerusalem—and marched into the world—on the back of a donkey's foal. The One carried on the beast of burden, road to in the Royal City to carry our burdens away. His estimable parade into Zion's city would lead him to Calvary's hill. His humble entrance into Israel's capital would make a way for sinners to heavenly home.
 entrance access
 
 The 
