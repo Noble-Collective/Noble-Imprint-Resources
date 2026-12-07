@@ -83,7 +83,7 @@ money changers
 
 Heed the warning of his judgment
 
-The cursed fig t
+The cursed fig tree is your stern warning. The withered roots are your cautionary parable. It wilted leaves are your prophetic oracle
 
 season
 distance
