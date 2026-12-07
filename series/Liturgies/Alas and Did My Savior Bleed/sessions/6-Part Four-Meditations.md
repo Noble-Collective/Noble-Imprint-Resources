@@ -248,9 +248,9 @@ Merciful Lord
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> d
+> There remains, then, a Sabbath rest for the people of God. For whoever enters God’s rest also rests from his own work, just as God did from His.
 
-<< Matthew 3:10
+<< Hebrews 4:9–10
 
 > d
 
