@@ -32,9 +32,11 @@ On this day, the Savior was born into the world. We celebrate his coming, a humb
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers were unmanned by the might of his unmatched gentleness. Imperial treasuries  were as meager mites compared to the riches of his unhurried patience. 
+Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers were unmanned by the might of his unmatched gentleness. Imperial treasuries  were as meager mites compared to the riches of his unhurried patience. .
 
 Salvation
+
+Human prestige and manly preeminence were but hollow and frail when met with the glory of lowliness.
 
 honor
 ==humility==
