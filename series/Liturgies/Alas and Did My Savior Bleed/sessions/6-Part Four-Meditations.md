@@ -162,6 +162,6 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 ### REFLECTION QUESTIONS
 
 1. What is important about Jesus' words of watchfulness? Why do we need to adopt a vigilant and watchful spirit?
-2. d
-3. d
+2. What are the dangers of be unwatchful? If we are not careful, how could we fall into similar traps of the chief priests, scribes, and Judas?
+3. How does Jesus' willing surrender to the plans of man show the sovereign plan of God? How does this betrayal serve as a means for my own reconciliation with God?
 
