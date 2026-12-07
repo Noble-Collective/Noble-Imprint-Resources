@@ -56,7 +56,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 << John Calvin, _Commentary on Isaiah_
 
-
+Jesus' entrance into Jerusalem Royal procession turned into roadside classroom.
 
 ### SCRIPTURE READING (360 words)
 
@@ -72,7 +72,7 @@ Do not remain far away from this scene. Do not be a stranger to Christ's tutelag
 
 The fruitless tree is your stern warning: "Bear fruit in keeping with repentance." The withered roots are your cautionary parable: "It is time for judgment to begin with the household of God." The wilted leaves are your prophetic oracle: "Repent, for the kingdom of God is at hand." The den of robbers is your holy admonishment: "Rend your hearts and turn to the Lord." The cursed tree and the cleansed temple are your gospel invitations: "Have faith in God." We cannot remain at a distance, mistaking appearance for reality. We must come close and examine our lives. We must draw near and inspect our hearts. We must discover what truly lies behind the leafy appearances and spiritual facades. Has our religion a genuine belief? Have we true faith in our Lord, a faith that bears fruit? Do we truly trust in Jesus, allowing him to tabernacle in us? Infernal judgment or eternal life hang in the balance.
 
-Do not let the strictness of his words cause you to flee. Come to the one who speaks justice and judgment. Come to him humbly and without pretense, for he is far more ready to forgive than we are ready to receive. Make your heart a house of prayer and plead to the Lord for forgiveness. His grace is rich toward those who heed his exacting judgment. Plead to the Lord to move a mountain and throw it into the sea—to heal your stony heart with his cleansing tide. He is able and willing to purify our sullied hearts and take up residence with his people. Jesus is extravagant in his kindness if we are willing to pray with even the smallest seed of a faith. Extend the grace of Christ to others. Practice the forgiveness you have received. Do not withhold from your fellow man what God has given to you in abundance. Do not be meager with divine grace; God has been generous and bountiful with you!
+Do not let the strictness of his words cause you to flee. Come to the one who speaks justice and judgment, grace and mercy. Come to him humbly and without pretense, for he is far more ready to forgive than we are ready to receive. Make your heart a house of prayer and plead to the Lord for forgiveness. His grace is rich toward those who heed his exacting judgment. Plead to the Lord to move a mountain and throw it into the sea—to heal your stony heart with his cleansing tide. He is able and willing to purify our sullied hearts and take up residence with his people. Jesus is extravagant in his kindness if we are willing to pray with even the smallest seed of a faith. Extend the grace of Christ to others. Practice the forgiveness you have received. Do not withhold from your fellow man what God has given to you in abundance. Do not be meager with divine grace; God has been generous and bountiful with you!
 
 ### RESPONSIVE PRAYER (75 words)
 
