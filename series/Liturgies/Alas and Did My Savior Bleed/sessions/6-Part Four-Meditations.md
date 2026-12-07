@@ -281,6 +281,10 @@ not remain on cross
 garden
 resurrection hope
 
+What happened
+the world was longing but was unprepared.
+The world Preparation for the Sabbath
+
 ### RESPONSIVE PRAYER (75 words)
 
 Gracious King
