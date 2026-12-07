@@ -260,9 +260,10 @@ d
 
 ### SCRIPTURE READING (360 words)
 
-d
+It was the day of Preparation, and the next day was a High Sabbath. In order that the bodies would not remain on the cross during the Sabbath, the Jews asked Pilate to have the legs broken and the bodies removed. So the soldiers came and broke the legs of the first man who had been crucified with Jesus, and those of the other. But when they came to Jesus and saw that He was already dead, they did not break His legs. Instead, one of the soldiers pierced His side with a spear, and immediately blood and water flowed out. The one who saw it has testified to this, and his testimony is true. He knows that he is telling the truth, so that you also may believe. Now these things happened so that the Scripture would be fulfilled: “Not one of His bones will be broken.” And, as another Scripture says: “They will look on the One they have pierced.” Afterward, Joseph of Arimathea, who was a disciple of Jesus (but secretly for fear of the Jews), asked Pilate to let him remove the body of Jesus. Pilate gave him permission, so he came and removed His body. Nicodemus, who had previously come to Jesus at night, also brought a mixture of myrrh and aloes, about seventy-five pounds. So they took the body of Jesus and wrapped it in linen cloths with the spices, according to the Jewish burial custom. Now there was a garden in the place where Jesus was crucified, and in the garden a new tomb in which no one had yet been laid. And because it was the Jewish day of Preparation and the tomb was nearby, they placed Jesus there.
 
-<< Mark 11:11–25
+<< John 19:31–42
+
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
