@@ -42,7 +42,7 @@ eminence
 ceremony
 carried on the beast of burden, you would carry our burdens away
 
-Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by this spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him intimated his universal reign. Behold, the display: disciples making ready the way for the Lord. 
+Christ's coronation commands our full attention. Let us give him it all! Look at the foal! This humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, laid on the colt and spread on the road! These garments of honor were offered as tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by this spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him intimated the universal reign of our loving Lord. Behold, the display: disciples making ready the way for the Lord. 
 
 disrobed One worthy of all praise and laud.
 
@@ -51,7 +51,7 @@ Behold, the admiration: disciples
 
 The pathway to Jerusalem was lined with 
 
-Hear the shouts! Exclamations of praise and blessing to the  to the TheThese gospel messengers, young and old, announcing our Savior!
+Hear the shouts! Exclamations of praise and blessing to our gracious Savior. Behold, the wonder: sinners redeemed by this   to the TheThese gospel messengers, young and old, announcing our Savior!
 Listen for the stones
 consider
 
