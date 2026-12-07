@@ -68,7 +68,21 @@ Then Jesus entered Jerusalem and went into the temple courts. He looked around a
 
 Judgment
 
+cursing
+teaching
+have faith in God
+
 True Faith
+
+fig tree
+leaves
+fruit
+roots
+tables
+money changers
+
+season
+distance
 ### RESPONSIVE PRAYER (75 words)
 
 Holy Jesus
