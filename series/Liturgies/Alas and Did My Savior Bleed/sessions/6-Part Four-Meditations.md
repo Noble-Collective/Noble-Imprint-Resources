@@ -281,12 +281,12 @@ not remain on cross
 garden
 resurrection hope
 
-With bones unbroken, his body was taken down from the cross. With side pierced, he was removed from the tree of cursing. Already dead, his breathless body did not remain on the cross. The Jews wanted to honor the Sabbath with bodiless crosses; God wanted to sanctify the Sabbath with a pierced Savior.  For crucifixion would give way to resurrection, death to life, earthly grave to eternal rest. 
+With bones unbroken, his body was taken down from the cross. With side pierced, he was removed from the tree of cursing. Already dead, his breathless body did not remain on the cross. The Jews wanted to honor the Sabbath with bodiless crosses; God wanted to sanctify the Sabbath with a pierced Savior. For crucifixion would give way to resurrection, death to life, earthly grave to eternal rest. In this act, not only were prophetic words consummated but the longings of human hearts were fulfilled. The Lord of glory had died on the tree so that he could bring life to sinful humanity.
+
+Do you see him dead on the tree? Can yoThe tree on Calvary undid the curse in the garden of Eden.
+Christ's tree of crucifixion reversed the corruption brought about by Adam's tree. A new garden had been planted. Sabbath rest could be enjoyed once again. God rested on the last day of creation; Jesus rested in a borrowed tomb. 
 
 It iwas a Sabbath. The world could hardly prepare for what had taken place. His body did not remain  on the cross during the Sabbath, a sign that his death would give way to resurrection life. 
-
-The tree on Calvary undid the curse in the garden of Eden.
-Christ's tree of crucifixion reversed the corruption brought about by Adam's tree. A new garden had been planted. Sabbath rest could be enjoyed once again. God rested on the last day of creation; Jesus rested in 
 
 What happened
 the world was longing but was unprepared.
