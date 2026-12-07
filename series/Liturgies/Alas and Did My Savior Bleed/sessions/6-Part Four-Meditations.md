@@ -83,7 +83,9 @@ money changers
 
 Heed the warning of his judgment
 
-The fruitless tree is your stern warning: "Bear fruit in keeping with repentance." The withered roots are your cautionary parable: "It is time for judgment to begin with the household of God." The wilted leaves are your prophetic oracle: "Repent, for the kingdom of God is at hand." The den of robbers is your holy admonishment: "Rend your hearts and turn to the Lord." The cursed tree and the cleansed temple are your gospel invitation: "Have faith in God." Do not rush to our good Friday until you have visited the roadside sight 
+The fruitless tree is your stern warning: "Bear fruit in keeping with repentance." The withered roots are your cautionary parable: "It is time for judgment to begin with the household of God." The wilted leaves are your prophetic oracle: "Repent, for the kingdom of God is at hand." The den of robbers is your holy admonishment: "Rend your hearts and turn to the Lord." The cursed tree and the cleansed temple are your gospel invitation: "Have faith in God." 
+
+Do not rush to our Good Friday until you have heeded the words of Holy Monday. Visit the roadside travesty of the shriveled tree and consider the darkness of your own heart. Step into the noise and clamor of the  visited the roadside sight or seen the temple courts.
 
 season
 distance
