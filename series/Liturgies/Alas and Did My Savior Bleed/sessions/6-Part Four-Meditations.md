@@ -52,11 +52,9 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 << Matthew 3:10
 
-> d
+> If we do not perceive our wretchedness and poverty, we shall never know how desirable is that remedy which Christ has brought to us, or approach him with due ardour of affection. As soon as we know that we are ruined, then, aware of our wretchedness, we eagerly run to avail ourselves of the remedy, which otherwise would be held by us in no estimation. In order, therefore, that Christ may be appreciated by us, let every one consider and examine himself, so as to acknowledge that he is ruined till he is redeemed by Christ.
 
-<< Charles Spurgeon, "The Lowly King"
-
-In Jerusalem, Jesus' kingly entrance 
+<< John Calvin, _Commentary on Isaiah_
 
 
 
