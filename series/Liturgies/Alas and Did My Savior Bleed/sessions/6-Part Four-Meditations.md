@@ -44,7 +44,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 ## Second Day of Holy Week
 
-**Behold, Your King!**
+**Have Faith in God**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
