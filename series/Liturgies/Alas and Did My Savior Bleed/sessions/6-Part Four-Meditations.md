@@ -32,7 +32,7 @@ On this day, the Savior was born into the world. We celebrate his coming, a humb
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers could 
+Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers were unmanned by the might of his unmatched gentleness   
 
 Salvation
 
@@ -40,7 +40,7 @@ honor
 humility
 eminence
 ceremony
-meekness
+==meekness==
 gentle 
 patient 
 
@@ -51,7 +51,7 @@ Christ's coronation commands our full attention. Let us give him it all! Look at
 
 On this day, our unassuming royal paved the road for all true disciples. 
 The One carried on the beast of burden, road to Jerusalem to carry our burdens away. His triumphant entry Calvary
-
+entrance access
 
 The 
 
