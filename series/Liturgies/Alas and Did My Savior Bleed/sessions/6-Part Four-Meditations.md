@@ -256,7 +256,7 @@ Merciful Lord
 
 << Benjamin B. Warfield, "The Foundations of the Sabbath"
 
-Jesus died and was buried. His side was pierced while his bones remained unbroken. His disciples carefully tended to his body. He was taken from the cross and laid to rest in a tomb. They wrapped it in linen and treated it with spices. The stench of death was covered with a pleasing aroma. The grave was set within a garden. Many dead had been treated with care
+Jesus died and was buried. His side was pierced while his bones remained unbroken. His disciples carefully tended to his body. He was taken from the cross and laid to rest in a tomb. They wrapped it in linen and treated it with spices. The stench of death was covered with a pleasing aroma. The grave was set within a garden, a hopeful sign of things to come. For it was the High Sabbath. The seventh da of the week 
 
 ### SCRIPTURE READING (360 words)
 
