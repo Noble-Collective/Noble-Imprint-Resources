@@ -187,7 +187,9 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 
 << d
 
-> d
+> Our Savior Christ is both the first beginner of our spiritual life, (who first begets us unto God his Father) and also afterward he is our lively food and nourishment. Christ far excels all corporal food. Moreover meat and drink do feed and nourish only our bodies, but Christ is the true and perfect nourishment both of body and soul.
+
+<< Thomas Cranmer, _The Works_
 
 << d
 
