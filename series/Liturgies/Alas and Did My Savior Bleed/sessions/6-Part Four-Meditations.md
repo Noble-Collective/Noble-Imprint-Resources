@@ -256,7 +256,7 @@ Merciful Lord
 
 << Benjamin B. Warfield, "The Foundations of the Sabbath"
 
-Jesus died and was buried. His side was pierced while his bones remained unbroken. His disciples carefully tended to his body. He was taken from the cross and laid to rest in a tomb. They wrapped it in linen and treated it with spices. The stench of death was covered with a pleasing aroma. The grave was set within a garden, a hopeful sign of things to come. For it was the Sabbath Day—a solemn memorial of rest, peace, and shalom. But this was not any Sabbath Day, it was the High Sabbath—the Sabbath after the Passover. Since creation,  The seventh da of the week 
+Jesus died and was buried. His side was pierced while his bones remained unbroken. His disciples carefully tended to his body. He was taken from the cross and laid to rest in a tomb. They wrapped it in linen and treated it with spices. The stench of death was covered with a pleasing aroma. The grave was set within a garden, a hopeful sign of things to come. For it was the Sabbath—a solemn day of rest, peace, and shalom. But this was not any Sabbath, it was the High Sabbath—the Saturday after the Passover. Since creation, the seventh day of the week was a commemoration to God's creative work. Since the Exodus, the Sabbath was a memorial of the world and redemption of Israel.
 
 ### SCRIPTURE READING (360 words)
 
