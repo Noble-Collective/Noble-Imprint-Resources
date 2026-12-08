@@ -44,6 +44,11 @@ permissions:
 jobs:
   gate:
     runs-on: ubuntu-latest
+    # pipefail on every step (bash --noprofile --norc -eo pipefail): the checks pipe into `tee`, and without it a failed
+    # check returned tee's 0 and never held live (2026-11-22 → 2026-12-08, found by the tier drills).
+    defaults:
+      run:
+        shell: bash
     env:
       # D8: `live` is moved by the website's GitHub App (noble-collective-content-server), the only actor the `live`
       # ruleset lets update it. Its private key is the Actions secret CONTENT_GATE_APP_KEY (set by Steve). Without the
