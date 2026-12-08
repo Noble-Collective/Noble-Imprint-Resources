@@ -112,7 +112,7 @@ While the Pharisees were assembled, Jesus questioned them: “What do you think 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The Sadducees denied the resurrection, disdaining the hope beyond the grave. The Pharisees
+The Sadducees denied the resurrection, disdaining the glory of hope beyond the grave. The Pharisees These Jewish e
 
 ### RESPONSIVE PRAYER (75 words)
 
