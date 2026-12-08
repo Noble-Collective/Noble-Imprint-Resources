@@ -86,7 +86,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 ## Third Day of Holy Week (Tuesday)
 
-**d**
+**Whose Son Is He?**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -126,9 +126,9 @@ Righteous Lord, rescue us from being outside of Christ. Cleanse us from pride an
 
 ### REFLECTION QUESTIONS
 
-1. How did the Sadduccees and the Pharisees challenge Jesus? What spirit or at
-2. d
-3. d
+1. How did the Sadducees and the Pharisees challenge Jesus? With what kind of spirit or attitude did they confront Jesus? 
+2. How did Jesus masterfully respond to each of these conspiracies against him? What does this teach us about Jesus?
+3. Why is it important that Jesus became the questioner at the end of this scene? How does this inform the way we should examine our own lives?
 
 
 ## Fourth Day of Holy Week (Wednesday)
