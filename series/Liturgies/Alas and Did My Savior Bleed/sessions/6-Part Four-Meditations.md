@@ -94,9 +94,9 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 << d
 
-> The Truth never blushed, never stammered, never apologised, never asked for leave to be. The tone of truth cannot change, it is royal, commanding: if audacious, simply because complete and infallible. We should be on our guard lest we seize only some _points_ of truth, and take, as we sometimes ignorantly phrase it, our _stand_ upon particular doctrines. There are no particular doctrines, in the sense of separate and isolated doctrines, in truth. _Truth is one._ We call the bigot a _strong_ man simply because he is a _narrow_ one and moves in a special direction, and we call the devotee of truth sometimes a latitudinarian, because he does not live under a ceiling but under a sky; he is not bounded by walls ecclesiastical, but by the infinite horizon drawn by the infinite hand.
+> Jesus Christ could say that he was Himself the truth. The Truth never blushed, never stammered, never apologised, never asked for leave to be. The tone of truth cannot change, it is royal, commanding: if audacious, simply because complete and infallible.
 
-<< d
+<< Joseph Parker, _The People's Bible_
 
 d
 
