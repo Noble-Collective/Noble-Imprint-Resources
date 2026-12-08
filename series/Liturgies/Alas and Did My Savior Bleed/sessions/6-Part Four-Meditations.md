@@ -114,7 +114,7 @@ While the Pharisees were assembled, Jesus questioned them: “What do you think 
 
 The Sadducees denied the resurrection, disdaining the glory of hope beyond the grave. The Pharisees feigned devotion with an exacting obedience to the law. These Jewish elite measured their worth with a law-abiding fervor, building a toppling tower of their own merit. The props of their religious performance could not withstand the weight of their sinful condition. External piety is never able to rescue from a total depravity. Compliant conduct ever fails to win God's favor. Special ritual and spiritual discipline could never span the chasm between God and sinful men. 
 
-For all the self-reliant, hoping to make their own way to God, hear Jesus' stern rebuke: "You are mistaken because you do not know the Scriptures or the power of God." For all self-righteous, who define themselves by morality and good behavior, pay attention to Jesus' more demanding commands: "Love the Lord your God with all your heart and with all your soul and with all your mind" and "Love your neighbor as yourself." For all 
+For all the self-reliant, hoping to make their own way to God, hear Jesus' stern rebuke: "You are mistaken because you do not know the Scriptures or the power of God." For all self-righteous, who define themselves by moral merit and pious behavior, pay attention to Jesus' more demanding commands: "Love the Lord your God with all your heart and with all your soul and with all your mind" and "Love your neighbor as yourself." For all those who 
 
 and grave warning. these Feelings of self-importance, self-advancement, and proclivities of self-righteousness superiority self-damning  stumbling 
 
