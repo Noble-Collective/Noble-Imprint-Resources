@@ -281,3 +281,15 @@ test('githubApi.statusAt: reads the book meta.json at a ref; missing = null; bad
   assert.equal(await api.statusAt(A, 'series/Liturgies/Missing'), null);
   assert.equal(await api.statusAt(A, 'series/Liturgies/Broken'), 'unknown');
 });
+
+// Found by the tier drills (2026-12-08): a step `node check.mjs | tee log` under Actions' default `bash -e` returns
+// tee's status, so a failing check never held live (since C5 added the tees on 2026-11-22). The gate job must run
+// every step with pipefail: `defaults.run.shell: bash` (= bash --noprofile --norc -eo pipefail).
+test('content-gate.yml: every step runs with pipefail, so a check piped into tee still fails the gate', async () => {
+  const { readFileSync } = await import('node:fs');
+  const yml = readFileSync(new URL('../workflows/content-gate.yml', import.meta.url), 'utf8').replace(/\r/g, '');
+  const job = yml.slice(yml.indexOf('\n  gate:\n'));
+  assert.match(job, /\n    defaults:\n      run:\n        shell: bash\n/);
+  // and no step overrides it with a shell that drops pipefail
+  assert.doesNotMatch(job, /\n\s+shell: (sh|bash -e \{0\})/);
+});
