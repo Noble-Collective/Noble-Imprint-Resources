@@ -122,11 +122,11 @@ For all the self-assured, who fill their imaginations with fanciful error, hear 
 
 ### RESPONSIVE PRAYER (75 words)
 
-Righteous Lord, rescue us from being outside of Christ. Cleanse us from pride and conceit. May we not lift ourselves above Christ. Remove from us the blindness of stubborn unbelief. Make us childlike in our trust of Jesus. Guard us from self-righteous spirit. Help us to know Christ as a loving and life-giving Lord. Protect us from falsehood and error. Enable us to proclaim as a common confession of faith: Christ is Lord, Christ is 
+Righteous Lord, rescue us from being outside of Christ. Cleanse us from pride and conceit. May we not lift ourselves above Jesus. Remove from us the blindness of stubborn unbelief. Make us childlike in our trust of the Son of God. Guard us from a self-righteous spirit. Help us to know Christ as a loving and life-giving Lord. Protect us from falsehood and error. Enable us to proclaim our common confession of faith: Jesus is Lord of all. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. d
+1. How did the Sadduccees and the Pharisees challenge Jesus? What spirit or at
 2. d
 3. d
 
