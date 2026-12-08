@@ -98,7 +98,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 << Joseph Parker, _The People's Bible_
 
-This 
+This day is marked by religious controversy and confounding teaching. Sadduccees an Pharisees unlikely coalition against the Lord. Their uncommon 
 
 ### SCRIPTURE READING (360 words)
 
