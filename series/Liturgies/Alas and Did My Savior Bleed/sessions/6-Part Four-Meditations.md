@@ -256,7 +256,7 @@ Merciful Lord
 
 << Benjamin B. Warfield, "The Foundations of the Sabbath"
 
-Jesus died and was buried. His body was pierced while his bones remained unbroken. His disciples carefully tended to his body. He was taken from the cross and laid to rest in a tomb. They wrapped it in linen and treated it with spices. The stench of death was covered with a pleasing aroma. The lamentable grave was Many dead had been treated with care
+Jesus died and was buried. His side was pierced while his bones remained unbroken. His disciples carefully tended to his body. He was taken from the cross and laid to rest in a tomb. They wrapped it in linen and treated it with spices. The stench of death was covered with a pleasing aroma. The grave was set within a garden. Many dead had been treated with care
 
 ### SCRIPTURE READING (360 words)
 
@@ -272,7 +272,7 @@ Do you see him dead on the tree? Can you find the body, lifeless and still? It h
 
 On this day, the Jews wanted the crosses empty. They wanted to honor the Sabbath with bodiless crosses; God wanted to sanctify the Sabbath with a pierced Savior. For crucifixion would give way to resurrection, death to life, earthly grave to eternal rest, empty cross to empty tomb. In this act, not only were prophetic words consummated but the longings of human hearts were fulfilled. The Lord of glory had died on the tree so that he could bring life to sinful humanity. The tree on Calvary undid the curse in the garden of Eden. Crucifixion on Christ's tree of reproach reversed the corruption brought about by Adam's disobedience in the garden's tree of knowledge. Through our crucified and buried Savior, a new garden had been planted. A new creation had been launched. Paradise lost is now paradise regained. God rested on the last day of creation. Now, Jesus rested in the tomb. Once again, God had completed his work and rested on the seventh day. Sabbath rest could be enjoyed once again. 
 
-Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, but Joseph and Nicodemus finally get Jesus' body. Here they honor their Lord. They wrap his body in grave linens. They apply the spices. And where do they put him? These faithful ones place Jesus in a nearby tomb, close for the world to see. No corpses lived in this tomb. It was new and unused by the dead, showing a new way for his people to go through death. It was a garden tomb. Planted in this garden grave, Christ would bring about a new garden paradise for God's people. Laid to rest in this borrowed tomb, Jesus would give all saints the hope of resurrection life. Bound for a moment by linen, Jesus would break the bonds of death with a resurrection finale.
+Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, but Joseph and Nicodemus finally get Jesus' body. Here they honor their Lord. They wrap his body in grave linens. They apply the spices. And where do they put him? These faithful ones place Jesus in a nearby tomb. The Sabbath was coming. No corpses lived in this tomb. It was new and unused by the dead, showing a new way for his people to go through death. It was a garden tomb. Planted in this garden grave, Christ would bring about a new garden paradise for God's people. Laid to rest in this borrowed tomb, Jesus would give all saints the hope of resurrection life. Bound for a moment by linen, Jesus would break the bonds of death with a resurrection finale.
 
 ### RESPONSIVE PRAYER (75 words)
 
