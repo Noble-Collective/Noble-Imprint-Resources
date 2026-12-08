@@ -94,7 +94,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 << 1 Peter 2:4–5
 
-> Jesus Christ could say that he was Himself the truth. The Truth never blushed, never stammered, never apologised, never asked for leave to be. The tone of truth cannot change, it is royal, commanding: if audacious, simply because complete and infallible.
+> Jesus Christ could say that he was Himself the truth. The Truth never blushed, never stammered, never apologized, never asked for leave to be. The tone of truth cannot change, it is royal, commanding: if audacious, simply because complete and infallible.
 
 << Joseph Parker, _The People's Bible_
 
@@ -120,7 +120,7 @@ Conspiracy against Christ turned into an interrogation by Christ. Those who come
 
 For all the self-assured, who fill their imaginations with fanciful error, hear Jesus' stern rebuke: "You are mistaken because you do not know the Scriptures or the power of God." Hear this day: Jesus is the embodiment of all truth. For the all self-righteous, who define themselves by moral merit and religious behavior, pay attention to Jesus' definition of devotion: "Love the Lord your God with all your heart and with all your soul and with all your mind" and "Love your neighbor as yourself." Listen at this moment: Jesus is willing to go to the cross to rescue his enemies. For all the self-reliant, hoping to make their own way to God, muse on Jesus' question: "What do you think about the Christ?" Heed the prophetic word: Jesus is Lord. 
 
-If you have come to question the Christ, let him question you. Christ who dwelled on earth, now sits at the right hand of Be done with your schemes against the eternal Lord. Submit to his loving interrogation. Yield to his authoritative teaching. Heed his stern warning. Come under his sovereign rule, now as his friend so that you are not crushed as an enemy under his foot. Undergirding his confrontation of the hypocrites and conspirators is a gracious invitation for trusting and repentant sinners to be reconciled to God.
+If you have come to question the Christ, let him question you. Christ who dwelled on earth, now sits at the right hand of God. His rule is established. He exercises dominion over friend and foe. He is fully God, equal to the Father. His victory is sure and his kingdom will have no end. Be done with your schemes against the eternal Lord. Submit to his loving interrogation. Yield to his authoritative teaching. Heed his stern warning. Come under his sovereign rule, now as his friend so that you are not crushed as an enemy under his foot. Undergirding his confrontation of the hypocrites and conspirators is a gracious invitation for trusting and repentant sinners to be reconciled to God.
 
 ### RESPONSIVE PRAYER (75 words)
 
