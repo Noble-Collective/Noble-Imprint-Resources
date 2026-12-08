@@ -180,3 +180,4 @@ Part of the path of discipleship is to align our goals and aspirations with Godâ
 <Question id=TheCallSes3-MissionalOutreach>Witness the Text: _Consider how you can use this passage to witness to the surrounding world. Use the suggested ideas to prime your imagination. Then, put together a plan to share this passage with unbelievers. Afterward, reflect on this mission experience._</Question>
 
 <GateDrillUnknownTag>tier drill</GateDrillUnknownTag>
+<Item icon="zz-gate-drill">tier drill B</Item>
