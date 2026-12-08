@@ -76,6 +76,34 @@ function fileIn(text) {
   return m ? m[1] : null;
 }
 
+// Steve 2026-12-08: a holding item is REAL — kind 'content' (a file to change, and how) or kind 'tooling' (the checks
+// themselves broke: it says so, nothing to change in the library, with the failing lines). Never "go look at the run".
+// A guard test that failed only because its own check failed is the same problem: left out.
+const GUARD_OF = { g_audience: 'audience', g_ids: 'ids', g_icons: 'icons', g_terms: 'terms', g_contract: 'contract' };
+const APP_COPY = /assets\/Noble-Imprint-Resources\//g;
+const TOOLING_FIX = 'Steve: fix the check (its failing lines are above), or move live by hand: run the Content gate with this commit and a reason.';
+
+// The lines of a failed check's log that say what broke: failed test names, errors. Last lines when nothing matches.
+export function toolingLines(log) {
+  const out = [];
+  const lines = String(log || '').split(/\r?\n/);
+  for (const raw of lines) {
+    const l = raw.trim();
+    let m;
+    if ((m = /^not ok \d+ - (.+)$/.exec(l))) out.push(`Failed test: ${m[1]}`);
+    else if ((m = /^::error(?:\s[^:]*)?::(.+)$/.exec(l))) out.push(m[1].trim());
+    else if (/^(?:\w*Error|error)\b:?/.test(l) && l.length > 6) out.push(l);
+  }
+  const picked = out.length ? out : lines.map((l) => l.trim()).filter(Boolean).slice(-5);
+  return [...new Set(picked)].slice(0, 8).map((l) => l.slice(0, 300));
+}
+
+const tooling = (source, what, detail) => ({
+  source, kind: 'tooling', rule: null, book: null, path: null,
+  message: `${what} This is not a content problem: nothing to change in the library.`,
+  fix: TOOLING_FIX, ...(detail && detail.length ? { detail } : {}),
+});
+
 // contract: the CLI's --json array, or null when it didn't produce one. checks: [{ id, name, outcome, log }].
 // hidden: book dirs whose status is hidden (their findings get `hidden: true`, so emails list public books first);
 // ready: ready-to-publish.mjs's list (null when it didn't run).
@@ -86,33 +114,34 @@ export function buildReport({ sha, runUrl, contract, checks, hidden = [], ready 
   for (const f of contract || []) {
     const o = pick(f, 'Content contract');
     if (o.book && hiddenSet.has(o.book)) o.hidden = true;
-    (f.severity === 'error' ? holding : warnings).push(o);
+    if (f.severity === 'error') holding.push({ ...o, kind: 'content' }); else warnings.push(o);
   }
+  const failed = new Set((checks || []).filter((c) => c.outcome === 'failure').map((c) => c.id));
   for (const c of checks || []) {
     if (c.outcome !== 'failure') continue;
     if (c.id === 'contract') {
-      if (!contract) holding.push({ source: c.name, rule: null, book: null, path: null, message: 'The content contract could not run on this commit.', fix: 'Open the gate run: the "Content contract" step shows why.' });
+      if (!contract) holding.push(tooling(c.name, 'The content contract could not run on this commit.', toolingLines(c.log)));
       continue; // its errors are already in
     }
+    if (GUARD_OF[c.id] && failed.has(GUARD_OF[c.id])) continue; // the same problem as its check's
     const product = PRODUCTS[c.id];
     if (product) {
       const link = (/acceptance run: (\S+)/.exec(c.log || '') || [])[1] || null;
-      const detail = detailLines(c.log);
-      // The most telling line: one that names a file or book, else the first.
-      const lead = detail.find((l) => fileIn(l) || bookIn(l)) || detail[0] || null;
-      const book = detail.map(bookIn).find(Boolean) || null;
-      const filePath = detail.map(fileIn).find(Boolean) || null;
-      holding.push({
-        source: c.name, rule: null, book, path: filePath,
-        message: lead ? `The ${product} couldn't use this commit: ${lead}` : `The ${product} couldn't use this commit: its content acceptance check failed.`,
-        fix: `The ${product}'s own check run has the whole story${lead ? '' : ' (Steve can open it)'}.`, link,
-        ...(detail.length ? { detail } : {}),
-      });
+      const detail = detailLines(c.log).map((l) => l.replace(APP_COPY, ''));
+      const lead = detail.find((l) => fileIn(l) || bookIn(l)) || null;
+      if (!lead) {
+        holding.push({ ...tooling(c.name, `The ${product}'s own tests failed on this commit, but they don't point at any content file: most likely a problem in the ${product}.`, detail.length ? detail : toolingLines(c.log)), link });
+        continue;
+      }
+      const book = bookIn(lead) || detail.map(bookIn).find(Boolean) || null;
+      const filePath = fileIn(lead) || detail.map(fileIn).find(Boolean) || null;
+      const where = filePath || (book ? bookName(book) : 'this content');
+      holding.push({ source: c.name, kind: 'content', rule: null, book, path: filePath, message: `The ${product} can't use ${where}.`, fix: lead, link, detail });
       continue;
     }
     const msgs = parseLogErrors(c.log);
-    if (msgs.length) for (const m of msgs) holding.push({ source: c.name, rule: null, book: null, path: null, message: m, fix: null });
-    else holding.push({ source: c.name, rule: null, book: null, path: null, message: `The check "${c.name}" failed.`, fix: 'Open the gate run for the details.' });
+    if (msgs.length) for (const m of msgs) holding.push({ source: c.name, kind: 'content', rule: null, book: bookIn(m), path: fileIn(m), message: m, fix: null });
+    else holding.push(tooling(c.name, `The check "${c.name}" broke on this commit.`, toolingLines(c.log)));
   }
   return { v: 1, sha, runUrl, held: holding.length > 0, fingerprint: fingerprint(holding), holding, warnings, warningsTotal: warnings.length, ready: ready || null };
 }

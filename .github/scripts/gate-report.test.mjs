@@ -33,7 +33,7 @@ test('contract errors hold; warnings never do', () => {
   });
   assert.equal(r.held, true);
   assert.equal(r.holding.length, 1);
-  assert.deepEqual(r.holding[0], { source: 'Content contract', rule: 'R12', book: BOOK, path: err().path, message: err().message, fix: 'Use a known tag.' });
+  assert.deepEqual(r.holding[0], { source: 'Content contract', rule: 'R12', book: BOOK, path: err().path, message: err().message, fix: 'Use a known tag.', kind: 'content' });
   assert.equal(r.warnings.length, 1);
   assert.match(r.fingerprint, /^[0-9a-f]{16}$/);
 });
@@ -48,10 +48,12 @@ test('an older check that failed → each of its ::error lines holds', () => {
   assert.equal(r.holding[0].source, 'Every public book has a good, unique "id"');
 });
 
-test('a failed step with no ::error line still holds, with a plain message', () => {
+test('a failed step with no ::error line still holds: the checking tools broke, with its last lines', () => {
   const r = buildReport({ sha: SHA, runUrl: RUN, contract: [], checks: [{ id: 't', name: 'Guard tests (audience)', outcome: 'failure', log: 'boom' }] });
   assert.equal(r.holding.length, 1);
-  assert.match(r.holding[0].message, /"Guard tests \(audience\)" failed/);
+  assert.equal(r.holding[0].kind, 'tooling');
+  assert.match(r.holding[0].message, /"Guard tests \(audience\)" broke/);
+  assert.deepEqual(r.holding[0].detail, ['boom']);
 });
 
 test('the contract could not run (no JSON) but its step failed → one holding item', () => {
@@ -172,7 +174,8 @@ test('a product failure carries its run\'s own words, and the book + file they n
   const f = r.holding[0];
   assert.equal(f.link, 'https://github.com/N/App/actions/runs/9');
   assert.equal(f.book, 'series/Liturgies/Alas and Did My Savior Bleed');
-  assert.match(f.message, /app couldn't use this commit: Add a cover image/);
+  assert.match(f.message, /app can't use Alas and Did My Savior Bleed/);
+  assert.match(f.fix, /^Add a cover image under the series\/Liturgies\//);
   assert.deepEqual(f.detail.length, 2);
 });
 
@@ -206,4 +209,55 @@ test('readyFrom: per hidden book, the errors it would have if it were public (0 
     { book: 'series/L/Alas', total: 1, findings: [{ rule: 'R2', path: 'series/L/Alas/meta.json', message: 'no id', fix: 'add one' }] },
     { book: 'series/N/F/Draft', total: 0, findings: [] },
   ]);
+});
+
+// Steve 2026-12-08: the emails hold only REAL problems, each with how to fix it — never "go look at the run".
+const VAGUE = /open the gate run|has the whole story|steve can open it/i;
+const ICON_ERR = '::error::icon="zz" (in series/X/Book/sessions/1.md) has no drawing: add icons/infographic/zz.svg, or use the name of one that is there.';
+const GUARD_DUP = 'not ok 6 - the real repo passes\n  error: |-\n    + \'icon="zz" (in series/X/Book/sessions/1.md) has no drawing\'';
+
+test('a guard test that failed only because its check failed is not a second problem', () => {
+  const r = buildReport({
+    sha: SHA, runUrl: RUN, contract: [],
+    checks: [
+      { id: 'g_icons', name: 'Guard tests (infographic icons)', outcome: 'failure', log: GUARD_DUP },
+      { id: 'icons', name: 'Every infographic icon has a usable drawing', outcome: 'failure', log: ICON_ERR },
+    ],
+  });
+  assert.equal(r.holding.length, 1);
+  assert.match(r.holding[0].message, /zz\.svg/);
+  assert.equal(r.holding[0].kind, 'content');
+});
+
+test('every holding item is content (with what to change) or tooling (says so, with the failing lines) — never vague', () => {
+  const r = buildReport({
+    sha: SHA, runUrl: RUN, contract: null,
+    checks: [
+      { id: 'g_audience', name: 'Guard tests (audience)', outcome: 'failure', log: 'not ok 2 - decide: unknown value\n  error: expected 1 got 2' },
+      { id: 'contract', name: 'Content contract', outcome: 'failure', log: 'TypeError: x is not a function' },
+      { id: 'app', name: 'App acceptance', outcome: 'failure', log: 'App acceptance run: https://github.com/N/App/actions/runs/9\nDETAIL: resource_processor_test: expected 3 got 4' },
+      { id: 'icons', name: 'Every infographic icon has a usable drawing', outcome: 'failure', log: ICON_ERR },
+    ],
+  });
+  for (const f of r.holding) {
+    assert.ok(['content', 'tooling'].includes(f.kind), JSON.stringify(f));
+    assert.doesNotMatch(`${f.message} ${f.fix || ''}`, VAGUE, JSON.stringify(f));
+  }
+  const tooling = r.holding.filter((f) => f.kind === 'tooling');
+  assert.deepEqual(tooling.map((f) => f.source), ['Guard tests (audience)', 'Content contract', 'App acceptance']);
+  for (const f of tooling) {
+    assert.match(f.message, /not (a|in the) content|not the content/i);
+    assert.ok(f.detail && f.detail.length, `${f.source} carries its failing lines`);
+  }
+  assert.ok(tooling[0].detail.some((l) => /decide: unknown value/.test(l)));
+  assert.ok(tooling[1].detail.some((l) => /x is not a function/.test(l)));
+});
+
+test('a product failure that names a content file is content: its own words, no "see the run" fix', () => {
+  const log = 'App acceptance run: https://github.com/N/App/actions/runs/9\n'
+    + 'DETAIL: Add a cover image under the assets/Noble-Imprint-Resources/series/Liturgies/Alas/ — one of `cover.svg`.\n';
+  const f = buildReport({ sha: SHA, runUrl: RUN, contract: [], checks: [{ id: 'app', name: 'App acceptance', outcome: 'failure', log }] }).holding[0];
+  assert.equal(f.kind, 'content');
+  assert.doesNotMatch(`${f.message} ${f.fix || ''}`, VAGUE);
+  assert.match(f.fix, /cover image/i);
 });
