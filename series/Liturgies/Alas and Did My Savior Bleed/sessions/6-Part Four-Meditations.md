@@ -257,9 +257,9 @@ d
 
 ### SCRIPTURE READING (360 words)
 
-Now the chief priests and the whole Sanhedrin were seeking false testimony against Jesus in order to put Him to death. But they did not find any, though many false witnesses came forward. Finally two came forward and declared, “This man said, ‘I am able to destroy the temple of God and rebuild it in three days.’” So the high priest stood up and asked Him, “Have You no answer? What are these men testifying against You?” But Jesus remained silent. Then the high priest said to Him, “I charge You under oath by the living God: Tell us if You are the Christ, the Son of God.” “You have said it yourself,” Jesus answered. “But I say to all of you, from now on you will see the Son of Man sitting at the right hand of Power and coming on the clouds of heaven.” At this, the high priest tore his clothes and declared, “He has blasphemed! Why do we need any more witnesses? Look, now you have heard the blasphemy. What do you think?” “He deserves to die,” they answered. Then they spit in His face and struck Him. Others slapped Him and said, “Prophesy to us, Christ! Who hit You?” Meanwhile, Peter was sitting out in the courtyard, and a servant girl came up to him. “You also were with Jesus the Galilean,” she said. But he denied it before them all: “I do not know what you are talking about.” When Peter had gone out to the gateway, another servant girl saw him and said to the people there, “This man was with Jesus of Nazareth.” And again he denied it with an oath: “I do not know the man!” After a little while, those standing nearby came up to Peter. “Surely you are one of them,” they said, “for your accent gives you away.” At that he began to curse and swear to them, “I do not know the man!” And immediately a rooster crowed. Then Peter remembered the word that Jesus had spoken: “Before the rooster crows, you will deny Me three times.” And he went outside and wept bitterly.
+Now the chief priests and the whole Sanhedrin were seeking testimony against Jesus to put Him to death, but they did not find any. For many bore false witness against Jesus, but their testimony was inconsistent. Then some men stood up and testified falsely against Him: “We heard Him say, ‘I will destroy this man-made temple, and in three days I will build another that is made without hands.’” But even their testimony was inconsistent. So the high priest stood up before them and questioned Jesus, “Have You no answer? What are these men testifying against You?” But Jesus remained silent and made no reply. Again the high priest questioned Him, “Are You the Christ, the Son of the Blessed One?” “I am,” said Jesus, “and you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven.” At this, the high priest tore his clothes and declared, “Why do we need any more witnesses? You have heard the blasphemy. What is your verdict?” And they all condemned Him as deserving of death. Then some of them began to spit on Him. They blindfolded Him, struck Him with their fists, and said to Him, “Prophesy!” And the officers received Him with slaps in His face. While Peter was in the courtyard below, one of the servant girls of the high priest came down and saw him warming himself there. She looked at Peter and said, “You also were with Jesus the Nazarene.” But he denied it. “I do not know or even understand what you are talking about,” he said. Then he went out to the gateway, and the rooster crowed. There the servant girl saw him and again said to those standing nearby, “This man is one of them.” But he denied it again. After a little while, those standing nearby said once more to Peter, “Surely you are one of them, for you too are a Galilean.” But he began to curse and swear, “I do not know this man of whom you speak!” And immediately the rooster crowed a second time. Then Peter remembered the word that Jesus had spoken to him: “Before the rooster crows twice, you will deny Me three times.” And he broke down and wept.
 
-<< Matthew 26:59–75
+<< Mark 14:55–72
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
@@ -453,7 +453,7 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 
 After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the other Mary went to see the tomb. Suddenly there was a great earthquake, for an angel of the Lord descended from heaven, rolled away the stone, and sat on it. His appearance was like lightning, and his clothes were white as snow. The guards trembled in fear of him and became like dead men. But the angel said to the women, “Do not be afraid, for I know that you are looking for Jesus, who was crucified. He is not here; He has risen, just as He said! Come, see the place where He lay. Then go quickly and tell His disciples, ‘He has risen from the dead and is going ahead of you into Galilee. There you will see Him.’ See, I have told you.” So they hurried away from the tomb in fear and great joy, and ran to tell His disciples. Suddenly Jesus met them and said, “Greetings!” They came to Him, grasped His feet, and worshiped Him. “Do not be afraid,” said Jesus. “Go and tell My brothers to go to Galilee. There they will see Me.” While the women were on their way, some of the guards went into the city and reported to the chief priests all that had happened. And after the chief priests had met with the elders and formed a plan, they gave the soldiers a large sum of money and instructed them: “You are to say, ‘His disciples came by night and stole Him away while we were asleep.’ If this report reaches the governor, we will satisfy him and keep you out of trouble.” So the guards took the money and did as they were instructed. And this account has been circulated among the Jews to this very day.
 
-<< ==Matthew 28:1–15== (other options: Matthew 28:1–10; Matthew 28:1–20, with the Commission; Mark 16:1–8; Luke 24:1–12; John 20:1–10, Peter and John at the tomb; John 20:1–18, with Mary Magdalene)
+<< Matthew 28:1–15
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
@@ -475,7 +475,7 @@ After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the 
 2. 
 3. 
 
-## Second Day of Resurrection Week (Mary Magdalene)
+## Second Day of Resurrection Week (At the Tomb)
 
 **Title**
 
@@ -493,9 +493,9 @@ After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the 
 
 ### SCRIPTURE READING (360 words)
 
-But Mary stood outside the tomb weeping. And as she wept, she bent down to look into the tomb, and she saw two angels in white sitting where the body of Jesus had lain, one at the head and the other at the feet. “Woman, why are you weeping?” they asked. “Because they have taken my Lord away,” she said, “and I do not know where they have put Him.” When she had said this, she turned around and saw Jesus standing there. But she did not recognize that it was Jesus. “Woman, why are you weeping?” Jesus asked. “Whom are you seeking?” Thinking He was the gardener, she said, “Sir, if you have carried Him off, tell me where you have put Him, and I will get Him.” Jesus said to her, “Mary.” She turned and said to Him in Hebrew, “Rabboni!” ( which means “Teacher” ). “Do not cling to Me,” Jesus said, “for I have not yet ascended to the Father. But go and tell My brothers, ‘I am ascending to My Father and your Father, to My God and your God.’” Mary Magdalene went and announced to the disciples, “I have seen the Lord!” And she told them what He had said to her.
+Early on the first day of the week, while it was still dark, Mary Magdalene went to the tomb and saw that the stone had been removed from the entrance. So she came running to Simon Peter and the other disciple, the one whom Jesus loved. “They have taken the Lord out of the tomb,” she said, “and we do not know where they have put Him!” Then Peter and the other disciple set out for the tomb. The two were running together, but the other disciple outran Peter and reached the tomb first. He bent down and looked in at the linen cloths lying there, but he did not go in. Simon Peter arrived just after him. He entered the tomb and saw the linen cloths lying there. The cloth that had been around Jesus’ head was rolled up, lying separate from the linen cloths. Then the other disciple, who had reached the tomb first, also went in. And he saw and believed. For they still did not understand from the Scripture that Jesus had to rise from the dead. Then the disciples returned to their homes. But Mary stood outside the tomb weeping. And as she wept, she bent down to look into the tomb, and she saw two angels in white sitting where the body of Jesus had lain, one at the head and the other at the feet. “Woman, why are you weeping?” they asked. “Because they have taken my Lord away,” she said, “and I do not know where they have put Him.” When she had said this, she turned around and saw Jesus standing there. But she did not recognize that it was Jesus. “Woman, why are you weeping?” Jesus asked. “Whom are you seeking?” Thinking He was the gardener, she said, “Sir, if you have carried Him off, tell me where you have put Him, and I will get Him.” Jesus said to her, “Mary.” She turned and said to Him in Hebrew, “Rabboni!” (which means “Teacher”). “Do not cling to Me,” Jesus said, “for I have not yet ascended to the Father. But go and tell My brothers, ‘I am ascending to My Father and your Father, to My God and your God.’” Mary Magdalene went and announced to the disciples, “I have seen the Lord!” And she told them what He had said to her.
 
-<< John 20:11–18
+<< John 20:1–18
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
@@ -535,51 +535,9 @@ But Mary stood outside the tomb weeping. And as she wept, she bent down to look 
 
 ### SCRIPTURE READING (360 words)
 
-That same day two of them were going to a village called Emmaus, about seven miles from Jerusalem. They were talking with each other about everything that had happened. And as they talked and deliberated, Jesus Himself came up and walked along with them. But their eyes were kept from recognizing Him. He asked them, “What are you discussing so intently as you walk along?” They stood still, with sadness on their faces. One of them, named Cleopas, asked Him, “Are You the only visitor to Jerusalem who does not know the things that have happened there in recent days?” “What things?” He asked. “The events involving Jesus of Nazareth,” they answered. “This man was a prophet, powerful in speech and action before God and all the people. Our chief priests and rulers delivered Him up to the sentence of death, and they crucified Him. But we were hoping He was the One who would redeem Israel. And besides all this, it is the third day since these things took place. Furthermore, some of our women astounded us. They were at the tomb early this morning, but they did not find His body. They came and told us they had seen a vision of angels, who said that Jesus was alive. Then some of our companions went to the tomb and found it just as the women had described. But Him they did not see.” Then Jesus said to them, “O foolish ones, and slow of heart to believe all that the prophets have spoken! Was it not necessary for the Christ to suffer these things and then to enter His glory?” And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself. As they approached the village where they were headed, He seemed to be going farther. But they pleaded with Him, “Stay with us, for it is nearly evening and the day is almost over.” So He went in to stay with them. While He was reclining at the table with them, He took bread, spoke a blessing and broke it, and gave it to them. Then their eyes were opened and they recognized Jesus—and He disappeared from their sight. They asked each other, “Were not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?” And they got up that very hour and returned to Jerusalem. There they found the Eleven and those with them, gathered together and saying, “The Lord has indeed risen and has appeared to Simon!” Then the two told what had happened on the road, and how they had recognized Jesus in the breaking of the bread.
+That same day two of them were going to a village called Emmaus, about seven miles from Jerusalem. They were talking with each other about everything that had happened. And as they talked and deliberated, Jesus Himself came up and walked along with them. But their eyes were kept from recognizing Him. He asked them, “What are you discussing so intently as you walk along?” They stood still, with sadness on their faces. One of them, named Cleopas, asked Him, “Are You the only visitor to Jerusalem who does not know the things that have happened there in recent days?” “What things?” He asked. “The events involving Jesus of Nazareth,” they answered. “This man was a prophet, powerful in speech and action before God and all the people. Our chief priests and rulers delivered Him up to the sentence of death, and they crucified Him. But we were hoping He was the One who would redeem Israel. And besides all this, it is the third day since these things took place. Furthermore, some of our women astounded us. They were at the tomb early this morning, but they did not find His body. They came and told us they had seen a vision of angels, who said that Jesus was alive. Then some of our companions went to the tomb and found it just as the women had described. But Him they did not see.” Then Jesus said to them, “O foolish ones, and slow of heart to believe all that the prophets have spoken! Was it not necessary for the Christ to suffer these things and then to enter His glory?” And beginning with Moses and all the Prophets, He explained to them what was written in all the Scriptures about Himself. As they approached the village where they were headed, He seemed to be going farther. But they pleaded with Him, “Stay with us, for it is nearly evening and the day is almost over.” So He went in to stay with them. While He was reclining at the table with them, He took bread, spoke a blessing and broke it, and gave it to them. Then their eyes were opened and they recognized Jesus — and He disappeared from their sight.
 
-<< ==Luke 24:13–35== (other options: 453 words, over a page: Luke 24:13–31, to “He disappeared from their sight” (372); Luke 24:13–32, with “Were not our hearts burning within us?” (397))
-
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
-
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
-
-### RESPONSIVE PRAYER (75 words)
-
-[no more than 75 words]
-
-### REFLECTION QUESTIONS
-
-1. 
-2. 
-3. 
-
-## Fourth Day of Resurrection Week (That Evening)
-
-**Title**
-
-### OPENING REFLECTION (1 paragraph; 225-250 words)
-
-> Scripture epigraph
-
-<< Book 0:0
-
-> Historic quote
-
-<< Author, _Book Title_
-
-[no more than 250 words]
-
-### SCRIPTURE READING (360 words)
-
-It was the first day of the week, and that very evening, while the disciples were together with the doors locked for fear of the Jews, Jesus came and stood among them. “Peace be with you!” He said to them. After He had said this, He showed them His hands and His side. The disciples rejoiced when they saw the Lord. Again Jesus said to them, “Peace be with you. As the Father has sent Me, so also I am sending you.” When He had said this, He breathed on them and said, “Receive the Holy Spirit. If you forgive anyone his sins, they are forgiven; if you withhold forgiveness from anyone, it is withheld.”
-
-<< ==John 20:19–23== (other options: Luke 24:36–43, the same appearance; John 20:19–29 or 20:19–31, with Thomas)
+<< Luke 24:13–31
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
@@ -601,7 +559,7 @@ It was the first day of the week, and that very evening, while the disciples wer
 2. 
 3. 
 
-## Fifth Day of Resurrection Week (In the House)
+## Fourth Day of Resurrection Week (In the House)
 
 **Title**
 
@@ -619,9 +577,9 @@ It was the first day of the week, and that very evening, while the disciples wer
 
 ### SCRIPTURE READING (360 words)
 
-While they were describing these events, Jesus Himself stood among them and said, “Peace be with you.” But they were startled and frightened, thinking they had seen a spirit. “Why are you troubled,” Jesus asked, “and why do doubts arise in your hearts? Look at My hands and My feet. It is I Myself. Touch Me and see—for a spirit does not have flesh and bones, as you see I have.” And when He had said this, He showed them His hands and feet. While they were still in disbelief because of their joy and amazement, He asked them, “Do you have anything here to eat?” So they gave Him a piece of broiled fish, and He took it and ate it in front of them. Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.” Then He opened their minds to understand the Scriptures. And He told them, “This is what is written: The Christ will suffer and rise from the dead on the third day, and in His name repentance and forgiveness of sins will be proclaimed to all nations, beginning in Jerusalem. You are witnesses of these things. And behold, I am sending the promise of My Father upon you. But remain in the city until you have been clothed with power from on high.” When Jesus had led them out as far as Bethany, He lifted up His hands and blessed them. While He was blessing them, He left them and was carried up into heaven. And they worshiped Him and returned to Jerusalem with great joy, praising God continually in the temple.
+While they were describing these events, Jesus Himself stood among them and said, “Peace be with you.” But they were startled and frightened, thinking they had seen a spirit. “Why are you troubled,” Jesus asked, “and why do doubts arise in your hearts? Look at My hands and My feet. It is I Myself. Touch Me and see — for a spirit does not have flesh and bones, as you see I have.” And when He had said this, He showed them His hands and feet. While they were still in disbelief because of their joy and amazement, He asked them, “Do you have anything here to eat?” So they gave Him a piece of broiled fish, and He took it and ate it in front of them. Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.” Then He opened their minds to understand the Scriptures. And He told them, “This is what is written: The Christ will suffer and rise from the dead on the third day, and in His name repentance and forgiveness of sins will be proclaimed to all nations, beginning in Jerusalem. You are witnesses of these things. And behold, I am sending the promise of My Father upon you. But remain in the city until you have been clothed with power from on high.”
 
-<< ==Luke 24:36–53== (other options: Luke 24:36–49, without the Ascension; Luke 24:44–53, the Scriptures opened and the Ascension; or merge with the Fourth Day, the same evening)
+<< Luke 24:36–49
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
@@ -643,7 +601,7 @@ While they were describing these events, Jesus Himself stood among them and said
 2. 
 3. 
 
-## Sixth Day of Resurrection Week (Thomas)
+## Fifth Day of Resurrection Week (Peace, and Thomas)
 
 **Title**
 
@@ -661,9 +619,9 @@ While they were describing these events, Jesus Himself stood among them and said
 
 ### SCRIPTURE READING (360 words)
 
-Now Thomas called Didymus, one of the Twelve, was not with the disciples when Jesus came. So the other disciples told him, “We have seen the Lord!” But he replied, “Unless I see the nail marks in His hands, and put my finger where the nails have been, and put my hand into His side, I will never believe.” Eight days later, His disciples were once again inside with the doors locked, and Thomas was with them. Jesus came and stood among them and said, “Peace be with you.” Then Jesus said to Thomas, “Put your finger here and look at My hands. Reach out your hand and put it into My side. Stop doubting and believe.” Thomas replied, “My Lord and my God!” Jesus said to him, “Because you have seen Me, you have believed; blessed are those who have not seen and yet have believed.” Jesus performed many other signs in the presence of His disciples, which are not written in this book. But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name.
+It was the first day of the week, and that very evening, while the disciples were together with the doors locked for fear of the Jews, Jesus came and stood among them. “Peace be with you!” He said to them. After He had said this, He showed them His hands and His side. The disciples rejoiced when they saw the Lord. Again Jesus said to them, “Peace be with you. As the Father has sent Me, so also I am sending you.” When He had said this, He breathed on them and said, “Receive the Holy Spirit. If you forgive anyone his sins, they are forgiven; if you withhold forgiveness from anyone, it is withheld.” Now Thomas called Didymus, one of the Twelve, was not with the disciples when Jesus came. So the other disciples told him, “We have seen the Lord!” But he replied, “Unless I see the nail marks in His hands, and put my finger where the nails have been, and put my hand into His side, I will never believe.” Eight days later, His disciples were once again inside with the doors locked, and Thomas was with them. Jesus came and stood among them and said, “Peace be with you.” Then Jesus said to Thomas, “Put your finger here and look at My hands. Reach out your hand and put it into My side. Stop doubting and believe.” Thomas replied, “My Lord and my God!” Jesus said to him, “Because you have seen Me, you have believed; blessed are those who have not seen and yet have believed.” Jesus performed many other signs in the presence of His disciples, which are not written in this book. But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in His name.
 
-<< John 20:24–31
+<< John 20:19–31
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
@@ -685,7 +643,7 @@ Now Thomas called Didymus, one of the Twelve, was not with the disciples when Je
 2. 
 3. 
 
-## Seventh Day of Resurrection Week (Breakfast by the Sea; Commission)
+## Sixth Day of Resurrection Week (Breakfast by the Sea)
 
 **Title**
 
@@ -703,9 +661,51 @@ Now Thomas called Didymus, one of the Twelve, was not with the disciples when Je
 
 ### SCRIPTURE READING (360 words)
 
-Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He made Himself known in this way: Simon Peter, Thomas called Didymus, Nathanael from Cana in Galilee, the sons of Zebedee, and two other disciples were together. Simon Peter told them, “I am going fishing.” “We will go with you,” they said. So they went out and got into the boat, but caught nothing that night. Early in the morning, Jesus stood on the shore, but the disciples did not recognize that it was Jesus. So He called out to them, “Children, do you have any fish?” “No,” they answered. He told them, “Cast the net on the right side of the boat, and you will find some.” So they cast it there, and they were unable to haul it in because of the great number of fish. Then the disciple whom Jesus loved said to Peter, “It is the Lord!” As soon as Simon Peter heard that it was the Lord, he put on his outer garment (for he had removed it . . . ) and jumped into the sea. The other disciples came ashore in the boat. They dragged in the net full of fish, for they were not far from land, only about a hundred yards. When they landed, they saw a charcoal fire there with fish on it, and some bread. Jesus told them, “Bring some of the fish you have just caught.” So Simon Peter went aboard and dragged the net ashore. It was full of large fish, 153, but even with so many, the net was not torn. “Come, have breakfast,” Jesus said to them. None of the disciples dared to ask Him, “Who are You?” They knew it was the Lord. Jesus came and took the bread and gave it to them, and He did the same with the fish. This was now the third time that Jesus appeared to the disciples after He was raised from the dead. When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do you love Me more than these?” “Yes, Lord,” he answered, “You know I love You.” Jesus replied, “Feed My lambs.” Jesus asked a second time, “Simon son of John, do you love Me?” “Yes, Lord,” he answered, “You know I love You.” Jesus told him, “Shepherd My sheep.” Jesus asked a third time, “Simon son of John, do you love Me?” Peter was deeply hurt that Jesus had asked him a third time, “Do you love Me?” “Lord, You know all things,” he replied. “You know I love You.” Jesus said to him, “Feed My sheep. Truly, truly, I tell you, when you were young, you dressed yourself and walked where you wanted; but when you are old, you will stretch out your hands, and someone else will dress you and lead you where you do not want to go.” Jesus said this to indicate the kind of death by which Peter would glorify God. And after He had said this, He told him, “Follow Me.”
+Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He made Himself known in this way: Simon Peter, Thomas called Didymus, Nathanael from Cana in Galilee, the sons of Zebedee, and two other disciples were together. Simon Peter told them, “I am going fishing.” “We will go with you,” they said. So they went out and got into the boat, but caught nothing that night. Early in the morning, Jesus stood on the shore, but the disciples did not recognize that it was Jesus. So He called out to them, “Children, do you have any fish?” “No,” they answered. He told them, “Cast the net on the right side of the boat, and you will find some.” So they cast it there, and they were unable to haul it in because of the great number of fish. Then the disciple whom Jesus loved said to Peter, “It is the Lord!” As soon as Simon Peter heard that it was the Lord, he put on his outer garment (for he had removed it . . . ) and jumped into the sea. The other disciples came ashore in the boat. They dragged in the net full of fish, for they were not far from land, only about a hundred yards. When they landed, they saw a charcoal fire there with fish on it, and some bread. Jesus told them, “Bring some of the fish you have just caught.” So Simon Peter went aboard and dragged the net ashore. It was full of large fish, 153, but even with so many, the net was not torn. “Come, have breakfast,” Jesus said to them. None of the disciples dared to ask Him, “Who are You?” They knew it was the Lord. Jesus came and took the bread and gave it to them, and He did the same with the fish. This was now the third time that Jesus appeared to the disciples after He was raised from the dead.
 
-<< ==John 21:1–19== (other options: John 21:1–14, the catch and the breakfast (330); John 21:15–19, Peter restored (180); John 21:1–25, the whole chapter (669); the Commission: Matthew 28:16–20, Luke 24:46–49, Acts 1:8)
+<< John 21:1–14
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+[no more than 160 words]
+
+[no more than 160 words]
+
+[no more than 160 words]
+
+[no more than 160 words]
+
+### RESPONSIVE PRAYER (75 words)
+
+[no more than 75 words]
+
+### REFLECTION QUESTIONS
+
+1. 
+2. 
+3. 
+
+## Seventh Day of Resurrection Week (Follow Me)
+
+**Title**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> Scripture epigraph
+
+<< Book 0:0
+
+> Historic quote
+
+<< Author, _Book Title_
+
+[no more than 250 words]
+
+### SCRIPTURE READING (360 words)
+
+When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do you love Me more than these?” “Yes, Lord,” he answered, “You know I love You.” Jesus replied, “Feed My lambs.” Jesus asked a second time, “Simon son of John, do you love Me?” “Yes, Lord,” he answered, “You know I love You.” Jesus told him, “Shepherd My sheep.” Jesus asked a third time, “Simon son of John, do you love Me?” Peter was deeply hurt that Jesus had asked him a third time, “Do you love Me?” “Lord, You know all things,” he replied. “You know I love You.” Jesus said to him, “Feed My sheep. Truly, truly, I tell you, when you were young, you dressed yourself and walked where you wanted; but when you are old, you will stretch out your hands, and someone else will dress you and lead you where you do not want to go.” Jesus said this to indicate the kind of death by which Peter would glorify God. And after He had said this, He told him, “Follow Me.” Peter turned and saw the disciple whom Jesus loved following them. He was the one who had leaned back against Jesus at the supper to ask, “Lord, who is going to betray You?” When Peter saw him, he asked, “Lord, what about him?” Jesus answered, “If I want him to remain until I return, what is that to you? You follow Me!” Because of this, the rumor spread among the brothers that this disciple would not die. However, Jesus did not say that he would not die, but only, “If I want him to remain until I return, what is that to you?” This is the disciple who testifies to these things and who has written them down. And we know that his testimony is true. There are many more things that Jesus did. If all of them were written down, I suppose that not even the world itself would have space for the books that would be written.
+
+<< John 21:15–25
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
