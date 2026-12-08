@@ -98,7 +98,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 << Joseph Parker, _The People's Bible_
 
-d
+This 
 
 ### SCRIPTURE READING (360 words)
 
@@ -112,7 +112,7 @@ While the Pharisees were assembled, Jesus questioned them: “What do you think 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The Sadducees denied the resurrection, disdaining the glory of hope beyond the grave. The Pharisees feigned devotion with an exacting obedience to the law. These Jewish elite measured their worth with a law-abiding fervor, building a toppling tower of their own merit. The props of their religious performance could not withstand the weight of their sinful condition. External piety is never able to rescue from a total depravity. Compliant conduct ever fails to win God's favor. Special ritual and spiritual discipline could never span the chasm between God and sinful men. Their miscalculations in the Jewish faith had led them into error and falsehood. They could not see Jesus as he truly is.
+The Sadducees denied the resurrection, disdaining the glory of hope beyond the grave. The Pharisees feigned devotion with an exacting obedience to the law. These Jewish elite measured their worth with a law-abiding fervor, building a toppling tower of their own merit. The props of their religious performance could not withstand the weight of their sinful condition. External piety is never able to rescue from a total depravity. Compliant conduct ever fails to win God's favor. Special ritual and spiritual discipline could never span the chasm between God and sinful men. Their miscalculations in the Jewish faith had led them into error and falsehood. They could not see Jesus as he truly is. False teaching and empty devotion had formed an ungodly federation that opposed the Christ, the promised deliverer of sinful mankind. 
 
 When the Sadducees challenged Jesus on the resurrection, their inquisition was met with an astonishing teaching: God is the God of the living, not of the dead. Jesus had confounded his conspirators, those whose minds were blinded by false teaching and heedless error. The brazen Pharisee, an expert in the law, conspired against Jesus with a legal inquiry. He wanted to know the greatest commandment. Jesus summed up the whole law with a profound message: God is a God of love, requiring love to God and love to neighbor. These Jewish religionists faced Jesus' own questioning. He asked them to the Christ: Jesus expounded their simple answer with an eternal truth: Jesus is Lord, the promised Christ and divine Son of David. 
 
@@ -120,18 +120,6 @@ Conspiracy against Christ turned into an interrogation by Christ. Those who come
 
 For all the self-assured, who fill their imaginations with fanciful error, hear Jesus' stern rebuke: "You are mistaken because you do not know the Scriptures or the power of God." For all self-righteous, who define themselves by moral merit and religious behavior, pay attention to Jesus' more demanding commands: "Love the Lord your God with all your heart and with all your soul and with all your mind" and "Love your neighbor as yourself." For all the self-reliant, hoping to make their own way to God, muse on Jesus' question: "What do you think about the Christ?" If you have come to question the Christ, let him question you. Be done with your schemes against the eternal Lord. Submit to his loving interrogation. Yield to his authoritative teaching. Heed his stern warning. Come under his sovereign rule, now as his friend so that you are not crushed as an enemy under his foot.
 
-your heart away to 
-
-accusation  introspection and self-examination
-
-and grave warning. these Feelings of self-importance, self-advancement, and proclivities of self-righteousness superiority self-damning  stumbling 
-
-They stumbled by their own and they stubmled on the rock of offense, Jesus Christ.
-Both confronted the Christ. Religious elite sought to ensnare Jesus in his own words, thinking their 
-
-Had they genuinely sought the truth.
-
-.
 ### RESPONSIVE PRAYER (75 words)
 
 d
