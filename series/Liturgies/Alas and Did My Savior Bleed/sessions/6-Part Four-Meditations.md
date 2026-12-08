@@ -276,7 +276,7 @@ Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, bu
 
 ### RESPONSIVE PRAYER (75 words)
 
-Gracious King, we thank you for the crucified Christ, dead and buried. He is our Sabbath rest. The world is filled with commotion and clamor. Our hearts are restless with distraction and unease. Our 
+Gracious King, we thank you for the crucified Christ, dead and buried. He is our Sabbath rest. The world is filled with commotion and clamor. Our hearts are restless with distraction and unease. Our work is filled with sweat and toil. Apply the remedy of your Son to our disquiet. Let us share in his Make us new creatures in Christ. Amen.
 
 ### REFLECTION QUESTIONS
 
