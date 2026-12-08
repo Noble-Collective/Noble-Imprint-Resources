@@ -112,7 +112,7 @@ While the Pharisees were assembled, Jesus questioned them: “What do you think 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The Sadducees denied the resurrection, disdaining the glory of hope beyond the grave. The Pharisees feigned devotion with an exacting obedience to the law. These Jewish elite measured their worth with a law-abiding fervor, building a toppling tower of their own merit. The props of their religious performance could not withstand the weight of their sinful condition. External piety is never able to rescue from a total depravity. Compliant conduct ever fails to win God's favor.  replacement for internal For all rely upon making their own way to God, Feelings of self-importance, self-advancement, and proclivities of self-righteousness superiority self-damning 
+The Sadducees denied the resurrection, disdaining the glory of hope beyond the grave. The Pharisees feigned devotion with an exacting obedience to the law. These Jewish elite measured their worth with a law-abiding fervor, building a toppling tower of their own merit. The props of their religious performance could not withstand the weight of their sinful condition. External piety is never able to rescue from a total depravity. Compliant conduct ever fails to win God's favor. Special ritual and spiritual discipline are dilapidated bridges to span the chasm between God and sinful men. replacement for internal For all rely upon making their own way to God, Feelings of self-importance, self-advancement, and proclivities of self-righteousness superiority self-damning 
 
 They stumbled by their own and they stubmled on the rock of offense, Jesus Christ.
 Both confronted the Christ. Religious elite sought to ensnare Jesus in his own words, thinking their 
