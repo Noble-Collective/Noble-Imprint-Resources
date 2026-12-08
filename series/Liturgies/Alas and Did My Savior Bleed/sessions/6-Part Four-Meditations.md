@@ -267,21 +267,7 @@ It was the day of Preparation, and the next day was a High Sabbath. In order tha
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-rest
-day of preparation
-
-no broken bones
-pierced
-
-death
-
-burial
-
-not remain on cross
-garden
-resurrection hope
-
-The prophecies were fulfilled. With bones unbroken, his body was taken down from the unseemly cross. The once for all sacrifice has redeemed mankind. With side pierced, he was removed from the tree of cursing. The Lamb who was slain has taken away the sins of the world. Dead on Calvary's mount, the eternal Son's breathless body did not remain on the cross. The one mediator between God and man was taken down, the work accomplished as the sinner's substitute and Father's wrath-absorbing propitiation. 
+The prophecies were fulfilled. With bones unbroken, his body was taken down from the unseemly cross. The once for all sacrifice had redeemed mankind, himself the offering for sin. With side pierced, the crucified Christ was removed from the tree of cursing. The Lamb who was slain had taken away the sins of the world. Dead on Calvary's mount, the eternal Son's breathless body did not remain on the cross. The one mediator between God and man was taken down, the work accomplished as the sinner's substitute and Father's wrath-absorbing propitiation. 
 
 The Jews wanted to honor the Sabbath with bodiless crosses; God wanted to sanctify the Sabbath with a pierced Savior. For crucifixion would give way to resurrection, death to life, earthly grave to eternal rest. In this act, not only were prophetic words consummated but the longings of human hearts were fulfilled. The Lord of glory had died on the tree so that he could bring life to sinful humanity. The tree on Calvary undid the curse in the garden of Eden. Christ's tree of crucifixion reversed the corruption brought about by Adam's tree. A new garden had been planted. Sabbath rest could be enjoyed once again. God rested on the last day of creation; Jesus rested in a borrowed tomb. 
 
