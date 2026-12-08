@@ -116,11 +116,11 @@ The Sadducees denied the resurrection, disdaining the glory of hope beyond the g
 
 When the Sadducees challenged Jesus on the resurrection, their inquisition was met with an astonishing teaching: God is the God of the living, not of the dead. Jesus had confounded his conspirators, those whose minds were blinded by false teaching and heedless error. The brazen Pharisee, an expert in the law, conspired against Jesus with a legal inquiry. He wanted to know the greatest commandment. Jesus summed up the whole law with a profound message: God is a God of love, requiring love to God and love to neighbor. These Jewish religionists faced Jesus' own questioning. He asked them to the Christ: Jesus expounded their simple answer with an eternal truth: Jesus is Lord, the promised Christ and divine Son of David.
 
-Conspiracy against Christ turned into an interrogation by Christ. Those who come to him in arrogance, cynicism, and pride risk a de. His is a stumbling stone to the unbelieving. introspection and self-examination
+Conspiracy against Christ turned into an interrogation by Christ. Those who come to him in arrogance, cynicism, and pride risk a devastating fall. He is a stumbling stone to the unbelieving. Those who come to him in humility, contrition, and faith, discover him as a Lord of life and love. He is the cornerstone to all the believing. Have you a controversy against the Lord? Are you making a case against him? Do you seek to ensnare him with your feeble arguments or accuse him with your empty allegations? accusation  introspection and self-examination
 
 For all the self-assured, who fill their imaginations with fanciful error, hear Jesus' stern rebuke: "You are mistaken because you do not know the Scriptures or the power of God." For all self-righteous, who define themselves by moral merit and religious behavior, pay attention to Jesus' more demanding commands: "Love the Lord your God with all your heart and with all your soul and with all your mind" and "Love your neighbor as yourself." For all the self-reliant, hoping to make their own way to God, muse on Jesus' question: "What do you think about the Christ?" If you have come to question the Christ, let him question you. Be done with your schemes against the eternal Lord. Submit to his loving interrogation. Yield to his authoritative teaching. Heed his stern warning. Come under his sovereign rule.
 
-Have you a controversy against the Lord? Are you making a case against him? 
+
 
 and grave warning. these Feelings of self-importance, self-advancement, and proclivities of self-righteousness superiority self-damning  stumbling 
 
