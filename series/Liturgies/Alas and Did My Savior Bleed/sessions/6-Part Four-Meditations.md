@@ -276,12 +276,12 @@ Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, bu
 
 ### RESPONSIVE PRAYER (75 words)
 
-Gracious King, we thank you for the crucified Christ, dead and buried. He is our Sabbath rest. The world is filled with commotion and clamor. Our hearts are restless with distraction and unease. Our work is filled with sweat and toil. Apply the remedy of your Son to our disquiet. Let us share in his Make us new creatures in Christ. Amen.
+Gracious King, we thank you for the crucified Christ, dead and buried. He is our Sabbath rest. The world is filled with commotion and clamor. Our hearts are restless with distraction and unease. Our work is filled with sweat and toil. Apply the remedy of your Son to our disquiet. Let his death and burial heal the wounds of the fall. Let us share in his rest. Make us new creatures in Christ. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. d
-2. d
+1. What is important about the events Jesus' death and burial that took place on the day of Preparation?
+2. Why is it important that these events tooWhat is the significance of the Sabbath day during Jesus' death and burial?
 3. d
 
 
