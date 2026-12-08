@@ -48,4 +48,10 @@ bundled content.
   posts the verdict to the website (`POST /api/content-gate/after-gate`, GitHub OIDC from `ci-triage.yml` on
   Collective-Shared main, `src/server/after-gate.js`), which emails the content editors (staff list minus Steve) once
   per failed run, with what to change. A run whose title has `[test]` goes to Steve only.
+- **Tiers (2026-12-08, Collective-Shared `plans/2026-12-08-content-gate-tiers.md`):** step `classify`
+  (`advance-live.mjs classify`) diffs `live..sha`. Tier 0 = every changed path is in a book whose meta.json says
+  `hidden` at both live and the candidate → the free checks only, no product acceptance, no app publish (`TIER` env on
+  the advance step). Tier 1 = anything else (the website gets `bibles_changed=false`); tier 2 = any `bibles/` change
+  or a truncated compare. Ambiguous (a flip, a new/deleted/renamed book, shared files, icons, search terms, tooling,
+  an unreadable status, any error) = the higher tier.
 - Tests: `node --test .github/scripts/advance-live.test.mjs` (and each check's `*.test.mjs`, `gate-report.test.mjs`).
