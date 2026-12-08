@@ -256,7 +256,7 @@ Merciful Lord
 
 << Benjamin B. Warfield, "The Foundations of the Sabbath"
 
-
+Jesus died and was buried. He was taken from the cross and placed in a tomb. His disciples carefully tended to his body. Many dead had been treated with care
 
 ### SCRIPTURE READING (360 words)
 
