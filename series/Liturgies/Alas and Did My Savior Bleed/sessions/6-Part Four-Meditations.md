@@ -165,36 +165,35 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 2. What are the dangers of be unwatchful? If we are not careful, how could we fall into similar traps of the chief priests, scribes, and Judas?
 3. How does Jesus' willing surrender to the plans of man show the sovereign plan of God? How does this betrayal serve as a means for my own reconciliation with God?
 
+## Fifth Day of Holy Week (Thursday), I: The Meal
 
-## Fifth Day of Holy Week (Thursday)
-
-**Have Faith in God**
+**d**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
 > d
 
-<< Matthew 3:10
+<< d
 
 > d
 
-<< John Calvin, _Commentary on Isaiah_
+<< d
 
 d
 
 ### SCRIPTURE READING (360 words)
 
-d
+When evening came, Jesus arrived with the Twelve. And while they were reclining and eating, Jesus said, “Truly I tell you, one of you who is eating with Me will betray Me.” They began to be grieved and to ask Him one after another, “Surely not I?” He answered, “It is one of the Twelve — the one who is dipping his hand into the bowl with Me. The Son of Man will go just as it is written about Him, but woe to that man by whom He is betrayed! It would be better for him if he had not been born.” While they were eating, Jesus took bread, spoke a blessing and broke it, and gave it to the disciples, saying, “Take it; this is My body.” Then He took the cup, gave thanks, and gave it to them, and they all drank from it. He said to them, “This is My blood of the covenant, which is poured out for many. Truly I tell you, I will no longer drink of the fruit of the vine until that day when I drink it anew in the kingdom of God.” And when they had sung a hymn, they went out to the Mount of Olives. Then Jesus said to them, “You will all fall away, for it is written: ‘I will strike the Shepherd, and the sheep will be scattered.’ But after I have risen, I will go ahead of you into Galilee.” Peter declared, “Even if all fall away, I never will.” “Truly I tell you,” Jesus replied, “this very night, before the rooster crows twice, you will deny Me three times.” But Peter kept insisting, “Even if I have to die with You, I will never deny You.” And all the others said the same thing.
 
-<< Mark 11:11–25
+<< Mark 14:17–31
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-
+d
 
 ### RESPONSIVE PRAYER (75 words)
 
-Merciful Lord
+d
 
 ### REFLECTION QUESTIONS
 
@@ -203,42 +202,191 @@ Merciful Lord
 3. d
 
 
+## Fifth Day of Holy Week (Thursday), II: Gethsemane and the Arrest
 
-## Sixth Day of Holy Week (Friday)
-
-**Have Faith in God**
+**d**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
 > d
 
-<< Matthew 3:10
+<< d
 
 > d
 
-<< John Calvin, _Commentary on Isaiah_
+<< d
 
 d
 
 ### SCRIPTURE READING (360 words)
 
-d
+Jesus went out as usual to the Mount of Olives, and the disciples followed Him. When He came to the place, He told them, “Pray that you will not enter into temptation.” And He withdrew about a stone’s throw beyond them, where He knelt down and prayed, “Father, if You are willing, take this cup from Me. Yet not My will, but Yours be done.” Then an angel from heaven appeared to Him and strengthened Him. And in His anguish, He prayed more earnestly, and His sweat became like drops of blood falling to the ground. When Jesus rose from prayer and returned to the disciples, He found them asleep, exhausted from sorrow. “Why are you sleeping?” He asked. “Get up and pray so that you will not enter into temptation.” While He was still speaking, a crowd arrived, led by the man called Judas, one of the Twelve. He approached Jesus to kiss Him. But Jesus asked him, “Judas, are you betraying the Son of Man with a kiss?” Those around Jesus saw what was about to happen and said, “Lord, should we strike with our swords?” And one of them struck the servant of the high priest, cutting off his right ear. But Jesus answered, “No more of this!” And He touched the man’s ear and healed him. Then Jesus said to the chief priests, temple officers, and elders who had come for Him, “Have you come out with swords and clubs as you would against an outlaw? Every day I was with you in the temple courts, and you did not lay a hand on Me. But this hour belongs to you and to the power of darkness.”
 
-<< Mark 11:11–25
+<< Luke 22:39–53
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-
+d
 
 ### RESPONSIVE PRAYER (75 words)
 
-Merciful Lord
+d
 
 ### REFLECTION QUESTIONS
 
 1. d
 2. d
 3. d
+
+
+## Fifth Day of Holy Week (Thursday), III: The Night Council and Peter’s Denial
+
+**d**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< d
+
+> d
+
+<< d
+
+d
+
+### SCRIPTURE READING (360 words)
+
+Now the chief priests and the whole Sanhedrin were seeking false testimony against Jesus in order to put Him to death. But they did not find any, though many false witnesses came forward. Finally two came forward and declared, “This man said, ‘I am able to destroy the temple of God and rebuild it in three days.’” So the high priest stood up and asked Him, “Have You no answer? What are these men testifying against You?” But Jesus remained silent. Then the high priest said to Him, “I charge You under oath by the living God: Tell us if You are the Christ, the Son of God.” “You have said it yourself,” Jesus answered. “But I say to all of you, from now on you will see the Son of Man sitting at the right hand of Power and coming on the clouds of heaven.” At this, the high priest tore his clothes and declared, “He has blasphemed! Why do we need any more witnesses? Look, now you have heard the blasphemy. What do you think?” “He deserves to die,” they answered. Then they spit in His face and struck Him. Others slapped Him and said, “Prophesy to us, Christ! Who hit You?” Meanwhile, Peter was sitting out in the courtyard, and a servant girl came up to him. “You also were with Jesus the Galilean,” she said. But he denied it before them all: “I do not know what you are talking about.” When Peter had gone out to the gateway, another servant girl saw him and said to the people there, “This man was with Jesus of Nazareth.” And again he denied it with an oath: “I do not know the man!” After a little while, those standing nearby came up to Peter. “Surely you are one of them,” they said, “for your accent gives you away.” At that he began to curse and swear to them, “I do not know the man!” And immediately a rooster crowed. Then Peter remembered the word that Jesus had spoken: “Before the rooster crows, you will deny Me three times.” And he went outside and wept bitterly.
+
+<< Matthew 26:59–75
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+d
+
+### RESPONSIVE PRAYER (75 words)
+
+d
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
+
+
+## Sixth Day of Holy Week (Friday), I: The Trials
+
+**d**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< d
+
+> d
+
+<< d
+
+d
+
+### SCRIPTURE READING (360 words)
+
+Meanwhile Jesus stood before the governor, who questioned Him: “Are You the King of the Jews?” “You have said so,” Jesus replied. And when He was accused by the chief priests and elders, He gave no answer. Then Pilate asked Him, “Do You not hear how many charges they are bringing against You?” But Jesus gave no answer, not even to a single charge, much to the governor’s amazement. Now it was the governor’s custom at the feast to release to the crowd a prisoner of their choosing. At that time they were holding a notorious prisoner named Barabbas. So when the crowd had assembled, Pilate asked them, “Which one do you want me to release to you: Barabbas, or Jesus who is called Christ?” For he knew it was out of envy that they had handed Jesus over to him. While Pilate was sitting on the judgment seat, his wife sent him this message: “Have nothing to do with that innocent man, for I have suffered terribly in a dream today because of Him.” But the chief priests and elders persuaded the crowds to ask for Barabbas and to have Jesus put to death. “Which of the two do you want me to release to you?” asked the governor. “Barabbas,” they replied. “What then should I do with Jesus who is called Christ?” Pilate asked. They all answered, “Crucify Him!” “Why?” asked Pilate. “What evil has He done?” But they shouted all the louder, “Crucify Him!” When Pilate saw that he was accomplishing nothing, but that instead a riot was breaking out, he took water and washed his hands before the crowd. “I am innocent of this man’s blood,” he said. “You bear the responsibility.” All the people answered, “His blood be on us and on our children!”
+
+<< Matthew 27:11–25
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+d
+
+### RESPONSIVE PRAYER (75 words)
+
+d
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
+
+
+## Sixth Day of Holy Week (Friday), II: The Flogging and the Mocked King
+
+**d**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< d
+
+> d
+
+<< d
+
+d
+
+### SCRIPTURE READING (360 words)
+
+Then Pilate took Jesus and had Him flogged. The soldiers twisted together a crown of thorns, set it on His head, and dressed Him in a purple robe. And they went up to Him again and again, saying, “Hail, King of the Jews!” and slapping Him in the face. Once again Pilate came out and said to the Jews, “Look, I am bringing Him out to you to let you know that I find no basis for a charge against Him.” When Jesus came out wearing the crown of thorns and the purple robe, Pilate said to them, “Here is the man!” As soon as the chief priests and officers saw Him, they shouted, “Crucify Him! Crucify Him!” “You take Him and crucify Him,” Pilate replied, “for I find no basis for a charge against Him.” “We have a law,” answered the Jews, “and according to that law He must die, because He declared Himself to be the Son of God.” When Pilate heard this statement, he was even more afraid, and he went back into the Praetorium. “Where are You from?” he asked. But Jesus gave no answer. So Pilate said to Him, “Do You refuse to speak to me? Do You not know that I have authority to release You and authority to crucify You?” Jesus answered, “You would have no authority over Me if it were not given to you from above. Therefore the one who handed Me over to you is guilty of greater sin.” From then on, Pilate tried to release Him, but the Jews kept shouting, “If you release this man, you are no friend of Caesar. Anyone who declares himself a king is defying Caesar.” When Pilate heard these words, he brought Jesus out and sat on the judgment seat at a place called the Stone Pavement, which in Hebrew is Gabbatha. It was the day of Preparation for the Passover, about the sixth hour. And Pilate said to the Jews, “Here is your King!” At this, they shouted, “Away with Him! Away with Him! Crucify Him!” “Shall I crucify your King?” Pilate asked. “We have no king but Caesar,” replied the chief priests. Then Pilate handed Jesus over to be crucified, and the soldiers took Him away.
+
+<< John 19:1–16
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+d
+
+### RESPONSIVE PRAYER (75 words)
+
+d
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
+
+
+## Sixth Day of Holy Week (Friday), III: The Crucifixion and Death
+
+**d**
+
+### OPENING REFLECTION (1 paragraph; 225-250 words)
+
+> d
+
+<< d
+
+> d
+
+<< d
+
+d
+
+### SCRIPTURE READING (360 words)
+
+Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his way in from the country, and the soldiers forced him to carry the cross of Jesus. They brought Jesus to a place called Golgotha, which means The Place of the Skull. There they offered Him wine mixed with myrrh, but He did not take it. And they crucified Him. They also divided His garments by casting lots to decide what each of them would take. It was the third hour when they crucified Him. And the charge inscribed against Him read: THE KING OF THE JEWS. Along with Jesus, they crucified two robbers, one on His right and one on His left. And those who passed by heaped abuse on Him, shaking their heads and saying, “Aha! You who are going to destroy the temple and rebuild it in three days, come down from the cross and save Yourself!” In the same way, the chief priests and scribes mocked Him among themselves, saying, “He saved others, but He cannot save Himself! Let the Christ, the King of Israel, come down now from the cross, so that we may see and believe!” And even those who were crucified with Him berated Him. From the sixth hour until the ninth hour darkness came over all the land. At the ninth hour, Jesus cried out in a loud voice, “Eloi, Eloi, lema sabachthani?” which means, “My God, My God, why have You forsaken Me?” When some of those standing nearby heard this, they said, “Behold, He is calling Elijah.” And someone ran and filled a sponge with sour wine. He put it on a reed and held it up for Jesus to drink, saying, “Leave Him alone. Let us see if Elijah comes to take Him down.” But Jesus let out a loud cry and breathed His last. And the veil of the temple was torn in two from top to bottom. When the centurion standing there in front of Jesus saw how He had breathed His last, he said, “Truly this man was the Son of God!”
+
+<< Mark 15:21–39
+
+### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+
+d
+
+### RESPONSIVE PRAYER (75 words)
+
+d
+
+### REFLECTION QUESTIONS
+
+1. d
+2. d
+3. d
+
+
 
 
 
