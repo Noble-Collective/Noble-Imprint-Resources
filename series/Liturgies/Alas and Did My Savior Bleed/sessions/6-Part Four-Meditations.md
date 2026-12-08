@@ -98,7 +98,9 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 << Joseph Parker, _The People's Bible_
 
-This day is marked by religious controversy and confounding teaching—Sadducees and Pharisees in an unlikely coalition against the Lord. These two groups of religious elites found an improbable common ground in challenging the person of Christ. Their self-righteous zeal, disguised as religious zeal Their improbable  
+This day is marked by religious controversy and confounding teaching—Sadducees and Pharisees in an unlikely coalition against the Lord. These two groups of religious elites found an improbable but common ground in challenging the person of Christ. The one denied the resurrection; the other mistook themselves as authorities of the law. Their self-righteousness, disguised as religious zeal, made them unable to see Jesus
+
+Their improbable  
 
 ### SCRIPTURE READING (360 words)
 
