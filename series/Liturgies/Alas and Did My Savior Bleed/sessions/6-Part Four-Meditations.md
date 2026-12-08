@@ -280,9 +280,9 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 
 ### REFLECTION QUESTIONS
 
-1. What is important about the events Jesus' death and burial that took place on the day of Preparation?
-2. Why is it important that these events tooWhat is the significance of the Sabbath day during Jesus' death and burial?
-3. d
+1. What important events too place during Jesus' death and burial? Why is it significant that these events took place during the day of Preparation and the High Sabbath? 
+2. How did Joseph and Nicodemus serve Jesus? What was important about the tomb in which they laid Jesus?
+3. 
 
 
 ## First Day of Resurrection Week (Resurrection)
