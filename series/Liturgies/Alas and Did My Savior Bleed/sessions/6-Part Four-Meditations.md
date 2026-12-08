@@ -112,7 +112,7 @@ While the Pharisees were assembled, Jesus questioned them: “What do you think 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The Sadducees denied the resurrection, disdaining the glory of hope beyond the grave. The Pharisees measured their worth with a law-abiding fervor, building a toppling tower of their own merit. The Jewish elite 
+The Sadducees denied the resurrection, disdaining the glory of hope beyond the grave. The Pharisees feigned devotion with an exacting obedience of the law. These Jewish elite measured their worth with a law-abiding fervor, building a toppling tower of their own merit. Both confronted the Christ. They sought to ensnare him in his own words
 
 ### RESPONSIVE PRAYER (75 words)
 
