@@ -91,6 +91,18 @@ jobs:
           BEFORE: ${{ github.event.before }}
         run: node .github/scripts/advance-live.mjs probe "$GITHUB_SHA" "$BEFORE"
 
+      # Tiers (Collective-Shared plans/2026-12-08-content-gate-tiers.md): what changed between live and this commit?
+      # 0 = only hidden books (hidden at live AND here) -> the free checks only: no product checks, no app publish.
+      # 1 = anything else; 2 = a bibles/ change (the website's whole-Bible tests too). Never fails: an error = 2.
+      - name: Which checks does this need? (tier)
+        id: classify
+        if: github.event_name == 'push' && steps.mode.outputs.override != 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          node .github/scripts/advance-live.mjs classify "$GITHUB_SHA" | tee "$RUNNER_TEMP/tier.txt"
+          { echo '## Tier'; grep '^Tier' "$RUNNER_TEMP/tier.txt" || true; } >> "$GITHUB_STEP_SUMMARY"
+
       # --- The four checks. Each runs even when an earlier one failed, so one push shows every problem. ---
       - name: Guard tests (audience)
         id: g_audience
@@ -154,7 +166,7 @@ jobs:
       # (WEBSITE_DISPATCH_TOKEN), Institute ~2 min (INSTITUTE_DISPATCH_TOKEN, set 2026-11-23).
       - name: App acceptance (Noble-Imprint-App content-acceptance.yml)
         id: app
-        if: ${{ success() && github.event_name == 'push' && steps.mode.outputs.override != 'true' }}
+        if: ${{ success() && github.event_name == 'push' && steps.mode.outputs.override != 'true' && steps.classify.outputs.tier != '0' }}
         timeout-minutes: 40
         env:
           GH_TOKEN: ${{ secrets.APP_DISPATCH_TOKEN }}
@@ -165,18 +177,20 @@ jobs:
           exit ${PIPESTATUS[0]}
       - name: Website acceptance (Noble-Imprint-Resource-Website content-acceptance.yml)
         id: website
-        if: ${{ success() && github.event_name == 'push' && steps.mode.outputs.override != 'true' }}
+        if: ${{ success() && github.event_name == 'push' && steps.mode.outputs.override != 'true' && steps.classify.outputs.tier != '0' }}
         timeout-minutes: 30
         env:
           GH_TOKEN: ${{ secrets.WEBSITE_DISPATCH_TOKEN }}
           SHA: ${{ github.sha }}
+          # Tier 2 only: the whole-Bible tests (the website's content-acceptance.yml input, default true).
+          EXTRA_INPUT: bibles_changed=${{ steps.classify.outputs.tier == '1' && 'false' || 'true' }}
         run: |
           mkdir -p "$RUNNER_TEMP/logs"
           bash .github/scripts/acceptance.sh Noble-Collective/Noble-Imprint-Resource-Website main Website 2>&1 | tee "$RUNNER_TEMP/logs/website.log"
           exit ${PIPESTATUS[0]}
       - name: Institute acceptance (Noble-Collective-Institute content-acceptance.yml)
         id: institute
-        if: ${{ success() && github.event_name == 'push' && steps.mode.outputs.override != 'true' }}
+        if: ${{ success() && github.event_name == 'push' && steps.mode.outputs.override != 'true' && steps.classify.outputs.tier != '0' }}
         timeout-minutes: 30
         env:
           GH_TOKEN: ${{ secrets.INSTITUTE_DISPATCH_TOKEN }}
@@ -233,6 +247,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ steps.apptoken.outputs.token || github.token }}
           SHA: ${{ steps.mode.outputs.override == 'true' && inputs.sha || github.sha }}
+          TIER: ${{ steps.classify.outputs.tier }} # 0 = hidden books only: no app publish
         run: node .github/scripts/advance-live.mjs advance "$SHA"
 
       # --- P6: the app's content publish, only after live moved over something the app ships. ---

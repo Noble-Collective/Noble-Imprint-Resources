@@ -184,3 +184,100 @@ test('advance: publish_app follows the files live moved over', async () => {
   const none = await advance({ api: fakeApi(), sha: B });
   assert.equal(none.out.publish_app, 'false');
 });
+
+// --- Tiers (Collective-Shared plans/2026-12-08-content-gate-tiers.md §2.1) -----------------------------------------
+// 0 = only hidden books changed (hidden at BOTH live and the candidate) → no product checks, no app publish.
+// 1 = anything else without bibles/. 2 = any bibles/ change. Anything ambiguous = the higher tier.
+import { classify, bookDirOf } from './advance-live.mjs';
+
+const ALAS = 'series/Liturgies/Alas and Did My Savior Bleed';
+const TEST = 'series/Narrative Journey Series/Foundations/Test Book';
+const PUB = 'series/Liturgies/Come Let Us Adore Him';
+const BOOKS = new Set([ALAS, TEST, PUB]);
+const isBook = (d) => BOOKS.has(d);
+function statuses(map) {
+  // map: { [dir]: { live, candidate } } — value 'hidden' | 'public' | null (no meta.json there)
+  return async (which, dir) => (map[dir] ? map[dir][which] : null);
+}
+const bothHidden = { [ALAS]: { live: 'hidden', candidate: 'hidden' }, [TEST]: { live: 'hidden', candidate: 'hidden' }, [PUB]: { live: 'public', candidate: 'public' } };
+
+test('bookDirOf: the book folder (3 or 4 deep) a path sits in, or null', () => {
+  assert.equal(bookDirOf(`${ALAS}/sessions/1.md`, isBook), ALAS);
+  assert.equal(bookDirOf(`${TEST}/meta.json`, isBook), TEST);
+  assert.equal(bookDirOf(`${TEST}/images/a.png`, isBook), TEST);
+  assert.equal(bookDirOf('series/Liturgies/meta.json', isBook), null);
+  assert.equal(bookDirOf('series/Narrative Journey Series/Foundations/commonSubseries/x.md', isBook), null);
+  assert.equal(bookDirOf('search-terms.json', isBook), null);
+});
+
+test('classify: only hidden-book files (vault backups of a hidden book) → tier 0', async () => {
+  const c = await classify({ files: [`${ALAS}/sessions/1.md`, `${ALAS}/sessions/2.md`, `${TEST}/meta.json`], isBook, statusAt: statuses(bothHidden) });
+  assert.equal(c.tier, 0);
+  assert.deepEqual(c.books.sort(), [ALAS, TEST].sort());
+});
+
+test('classify: nothing changed → tier 0', async () => {
+  assert.equal((await classify({ files: [], isBook, statusAt: statuses(bothHidden) })).tier, 0);
+});
+
+test('classify: a public book → tier 1', async () => {
+  const c = await classify({ files: [`${ALAS}/sessions/1.md`, `${PUB}/sessions/1.md`], isBook, statusAt: statuses(bothHidden) });
+  assert.equal(c.tier, 1);
+  assert.match(c.reason, /Come Let Us Adore Him/);
+});
+
+test('classify: hidden → public flip (or public → hidden) → tier 1', async () => {
+  const flip = { [ALAS]: { live: 'hidden', candidate: 'public' } };
+  assert.equal((await classify({ files: [`${ALAS}/meta.json`], isBook, statusAt: statuses(flip) })).tier, 1);
+  const unflip = { [ALAS]: { live: 'public', candidate: 'hidden' } };
+  assert.equal((await classify({ files: [`${ALAS}/meta.json`], isBook, statusAt: statuses(unflip) })).tier, 1);
+});
+
+test('classify: a new hidden book (no meta.json at live) or a deleted one → tier 1', async () => {
+  const added = { [ALAS]: { live: null, candidate: 'hidden' } };
+  assert.equal((await classify({ files: [`${ALAS}/meta.json`], isBook, statusAt: statuses(added) })).tier, 1);
+  // Deleted / renamed book folder: not a book in the candidate → the path isn't in any book → tier 1.
+  assert.equal((await classify({ files: ['series/Liturgies/Old Name/sessions/1.md'], isBook, statusAt: statuses(bothHidden) })).tier, 1);
+});
+
+test('classify: shared files, icons, search terms, tooling, unreadable status → tier 1', async () => {
+  for (const f of ['series/Narrative Journey Series/commonSeries/x.md', 'series/Narrative Journey Series/Foundations/commonSubseries/y.md',
+    'icons/infographic/heart.svg', 'search-terms.json', '.github/workflows/content-gate.yml', 'README.md', 'series/Liturgies/meta.json']) {
+    assert.equal((await classify({ files: [`${ALAS}/sessions/1.md`, f], isBook, statusAt: statuses(bothHidden) })).tier, 1, f);
+  }
+  const odd = { [ALAS]: { live: 'hidden', candidate: 'Hidden' } };
+  assert.equal((await classify({ files: [`${ALAS}/sessions/1.md`], isBook, statusAt: statuses(odd) })).tier, 1);
+  const boom = async () => { throw new Error('GitHub 502'); };
+  assert.equal((await classify({ files: [`${ALAS}/sessions/1.md`], isBook, statusAt: boom })).tier, 1);
+});
+
+test('classify: any bibles/ change → tier 2, and a truncated compare → tier 2', async () => {
+  assert.equal((await classify({ files: [`${ALAS}/sessions/1.md`, 'bibles/bsb/John.md'], isBook, statusAt: statuses(bothHidden) })).tier, 2);
+  assert.equal((await classify({ files: [`${ALAS}/sessions/1.md`], truncated: true, isBook, statusAt: statuses(bothHidden) })).tier, 2);
+});
+
+test('advance: tier 0 never publishes the app (hidden-aware needsAppPublish); tier unknown = as before', async () => {
+  const mk = () => fakeApi({
+    live: A,
+    compares: {
+      [`${A}...${B}`]: { status: 'ahead', files: [`${ALAS}/sessions/1.md`], truncated: false },
+      [`${B}...main`]: { status: 'identical', files: [], truncated: false },
+    },
+  });
+  assert.equal((await advance({ api: mk(), sha: B, tier: '0' })).out.publish_app, 'false');
+  assert.equal((await advance({ api: mk(), sha: B, tier: '1' })).out.publish_app, 'true');
+  assert.equal((await advance({ api: mk(), sha: B })).out.publish_app, 'true');
+});
+
+test('githubApi.statusAt: reads the book meta.json at a ref; missing = null; bad JSON = unknown', async () => {
+  const fetchImpl = async (url) => {
+    if (url.includes('Missing')) return { status: 404, ok: false, text: async () => '' };
+    if (url.includes('Broken')) return { status: 200, ok: true, text: async () => '{not json' };
+    assert.match(url, /\/contents\/series\/Liturgies\/Alas%20and%20Did%20My%20Savior%20Bleed\/meta\.json\?ref=a{40}$/);
+    return { status: 200, ok: true, text: async () => JSON.stringify({ title: 'x', status: 'hidden' }) };
+  };
+  const api = githubApi({ token: 't', repo: 'o/r', fetchImpl });
+  assert.equal(await api.statusAt(A, ALAS), 'hidden');
+  assert.equal(await api.statusAt(A, 'series/Liturgies/Missing'), null);
+  assert.equal(await api.statusAt(A, 'series/Liturgies/Broken'), 'unknown');
+});

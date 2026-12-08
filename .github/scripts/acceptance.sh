@@ -10,7 +10,8 @@ if [ -z "${GH_TOKEN:-}" ]; then echo "::warning::$label acceptance skipped: no t
 reason="gate run ${GITHUB_RUN_ID:-local}"
 ok=false
 for attempt in 1 2 3; do
-  if gh workflow run content-acceptance.yml -R "$repo" --ref "$ref" -f content_sha="$SHA" -f reason="$reason"; then ok=true; break; fi
+  # EXTRA_INPUT (optional, one key=value): e.g. the website's bibles_changed=false (content gate tiers).
+  if gh workflow run content-acceptance.yml -R "$repo" --ref "$ref" -f content_sha="$SHA" -f reason="$reason" ${EXTRA_INPUT:+-f "$EXTRA_INPUT"}; then ok=true; break; fi
   sleep $((attempt * 20))
 done
 [ "$ok" = true ] || { echo "::warning::$label acceptance skipped: could not dispatch it on $repo."; exit 0; }

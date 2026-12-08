@@ -14,7 +14,9 @@
 //   node .github/scripts/advance-live.mjs probe   <sha> [<before>]   — before the checks: does `live` exist?
 //                                                                       If not, today's rule: refresh the website
 //                                                                       when before..sha touched its config.
-//   node .github/scripts/advance-live.mjs advance <sha> [--override]  — after the checks pass.
+//   node .github/scripts/advance-live.mjs classify <sha>               — first: tier 0/1/2 of live..sha (never fails:
+//                                                                       any error = tier 2, check everything).
+//   node .github/scripts/advance-live.mjs advance <sha> [--override]  — after the checks pass (env TIER from classify).
 // Both write key=value lines to $GITHUB_OUTPUT (live_exists, live_sha, advanced, refresh_website, …).
 import fs from 'node:fs';
 import path from 'node:path';
@@ -58,6 +60,54 @@ export function needsAppPublish(files, { truncated = false } = {}) {
   });
 }
 
+// --- Tiers (Collective-Shared plans/2026-12-08-content-gate-tiers.md §2.1) -----------------------------------------
+// Which checks can this candidate need? Diffed over live..candidate (the whole unpublished range, not one push).
+//   0 Hidden — every changed path is inside a book folder whose meta.json says "hidden" at BOTH live and the
+//              candidate: the free contract checks only (hidden problems are warnings), no product checks, no app
+//              publish. 814 of 900 pushes Nov 19 – Dec 7 were vault backups of one hidden book.
+//   1 Content — anything else without bibles/: the full gate (the website skips its whole-Bible tests).
+//   2 Bible — any bibles/ change, or a truncated compare: everything.
+// Anything ambiguous goes up: a hidden ↔ public flip, a new or deleted book, a shared commonSeries/commonSubseries
+// file, icons/, search-terms.json, tooling, a status that can't be read.
+
+// Pure: the book folder (series/<S>/<Book> or series/<S>/<Sub>/<Book>) a path sits in, or null. `isBook(dir)` says
+// whether a folder is a book in the candidate (it has a sessions/ folder).
+export function bookDirOf(p, isBook) {
+  const parts = String(p).split('/');
+  if (parts[0] !== 'series') return null;
+  for (const n of [3, 4]) {
+    if (parts.length <= n) break;
+    const dir = parts.slice(0, n).join('/');
+    if (isBook(dir)) return dir;
+  }
+  return null;
+}
+
+// statusAt('live' | 'candidate', bookDir) → 'hidden' | 'public' | 'unknown' | null (no meta.json). May throw.
+export async function classify({ files, truncated = false, isBook, statusAt }) {
+  if (truncated) return { tier: 2, reason: 'too many changed files to list (truncated compare): checking everything', books: [] };
+  if (files.some((f) => f.startsWith('bibles/'))) return { tier: 2, reason: 'a Bible file changed', books: [] };
+  const books = new Set();
+  for (const f of files) {
+    const dir = bookDirOf(f, isBook);
+    if (!dir) return { tier: 1, reason: `${f} is not inside a book`, books: [] };
+    books.add(dir);
+  }
+  for (const dir of books) {
+    let live, cand;
+    try {
+      [live, cand] = await Promise.all([statusAt('live', dir), statusAt('candidate', dir)]);
+    } catch (e) {
+      return { tier: 1, reason: `could not read ${dir}/meta.json (${e.message})`, books: [] };
+    }
+    if (live !== 'hidden' || cand !== 'hidden') {
+      return { tier: 1, reason: `${dir.split('/').pop()} is ${cand ?? 'missing'} now (was ${live ?? 'missing'} at live)`, books: [] };
+    }
+  }
+  const names = [...books].map((d) => d.split('/').pop()).join(', ');
+  return { tier: 0, reason: books.size ? `only hidden books changed (${names})` : 'nothing changed', books: [...books] };
+}
+
 const short = (s) => (s ? String(s).slice(0, 7) : String(s));
 
 // --- GitHub REST (injectable for tests) ---------------------------------------------------------------------------
@@ -89,11 +139,29 @@ export function githubApi({ token = process.env.GITHUB_TOKEN, repo = process.env
     async compare(baseSha, headSha) {
       const c = await call('GET', `/compare/${baseSha}...${headSha}`);
       if (!c) return null;
-      const files = (c.files || []).map((f) => f.filename);
-      return { status: c.status, files, truncated: files.length >= 300 || (c.total_commits > 0 && !c.files) };
+      // A rename counts on both sides (a book moved out of / into a folder).
+      const files = (c.files || []).flatMap((f) => (f.previous_filename ? [f.filename, f.previous_filename] : [f.filename]));
+      const n = (c.files || []).length;
+      return { status: c.status, files, truncated: n >= 300 || (c.total_commits > 0 && !c.files) };
     },
     async moveLive(sha) {
       await call('PATCH', '/git/refs/heads/live', { sha, force: false });
+    },
+    // The "status" in <bookDir>/meta.json at a ref: 'hidden' | 'public' | 'unknown' (unreadable / other) | null (none).
+    async statusAt(ref, bookDir) {
+      const p = `${bookDir}/meta.json`.split('/').map(encodeURIComponent).join('/');
+      const res = await fetchImpl(`${base}/contents/${p}?ref=${ref}`, {
+        headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github.raw+json', 'x-github-api-version': '2022-11-28' },
+      });
+      if (res.status === 404) return null;
+      const text = await res.text();
+      if (!res.ok) throw new Error(`GitHub GET contents ${bookDir}/meta.json → ${res.status}`);
+      try {
+        const st = JSON.parse(text)?.status;
+        return st === 'hidden' || st === 'public' ? st : 'unknown';
+      } catch {
+        return 'unknown';
+      }
     },
   };
 }
@@ -126,7 +194,8 @@ export async function probe({ api, sha, before }) {
   return { out, log };
 }
 
-export async function advance({ api, sha }) {
+// tier: the classify step's answer ('0' | '1' | '2'); empty/undefined (it didn't run: a manual override) = as before.
+export async function advance({ api, sha, tier }) {
   const liveSha = await api.liveSha();
   const log = [];
   const out = { advanced: 'false', refresh_website: 'false', publish_app: 'false', live_before: liveSha || '', live_after: liveSha || '' };
@@ -148,9 +217,22 @@ export async function advance({ api, sha }) {
   out.advanced = 'true';
   out.live_after = sha;
   out.refresh_website = needsWebsiteRefresh(cmp.files, cmp) ? 'true' : 'false';
-  out.publish_app = needsAppPublish(cmp.files, cmp) ? 'true' : 'false';
+  out.publish_app = String(tier) !== '0' && needsAppPublish(cmp.files, cmp) ? 'true' : 'false';
   log.push(`live moved to ${short(sha)}. ${cmp.files.length} file(s) since the last live; website snapshot refresh: ${out.refresh_website}; app publish: ${out.publish_app}.`);
   return { out, log, decision: d };
+}
+
+// classify against the real repo: the candidate's book folders from the checkout (root = the candidate tree).
+export async function runClassify({ api, sha, root = '.' }) {
+  const liveSha = await api.liveSha();
+  if (!liveSha) return { tier: '1', tier_reason: 'no live branch yet' };
+  const cmp = await api.compare(liveSha, sha);
+  if (!cmp) return { tier: '2', tier_reason: `could not compare live...${short(sha)}: checking everything` };
+  if (cmp.status === 'identical' || cmp.status === 'behind') return { tier: '0', tier_reason: 'already in live' };
+  const isBook = (dir) => fs.existsSync(path.join(root, dir, 'sessions'));
+  const statusAt = (which, dir) => api.statusAt(which === 'live' ? liveSha : sha, dir);
+  const c = await classify({ files: cmp.files, truncated: cmp.truncated, isBook, statusAt });
+  return { tier: String(c.tier), tier_reason: c.reason.replace(/\s+/g, ' ') };
 }
 
 function writeOutputs(out) {
@@ -161,18 +243,25 @@ function writeOutputs(out) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   const [cmd, sha, arg3] = process.argv.slice(2);
-  if (!['probe', 'advance'].includes(cmd) || !/^[0-9a-f]{40}$/.test(sha || '')) {
-    console.log('::error::Usage: advance-live.mjs probe|advance <40-char sha> [before]');
+  if (!['probe', 'advance', 'classify'].includes(cmd) || !/^[0-9a-f]{40}$/.test(sha || '')) {
+    console.log('::error::Usage: advance-live.mjs probe|classify|advance <40-char sha> [before]');
     process.exit(2);
   }
   const api = githubApi();
   try {
+    if (cmd === 'classify') {
+      // Never fails: any error = tier 2 (check everything).
+      const out = await runClassify({ api, sha }).catch((e) => ({ tier: '2', tier_reason: `classify failed (${e.message}): checking everything` }));
+      console.log(`Tier ${out.tier}: ${out.tier_reason}`);
+      writeOutputs(out);
+      process.exit(0);
+    }
     if (cmd === 'probe') {
       const { out, log } = await probe({ api, sha, before: arg3 });
       log.forEach((l) => console.log(l));
       writeOutputs(out);
     } else {
-      const { out, log, decision } = await advance({ api, sha });
+      const { out, log, decision } = await advance({ api, sha, tier: process.env.TIER });
       log.forEach((l) => console.log(l));
       writeOutputs(out);
       if (decision.action === 'skip' && decision.reason === 'no-live') console.log(`::notice::${decision.message}`);
