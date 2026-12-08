@@ -30,6 +30,9 @@ gh run watch "$run" -R "$repo" --interval 20 > /dev/null 2>&1
 conclusion=$(gh run view "$run" -R "$repo" --json conclusion --jq .conclusion 2>/dev/null)
 case "$conclusion" in
   success) echo "$label can read ${SHA::7}." ;;
-  failure) echo "::error::$label's content acceptance failed for ${SHA::7} — live stays where it is. See $url"; exit 1 ;;
+  failure)
+    # Tiers P3: the product's own words ("DETAIL: …" lines) for the hold email (gate-report.mjs). Best effort.
+    gh run view "$run" -R "$repo" --log-failed 2>/dev/null | node "$(dirname "$0")/acceptance-detail.mjs" || true
+    echo "::error::$label's content acceptance failed for ${SHA::7} — live stays where it is. See $url"; exit 1 ;;
   *) echo "::warning::$label acceptance ended '${conclusion:-unknown}' (not a failure) — not holding. See $url" ;;
 esac

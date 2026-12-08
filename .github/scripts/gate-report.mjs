@@ -63,11 +63,31 @@ const pick = (f, source) => {
   return o;
 };
 
+// Tiers P3: the "DETAIL: …" lines acceptance.sh writes from a failed product run (acceptance-detail.mjs).
+const detailLines = (log) => String(log || '').split(/\r?\n/).map((l) => /^DETAIL: (.+)$/.exec(l)).filter(Boolean).map((m) => m[1].trim());
+
+// The book folder a product's words point at (the app names files under its assets/Noble-Imprint-Resources/ copy).
+function bookIn(text) {
+  const m = /(?:^|[\s"'`(/])(series\/[^/\n]+\/(?:[^/\n]+\/)?[^/\n]+?)\/(?:sessions\/|meta\.json|cover\.|\s|$)/.exec(String(text || ''));
+  return m ? m[1] : null;
+}
+function fileIn(text) {
+  const m = /(?:^|[\s"'`(/])((?:series|bibles|icons)\/[^\n:"'`]+?\.(?:md|json|svg|png|jpg|jpeg|webp))\b/.exec(String(text || ''));
+  return m ? m[1] : null;
+}
+
 // contract: the CLI's --json array, or null when it didn't produce one. checks: [{ id, name, outcome, log }].
-export function buildReport({ sha, runUrl, contract, checks }) {
+// hidden: book dirs whose status is hidden (their findings get `hidden: true`, so emails list public books first);
+// ready: ready-to-publish.mjs's list (null when it didn't run).
+export function buildReport({ sha, runUrl, contract, checks, hidden = [], ready = null }) {
   const holding = [];
   const warnings = [];
-  for (const f of contract || []) (f.severity === 'error' ? holding : warnings).push(pick(f, 'Content contract'));
+  const hiddenSet = new Set(hidden || []);
+  for (const f of contract || []) {
+    const o = pick(f, 'Content contract');
+    if (o.book && hiddenSet.has(o.book)) o.hidden = true;
+    (f.severity === 'error' ? holding : warnings).push(o);
+  }
   for (const c of checks || []) {
     if (c.outcome !== 'failure') continue;
     if (c.id === 'contract') {
@@ -77,14 +97,24 @@ export function buildReport({ sha, runUrl, contract, checks }) {
     const product = PRODUCTS[c.id];
     if (product) {
       const link = (/acceptance run: (\S+)/.exec(c.log || '') || [])[1] || null;
-      holding.push({ source: c.name, rule: null, book: null, path: null, message: `The ${product} couldn't use this commit: its content acceptance check failed.`, fix: `The ${product} acceptance run says which file or book (Steve can open it).`, link });
+      const detail = detailLines(c.log);
+      // The most telling line: one that names a file or book, else the first.
+      const lead = detail.find((l) => fileIn(l) || bookIn(l)) || detail[0] || null;
+      const book = detail.map(bookIn).find(Boolean) || null;
+      const filePath = detail.map(fileIn).find(Boolean) || null;
+      holding.push({
+        source: c.name, rule: null, book, path: filePath,
+        message: lead ? `The ${product} couldn't use this commit: ${lead}` : `The ${product} couldn't use this commit: its content acceptance check failed.`,
+        fix: `The ${product}'s own check run has the whole story${lead ? '' : ' (Steve can open it)'}.`, link,
+        ...(detail.length ? { detail } : {}),
+      });
       continue;
     }
     const msgs = parseLogErrors(c.log);
     if (msgs.length) for (const m of msgs) holding.push({ source: c.name, rule: null, book: null, path: null, message: m, fix: null });
     else holding.push({ source: c.name, rule: null, book: null, path: null, message: `The check "${c.name}" failed.`, fix: 'Open the gate run for the details.' });
   }
-  return { v: 1, sha, runUrl, held: holding.length > 0, fingerprint: fingerprint(holding), holding, warnings, warningsTotal: warnings.length };
+  return { v: 1, sha, runUrl, held: holding.length > 0, fingerprint: fingerprint(holding), holding, warnings, warningsTotal: warnings.length, ready: ready || null };
 }
 
 const bookName = (book) => (book ? book.split('/').pop() : 'Whole repository');
@@ -132,6 +162,10 @@ export function packText(r) {
     out = { ...r, warnings: r.warnings.slice(0, keep) };
     text = JSON.stringify(out);
   }
+  if (text.length > MAX_TEXT && r.ready) { // last resort: the ready list keeps its counts, loses its details
+    out = { ...out, ready: r.ready.map((b) => ({ ...b, findings: [] })) };
+    text = JSON.stringify(out);
+  }
   return text;
 }
 
@@ -165,7 +199,12 @@ async function main(argv) {
     try { log = fs.readFileSync(path.join(logs, `${id}.log`), 'utf8'); } catch { /* no log */ }
     return { id, name, outcome: steps[id].outcome, log };
   });
-  const r = buildReport({ sha: process.env.GITHUB_SHA, runUrl: process.env.RUN_URL, contract, checks });
+  let readyJson = null;
+  try { readyJson = JSON.parse(fs.readFileSync(arg('--ready'), 'utf8')); } catch { readyJson = null; }
+  const r = buildReport({
+    sha: process.env.GITHUB_SHA, runUrl: process.env.RUN_URL, contract, checks,
+    hidden: (readyJson && readyJson.hidden) || [], ready: (readyJson && readyJson.ready) || null,
+  });
   if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `\n${renderSummary(r)}\n`);
   console.log(`${title(r)} (fingerprint ${r.fingerprint || '—'})`);
   const out = await publish(r, { token: process.env.GITHUB_TOKEN, repo: process.env.GITHUB_REPOSITORY });

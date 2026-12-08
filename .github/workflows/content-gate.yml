@@ -218,7 +218,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           STEPS: ${{ toJSON(steps) }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        run: node .github/scripts/gate-report.mjs --contract "$RUNNER_TEMP/contract.json" --logs "$RUNNER_TEMP/logs"
+        # Tiers P3: per hidden book, what would hold it once public (the Monday email's "Ready to publish?"). Best effort.
+        run: |
+          node .github/scripts/ready-to-publish.mjs --content . --out "$RUNNER_TEMP/ready.json" || true
+          node .github/scripts/gate-report.mjs --contract "$RUNNER_TEMP/contract.json" --logs "$RUNNER_TEMP/logs" --ready "$RUNNER_TEMP/ready.json"
 
       # --- Advance live (only when everything above passed; never on a PR or a plain manual run). ---
       # The secret may hold the PEM itself or base64 of it (the form Secret Manager keeps, github-app-private-key).

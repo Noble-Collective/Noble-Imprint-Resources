@@ -138,3 +138,72 @@ test('publish posts ONE completed, neutral check run named for the website to fi
   assert.equal(JSON.parse(body.output.text).fingerprint, r.fingerprint);
   assert.match(body.output.title, /1 problem holds/);
 });
+
+// --- Tiers P3 (Collective-Shared plans/2026-12-08-content-gate-tiers.md §2.5) ---------------------------------------
+import { failureDetail } from './acceptance-detail.mjs';
+import { hiddenBookDirs, readyFrom } from './ready-to-publish.mjs';
+
+const LOG = [
+  'Can the app read this content?\tContent gates\t2026-12-08T10:00:00.0000000Z ##[group]Run bash tool/content_acceptance.sh gates',
+  'Can the app read this content?\tContent gates\t2026-12-08T10:00:01.0000000Z shell: /usr/bin/bash -e {0}',
+  'Can the app read this content?\tContent gates\t2026-12-08T10:00:02.0000000Z ##[group]❌ /home/runner/work/App/test/book_cover_test.dart: books should have cover image (failed)',
+  'Can the app read this content?\tContent gates\t2026-12-08T10:00:02.1000000Z Add a cover image under the assets/Noble-Imprint-Resources/series/Liturgies/Alas and Did My Savior Bleed/ — one of `cover.svg`, `cover.png`.',
+  'Can the app read this content?\tContent gates\t2026-12-08T10:00:03.0000000Z ##[error]108 tests passed, 1 failed.',
+  'Can the app read this content?\tContent gates\t2026-12-08T10:00:03.1000000Z ##[error]Process completed with exit code 1.',
+].join('\n');
+
+test('failureDetail: the lines of a failed product run that name the problem, without Actions noise', () => {
+  const d = failureDetail(LOG);
+  assert.ok(d.some((l) => /books should have cover image/.test(l)), d.join('\n'));
+  assert.ok(d.some((l) => /Add a cover image under .*Alas and Did My Savior Bleed/.test(l)));
+  assert.ok(!d.some((l) => /Process completed|shell:|##\[group\]Run/.test(l)), d.join('\n'));
+  assert.ok(d.length <= 12);
+  assert.deepEqual(failureDetail(''), []);
+  // The website's own words come through too.
+  assert.ok(failureDetail('j\ts\t2026-12-08T10:00:00Z series/X/Book/sessions/01-A.md: @include "Foo" has no block\nj\ts\t2026-12-08T10:00:00Z 1 problem(s): the site can\'t read this content as it should.').some((l) => /01-A\.md/.test(l)));
+});
+
+test('a product failure carries its run\'s own words, and the book + file they name', () => {
+  const log = 'App acceptance run: https://github.com/N/App/actions/runs/9\n'
+    + 'DETAIL: Add a cover image under the assets/Noble-Imprint-Resources/series/Liturgies/Alas and Did My Savior Bleed/ — one of `cover.svg`.\n'
+    + 'DETAIL: 108 tests passed, 1 failed.\n'
+    + "::error::App's content acceptance failed for aaaaaaa — live stays where it is.";
+  const r = buildReport({ sha: SHA, runUrl: RUN, contract: [], checks: [{ id: 'app', name: 'App acceptance', outcome: 'failure', log }] });
+  const f = r.holding[0];
+  assert.equal(f.link, 'https://github.com/N/App/actions/runs/9');
+  assert.equal(f.book, 'series/Liturgies/Alas and Did My Savior Bleed');
+  assert.match(f.message, /app couldn't use this commit: Add a cover image/);
+  assert.deepEqual(f.detail.length, 2);
+});
+
+test('findings in hidden books are marked hidden; the ready-to-publish list rides in the report', () => {
+  const HB = 'series/Liturgies/Alas and Did My Savior Bleed';
+  const ready = [{ book: HB, total: 0, findings: [] }];
+  const r = buildReport({ sha: SHA, runUrl: RUN, contract: [warn(), warn({ book: HB, path: `${HB}/sessions/1.md` })], checks: [], hidden: [HB], ready });
+  assert.equal(r.warnings.find((w) => w.book === HB).hidden, true);
+  assert.equal(r.warnings.find((w) => w.book === BOOK).hidden, undefined);
+  assert.deepEqual(r.ready, ready);
+  assert.deepEqual(buildReport({ sha: SHA, runUrl: RUN, contract: [], checks: [] }).ready, null);
+});
+
+test('hiddenBookDirs: books (with sessions/) whose meta.json says hidden — never the Test Book', () => {
+  const files = {
+    'series/L/Alas/meta.json': '{"status":"hidden"}', 'series/L/Alas/sessions/1.md': 'x',
+    'series/L/Pub/meta.json': '{"status":"public"}', 'series/L/Pub/sessions/1.md': 'x',
+    'series/N/F/Test Book/meta.json': '{"status":"hidden"}', 'series/N/F/Test Book/sessions/1.md': 'x',
+    'series/N/F/Draft/meta.json': '{"status": "hidden"}', 'series/N/F/Draft/sessions/1.md': 'x',
+  };
+  assert.deepEqual(hiddenBookDirs(Object.keys(files), (p) => files[p]).sort(), ['series/L/Alas', 'series/N/F/Draft']);
+});
+
+test('readyFrom: per hidden book, the errors it would have if it were public (0 = ready)', () => {
+  const findings = [
+    { severity: 'error', book: 'series/L/Alas', path: 'series/L/Alas/meta.json', message: 'no id', fix: 'add one', rule: 'R2' },
+    { severity: 'warning', book: 'series/L/Alas', path: 'p', message: 'w', rule: 'R7' },
+    { severity: 'error', book: 'series/L/Pub', path: 'p', message: 'already public = already holds', rule: 'R3' },
+  ];
+  assert.deepEqual(readyFrom(findings, ['series/L/Alas', 'series/N/F/Draft']), [
+    { book: 'series/L/Alas', total: 1, findings: [{ rule: 'R2', path: 'series/L/Alas/meta.json', message: 'no id', fix: 'add one' }] },
+    { book: 'series/N/F/Draft', total: 0, findings: [] },
+  ]);
+});
