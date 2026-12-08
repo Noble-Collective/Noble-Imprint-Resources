@@ -256,14 +256,13 @@ Merciful Lord
 
 << Benjamin B. Warfield, "The Foundations of the Sabbath"
 
-d
+
 
 ### SCRIPTURE READING (360 words)
 
 It was the day of Preparation, and the next day was a High Sabbath. In order that the bodies would not remain on the cross during the Sabbath, the Jews asked Pilate to have the legs broken and the bodies removed. So the soldiers came and broke the legs of the first man who had been crucified with Jesus, and those of the other. But when they came to Jesus and saw that He was already dead, they did not break His legs. Instead, one of the soldiers pierced His side with a spear, and immediately blood and water flowed out. The one who saw it has testified to this, and his testimony is true. He knows that he is telling the truth, so that you also may believe. Now these things happened so that the Scripture would be fulfilled: “Not one of His bones will be broken.” And, as another Scripture says: “They will look on the One they have pierced.” Afterward, Joseph of Arimathea, who was a disciple of Jesus (but secretly for fear of the Jews), asked Pilate to let him remove the body of Jesus. Pilate gave him permission, so he came and removed His body. Nicodemus, who had previously come to Jesus at night, also brought a mixture of myrrh and aloes, about seventy-five pounds. So they took the body of Jesus and wrapped it in linen cloths with the spices, according to the Jewish burial custom. Now there was a garden in the place where Jesus was crucified, and in the garden a new tomb in which no one had yet been laid. And because it was the Jewish day of Preparation and the tomb was nearby, they placed Jesus there.
 
 << John 19:31–42
-
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
@@ -273,7 +272,7 @@ Do you see him dead on the tree? Can you find the body, lifeless and still? It h
 
 On this day, the Jews wanted the crosses empty. They wanted to honor the Sabbath with bodiless crosses; God wanted to sanctify the Sabbath with a pierced Savior. For crucifixion would give way to resurrection, death to life, earthly grave to eternal rest, empty cross to empty tomb. In this act, not only were prophetic words consummated but the longings of human hearts were fulfilled. The Lord of glory had died on the tree so that he could bring life to sinful humanity. The tree on Calvary undid the curse in the garden of Eden. Crucifixion on Christ's tree of reproach reversed the corruption brought about by Adam's disobedience in the garden's tree of knowledge. Through our crucified and buried Savior, a new garden had been planted. A new creation had been launched. Paradise lost is now paradise regained. God rested on the last day of creation. Now, Jesus rested in the tomb. Once again, God had completed his work and rested on the seventh day. Sabbath rest could be enjoyed once again. 
 
-Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, but Joseph and Nicodemus finally get Jesus' body. Here they honor their Lord. They wrap his body in grave linens. They apply the spices. And where do they put him? These faithful ones place Jesus in a nearby tomb, close for the world to see. This new tomb was unused by the past dead, for he would sanctify the future dead . They lent him this borrowed tomb, for he would only need it for three days., a nearby tomb, a borrowed tomb, a garden tomb. in the garden. Planted in this garden grave, Christ would bring about a new garden paradise for God's people. Laid to rest in this borrowed tomb, Jesus would give all saints the hope of resurrection life. Bound for a moment by linen, Jesus would break the bonds of death with a resurrection finale.
+Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, but Joseph and Nicodemus finally get Jesus' body. Here they honor their Lord. They wrap his body in grave linens. They apply the spices. And where do they put him? These faithful ones place Jesus in a nearby tomb, close for the world to see. No corpses lived in this tomb. It was new and unused by the dead, showing a new way for his people to go through death. It was a garden tomb. Planted in this garden grave, Christ would bring about a new garden paradise for God's people. Laid to rest in this borrowed tomb, Jesus would give all saints the hope of resurrection life. Bound for a moment by linen, Jesus would break the bonds of death with a resurrection finale.
 
 ### RESPONSIVE PRAYER (75 words)
 
