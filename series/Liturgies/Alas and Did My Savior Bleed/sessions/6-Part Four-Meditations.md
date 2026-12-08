@@ -98,7 +98,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 << Joseph Parker, _The People's Bible_
 
-This day is marked by religious controversy and confounding teaching. Sadduccees an Pharisees unlikely coalition against the Lord. Their uncommon 
+This day is marked by religious controversy and confounding teaching—Sadducees and Pharisees in an unlikely coalition against the Lord. These two groups of religious elites found an improbable common ground in challenging the person of Christ. Their self-righteous zeal, disguised as religious zeal Their improbable  
 
 ### SCRIPTURE READING (360 words)
 
