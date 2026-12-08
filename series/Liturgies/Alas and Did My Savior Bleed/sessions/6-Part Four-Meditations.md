@@ -98,7 +98,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 << Joseph Parker, _The People's Bible_
 
-This day is marked by religious controversy and confounding teaching—Sadducees and Pharisees in an unlikely coalition against the Lord. These two groups of religious elites found an improbable but common ground in challenging the person of Christ. The one denied the resurrection; the other mistook themselves as authorities of the law. Their self-righteousness, disguised as religious zeal, made them unworthy to share in eternal life. Their pride made them unfit to serve Jesus. Their cynicism made them unable to clearly see Jesus. Their stubborn unbelief made them unwilling to trust in Jesus
+This day is marked by religious controversy and confounding teaching—Sadducees and Pharisees in an unlikely coalition against the Lord. These two groups of religious elites found an improbable but common ground in challenging the person of Christ. The one denied the resurrection; the other mistook themselves as authorities of the law. Their self-righteousness, disguised as religious zeal, made them unworthy to share in eternal life. Their inflated ego and damning pride made them unfit for the kingdom of God. Their crippling cynicism made them unable to understand the gospel. Their stubborn unbelief made them unwilling to trust in Jesus. But in the midst of this day of conspiracy and controversy, Jesus spoke divine truth. In full cand, he 
 
 Their improbable  
 
