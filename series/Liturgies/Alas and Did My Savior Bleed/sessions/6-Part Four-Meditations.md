@@ -86,33 +86,33 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 ## Third Day of Holy Week (Tuesday)
 
-**Have Faith in God**
+**d**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
 > d
 
-<< Matthew 3:10
+<< d
 
 > d
 
-<< John Calvin, _Commentary on Isaiah_
+<< d
 
 d
 
 ### SCRIPTURE READING (360 words)
 
-d
+That same day the Sadducees, who say there is no resurrection, came to Jesus and questioned Him. “Teacher,” they said, “Moses declared that if a man dies without having children, his brother is to marry the widow and raise up offspring for him. Now there were seven brothers among us. The first one married and died without having children. So he left his wife to his brother. The same thing happened to the second and third brothers, down to the seventh. And last of all, the woman died. In the resurrection, then, whose wife will she be of the seven? For all of them were married to her.” Jesus answered, “You are mistaken because you do not know the Scriptures or the power of God. In the resurrection, people will neither marry nor be given in marriage. Instead, they will be like the angels in heaven. But concerning the resurrection of the dead, have you not read what God said to you: ‘I am the God of Abraham, the God of Isaac, and the God of Jacob’? He is not the God of the dead, but of the living.” When the crowds heard this, they were astonished at His teaching. And when the Pharisees heard that Jesus had silenced the Sadducees, they themselves gathered together. One of them, an expert in the law, tested Him with a question: “Teacher, which commandment is the greatest in the Law?” Jesus declared, “‘Love the Lord your God with all your heart and with all your soul and with all your mind.’ This is the first and greatest commandment. And the second is like it: ‘Love your neighbor as yourself.’ All the Law and the Prophets hang on these two commandments.” While the Pharisees were assembled, Jesus questioned them: “What do you think about the Christ? Whose son is He?” “David’s,” they answered. Jesus said to them, “How then does David in the Spirit call Him ‘Lord’? For he says: ‘The Lord said to my Lord, “Sit at My right hand until I put Your enemies under Your feet.”’ So if David calls Him ‘Lord,’ how can He be David’s son?” No one was able to answer a word, and from that day on no one dared to question Him any further.
 
-<< Mark 11:11–25
+<< Matthew 22:23–46
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-
+d
 
 ### RESPONSIVE PRAYER (75 words)
 
-Merciful Lord
+d
 
 ### REFLECTION QUESTIONS
 
