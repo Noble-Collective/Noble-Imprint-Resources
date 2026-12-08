@@ -98,9 +98,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 << Joseph Parker, _The People's Bible_
 
-This day is marked by religious controversy and confounding teaching—Sadducees and Pharisees in an unlikely coalition against the Lord. These two groups of religious elites found an improbable but common ground in challenging the person of Christ. The one denied the resurrection; the other mistook themselves as authorities of the law. Their self-righteousness, disguised as religious zeal, made them unworthy to share in eternal life. Their inflated ego and damning pride made them unfit for the kingdom of God. Their crippling cynicism made them unable to understand the gospel. Their stubborn unbelief made them unwilling to trust in Jesus. But in the midst of this day of conspiracy and controversy, Jesus spoke divine truth. In full conviction, he announced God as a God of resurrection life. He unashamedly called people to the double love of God and neighbor. With unswerving confidence, he showed himself as the Messiah—David's Son, promised Christ, and eternal Lord. He silenced his interlocutors and called us all to self-examination and introspection. May we not be found among the Sadducees and Pharisees. May we not be the enemies put under his feet. May we not those who stumble   On this day, we heed his words and uproot any vice, sin, or  
-
-Their improbable  
+This day is marked by religious controversy and confounding teaching—Sadducees and Pharisees in an unlikely coalition against the Lord. These two groups of religious elites found an improbable but common ground in challenging the person of Christ. The one denied the resurrection; the other mistook themselves as authorities of the law. Their self-righteousness, disguised as religious zeal, made them unworthy to share in eternal life. Their inflated ego and damning pride made them unfit for the kingdom of God. Their crippling cynicism made them unable to understand the gospel. Their stubborn unbelief made them unwilling to trust in Jesus. But in the midst of this day of conspiracy and controversy, Jesus spoke divine truth. In full conviction, he announced God as a God of resurrection life. He unashamedly called people to the double love of God and neighbor. With unswerving confidence, he showed himself as the Messiah—David's Son, promised Christ, and eternal Lord. He silenced his interlocutors and called us all to self-examination and introspection. May we not be found among the Sadducees and Pharisees. May we not be the enemies put under his feet. May we not those who stumble on Christ. On this day, we heed his words and uproot anything that keeps us from a humble posture before Christ, seeking to make him the only sure cornerstone of our lives, now and in the world to come.
 
 ### SCRIPTURE READING (360 words)
 
@@ -124,7 +122,7 @@ For all the self-assured, who fill their imaginations with fanciful error, hear 
 
 ### RESPONSIVE PRAYER (75 words)
 
-d
+Righteous Lord, rescue us from being outside of Christ. Cleanse us from pride and conceit. May we not lift ourselves above Christ. Remove from us the blindness of stubborn unbelief. Make us a 
 
 ### REFLECTION QUESTIONS
 
