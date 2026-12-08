@@ -90,9 +90,9 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> d
+> As you come to Him, the living stone, rejected by men but chosen and precious in God’s sight, you also, like living stones, are being built into a spiritual house to be a holy priesthood, offering spiritual sacrifices acceptable to God through Jesus Christ.
 
-<< d
+<< 1 Peter 2:4–5
 
 > Jesus Christ could say that he was Himself the truth. The Truth never blushed, never stammered, never apologised, never asked for leave to be. The tone of truth cannot change, it is royal, commanding: if audacious, simply because complete and infallible.
 
