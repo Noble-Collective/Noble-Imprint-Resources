@@ -269,16 +269,16 @@ Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
+> God made Him who knew no sin to be sin on our behalf, so that in Him we might become the
+
+<< 2 Corinthians 5:21
+
 > d
 
 << d
 
-> d
+The intensity of Jesus' suffering increases. The worse of Christ's physical mistreatment has not yet begun, but the emotional and spiritual gravity of this situations grows intense. Christ, the Son of God and Son of Man, is tried by his own creation. Priests and false witnesses rally against him, while Peter remains at a supposed safe distance. The irony is thick. Allegation against Christ is an indictment of his misguided accusers. The trial against Jesus is truly an arraignment against mankind's guilt. But there is a courtroom in the courtyard. Peter's own denial is self-incriminating, to him and to us. Let us heed the message of this inspired account. Renounce your complaints against the Lord. Repent of your sinful presumption that he fit your expectations. Confess your guilt, and acknowledge him as the blameless Lamb of God. Hear the good news heralded amidst the recriminations and reproofs. Embrace the gospel even as the people reproach and ridicule. For in Christ undeservingly condemnded before the Jewish tribunal, my justification gained. I accept my charge as guilty but revel in an acquittal purchased for my by Christ. My guilt has been placed on him to set me free from divine justice.
 
-<< d
-
-The intensity of Jesus' suffering increases. The worse of Christ's physical mistreatment has not yet begun, but the emotional and spiritual gravity of this situations grows intense. Christ, the Son of God and Son of Man, is tried by his own creation. Priests and false witnesses rally against him, while Peter remains at a supposed safe distance. The irony is thick. Allegation against Christ is an indictment of his misguided accusers. The trial against Jesus is truly an arraignment against mankind's guilt. But there is a courtroom in the courtyard. Peter's own denial is self-incriminating, to him and to us. Let us heed the message of this inspired account. Renounce your complaints against the Lord. Repent of your sinful presumption that he fit your expectations. Confess your guilt, and acknowledge him as the blameless Lamb of God. Hear the good news heralded amidst the recriminations and reproofs. Embrace the gospel even as the people reproach and ridicule. For in Christ undeservingly condemnded before the Jewish tribunal, my justification gained. I accept my charge as guilty but revel in an acquittal purchased for my by Christ. 
-ruly
 ### SCRIPTURE READING (360 words)
 
 Now the chief priests and the whole Sanhedrin were seeking testimony against Jesus to put Him to death, but they did not find any. For many bore false witness against Jesus, but their testimony was inconsistent. Then some men stood up and testified falsely against Him: “We heard Him say, ‘I will destroy this man-made temple, and in three days I will build another that is made without hands.’” But even their testimony was inconsistent. So the high priest stood up before them and questioned Jesus, “Have You no answer? What are these men testifying against You?” But Jesus remained silent and made no reply. Again the high priest questioned Him, “Are You the Christ, the Son of the Blessed One?” “I am,” said Jesus, “and you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven.” At this, the high priest tore his clothes and declared, “Why do we need any more witnesses? You have heard the blasphemy. What is your verdict?” And they all condemned Him as deserving of death. Then some of them began to spit on Him. They blindfolded Him, struck Him with their fists, and said to Him, “Prophesy!” And the officers received Him with slaps in His face. 
