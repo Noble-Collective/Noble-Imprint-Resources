@@ -213,7 +213,7 @@ reclining, eating
 
 The disciples reclined, a community of companions 
 
-Memorial meal Broken bread
+Memorial meal Broken bread and 
 
 The preparations are made. Passover had arrived. The The memorial feast celebrating God mercifully rescuing his enslaved people. 
 
