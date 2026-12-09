@@ -377,7 +377,6 @@ Then Pilate took Jesus and had Him flogged. The soldiers twisted together a crow
 soldiers
 Pilate; no basis
 
-
 flogged, slapped, mocked (hail)
 
 crown of thorns, purple robe
