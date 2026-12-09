@@ -335,7 +335,7 @@ Jesus' night trial before the religious leaders transitions to his morning heari
 
 Do you see the irony! Do not miss the peculiarity! The governor of Roman was judge of the King of the Jews. This worldly ruler stood as magistrate over the heavenly sovereign. Pilate deflects judgment to the people. Such is the case of many in human power, timorously leading men by the fear of men. Pilate gives the decision to the crowd: Jesus or Barabbas, majestic Son of God or notorious criminal. But the assembled crowd has already made up its mind. So vehement is their hostility to Christ, they release Barabbas. Certainly, Pilate's wife knew of his innocence. Truly, Pilate himself attested to Christ's integrity. Pilate sat on the judgment seat fashioned with human hands, while he handed over this righteous responsibility to sinful men. The Son of God was sentenced by crowd. They played judge, calling for his death sentence. 
 
-But what takes place but a complete reversal. The innocent is condemned and the criminal is set free. The 
+But what takes place but a complete reversal. The innocent is condemned and the criminal is set free. The righteous is sentenced to death and the guilty is given new life. The falsely accused is handed over and the deserving prisoner is set free. Such a traSuch a sweet exchange! Release
 
 They call for Christ's crucifixion. 
 
