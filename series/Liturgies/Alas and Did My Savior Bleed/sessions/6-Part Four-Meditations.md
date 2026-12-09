@@ -386,13 +386,13 @@ The King has arrived. But his arrival is a scandal for those who have not ears t
 
 ### RESPONSIVE PRAYER (75 words)
 
-Glorious God, I live under the weighty cloud of disgrace and shame. I daily face the burden of things I have done and the baggage of things done against me. I am both helpless victim and guilty villain. Remove my shame. Cover my disgrace. Heal my wounds. Let me hide in the sufferings of Christ so that I 
+Glorious God, I live under the weighty cloud of disgrace and shame. I daily face the burden of things I have done and the baggage of things done against me. I am both helpless victim and guilty villain. Remove my shame. Cover my disgrace. Heal my wounds. Let me hide in the sufferings of Christ so that I may share in his eternal glory. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. d
-2. d
-3. d
+1. What shame and humiliation did Christ endure? How was his experience of suffering a means of our redemption?
+2. How did Christ demonstrate his kingly rule even in the midst of his shameful mistreatment?
+3. What is the 
 
 
 ## Sixth Day of Holy Week (Friday), III: The Crucifixion and Death
