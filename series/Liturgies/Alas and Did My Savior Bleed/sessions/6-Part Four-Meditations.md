@@ -386,7 +386,7 @@ The King has arrived. But his arrival is a scandal for those who have not ears t
 
 ### RESPONSIVE PRAYER (75 words)
 
-d
+Glorious God, I live under the weighty cloud of disgrace and shame. I daily face the burden of things I have done and the baggage of things done against me. I am both helpless victim and guilty villain. Remove my shame. Cover my disgrace. Heal my wounds. Let me hide in the sufferings of Christ so that I 
 
 ### REFLECTION QUESTIONS
 
