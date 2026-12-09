@@ -191,7 +191,7 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 
 << Thomas Cranmer, _The Works_
 
-God has sent his one and only Son to rescue shipwrecked paradise. What mankind corrupted in Eden, God would restore at Calvary. The disobedient meal at the tree in the first garden would be undone by another meal. Rebellious humanity can be restored to 
+God has sent his one and only Son to rescue shipwrecked paradise. What mankind corrupted in Eden, God would restore at Calvary. The disobedient and defiant meal at the tree of in the first garden infested God's good world with all manner of evil. But God had planned for another meal to restore all that was lost. God offered his own Son to feed   would be undone by another meal. Rebellious humanity can be restored to 
 
 ### SCRIPTURE READING (360 words)
 
