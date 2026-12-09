@@ -211,6 +211,8 @@ prepare, borrowed room,
 
 reclining, eating
 
+The disciples reclined, a community of companions 
+
 Memorial meal
 
 betrayal, denial
