@@ -352,7 +352,7 @@ Gracious God, we entrust ourselves to you. In your Son, you have provided releas
 
 ## Sixth Day of Holy Week (Friday), II: The Flogging and the Mocked King
 
-**d**
+**Here Is Your King**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -364,7 +364,7 @@ Gracious God, we entrust ourselves to you. In your Son, you have provided releas
 
 << d
 
-humility of the king
+During Jesus' earthly life, he marked his kingdom with humility. But his humble life
 
 ### SCRIPTURE READING (360 words)
 
@@ -382,17 +382,7 @@ But Pilate and the crowd are not finished. The humiliated Son of Man is paraded 
 
 The Jews appeal to the law. Pilate appeals to his puny position. The crowd appeals to Caesar. None here acknowledge the true Lord and King. He is crowned with thorns but is worthy of diadem of infinite value. He is jeeringly robed in purple garb, but justly earns a robe of white, pure and undefiled. He is hailed with empty words, but is worthy of the praise of every tribe, tongue, and nation. He is slapped on the face, but merits the deference of a kneeling multitude. The one who holds all authority is being lead to crucifixion. The one who rules Pilates territory and Caesar's kingdom has made himself subject to this legal errors. Although he is presented to the people with scornful tribute, he truly is the eternal King. Redeem the salute with holy reverence, "Hail, King of the Jews!" Cling to him as the only mediator between God and man: "Here is the man." Agree with Christ's own testimony for "He declared Himself to be the Son of God." Subject yourself to Christ with a sanctified homage when you hear, "Here is your King!"
 
-The King has arrived. But his arrival is a scandal for those who have not ears to hear. Rather than shielding himself from infamy, the King made himself a target of human ill. He descended into the mire of mankind's. But he ascended with a pathway to glory. Do you find his company off-putting? If you are no friend to his disrepute, you can find no share in his glory? But if companionship in his sufferings is a balm to your worn and wearied soul, you will find your humble King human abuse reproach
-The crowd 
-
-
-soldiers
-Pilate; no basis
-flogged, slapped, mocked (hail)
-
-
-
-"Here is the man!"
+The King has arrived. But his arrival is a scandal for those who have not ears to hear. Rather than shielding himself from infamy, the King made himself a target of human ill. He descended into the mire of mankind's. But he ascended with a pathway to glory. Do you find his company off-putting? If you are no friend to his disrepute, you can find no share in his glory? But if companionship in his sufferings is a balm to your worn and wearied soul, you will find your humble King a gracious restorer.
 
 ### RESPONSIVE PRAYER (75 words)
 
