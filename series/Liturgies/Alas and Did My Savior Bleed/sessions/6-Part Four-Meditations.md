@@ -231,7 +231,19 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 
 << Hebrews 5:7–9
 
-> d
+> dMany people try to escape temptations, only to fall more deeply. We cannot conquer simply by fleeing, but by patience and true humility we become stronger than all our enemies. The man who only shuns temptations outwardly and does not uproot them will make little progress; indeed they will quickly return, more violent than before.
+
+Little by little, in patience and long-suffering you will overcome them, by the help of God rather than by severity and your own rash ways. Often take counsel when tempted; and do not be harsh with others who are tempted, but console them as you yourself would wish to be consoled.
+
+The beginning of all temptation lies in a wavering mind and little trust in God, for as a rudderless ship is driven hither and yon by waves, so a careless and irresolute man is tempted in many ways. Fire tempers iron and temptation steels the just. Often we do not know what we can stand, but temptation shows us what we are.
+
+Above all, we must be especially alert against the beginnings of temptation, for the enemy is more easily conquered if he is refused admittance to the mind and is met beyond the threshold when he knocks.
+
+Someone has said very aptly: “Resist the beginnings; remedies come too late, when by long delay the evil has gained strength.” First, a mere thought comes to mind, then strong imagination, followed by pleasure, evil delight, and consent. Thus, because he is not resisted in the beginning, Satan gains full entry. And the longer a man delays in resisting, so much the weaker does he become each day, while the strength of the enemy grows against him.
+
+  
+
+ Thomas à Kempis, [_The Imitation of Christ_](https://ref.ly/logosres/imitate?ref=Page.p+21&off=0&ctx=iginal+blessedness.%0a~Many+people+try+to+e) (Oak Harbor, WA: Logos Research Systems, 1996), 21–22.
 
 << d
 
