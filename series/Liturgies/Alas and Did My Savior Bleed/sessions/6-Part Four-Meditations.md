@@ -191,8 +191,6 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 
 << Thomas Cranmer, _The Works_
 
-<< d
-
 d
 
 ### SCRIPTURE READING (360 words)
@@ -203,7 +201,11 @@ When evening came, Jesus arrived with the Twelve. And while they were reclining 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-d
+Passover, lamb, sacrifice
+
+prepare, borrowed room, 
+
+
 
 ### RESPONSIVE PRAYER (75 words)
 
