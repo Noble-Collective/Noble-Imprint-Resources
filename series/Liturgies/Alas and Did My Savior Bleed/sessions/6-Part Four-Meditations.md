@@ -374,7 +374,7 @@ Then Pilate took Jesus and had Him flogged. The soldiers twisted together a crow
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The heavenly King undergoes extreme humiliation at the hands of sinful men. See him flogged by the hands he formed and fashioned. Grieve the scourging of the incarnate God! Witness the soldiers twist a crown of thorns and place it on his head. Lament the 
+The heavenly King undergoes extreme humiliation at the hands of sinful men. See him flogged by the hands he gentlyformed and fashioned. Grieve the scourging of the incarnate God! Witness the soldiers twist a crown of thorns and place it on our Savior's head. Lament the mockery of the King of Kings! Take in the sight of the purple robe that dressed the humiliated Lord of Lords. Mourn this gross mistreatment of our heavenly Royal!
 
 
 soldiers
