@@ -251,10 +251,7 @@ But the unseen manifests itself in the world we can see. Do not be deceived. The
 
 Too late, the disciples rushed to their Master's defense. They wanted to fend off the threatening crowd with brandished swords when they should have wielded the power of desperate prayer. Their spoken fervor for their Lord should have been enacted by kneeling vigilant with him in the garden. They should have readied their spirits in prayer rather than unsheathing their swords for battle. Standing guard with Jesus would have been better by a late night vigil than an impetuous assault against one's attackers. Standing guard against temptation should have preceded any confrontation of one's earthly foes. But the drowsied disciples are suddenly awakened by a rush of fleshly rage. One of them strikes a servant and cuts off his ear. But wonder of wonders! Jesus heals it before all to see. Christ touches the injured man—healing his foe, sparing his enemy, restoring the wounded, rehabilitating the broken. Christ repairs vile hostility with healing love.
 
-Behold the paradox! The innocent one is treated like an outlaw. The sovereign one voluntarily hands himself over to a motley crowd of a light darkness
-
-swords prayer
-such a 
+Behold the paradox! The innocent one is treated like an outlaw. The sovereign one voluntarily hands himself over to a motley crowd of arresters. The light of the world is arrested in this bleak hour of darkness. This dark hour belongs to his hostile opponents. This dark hour belongs to us. We have not stayed vigilant with our Lord. We have given in to temptation. We have chosen slumber 
 
 nd his people But they will not prevail. When the disciples awoke, their close
 
