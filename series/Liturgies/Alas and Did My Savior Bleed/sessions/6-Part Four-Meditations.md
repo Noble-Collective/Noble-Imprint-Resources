@@ -374,13 +374,17 @@ Then Pilate took Jesus and had Him flogged. The soldiers twisted together a crow
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The heavenly King undergoes extreme humiliation at the hands of sinful men. See him flogged by the hands he gently formed and fashioned. Grieve the scourging of the incarnate God! Witness the soldiers twist a crown of thorns and place it on our Savior's head. Lament the mockery of the King of Kings! Take in the sight of the purple robe that dressed the humiliated Lord of Lords. Mourn this gross mistreatment of our heavenly Royal! Hear the words of mocking salute that refuse to honor the eternal Word. Protest their faux fealty and take up the confession as your heartfelt cry, "Hail, King of the Jews!" Watch as they slap Jesus in the face with ridicule and scorn. Feel the illicit blows as pangs of conviction in your own heart!
+The heavenly King undergoes extreme humiliation at the hands of sinful men. See him flogged by the hands he gently formed and fashioned. Grieve the scourging of the incarnate God! Witness the soldiers twist a crown of thorns and place it on our Savior's head. Lament the mockery of the King of Kings! Take in the sight of the purple robe that dressed the humiliated Lord of Lords. Mourn this gross mistreatment of our heavenly Royal! Hear the words of mocking salute that refuse to honor the eternal Word. Protest their faux fealty and take up the confession as your heartfelt cry, "Hail, King of the Jews!" Watch as they slap Jesus in the face with ridicule and scorn. Feel these illicit blows as pangs of conviction in your own heart! 
+
+shame/ humiliation
+
+
+
 
 soldiers
 Pilate; no basis
 flogged, slapped, mocked (hail)
 
-crown of thorns, purple robe
 
 
 "Here is the man!"
