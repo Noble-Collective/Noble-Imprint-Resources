@@ -217,9 +217,9 @@ Memorial meal
 
 On this night, Passover, meal
 
-Jesus' betrayer shared a place at the table. A member of Jesus' ministry band, he had long served with this community, enjoying the sweet fellowship of their camaraderie. He had witnessed Christ's wonders, heard Christ's teaching, and known Christ's character. Now, he reclined with the other disciples. He dined with them for the sacred Passover meal. He took in Jesus' words as he ingested that evening's fare. His hand shared a bowl with his Lord. But the intimate gathering of holy significance was fraught with treachery. Judas had a place etched in history long before he occupied a place at this table. It was long ago foretold. Jesus' fateful 
+Jesus' betrayer shared a place at the table. A member of Jesus' ministry band, he had long served with this community, enjoying the sweet fellowship of their camaraderie. He had witnessed Christ's wonders, heard Christ's teaching, and known Christ's character. Now, he reclined with the other disciples. He dined with them for the sacred Passover meal. He took in Jesus' words as he ingested that evening's fare. His hand shared a bowl with his Lord. But the intimate gathering of holy significance was fraught with treachery. The betrayer of the Lord feasted at this communion feast with conspiracy in his heart. Judas had a place etched in history long before he occupied a place at this table. It was long ago foretold. And Judas had earlierJesus' fateful 
 
-But his place in history was long ago foretold.
+Peter
 
 fateful words, "It is one of the Twelve"
 
