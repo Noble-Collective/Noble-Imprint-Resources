@@ -215,6 +215,8 @@ The disciples reclined, a community of companions
 
 Memorial meal
 
+Jesus' betrayer shared a place at the table. He reclined with the other disciples. He dined with 
+
 betrayal, denial
 
 ### RESPONSIVE PRAYER (75 words)
