@@ -331,7 +331,10 @@ Meanwhile Jesus stood before the governor, who questioned Him: “Are You the Ki
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Jesus' night trial before the religious leaders transitions to his morning hearing before a worldly audience. Pilate questions Christ, "Are You the King of the Jews?" Still in the background are the accusations from the chief priests and elders. The assembled crowd has already made up its mind, 
+Jesus' night trial before the religious leaders transitions to his morning hearing before a worldly audience. Pilate questions Christ, "Are You the King of the Jews?" Still in the background are the accusations from the chief priests and elders. Jesus confesses to Pilate that he is King, but he refuses to answer the Jewish allegations. Only self-restraint could Only 
+
+
+The assembled crowd has already made up its mind, 
 
 Pilate sat on the judgment seat fashioned with human hands, while he 
 
