@@ -321,7 +321,7 @@ Righteous King, your Son stood before the court of men, wrongly accused and hast
 
 << d
 
-The Jews handed Jesus over to a Roman governor. This sequel trial on Friday morning brings Calvary closer. But we linger here to consider important matters of guilt and innocence, judgment and justification, captivity and release, condemnation and liberation. With the text, we ask one of life's biggest questions: Who is sitting on the judgment seat? In this scene we see a Roman governor and unwieldy crowd arrest judgment that belongs only to the Most High. Condemning claims are made against Christ while he remain silent yet innocent. His life hangs in the balance. But so does ours. For this trial is a testimony of human guilt and a proclamation of release. Only as we see ourselves among the blameworthy accusers can we see the brilliance of Christ's justifying work. Only as we identify ourselves with the criminality of Barabbas can we find release from certain condemnation. Only as we acknowledge our guilt for the blood of Christ can we ever find our true cleansing in the blood of Christ. Only as we admit, with Pilate, the vanity of washing our guilt away with a basin of water will we seek for the stream flowing from Christ's pierced side. Only as we own our responsibility for crucifying Christ would we ever take shelter in his loving sacrifice.
+The Jews handed Jesus over to a Roman governor. This sequel trial on Friday morning brings Calvary closer. But we linger here to consider important matters of guilt and innocence, judgment and justification, captivity and release, condemnation and liberation. With the text, we ask one of life's biggest questions: Who is sitting on the judgment seat? In this scene we see a Roman governor and unwieldy crowd arrest judgment that belongs only to the Most High. Condemning claims are made against Christ while he remain silent yet innocent. His life hangs in the balance. But so does ours. For this trial is a testimony of human guilt and a proclamation of release. Only as we see ourselves among the blameworthy accusers can we see the brilliance of Christ's justifying work. Only as we identify ourselves with the criminality of Barabbas can we find release from certain condemnation. Only as we acknowledge our guilt for the blood of Christ can we ever find our true cleansing in the blood of Christ. Only as we admit, with Pilate, the vanity of washing our guilt away with a basin of water will we seek for the stream flowing from Christ's pierced side. Only as we own our responsibility for crucifying Christ would we ever take shelter in his loving sacrifice. Let us come to the judgment seat and find its true occupant to be a just and gracious God, ready to pardon repentant sinners.
 
 ### SCRIPTURE READING (360 words)
 
@@ -345,9 +345,9 @@ d
 
 ### REFLECTION QUESTIONS
 
-1. d
-2. d
-3. d
+1. What takes place 
+2. What is significant about the release of Barabbas and condemnation of Christ? How is this dramatic reversal both a testimony of human guilt and a rich testimony of the gospel?
+3. Where does guilt and innocence lie in this scene? What do we learn about the true nature of human guilt 
 
 
 ## Sixth Day of Holy Week (Friday), II: The Flogging and the Mocked King
