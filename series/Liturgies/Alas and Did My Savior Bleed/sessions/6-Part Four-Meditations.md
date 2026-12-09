@@ -191,7 +191,7 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 
 << Thomas Cranmer, _The Works_
 
-God has sent his one and only Son to rescue shipwrecked paradise. What mankind corrupted in Eden, God would restore at Calvary. The disobedient and defiant meal at the tree of the first garden infested God's good world with all manner of evil. But God had planned for another meal to recover all that was lost. God offered his own Son as the feast by which humanity is restored. Jesus is the remedy
+God has sent his one and only Son to rescue shipwrecked paradise. What mankind corrupted in Eden, God would restore at Calvary. The disobedient and defiant meal at the tree of the first garden infested God's good world with all manner of evil. But God had planned for another meal to recover all that was lost. God offered his own Son as the feast by which humanity is restored. Jesus is the remedy for sin. His crucifixion is the God-appointed treatment for spiritual hunger his broken b the healing of the broken world.
 
 ### SCRIPTURE READING (360 words)
 
