@@ -287,7 +287,11 @@ Now the chief priests and the whole Sanhedrin were seeking testimony against Jes
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-d
+innocent 
+
+His accusers spoke against themselves  
+
+tribunal
 
 ### RESPONSIVE PRAYER (75 words)
 
