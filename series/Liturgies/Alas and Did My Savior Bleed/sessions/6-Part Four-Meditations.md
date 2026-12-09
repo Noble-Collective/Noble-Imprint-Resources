@@ -291,7 +291,7 @@ While Peter was in the courtyard below, one of the servant girls of the high pri
 
 innocent 
 
-The innocent one is on trial before the religious leaders. Unwittingly, this late night litigation exposed human depravity even though it attempted to indict the Son of God. Behold the array of religious potentates—high priest, chief priests, elders, and scribes assembled for the trial. 
+The innocent one is on trial before the religious leaders. Unwittingly, this late night litigation exposed human depravity even though it attempted to indict the Son of God. Behold the array of religious potentates—high priest, chief priests, elders, and scribes assembled for the trial. The Jewish leaders seek to put the Creator of the world to death. His proud opponents sought for damning testimony against the Righteous One. False accusers sundry 
 
 His accusers spoke against themselves and preach the gospel to us:  
 
