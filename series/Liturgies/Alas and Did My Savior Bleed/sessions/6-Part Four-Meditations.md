@@ -215,7 +215,7 @@ Heed Judas' woe as your grave warning. Receive Peter's rebuke as your own chasti
 
 ### RESPONSIVE PRAYER (75 words)
 
-Gracious God, I know 
+Gracious God, I know not how deep my sinful condition runs, but I know it tragic and serious. Easily, I can fall prey to treason. Quickly, I can abandon my Lord. In fear, I scatter
 
 ### REFLECTION QUESTIONS
 
