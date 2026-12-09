@@ -215,7 +215,9 @@ The disciples reclined, a community of companions
 
 Memorial meal
 
-Jesus' betrayer shared a place at the table. A member of Jesus' ministry band, he had long served with this community, enjoying the sweet fellowship of their camaraderie. He had witnessed Christ's wonders, heard Christ's teaching, and known Christ's character. Now, he reclined with the other disciples. He dined with them for the sacred Passover meal. He took in Jesus' words as he ingested that evening's fare. His hand shared a bowl with his Lord. But the intimate gathering of holy significance was fraught with treachery. Judas had a place etched in history long before he occupied a place at this table. It was long ago foretold and 
+On this night, Passover, meal
+
+Jesus' betrayer shared a place at the table. A member of Jesus' ministry band, he had long served with this community, enjoying the sweet fellowship of their camaraderie. He had witnessed Christ's wonders, heard Christ's teaching, and known Christ's character. Now, he reclined with the other disciples. He dined with them for the sacred Passover meal. He took in Jesus' words as he ingested that evening's fare. His hand shared a bowl with his Lord. But the intimate gathering of holy significance was fraught with treachery. Judas had a place etched in history long before he occupied a place at this table. It was long ago foretold. Jesus' fateful 
 
 But his place in history was long ago foretold.
 
