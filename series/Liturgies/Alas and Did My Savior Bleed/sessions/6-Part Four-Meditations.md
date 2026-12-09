@@ -299,7 +299,7 @@ But do not rush too quickly from this courtroom. Do not leave its fateful halls 
 
 ### RESPONSIVE PRAYER (75 words)
 
-Righteous King, you stood before the court of men, wrongly accused and hastily judged. I will stand before the court of heaven and be declared guilty. But there is an Advocate. 
+Righteous King, your Son stood before the court of men, wrongly accused and hastily judged. I will stand before the court of heaven and be declared guilty. But there is an Advocate, Jesus, the Son of God and Son of Man. I take cover in his righteousness and find shelter in his innocence. His undeserved punishment is my pardon from divine wrath. Forgive me, O God, be
 
 ### REFLECTION QUESTIONS
 
