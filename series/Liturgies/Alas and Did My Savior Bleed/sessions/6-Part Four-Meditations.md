@@ -253,7 +253,6 @@ Too late, the disciples rushed to their Master's defense. They wanted to fend of
 
 Behold the paradox! The innocent one is treated like an outlaw. The sovereign one voluntarily hands himself over to a motley crowd of arresters. The light of the world is arrested in this bleak hour of darkness. This dark hour belongs to his hostile opponents. This dark hour belongs to us. We have not stayed vigilant with our Lord. We have given into temptation. We have chosen slumber over earnest prayer. We have evaded the pressure of trial and tribulation for the supposed ease of obliviousness to the spiritual hour. We have feigned friendship with the Lord and given him unholy kisses. We have brandished the wrong weapons at a time of grave spiritual conflict. But however much this hour belongs to the darkness, we know that evil will not prevail. Dark hours ever destroy themselves in a conquest of evil's own making. Although the crowd thought it was apprehending a troublesome and misguided religious teacher, it was really fulfilling God's sovereign plan to upend all wickedness. In Jesus' betrayal and arrest, he was drinking a bitter cup that would accomplish glorious salvation.
 
-
 ### RESPONSIVE PRAYER (75 words)
 
 Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to stay awake, keep alert, and remain watchful. Bring me frequently to my knees in earnest prayer. Heal my prayerless spirit. Assist me to stand guard with Jesus against the forces in the unseen realm so that I can remain faithful and steadfast in the world that is seen. Thought the hour seems to belong to darkness, give us hope that light will certainly prevail. At this difficult time, help us not to enter into temptation. Amen.
@@ -263,7 +262,6 @@ Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to
 1. What do we learn about Jesus and the Christian life from Jesus' time in the Mount of Olives?
 2. Why is prayer such an important part of the believer's life? How does prayer make us vigilant and watchful?
 3. How did Jesus respond to his enemies? Why is this good news? What does this teach us about Jesus purpose in the world?
-
 
 ## Fifth Day of Holy Week (Thursday), III: The Night Council and Peter’s Denial
 
