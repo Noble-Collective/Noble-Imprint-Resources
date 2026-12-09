@@ -245,9 +245,11 @@ Jesus went out as usual to the Mount of Olives, and the disciples followed Him. 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-olives, trial, pressed
+While Jesus prayed, his disciples slept. Squeezed like an olive in a press, Jesus sweat drops of blood as he faced the trial before him. Meanwhile, his disciples slumbered under the weight of heavy eyes and sad news. Wearied, worn, and weakened, Jesus took strength from an angelic messenger. While this heavenly minister encouraged our Lord, drowsiness and fatigue overwhelmed the disciples, absent from their spiritual post of prayer and supplication. Jesus was vigilant on his knees, and his disciples has retired behind closed eyes. Christ was earnest in his petitions; his followers were unaware and unguarded. The Messiah had come to the Mount of Olives ready for battle, but his inattentive and heedless band of devotees had slept while a great treachery was unfolding.
 
-While Jesus prayed, his disciples slept. Squeezed like an olive in a press, Jesus sweat drops of blood as he faced the trial before him. Meanwhile, his disciples slumbered under the weight of heavy eyes and sad news. Wearied, worn, and weakened, Jesus took strength from an angelic messenger. While this heavenly minister encouraged our Lord, drowsiness and fatigue overwhelmed the disciples, absent from their spiritual post of prayer and supplication. Jesus was vigilant on his knees, and his disciples has retired behind closed eyes. Christ was earnest in his petitions; his followers were unaware and unguarded. The Messiah had come to the Mount of Olives ready for battle, but his inattentive and heedless band of devotees had 
+Trial, tribulation, and temptation are confronting the Son of Man an
+
+When the disciples awoke
 
 temptation
 
