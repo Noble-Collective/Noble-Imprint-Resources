@@ -235,7 +235,7 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 
 << d
 
-After drinking a covenant cup at the Passover meal, Jesus prepared himself to drink the cup of bitter suffering and sacrificial death. The intimate upper room fellowship turned into a lonely late night vigil on the Mount of Olives. Jesus was going into battle, but not armed with worldly weapon or earthly munition. He faced his enemies with godly courage and righteous poise. He remained all-knowing as he anticipated the trial that lay ahead. He remained all-sovereign as he submitted to the arresting crowd. 
+After drinking a covenant cup at the Passover meal, Jesus prepared himself to drink the cup of bitter suffering and sacrificial death. The intimate upper room fellowship turned into a lonely late night vigil on the Mount of Olives. Jesus was going into battle, but not armed with worldly weapon or earthly munition. He faced his enemies with godly courage and righteous poise. He remained all-knowing as he anticipated the grievous trial that lay ahead. He continued as all-merciful as he rebuked his slumbering disciples. He He persevered as all-loving as he greeted the ill-intending mob. He remained all-sovereign as he submitted to the arresting crowd.
 
 ### SCRIPTURE READING (360 words)
 
