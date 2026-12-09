@@ -376,10 +376,10 @@ Then Pilate took Jesus and had Him flogged. The soldiers twisted together a crow
 
 The heavenly King undergoes extreme humiliation at the hands of sinful men. See him flogged by the hands he gently formed and fashioned. Grieve the scourging of the incarnate God! Witness the soldiers twist a crown of thorns and place it on our Savior's head. Lament this mockery of the King of Kings! Take in the sight of the purple robe that dressed the humiliated Lord of Lords. Mourn this gross mistreatment of our heavenly Royal! Hear the words of mocking salute that refuse to honor the eternal Word. Protest their faux fealty and take up the confession as your heartfelt cry, "Hail, King of the Jews!" Watch as they slap Jesus in the face with ridicule and scorn. Feel these illicit blows as pangs of conviction in your own heart! 
 
-Humiliation endured so we could have our shame removed. Disgrace / humiliation
+Humiliation endured so we could have our shame removed. Disgrace of the  / humiliation
 
 disgrace, dishonor, reproach
-shame
+shame ignominy 
 
 But Pilate and the crowd are not finished. The humiliated Son of Man is paraded before the bloodthirsty crowd. He is robed in purple and crowned with thorns. He is wounded from the whip and bruised by human hands. Twice the Roman governor testified to Jesus' innocence. Echoing in a murderous refrain, the crowd still calls for his execution, "Crucify Him! Crucify Him!" And Pilate is still trapped by the fear of men: he dreads the mob majority and he flinches at offending Caesar. In his judgment seat, on the Stone Pavement Gabbatha, Pilate is in a prison of guilt and fear. 
 
