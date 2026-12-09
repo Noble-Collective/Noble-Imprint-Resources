@@ -333,6 +333,14 @@ Meanwhile Jesus stood before the governor, who questioned Him: “Are You the Ki
 
 The Jews handed Jesus over to a Roman governor. 
 
+charges
+
+
+king 
+
+barabbas
+
+washes hands, blood, guilt
 ### RESPONSIVE PRAYER (75 words)
 
 d
