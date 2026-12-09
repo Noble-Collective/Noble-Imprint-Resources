@@ -378,7 +378,7 @@ The heavenly King undergoes extreme humiliation at the hands of sinful men. See 
 
 shame/ humiliation
 
-
+But Pilate and the crowd are not finished. The humiliated Son of Man was paraded before the Twice the Roman governor testified to Jesus' innocence. 
 
 
 soldiers
