@@ -364,7 +364,7 @@ Gracious God, we entrust ourselves to you. In your Son, you have provided releas
 
 << d
 
-During Jesus' earthly life, he marked his kingdom with humility and lowliness. His humble ministry confronted the pride and pomp of human authority. They had forgotten that all their position and authority had been delegated by God. 
+During Jesus' earthly life, he marked his kingdom with humility and lowliness. His ministry confronted the pride and pomp of human authority with the might of a meekness. Human rulers had sadly forgotten that all their position and authority had been delegated by God. Now that the King has come in the flesh, he threatens their tottering thrones. He comes not with the force of armies or the 
 
 ### SCRIPTURE READING (360 words)
 
