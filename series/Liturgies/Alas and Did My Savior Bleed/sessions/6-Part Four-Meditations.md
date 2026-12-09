@@ -247,6 +247,8 @@ Jesus went out as usual to the Mount of Olives, and the disciples followed Him. 
 
 olives, trial, pressed
 
+While Jesus prayed, his disciples slept. Pressed like a olive, Jesus 
+
 temptation
 
 prayer
