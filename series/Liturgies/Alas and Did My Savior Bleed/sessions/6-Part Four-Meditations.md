@@ -321,7 +321,7 @@ Righteous King, your Son stood before the court of men, wrongly accused and hast
 
 << d
 
-The Jews handed Jesus over to a Roman governor. This sequel trial on Friday morning  
+The Jews handed Jesus over to a Roman governor. This sequel trial on Friday morning brings Calvary closer. But we linger here to consider important matters of guilt and innocence, judgment and justification, captivity and release, condemnation and liberation.  
 
 ### SCRIPTURE READING (360 words)
 
