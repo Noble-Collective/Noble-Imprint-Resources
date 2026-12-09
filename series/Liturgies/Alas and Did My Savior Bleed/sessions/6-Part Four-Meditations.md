@@ -235,7 +235,7 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 
 << d
 
-d
+
 
 ### SCRIPTURE READING (360 words)
 
@@ -245,7 +245,9 @@ Jesus went out as usual to the Mount of Olives, and the disciples followed Him. 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-d
+olives, trial, press
+
+prayer
 
 ### RESPONSIVE PRAYER (75 words)
 
