@@ -183,9 +183,9 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> d
+> Jesus answered, "I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst." 
 
-<< d
+<< John 6:35
 
 > Our Savior Christ is both the first beginner of our spiritual life, (who first begets us unto God his Father) and also afterward he is our lively food and nourishment. Christ far excels all corporal food. Moreover meat and drink do feed and nourish only our bodies, but Christ is the true and perfect nourishment both of body and soul.
 
