@@ -321,7 +321,7 @@ Righteous King, your Son stood before the court of men, wrongly accused and hast
 
 << d
 
-d
+The Jews handed Jesus over to a Roman governor. Pilate 
 
 ### SCRIPTURE READING (360 words)
 
@@ -331,14 +331,14 @@ Meanwhile Jesus stood before the governor, who questioned Him: “Are You the Ki
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The Jews handed Jesus over to a Roman governor. 
+
 
 charges
 
 
 king 
 
-barabbas
+release, barabbas
 
 washes hands, blood, guilt
 ### RESPONSIVE PRAYER (75 words)
