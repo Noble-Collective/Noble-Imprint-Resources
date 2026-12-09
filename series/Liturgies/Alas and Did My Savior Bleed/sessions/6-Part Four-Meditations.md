@@ -215,7 +215,7 @@ The disciples reclined, a community of companions
 
 Memorial meal
 
-Jesus' betrayer shared a place at the table. He reclined with the other disciples. He dined together. He heard the words of He dipped his with his Lord
+Jesus' betrayer shared a place at the table. He was one among the cadre of disciples. He reclined with the other disciples. He dined with. He heard the words of He dipped his with his Lord
 
 fateful words, "It is one of the Twelve"
 
