@@ -392,7 +392,7 @@ Glorious God, I live under the weighty cloud of disgrace and shame. I daily face
 
 1. What shame and humiliation did Christ endure? How was his experience of suffering a means of our redemption?
 2. How did Christ demonstrate his kingly rule even in the midst of his shameful mistreatment?
-3. What is the 
+3. What is the nature of God's kingdom? 
 
 
 ## Sixth Day of Holy Week (Friday), III: The Crucifixion and Death
