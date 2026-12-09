@@ -364,7 +364,7 @@ Gracious God, we entrust ourselves to you. In your Son, you have provided releas
 
 << d
 
-During Jesus' earthly life, he marked his kingdom with humility. But his humble life
+During Jesus' earthly life, he marked his kingdom with humility and lowliness. His humble ministry confronted the pride and pomp of human authority. They had forgotten that all their position and authority had been delegated by God. 
 
 ### SCRIPTURE READING (360 words)
 
