@@ -374,7 +374,16 @@ Then Pilate took Jesus and had Him flogged. The soldiers twisted together a crow
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-d
+soldiers
+Pilate; no basis
+
+
+flogged, slapped, mocked (hail)
+
+crown of thorns, purple robe
+
+"Hail, King of the Jews!"
+"Here is the man!"
 
 ### RESPONSIVE PRAYER (75 words)
 
