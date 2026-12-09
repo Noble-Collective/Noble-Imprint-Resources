@@ -289,9 +289,7 @@ While Peter was in the courtyard below, one of the servant girls of the high pri
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-innocent 
-
-The Innocent One is on trial before the religious leaders. Unwittingly, this late night litigation exposed human depravity even though it attempted to indict the Son of God. Behold the array of religious potentates—high priest, chief priests, elders, and scribes assembled for the trial. The Jewish leaders seek to put the Creator of the world to death. Proud opponents sought for damning testimony against the Righteous One. False accusers claimed sundry crimes against the blameless Lamb of God. Religious eminence defended temple and creed with ignorant allegations against the incarnate God who tabernacled among men. The marshal the full force of law and circumstance against him. But they still cannot make their case against him. Who is really on trial? The Lord of Heaven is found in an earthly court, but his sterling character, inestimable beauty, and 
+The Innocent One is on trial before the religious leaders. Unwittingly, this late night litigation exposed human depravity even though it attempted to indict the Son of God. Behold the array of religious potentates—high priest, chief priests, elders, and scribes assembled for the trial. The Jewish leaders seek to put the Creator of the world to death. Proud opponents sought for damning testimony against the Righteous One. False accusers claimed sundry crimes against the blameless Lamb of God. Religious eminence defended temple and creed with ignorant allegations against the incarnate God who tabernacled among men. The marshal the full force of law and circumstance against him. But they still cannot make their case against him. Who is really on trial? The Lord of Heaven is found in an earthly court, but his sterling character, inestimable beauty, and incomparable person upend human scheme and turn interrogation to ourselves.
 
 When these accusers spoke against the Lord, their own guilt was confirmed. They condemned the Lord but sentenced themselves. They thought him deserving to die, but they were the ones whose sin had earned the wages of death. Their testimony against Christ was self-condemning. It was a parable of our own guilt. O ignorant claims! O misguided words! O unrighteous reproaches! How can one misunderstand that his body is indeed the true temple? How could one not hear his silent pause as full vindication? How could one not rejoice at Jesus' affirmation that he is the Son of Man? How can one complain of blasphemy from God in the flesh? How could mankind not see themselves among the ignorant crowd that mocked and beat our blindfolded Lord? Behind every allegation against the Christ is a sobering attestation of our own guilt and blameworthiness.
 
@@ -299,10 +297,9 @@ But at a distance is Peter, the Lord's leading disciple. Why is he so far away? 
 
 But do not rush too quickly from this courtroom. Do not leave its fateful halls without hearing the good news proclaimed. For in the collective ignorance of this unheavenly tribunal, the gospel is preached to us. The eternal Son of God, the promised Christ, has come into the world as a human. The temple of Jesus' body would be torn down with human hands and raised again to new life. The Son of Man would ascend in victory and return in conquering triumph. The jeering words against Christ signal that he is the fulfillment of God's promises to redeem mankind. How can this be: the good news concealed in godless speech? Can we ever unhear these glad tidings? All who are guilty, come to the Christ. He has born reproaches and remained silent. He was reviled and did not insult in return. Our guilt on him in condemning death is our escape from divine punishment.
 
-
 ### RESPONSIVE PRAYER (75 words)
 
-d
+Righteous King, you stood before the court of men, wrongly accused and hastily judged. I will stand before the court of heaven and be declared guilty. But there is an Advocate. 
 
 ### REFLECTION QUESTIONS
 
