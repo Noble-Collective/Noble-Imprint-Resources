@@ -231,21 +231,9 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 
 << Hebrews 5:7–9
 
-> dMany people try to escape temptations, only to fall more deeply. We cannot conquer simply by fleeing, but by patience and true humility we become stronger than all our enemies. The man who only shuns temptations outwardly and does not uproot them will make little progress; indeed they will quickly return, more violent than before.
+> There is no man wholly free from temptations so long as he lives, because we have the root of temptation within ourselves, in that we are born in concupiscence. One temptation or sorrow passes, and another comes; and always we shall have somewhat to suffer, for we have fallen from perfect happiness. Many who seek to fly from temptations fall yet more deeply into them. By flight alone we cannot overcome, but by endurance and true humility we are made stronger than all our enemies .... Little by little, through patience and longsuffering, thou shalt conquer by the help of God, rather than violence and thine own strength of will.
 
-Little by little, in patience and long-suffering you will overcome them, by the help of God rather than by severity and your own rash ways. Often take counsel when tempted; and do not be harsh with others who are tempted, but console them as you yourself would wish to be consoled.
-
-The beginning of all temptation lies in a wavering mind and little trust in God, for as a rudderless ship is driven hither and yon by waves, so a careless and irresolute man is tempted in many ways. Fire tempers iron and temptation steels the just. Often we do not know what we can stand, but temptation shows us what we are.
-
-Above all, we must be especially alert against the beginnings of temptation, for the enemy is more easily conquered if he is refused admittance to the mind and is met beyond the threshold when he knocks.
-
-Someone has said very aptly: “Resist the beginnings; remedies come too late, when by long delay the evil has gained strength.” First, a mere thought comes to mind, then strong imagination, followed by pleasure, evil delight, and consent. Thus, because he is not resisted in the beginning, Satan gains full entry. And the longer a man delays in resisting, so much the weaker does he become each day, while the strength of the enemy grows against him.
-
-  
-
- Thomas à Kempis, [_The Imitation of Christ_](https://ref.ly/logosres/imitate?ref=Page.p+21&off=0&ctx=iginal+blessedness.%0a~Many+people+try+to+e) (Oak Harbor, WA: Logos Research Systems, 1996), 21–22.
-
-<< d
+<< Thomas A Kempis, _The Imitation of Christ_
 
 After drinking a covenant cup at the Passover meal, Jesus prepared himself to drink the cup of bitter suffering and sacrificial death. The intimate upper room fellowship turned into a lonely late night vigil on the Mount of Olives. Jesus was going into battle, but not armed with worldly weapon or earthly munition. He faced his enemies with godly courage and righteous poise. He remained all-knowing as he anticipated the grievous trial that lay ahead. He continued as all-merciful as he rebuked his slumbering disciples. He endured with all patience as one of the Twelve kissed him. He persevered as all-loving as he greeted the ill-intending mob. He stayed all-sovereign as he submitted to the arresting crowd. This day is a call to endurance, vigilance, and self-examination. See the drops of blood and learn to steadfastness like our Savior. Watch him kneeling in prayer and learn to keep watch with earnest petition. Observe the slumbering disciples stagger with swords in hand and evaluate your own heart. But this day is also a day of faith. In full control, Jesus is subjecting himself to human malice and sin. On this night, Jesus offered himself up in this dark hour so that he could triumph as the light of the world. Come to him to learn his ways. But rest in the betrayed Son of Man who reconciles hostile enemies to a just and loving God.
 
@@ -267,7 +255,7 @@ Behold the paradox! The innocent one is treated like an outlaw. The sovereign on
 
 ### RESPONSIVE PRAYER (75 words)
 
-d
+Merciful Lord, thank you for Jesus' 
 
 ### REFLECTION QUESTIONS
 
