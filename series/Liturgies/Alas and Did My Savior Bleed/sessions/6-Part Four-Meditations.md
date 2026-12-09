@@ -179,7 +179,7 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 
 ## Fifth Day of Holy Week (Thursday), I: The Meal
 
-**d**
+**One Who Is Eating with Me**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
