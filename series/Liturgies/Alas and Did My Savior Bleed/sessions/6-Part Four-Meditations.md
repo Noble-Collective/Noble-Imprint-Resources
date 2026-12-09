@@ -293,9 +293,11 @@ innocent
 
 The Innocent One is on trial before the religious leaders. Unwittingly, this late night litigation exposed human depravity even though it attempted to indict the Son of God. Behold the array of religious potentates—high priest, chief priests, elders, and scribes assembled for the trial. The Jewish leaders seek to put the Creator of the world to death. Proud opponents sought for damning testimony against the Righteous One. False accusers claimed sundry crimes against the blameless Lamb of God. Religious eminence defended temple and creed with ignorant allegations against the incarnate God who tabernacled among men. 
 
-When these accusers spoke against the Lord, their own guilt was confirmed. They condemned the Lord but sentenced themselves. They thought him deserving to die, but they were the ones whose sin had earned the wages of death. Their testimony against Christ was self-condemning. It was a parable of our own guilt. O ignorant claims! O misguided words! O unrighteous reproaches! How can one misunderstand that his body is indeed the true temple? How could one not hear his silent pause as full vindication? How could one not rejoice at Jesus' affirmation that he is the Son of Man? How can one complain of blasphemy from God in the flesh? How could mankind not see themselves among the ignorant crowd that mocked and beat our blindfolded Lord? Behind every allegation against the Christ is a sobering 
+When these accusers spoke against the Lord, their own guilt was confirmed. They condemned the Lord but sentenced themselves. They thought him deserving to die, but they were the ones whose sin had earned the wages of death. Their testimony against Christ was self-condemning. It was a parable of our own guilt. O ignorant claims! O misguided words! O unrighteous reproaches! How can one misunderstand that his body is indeed the true temple? How could one not hear his silent pause as full vindication? How could one not rejoice at Jesus' affirmation that he is the Son of Man? How can one complain of blasphemy from God in the flesh? How could mankind not see themselves among the ignorant crowd that mocked and beat our blindfolded Lord? Behind every allegation against the Christ is a sobering attestation of our own guilt and blameworthiness.
 
-thethemselves and preach the gospel to us:  
+But do not rush too quickly from this courtroom. Do not leave its fateful halls without hearing the good news proclaimed. For in the collective ignorance of this unheavenly tribunal, the gospel is preached to us. 
+
+preaches the gospel us.  these false accusers thethemselves and preach the gospel to us:  
 
 tribunal
 
