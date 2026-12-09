@@ -255,7 +255,7 @@ Behold the paradox! The innocent one is treated like an outlaw. The sovereign on
 
 ### RESPONSIVE PRAYER (75 words)
 
-Merciful Lord, thank you for Jesus' 
+Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to stay awake, keep alert, and remain watchful. Bring me frequently to my knees in earnest prayer. Heal my prayerless spirit. Assist me to stand guard with Jesus against the forces in the unseen realm so that I can remain faithful and steadfast in the world that is seen. Thought the hour seems to belong to darkness, give us
 
 ### REFLECTION QUESTIONS
 
