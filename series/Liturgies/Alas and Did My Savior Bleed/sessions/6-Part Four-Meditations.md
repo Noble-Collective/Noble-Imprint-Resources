@@ -215,15 +215,13 @@ Heed Judas' woe as your grave warning. Receive Peter's rebuke as your own chasti
 
 ### RESPONSIVE PRAYER (75 words)
 
-Gracious God, I know that  
+Gracious God, I know 
 
 ### REFLECTION QUESTIONS
 
 1. What was the significance of the meal Jesus shared with his disciples? How was Jesus transforming this meal to teach people about himself?
-2. What warnings did Jesus give against Judas, Peter, and the disciples also warnings to us?
-3. 
-4. d
-
+2. What warnings did Jesus give against Judas, Peter, and the disciples? How are these warnings to us as well?
+3. What responses should follow a heavy spiritual text like this one? What does it mean to feast on Christ as the remedy for our sinful condition?
 
 ## Fifth Day of Holy Week (Thursday), II: Gethsemane and the Arrest
 
