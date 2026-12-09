@@ -307,7 +307,6 @@ Righteous King, your Son stood before the court of men, wrongly accused and hast
 2. How did this courtroom scene reveal the good news of the gospel?
 3. What did Jesus accomplish for us by enduring the suffering of his trial?
 
-
 ## Sixth Day of Holy Week (Friday), I: The Trials
 
 **d**
