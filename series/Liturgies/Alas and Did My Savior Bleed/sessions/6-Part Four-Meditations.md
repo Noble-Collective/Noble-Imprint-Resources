@@ -265,7 +265,7 @@ Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to
 
 ## Fifth Day of Holy Week (Thursday), III: The Night Council and Peter’s Denial
 
-**d**
+**In the Courtroom and in the Courtyard**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -277,7 +277,7 @@ Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to
 
 << d
 
-His  I accept my charge as guilty but revel in acquittal
+The intensity of Jesus' suffering increases.   I accept my charge as guilty but revel in acquittal
 
 ### SCRIPTURE READING (360 words)
 
