@@ -364,7 +364,7 @@ Gracious God, we entrust ourselves to you. In your Son, you have provided releas
 
 << d
 
-d
+humility of the king
 
 ### SCRIPTURE READING (360 words)
 
