@@ -331,7 +331,7 @@ Meanwhile Jesus stood before the governor, who questioned Him: “Are You the Ki
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Jesus' night trial before the religious leaders transitions to his morning hearing before a worldly audience. Pilate questions Christ, "Are You the King of the Jews?" Still in the background are the accusations from the chief priests and elders. Jesus confesses to Pilate that he is King, but he refuses to answer the Jewish allegations. He defends the truth of his identity without securing his own safety. Only loving self-sacrifice could cause one to act so boldly. Only godly self-restraint could energize such enduring patience. Only humble self-denial
+Jesus' night trial before the religious leaders transitions to his morning hearing before a worldly audience. Pilate questions Christ, "Are You the King of the Jews?" Still in the background are the accusations from the chief priests and elders. Jesus confesses to Pilate that he is King, but he refuses to answer the Jewish allegations. He defends the truth of his identity without securing his own safety. Only loving self-sacrifice could cause one to act so boldly. Only godly self-restraint could energize such enduring patience. Only humble self-denial would keep a righteous sufferer from being quick to seek personal vindication. Only self- could amaze worldly powers pride, aggrandizing
 
 
 The assembled crowd has already made up its mind, 
