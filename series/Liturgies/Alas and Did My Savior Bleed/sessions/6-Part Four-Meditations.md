@@ -291,11 +291,18 @@ While Peter was in the courtyard below, one of the servant girls of the high pri
 
 innocent 
 
+The innocent one is before the religious leaders. High priest, chief priests, elders, and scribes assembleF
+
 His accusers spoke against themselves and preach the gospel to us:  
 
 tribunal
 
-He defen
+He defended not his own but 
+
+gospel
+
+Peter was nearby the tribunal, but his heart was far away from his Lord.
+
 ### RESPONSIVE PRAYER (75 words)
 
 d
