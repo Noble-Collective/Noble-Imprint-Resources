@@ -313,9 +313,9 @@ Righteous King, your Son stood before the court of men, wrongly accused and hast
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> d
+> Such a high priest truly befits us—One who is holy, innocent, undefiled, set apart from sinners, and exalted above the heavens. Unlike the other high priests, He does not need to offer daily sacrifices, first for His own sins and then for the sins of the people; He sacrificed for sin once for all when He offered up Himself.
 
-<< d
+<< Hebrews 7:26–27
 
 > d
 
@@ -341,7 +341,7 @@ But don't leave too quickly to Calvary's hill. Remain near this Roman judgment s
 
 ### RESPONSIVE PRAYER (75 words)
 
-Gracious God, we entrust ourselves to you. In your Son, you have provided release for the prisoner. Christ has taken my guilt and given me his innocence. I bear responsibility for the death of Christ. His bloodguilt is upon me. But by faith in Christ, his redeeming blood is also upon me. I rest 
+Gracious God, we entrust ourselves to you. In your Son, you have provided release for the prisoner. Christ has taken my guilt and given me his innocence. I bear responsibility for the death of Christ. His bloodguilt is upon me. But by faith in Christ, his redeeming blood is also upon me. I rest with peace in this life and in the life to come upon the flowing blood of Christ. Amen.
 
 ### REFLECTION QUESTIONS
 
