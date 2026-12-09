@@ -255,13 +255,13 @@ Behold the paradox! The innocent one is treated like an outlaw. The sovereign on
 
 ### RESPONSIVE PRAYER (75 words)
 
-Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to stay awake, keep alert, and remain watchful. Bring me frequently to my knees in earnest prayer. Heal my prayerless spirit. Assist me to stand guard with Jesus against the forces in the unseen realm so that I can remain faithful and steadfast in the world that is seen. Thought the hour seems to belong to darkness, give us
+Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to stay awake, keep alert, and remain watchful. Bring me frequently to my knees in earnest prayer. Heal my prayerless spirit. Assist me to stand guard with Jesus against the forces in the unseen realm so that I can remain faithful and steadfast in the world that is seen. Thought the hour seems to belong to darkness, give us hope that light will certainly prevail. At this difficult time, help us not to enter into temptation. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. d
-2. d
-3. d
+1. What do we learn about Jesus and the Christian life from Jesus' time in the Mount of Olives?
+2. Why is prayer such an important part of the believer's life? How does prayer make us vigilant and watchful?
+3. How did Jesus respond to his enemies? Why is this good news? What does this teach us about Jesus purpose in the world?
 
 
 ## Fifth Day of Holy Week (Thursday), III: The Night Council and Peter’s Denial
