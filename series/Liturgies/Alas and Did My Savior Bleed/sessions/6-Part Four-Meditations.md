@@ -293,7 +293,7 @@ innocent
 
 The Innocent One is on trial before the religious leaders. Unwittingly, this late night litigation exposed human depravity even though it attempted to indict the Son of God. Behold the array of religious potentates—high priest, chief priests, elders, and scribes assembled for the trial. The Jewish leaders seek to put the Creator of the world to death. Proud opponents sought for damning testimony against the Righteous One. False accusers claimed sundry crimes against the blameless Lamb of God. Religious eminence defended temple and creed with ignorant allegations against the incarnate God who tabernacled among men. 
 
-When his accusers spoke against the Lord, they condemned thethemselves and preach the gospel to us:  
+When these accusers spoke against the Lord, their own guilt was confirmed. They condemned the Lord but sentenced themselves. They thought him deserving of death, but they were the ones  thethemselves and preach the gospel to us:  
 
 tribunal
 
