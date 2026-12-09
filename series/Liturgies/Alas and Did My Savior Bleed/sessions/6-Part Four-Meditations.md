@@ -380,7 +380,7 @@ shame/ humiliation
 
 But Pilate and the crowd are not finished. The humiliated Son of Man is paraded before the bloodthirsty crowd. He is robed in purple and crowned with thorns. He is wounded from the whip and bruised by human hands. Twice the Roman governor testified to Jesus' innocence. Echoing in a murderous refrain, the crowd still calls for his execution, "Crucify Him! Crucify Him!" And Pilate is still trapped by the fear of men: he dreads the mob majority and he flinches at offending Caesar. In his judgment seat, on the Stone Pavement Gabbatha, Pilate is in a prison of guilt and fear. 
 
-The Jews appeal to the law. Pilate ap
+The Jews appeal to the law. Pilate appeals to his puny position. The crowd appeals to Caesar. None here acknowledge the true Lord and King. He is crowned with thorns but is worthy of diadem of infinite value. He is robed in purple garb, but  of diadems 
 
 
 The crowd 
