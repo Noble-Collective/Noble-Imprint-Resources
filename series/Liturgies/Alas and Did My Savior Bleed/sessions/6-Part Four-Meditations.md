@@ -247,7 +247,7 @@ Jesus went out as usual to the Mount of Olives, and the disciples followed Him. 
 
 olives, trial, pressed
 
-While Jesus prayed, his disciples slept. Squeezed like an olive in a press, Jesus sweat drops of blood as he faced the trial before him. Meanwhile, his disciples slumbered under the weight of heavy eyes and sad news. Wearied, worn, and weakened, Jesus took strength from an angelic messenger. While this heavenly minister encouraged our Lord, the disciples were 
+While Jesus prayed, his disciples slept. Squeezed like an olive in a press, Jesus sweat drops of blood as he faced the trial before him. Meanwhile, his disciples slumbered under the weight of heavy eyes and sad news. Wearied, worn, and weakened, Jesus took strength from an angelic messenger. While this heavenly minister encouraged our Lord, drowsiness and fatigue crippled
 
 temptation
 
