@@ -226,7 +226,7 @@ was not only a betrayer but also a denier. The prophecy Jesus warned his discipl
 
 Peter
 
-Be warned that Judas' woe is 
+Be warned that Judas' woe is not your If you find in yourself a betrayer's heart, repent and take refuge in the broken body of Christ. If you discover that Peter's denying cowardice lives within you, flee and shelter in the shed blood of Christ. If you sense that you scatter
 
 fateful words, "It is one of the Twelve"
 
