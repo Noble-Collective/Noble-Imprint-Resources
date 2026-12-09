@@ -215,7 +215,7 @@ The disciples reclined, a community of companions
 
 Memorial meal
 
-Jesus' betrayer shared a place at the table. A member of Jesus' ministry band, he had long served with this community and previously enjoyed the sweet fellowship of their camaraderie. He had witnessed Christ  Now, he reclined with the other disciples. He dined with them. He ingested He heard the words of He dipped his with his Lord
+Jesus' betrayer shared a place at the table. A member of Jesus' ministry band, he had long served with this community, enjoying the sweet fellowship of their camaraderie. He had witnessed Christ's wonders, heard Christ's teaching, and known Christ's character. Now, he reclined with the other disciples. He dined with them for the sacred Passover meal. He took in Jesus' words as he ingested that eventi He heard the words of He dipped his with his Lord
 
 But his place in history was long ago foretold.
 
