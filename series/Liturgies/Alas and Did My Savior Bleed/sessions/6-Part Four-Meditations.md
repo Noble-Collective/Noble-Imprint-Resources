@@ -321,7 +321,7 @@ Righteous King, your Son stood before the court of men, wrongly accused and hast
 
 << d
 
-The Jews handed Jesus over to a Roman governor. This sequel trial on Friday morning brings Calvary closer. But we linger here to consider important matters of guilt and innocence, judgment and justification, captivity and release, condemnation and liberation. We ask one of life's biggest questions: Who is sitting on the judgment seat? In this scene we see a Roman governor and unwieldy crowd arrest judgment that belongs only to the Most High. Condemning claims are made against Christ while he remain silent yet innocent. His life 
+The Jews handed Jesus over to a Roman governor. This sequel trial on Friday morning brings Calvary closer. But we linger here to consider important matters of guilt and innocence, judgment and justification, captivity and release, condemnation and liberation. With the text, we ask one of life's biggest questions: Who is sitting on the judgment seat? In this scene we see a Roman governor and unwieldy crowd arrest judgment that belongs only to the Most High. Condemning claims are made against Christ while he remain silent yet innocent. His life hangs in the balance. But so does ours. For this trial is a testimony of human guilt and a proclamation of release. Only as we see ourselves among the blameworthy accusers can we see the brilliance of Christ's justifying work. Only as we identify ourselves with the criminality of Barabbas can we 
 
 ### SCRIPTURE READING (360 words)
 
