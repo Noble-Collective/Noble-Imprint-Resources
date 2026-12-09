@@ -227,9 +227,9 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> d
+> During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence. Although He was a Son, He learned obedience from what He suffered. And having been made perfect, He became the source of eternal salvation to all who obey Him.
 
-<< d
+<< Hebrews 5:7–9
 
 > d
 
