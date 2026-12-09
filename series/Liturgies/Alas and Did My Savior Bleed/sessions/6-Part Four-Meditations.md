@@ -252,6 +252,9 @@ temptation
 prayer
 
 Judas kiss
+
+arrest
+
 ### RESPONSIVE PRAYER (75 words)
 
 d
