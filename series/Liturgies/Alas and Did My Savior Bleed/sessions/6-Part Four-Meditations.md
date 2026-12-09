@@ -331,7 +331,7 @@ Meanwhile Jesus stood before the governor, who questioned Him: “Are You the Ki
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-d
+The Jews handed Jesus over to a Roman governor. 
 
 ### RESPONSIVE PRAYER (75 words)
 
