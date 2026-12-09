@@ -281,7 +281,9 @@ d
 
 ### SCRIPTURE READING (360 words)
 
-Now the chief priests and the whole Sanhedrin were seeking testimony against Jesus to put Him to death, but they did not find any. For many bore false witness against Jesus, but their testimony was inconsistent. Then some men stood up and testified falsely against Him: “We heard Him say, ‘I will destroy this man-made temple, and in three days I will build another that is made without hands.’” But even their testimony was inconsistent. So the high priest stood up before them and questioned Jesus, “Have You no answer? What are these men testifying against You?” But Jesus remained silent and made no reply. Again the high priest questioned Him, “Are You the Christ, the Son of the Blessed One?” “I am,” said Jesus, “and you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven.” At this, the high priest tore his clothes and declared, “Why do we need any more witnesses? You have heard the blasphemy. What is your verdict?” And they all condemned Him as deserving of death. Then some of them began to spit on Him. They blindfolded Him, struck Him with their fists, and said to Him, “Prophesy!” And the officers received Him with slaps in His face. While Peter was in the courtyard below, one of the servant girls of the high priest came down and saw him warming himself there. She looked at Peter and said, “You also were with Jesus the Nazarene.” But he denied it. “I do not know or even understand what you are talking about,” he said. Then he went out to the gateway, and the rooster crowed. There the servant girl saw him and again said to those standing nearby, “This man is one of them.” But he denied it again. After a little while, those standing nearby said once more to Peter, “Surely you are one of them, for you too are a Galilean.” But he began to curse and swear, “I do not know this man of whom you speak!” And immediately the rooster crowed a second time. Then Peter remembered the word that Jesus had spoken to him: “Before the rooster crows twice, you will deny Me three times.” And he broke down and wept.
+Now the chief priests and the whole Sanhedrin were seeking testimony against Jesus to put Him to death, but they did not find any. For many bore false witness against Jesus, but their testimony was inconsistent. Then some men stood up and testified falsely against Him: “We heard Him say, ‘I will destroy this man-made temple, and in three days I will build another that is made without hands.’” But even their testimony was inconsistent. So the high priest stood up before them and questioned Jesus, “Have You no answer? What are these men testifying against You?” But Jesus remained silent and made no reply. Again the high priest questioned Him, “Are You the Christ, the Son of the Blessed One?” “I am,” said Jesus, “and you will see the Son of Man sitting at the right hand of Power and coming with the clouds of heaven.” At this, the high priest tore his clothes and declared, “Why do we need any more witnesses? You have heard the blasphemy. What is your verdict?” And they all condemned Him as deserving of death. Then some of them began to spit on Him. They blindfolded Him, struck Him with their fists, and said to Him, “Prophesy!” And the officers received Him with slaps in His face. 
+
+While Peter was in the courtyard below, one of the servant girls of the high priest came down and saw him warming himself there. She looked at Peter and said, “You also were with Jesus the Nazarene.” But he denied it. “I do not know or even understand what you are talking about,” he said. Then he went out to the gateway, and the rooster crowed. There the servant girl saw him and again said to those standing nearby, “This man is one of them.” But he denied it again. After a little while, those standing nearby said once more to Peter, “Surely you are one of them, for you too are a Galilean.” But he began to curse and swear, “I do not know this man of whom you speak!” And immediately the rooster crowed a second time. Then Peter remembered the word that Jesus had spoken to him: “Before the rooster crows twice, you will deny Me three times.” And he broke down and wept.
 
 << Mark 14:55–72
 
@@ -289,10 +291,11 @@ Now the chief priests and the whole Sanhedrin were seeking testimony against Jes
 
 innocent 
 
-His accusers spoke against themselves  
+His accusers spoke against themselves and preach the gospel to us:  
 
 tribunal
 
+He defen
 ### RESPONSIVE PRAYER (75 words)
 
 d
