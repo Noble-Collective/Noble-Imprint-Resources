@@ -277,7 +277,7 @@ Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to
 
 << d
 
-The intensity of Jesus' suffering increases.   I accept my charge as guilty but revel in acquittal
+The intensity of Jesus' suffering increases. The worse of Christ's physical mistreatment has not yet begun, but the emotional and spiritual gravity of this situations grows intense. Christ, the Son of God and Son of Man, is tried by his own creation. Priests and false witnesses rally against him, while Peter remains at a supposed safe distance. The irony is thick, as they wh I accept my charge as guilty but revel in acquittal
 
 ### SCRIPTURE READING (360 words)
 
