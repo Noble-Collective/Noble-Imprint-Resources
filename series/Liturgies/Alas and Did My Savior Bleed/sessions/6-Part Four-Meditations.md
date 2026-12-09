@@ -297,7 +297,7 @@ When these accusers spoke against the Lord, their own guilt was confirmed. They 
 
 But do not rush too quickly from this courtroom. Do not leave its fateful halls without hearing the good news proclaimed. For in the collective ignorance of this unheavenly tribunal, the gospel is preached to us. The eternal Son of God, the promised Christ, has come into the world as a human. The temple of Jesus' body would be torn down with human hands and raised again to new life. The Son of Man would ascend in victory and return in conquering triumph. The jeering words against Christ signal that he is the fulfillment of God's promises to redeem mankind. How can this be: the good news concealed in godless speech? Can we ever unhear these glad tidings? All who are guilty, come to the Christ. He has born reproaches and remained silent. He was reviled and did not insult in return. Our guilt on him in condemning death is our escape from divine punishment.
 
-But at a distance is Peter, the Lord's leading disciple. Why is he so far away? Although he was unsheathing sword in the garden, he now stands timidly at a distance. sleep in the garden, He remains in the courtyard while the trial unfolds. 
+But at a distance is Peter, the Lord's leading disciple. Why is he so far away? Although he was unsheathing sword in the garden, he now stands timidly at a distance. He remains in the courtyard while the trial unfolds. He, too, is on trial, but his interrogators are a servant girl and simple bystanders. No high priest is needed to unman this  rooster
 
 preaches the gospel us.  these false accusers thethemselves and preach the gospel to us:  
 
