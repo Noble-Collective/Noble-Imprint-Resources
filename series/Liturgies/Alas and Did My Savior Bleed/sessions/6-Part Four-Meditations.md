@@ -235,7 +235,7 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 
 << d
 
-After drinking a covenant cup at the Passover meal, Jesus prepared himself to drink the cup of bitter suffering and sacrificial death. The intimate upper room fellowship 
+After drinking a covenant cup at the Passover meal, Jesus prepared himself to drink the cup of bitter suffering and sacrificial death. The intimate upper room fellowship turned into a lonely late night vigil on the Mount of Olives. Jesus was going into battle, but not armed with worldly weapon or earthly munition. He  
 
 ### SCRIPTURE READING (360 words)
 
