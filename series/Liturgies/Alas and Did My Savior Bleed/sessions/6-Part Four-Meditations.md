@@ -226,7 +226,7 @@ was not only a betrayer but also a denier. The prophecy Jesus warned his discipl
 
 Peter
 
-Heed Judas' woe as your grave warning. Confess Peter's infidelity as you If you find in yourself a betrayer's heart, repent and take refuge in the broken body of Christ. If you discover that Peter's denying cowardice lives within you, flee and shelter in the shed blood of Christ. If you sense you scatter
+Heed Judas' woe as your grave warning. Receive Peter's rebuke as your own chastisement. Take in the prophetic word, and notice your tendency to scatter, flee, and  as your own If you find in yourself a betrayer's heart, repent and take refuge in the broken body of Christ. If you discover that Peter's denying cowardice lives within you, flee and shelter in the shed blood of Christ. If you sense you scatter
 
 fateful words, "It is one of the Twelve"
 
