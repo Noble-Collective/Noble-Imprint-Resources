@@ -209,20 +209,11 @@ The preparations were made. In a large upper room, the disciples and the Lord ga
 
 It was a meal within a meal—a sacred feast about a sacrifice offered for sin. While Jesus played the host, he was offering himself up as the meal. Jesus blessed and broke the bread and gave it to his disciples. After not many hours, Jesus' own body would be broken by flogging and crucifixion. In thanksgiving, Jesus shared a cup with his beloved community. In short order, Jesus would pour out his blood for the forgiveness of sin—nailed hands, nailed feet, and pierced side. On that night, Jesus declared himself the meal that would nourish sinful mankind. He is the feast which heals the sin-sick soul, the spiritual food to remedy fallen humanity, and banquet that reconciles God and men.
 
-and sustain meal that nouriNails piercing hands his disciples that his body m It was the nourish all repentant mankind. was 
-
 But Jesus' betrayer shared a place at the table. A member of Jesus' own ministry band, Judas had long served with this community, enjoying the sweet fellowship of their camaraderie. He had witnessed Christ's wonders, heard Christ's teaching, and known Christ's character. Now, he reclined with the other disciples. He dined with them for the sacred Passover meal. He took in Jesus' words as he ingested that evening's fare. His hand shared a bowl with his Lord. But the intimate gathering of holy significance was fraught with treachery. The betrayer of the Lord feasted at this communion feast with conspiracy in his heart. Judas had a place etched in history long before he occupied a place at this table. It was long ago foretold, but was unfolding before the eyes of the disciples on that fateful Thursday night.
 
-Surrounding Jesus' covenant words are words of warning: prophesy and prediction to admonish our own hearts. The betrayer was one of the Twelve. Treachery would come from within. But he was not the only one. Jesus predicted the scattering of the sheep and the threefold denial of Peter. All would fall away and Peter's thrice disavowal of his Master 
-
-was not only a betrayer but also a denier. The prophecy Jesus warned his disciples that the sheep would scatter And Judas had earlierJesus' fateful 
-
-Peter
+Surrounding Jesus' covenant words are words of warning: prophesy and prediction to admonish our own hearts. The betrayer was one of the Twelve. Treachery would come from within. But he was not the only one. Jesus predicted the scattering of the sheep and the threefold denial of Peter. All the disciples would fall away, abandoning Jesus in his greatest moment of trial and tribulation. Peter's thrice disavowal of his Master would echo louder than the rooster's twice crow of the morning call.
 
 Heed Judas' woe as your grave warning. Receive Peter's rebuke as your own chastisement. Take in the prophetic word, and notice your tendency to scatter, flee, and deny the Lord. But do not let these warnings and woes write the end of your story. If you find in yourself a betrayer's heart, repent and take refuge in the broken body of Christ. If you discover that Peter's denying cowardice lives within you, flee to Jesus and take shelter in his shed blood. If you sense yourself scattering from the Lord, come and take rest in safety of his new covenant. If you recognize your guilt before God as great, believe and entrust yourself to the Shepherd struck for the salvation of the lost. 
-
-fateful words, "It is one of the Twelve"
-
 
 ### RESPONSIVE PRAYER (75 words)
 
