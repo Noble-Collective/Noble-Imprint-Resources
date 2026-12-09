@@ -321,7 +321,7 @@ Righteous King, your Son stood before the court of men, wrongly accused and hast
 
 << d
 
-The Jews handed Jesus over to a Roman governor. Pilate 
+The Jews handed Jesus over to a Roman governor. This sequel trial on Friday morning  
 
 ### SCRIPTURE READING (360 words)
 
@@ -337,21 +337,8 @@ Do you see the irony! Do not miss the peculiarity! The governor of Roman was jud
 
 But what takes place but a complete reversal. The innocent is condemned and the criminal is set free. The righteous is sentenced to death and the guilty is given new life. The falsely accused is handed over and the deserving prisoner is set free. Such a tragedy, but such a sweet exchange! Such an injustice by sinful men, but such a means to satisfy the holy justice of God! Such an incrimination of human guilt, but such a pardon of criminal and debtor! See behind the curtain at what is really taking place. While men sport as judge and jury, God is exacting his fury and wrath on the his own and only Son. In love, he is satisfying his justice on his innocent Son so he can mercifully acquit human sinners. Jesus is our scapegoat. His condemnation is our release. His crucifixion is our liberation. His judgment is our justification.
 
-But don't leave too quickly to Calvary's hill. Remain near this Roman judgment seat to see God's own verdict. See where the guilt lies. Discover where the blame is duly place. Pilate washes his hands, seeking to vindicate himself. But this water cannot cleanse a depraved life and a guilty conscience. Pilate asserts his own innocence, but his guilt and complicity remain with him. He tries to transfer the guilt to the crowd. They accept his offer, only so they may do violence to the Christ. They admit responsibility, and they speak for all humanity, "His blood be on us and on our children!" The particular guilt of that crowd is the shared guilt of all humanity. Our sin has led Christ to be crucified. But let these words resonate in your ears and become planted in your souls. Christ's blood on us is healing remedy for our 
+But don't leave too quickly to Calvary's hill. Remain near this Roman judgment seat to see God's own verdict. See where the guilt lies. Discover where the blame is duly place. Pilate washes his hands, seeking to vindicate himself. But this water cannot cleanse a depraved life and a guilty conscience. Pilate asserts his own innocence, but his guilt and complicity remain with him. He tries to transfer the guilt to the crowd. They accept his offer, only so they may do violence to the Christ. They admit responsibility, and they speak for all humanity, "His blood be on us and on our children!" The particular guilt of that crowd is the shared guilt of all humanity. Our sin has led Christ to be crucified. But let these words resonate in your ears and become planted in your souls. Christ's blood on us is healing remedy for our most grievous guilt. Only when Christ's blood is applied to us can we find escape, release, and pardon.
 
-
-culpable
-
-They call for Christ's crucifixion. 
-
-charges
-
-
-king 
-
-release, barabbas
-
-washes hands, blood, guilt
 ### RESPONSIVE PRAYER (75 words)
 
 d
