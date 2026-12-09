@@ -223,7 +223,7 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 
 ## Fifth Day of Holy Week (Thursday), II: Gethsemane and the Arrest
 
-**d**
+**That You Will Not Enter Temptation**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
