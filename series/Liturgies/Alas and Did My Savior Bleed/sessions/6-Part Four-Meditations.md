@@ -277,7 +277,7 @@ Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to
 
 << d
 
-d
+His  I accept my charge as guilty but revel in acquittal
 
 ### SCRIPTURE READING (360 words)
 
@@ -299,13 +299,13 @@ But do not rush too quickly from this courtroom. Do not leave its fateful halls 
 
 ### RESPONSIVE PRAYER (75 words)
 
-Righteous King, your Son stood before the court of men, wrongly accused and hastily judged. I will stand before the court of heaven and be declared guilty. But there is an Advocate, Jesus, the Son of God and Son of Man. I take cover in his righteousness and find shelter in his innocence. His undeserved punishment is my pardon from divine wrath. Forgive me, O God, be
+Righteous King, your Son stood before the court of men, wrongly accused and hastily judged. I will stand before the court of heaven and be declared guilty. But there is an Advocate, Jesus, the Son of God and Son of Man. I take cover in his righteousness and find shelter in his innocence. His undeserved punishment is my pardon from divine wrath. Forgive me, O God, because of the merit and worthiness of your Son. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. d
-2. d
-3. d
+1. What took place in the trial against Jesus? How did this trial actual expose the guilt of his accusers and mankind?
+2. How did this courtroom scene reveal the good news of the gospel?
+3. What did Jesus accomplish for us by enduring the suffering of his trial?
 
 
 ## Sixth Day of Holy Week (Friday), I: The Trials
