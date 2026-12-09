@@ -245,10 +245,13 @@ Jesus went out as usual to the Mount of Olives, and the disciples followed Him. 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-olives, trial, press
+olives, trial, pressed
+
+temptation
 
 prayer
 
+Judas kiss
 ### RESPONSIVE PRAYER (75 words)
 
 d
