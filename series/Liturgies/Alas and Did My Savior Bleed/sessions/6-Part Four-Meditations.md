@@ -331,7 +331,7 @@ Meanwhile Jesus stood before the governor, who questioned Him: “Are You the Ki
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-
+Jesus' night trial before the religious leaders transitions to his hearing before worldly audience.  
 
 charges
 
