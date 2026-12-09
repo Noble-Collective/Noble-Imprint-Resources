@@ -293,7 +293,7 @@ innocent
 
 The Innocent One is on trial before the religious leaders. Unwittingly, this late night litigation exposed human depravity even though it attempted to indict the Son of God. Behold the array of religious potentates—high priest, chief priests, elders, and scribes assembled for the trial. The Jewish leaders seek to put the Creator of the world to death. Proud opponents sought for damning testimony against the Righteous One. False accusers claimed sundry crimes against the blameless Lamb of God. Religious eminence defended temple and creed with ignorant allegations against the incarnate God who tabernacled among men. 
 
-When these accusers spoke against the Lord, their own guilt was confirmed. They condemned the Lord but sentenced themselves. They thought him deserving to die, but they were the ones whose sin had earned the wages of death. Their testimony against Christ was self-condemning. O ignorant claims! O misguided words! O unrighteous reproaches! How can one complain of blasphemy from God in the flesh? 
+When these accusers spoke against the Lord, their own guilt was confirmed. They condemned the Lord but sentenced themselves. They thought him deserving to die, but they were the ones whose sin had earned the wages of death. Their testimony against Christ was self-condemning. It was a parable of our own guilt. O ignorant claims! O misguided words! O unrighteous reproaches! How can one misunderstand that his body is the true temple? How could one not hear his silent pause as full vindication? How could one not rejoice at Jesus' affirmation that he is the Son of Man? How can one complain of blasphemy from God in the flesh? 
 
 thethemselves and preach the gospel to us:  
 
