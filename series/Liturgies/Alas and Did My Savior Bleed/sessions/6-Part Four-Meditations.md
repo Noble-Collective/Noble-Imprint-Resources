@@ -219,9 +219,14 @@ The preparations are made. Passover had arrived. The The memorial feast celebrat
 
 Jesus' betrayer shared a place at the table. A member of Jesus' own ministry band, Judas had long served with this community, enjoying the sweet fellowship of their camaraderie. He had witnessed Christ's wonders, heard Christ's teaching, and known Christ's character. Now, he reclined with the other disciples. He dined with them for the sacred Passover meal. He took in Jesus' words as he ingested that evening's fare. His hand shared a bowl with his Lord. But the intimate gathering of holy significance was fraught with treachery. The betrayer of the Lord feasted at this communion feast with conspiracy in his heart. Judas had a place etched in history long before he occupied a place at this table. It was long ago foretold, but was unfolding before the eyes of the disciples on that fateful Thursday night.
 
-There was not only a betrayer but also a denier. The prophecy Jesus warned his disciples that the sheep would scatter And Judas had earlierJesus' fateful 
+But at that feast of love and 
+
+
+was not only a betrayer but also a denier. The prophecy Jesus warned his disciples that the sheep would scatter And Judas had earlierJesus' fateful 
 
 Peter
+
+Be warned that Judas' woe is 
 
 fateful words, "It is one of the Twelve"
 
