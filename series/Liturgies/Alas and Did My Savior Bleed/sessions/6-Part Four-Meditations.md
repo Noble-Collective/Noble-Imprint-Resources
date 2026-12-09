@@ -207,7 +207,7 @@ When evening came, Jesus arrived with the Twelve. And while they were reclining 
 
 The preparations were made. In a large upper room, the disciples and the Lord gathered for a final meal. Passover was at hand—the memorial feast celebrating God mercifully rescuing his enslaved people from Egyptian bondage. But another meal was taking place in that upper guest room. In the holy city, the Passover lamb was ready for offering. In the upper room was the Lamb who takes away the sins of the world. Among the Jews, the Passover sacrifice would give way to the Feast of Unleavened. With his disciples, Jesus broke bread to symbolize his broken body as the only healing for sinful mankind. Scattered throughout holy Jerusalem, Israel remembered God's faithful covenant promises across the generations. During this feast of love and communion, Jesus and his followers drank from a common cup, inaugurating a new covenant through his poured out blood.
 
-It was a meal within a meal—a sacred feast about a sacrifice offered for sin. While Jesus played the host, he was offering himself up as the meal. Jesus blessed and broke the bread and gave it to his disciples. After not many hours, Jesus' own body would be broken by flogging and crucifixion. In thanksgiving, Jesus shared a cup with his beloved community. In short order, Jesus would pour out his blood for the forgiveness of sin—nailed hands, nailed feet, and pierced side. On that night, Jesus declared himself the meal that would nourish sinful mankind. He is the feast which heals the sin-sick soul, the the banquet that reconciles God and men.
+It was a meal within a meal—a sacred feast about a sacrifice offered for sin. While Jesus played the host, he was offering himself up as the meal. Jesus blessed and broke the bread and gave it to his disciples. After not many hours, Jesus' own body would be broken by flogging and crucifixion. In thanksgiving, Jesus shared a cup with his beloved community. In short order, Jesus would pour out his blood for the forgiveness of sin—nailed hands, nailed feet, and pierced side. On that night, Jesus declared himself the meal that would nourish sinful mankind. He is the feast which heals the sin-sick soul, the spiritual food to remedy fallen humanity, and banquet that reconciles God and men.
 
 and sustain meal that nouriNails piercing hands his disciples that his body m It was the nourish all repentant mankind. was 
 
@@ -223,16 +223,6 @@ Heed Judas' woe as your grave warning. Receive Peter's rebuke as your own chasti
 
 fateful words, "It is one of the Twelve"
 
-betrayal, denial
-Passover, lamb, sacrifice
-
-prepare, borrowed room, 
-
-reclining, eating
-
-The disciples reclined, a community of companions 
-
-Memorial meal Broken bread and 
 
 ### RESPONSIVE PRAYER (75 words)
 
