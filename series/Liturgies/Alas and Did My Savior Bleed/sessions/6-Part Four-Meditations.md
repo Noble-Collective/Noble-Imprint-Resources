@@ -374,9 +374,11 @@ Then Pilate took Jesus and had Him flogged. The soldiers twisted together a crow
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
+The heavenly King undergoes extreme humiliation at the hands of sinful men. flogged 
+
+
 soldiers
 Pilate; no basis
-
 flogged, slapped, mocked (hail)
 
 crown of thorns, purple robe
