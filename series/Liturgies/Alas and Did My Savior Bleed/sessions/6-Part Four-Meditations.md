@@ -548,13 +548,7 @@ Early on the first day of the week, while it was still dark, Mary Magdalene went
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
+At the first break of day
 
 ### RESPONSIVE PRAYER (75 words)
 
