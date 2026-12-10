@@ -419,7 +419,7 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-See Simon carrying the cross for our Lord. He embraces the self-denying way, taking up the cross as a follower of the way. 
+See Simon carrying the cross for our Lord. He embraces the self-denying way, taking up the cross like a follower of the way. 
 soldiers divide clothes
 passersby
 Jewish leaders
