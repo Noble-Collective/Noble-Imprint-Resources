@@ -590,7 +590,7 @@ That same day two of them were going to a village called Emmaus, about seven mil
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-After the events of the glorious resurrection morning, Jesus walks along the Emmaus road with two unassuming disciples. The sojourn is stunning as it is instructive. Spectacular resurrection tread on ordinary roads. Risen Christ speaks with common disciples. Extraordinary  familiar Emmaus 
+After the events of the glorious resurrection morning, Jesus walks along the Emmaus road with two unassuming disciples. The sojourn is stunning as it is instructive. Spectacular resurrection tread on ordinary roads. Risen Christ speaks with common disciples. Extraordinary victor over death strode to familiar Emmaus. The  The heavenly and glorious Son of God has been brought back to life to encounter humans in their ordinary life
 
 
 
