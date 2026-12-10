@@ -600,7 +600,7 @@ Hear the gospel spoken by these traveling disciples. Listen to them recount the 
 
 But the disciples cannot see who is with them. When John looked inside the empty tomb, he saw and believed. Now, the eyes of these preoccupied disciples keep them from recognizing Christ before them. They are foolish ones slow to believe what the prophets had already spoken. Their eyes cannot make up for what they lack in their hearts. They speak to Jesus but do not really see who he is. Just like the disciples who first visited the tomb, "they did not see him." Their hearts are slow. Their spiritual faculties are dull. Their accurate knowledge of the recent events has not yet matured into faith in the Christ event.
 
-The disciples and Jesus reach the end of the road. The seven-mile journey from Jerusalem to Emmaus
+The disciples and Jesus reach the end of the road. The seven-mile journey from Jerusalem to Emmaus expires, but the disciples want Jesus to remain with them. 
 
 ### RESPONSIVE PRAYER (75 words)
 
