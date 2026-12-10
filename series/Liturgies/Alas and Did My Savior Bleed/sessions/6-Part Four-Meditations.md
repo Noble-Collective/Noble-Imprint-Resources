@@ -496,7 +496,7 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 
 << Author, _Book Title_
 
-[no more than 250 words]
+On this Sunday morning, the light breaks through the dark night of Friday's crucifixion. On this blessed morning, the silence of Saturday is awoken by the quaking by the empty tomb. 
 
 ### SCRIPTURE READING (360 words)
 
