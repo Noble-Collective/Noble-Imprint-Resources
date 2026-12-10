@@ -506,7 +506,7 @@ After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The pains of Friday and the tomb of Saturday are past. Now it is Sunday, the first day of the week. It is a bright new morning! It is a brand new day! A new creation has come. The world is being remade. Grave is defeated. Satan is conquered. Sin is overcome. Christ has risen from the dead! Follow the two Marys as they go to the tomb. Feel the earthquake as it pulses the ground! God has shook the world's foundations with an unexpected triumph. See the amazing sight of the stone rolled away! God has rendered the grip of death powerless. Speak to the angel, brilliant and white!  of this world with a 
+The pains of Friday and the tomb of Saturday are past. Now it is Sunday, the first day of the week. It is a bright new morning! It is a brand new day! A new creation has come. The world is being remade. Grave is defeated. Satan is conquered. Sin is overcome. Christ has risen from the dead! Follow the two Marys as they go to the tomb. Feel the earthquake as it pulses the ground! God has shook the world's foundations with an unexpected triumph. See the amazing sight of the stone rolled away! God has rendered the grip of death powerless. Observe the trembling soldiers who are deathly afraid of the angel who brought news of life from the dead. Speak to this angel, brilliant and white! Take in the message of comfort and peace   of this world with a 
 
 earthquake
 stone
