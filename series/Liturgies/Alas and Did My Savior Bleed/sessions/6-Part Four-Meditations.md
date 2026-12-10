@@ -634,6 +634,8 @@ While they were describing these events, Jesus Himself stood among them and said
 
 Back in Jerusalem
 
+peace, frightened, startled trouble
+
 ### RESPONSIVE PRAYER (75 words)
 
 [no more than 75 words]
