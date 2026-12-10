@@ -558,7 +558,7 @@ Mary cannot quite see who is directly in front of her. Her vision is obscured by
 
 ### RESPONSIVE PRAYER (75 words)
 
-Give me faith to 
+Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe with a childlike faith. Comfort my weeping and wipe away my tears of this long, dark night. Let the dawn of resurrection hope break into this sinful world. Roll away the stone of my hardened heart so I can rest in  my stony heart. Roll away thive me faith to believe like
 
 ### REFLECTION QUESTIONS
 
