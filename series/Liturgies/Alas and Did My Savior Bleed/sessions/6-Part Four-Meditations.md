@@ -538,7 +538,7 @@ Resurrected Christ, we cling to you as our only hope. We worship you as the exal
 
 << Author, _Book Title_
 
-Weeping Mary is turned into a gospel witness. Beloved John is
+Beloved John becomes an paradigm of our Christian faith. Peter of belief. earnest faith. 
 
 ### SCRIPTURE READING (360 words)
 
