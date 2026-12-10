@@ -420,12 +420,15 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
 
+
 Golgotha/skull
 hours
 drinks
 words
 
-The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. 
+juvenile humanity flaunts its
+
+The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. He is crucified—nailed to the cross. Hands and feet pierced on the cursed tree, he brings the blessing of salvation to mankind. 
 
 The soldiers divide clothes
 passersby
