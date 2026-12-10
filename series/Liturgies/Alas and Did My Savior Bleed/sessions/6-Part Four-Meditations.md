@@ -506,13 +506,11 @@ After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-[no more than 160 words]
+a new week 
 
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
+earthquake
+stone
+angel
 
 ### RESPONSIVE PRAYER (75 words)
 
