@@ -538,7 +538,7 @@ Resurrected Christ, we cling to you as our only hope. We worship you as the exal
 
 << Author, _Book Title_
 
-Easter morning claims credibility and summons faith. On resurrection morning, it was still dark, the night trying to clutch the earth. But darkness will not prevail. Resurrection is triumph over death and becomes light to believing eyes. Resurrection is a lens by which we   on to its  was still dark Beloved John becomes a paradigm of Christian belief. Earnest Peter endures as an example of sincere faith. Weeping Mary is turned into a gospel witness.
+Easter morning claims credibility and summons faith. On resurrection morning, it was still dark, the night feverishly trying to clutch the earth. But darkness will not prevail. Resurrection is triumph over death and light to believing eyes. At the empty tomb sight gives birth to faith, grief to Resurrection is a lens by which we understand the Scripture. Resurrection is a balm to the wipe away tears that obscure our vision.    on to its  was still dark Beloved John becomes a paradigm of Christian belief. Earnest Peter endures as an example of sincere faith. Weeping Mary is turned into a gospel witness.
 
 ### SCRIPTURE READING (360 words)
 
