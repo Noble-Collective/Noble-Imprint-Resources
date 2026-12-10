@@ -440,9 +440,6 @@ Merciful Savior, thank you for the cross. My guilt makes me deserving of condemn
 3. How did Jesus' crucifixion fulfill God's word? What promises were being fulfilled on the cross?
 
 
-
-
-
 ## Seventh Day of Holy Week (Saturday)
 
 **High Sabbath**
