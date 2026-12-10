@@ -425,7 +425,7 @@ Jewish leaders
 robbers
 centurion
 
-Notice the beginning and the end—two acts that call us to faith. See Simon carrying the cross for our Lord. On his way from the country, he enters the road with Christ—a course of suffering, a path of crucifixion, a way to salvation. Along with Jesus, Simon embraces the self-denying way, taking up the cross as would a follower of the way. Then hear the testimony of the centurion. He witnessed the Lord's death and now Jesus' last breath has expired. In contrast to the derision from the crowd, the taunts of Jewish leaders, and the ridicule from the the rest, he offers a true confession of our Lord, "Truly this man was the Son of God!"
+Notice the beginning and the end—two acts that call us to faith. See Simon carrying the cross for our Lord. On his way from the country, he enters the road with Christ—a course of suffering, a path of crucifixion, a way to salvation. Along with Jesus, Simon embraces the self-denying way, taking up the cross as would a follower of the way. Then hear the testimony of the centurion. This Roman soldier had come to learn the true identity of the man on the cross. He witnessed the Lord's death and now Jesus' last breath has expired. In contrast to the derision from the crowd, the taunts of Jewish leaders, and the ridicule from the robbers, he offers a true confession of our Lord, "Truly this man was the Son of God!"
 
 
 
