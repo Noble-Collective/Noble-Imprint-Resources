@@ -511,6 +511,7 @@ a new week
 earthquake
 stone
 angel
+empty tomb
 
 ### RESPONSIVE PRAYER (75 words)
 
