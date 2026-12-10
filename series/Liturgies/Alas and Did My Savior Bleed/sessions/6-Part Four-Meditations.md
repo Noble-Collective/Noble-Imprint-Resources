@@ -431,13 +431,13 @@ Notice the beginning and the end—two acts that call us to faith. See Simon car
 
 ### RESPONSIVE PRAYER (75 words)
 
-d
+Merciful Savior, thank you for the cross. My guilt makes me deserve 
 
 ### REFLECTION QUESTIONS
 
-1. What did Jesus endure on the cross? How did he endure these things as our substitute and
-2. d
-3. d
+1. What did Jesus endure on the cross? How did he endure these things as our substitute and sacrifice?
+2. What did people say of Jesus as he hung on the cross? What false things were said? What true things were said? 
+3. How did Jesus' crucifixion fulfill God's word? What promises were being fulfilled on the cross?
 
 
 
