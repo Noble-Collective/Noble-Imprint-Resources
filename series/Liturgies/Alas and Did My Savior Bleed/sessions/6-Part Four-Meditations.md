@@ -572,9 +572,9 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> Scripture epigraph
+> At first His disciples did not understand these things, but after Jesus was glorified they remembered what had been done to Him, and they realized that these very things had also been written about Him.
 
-<< Book 0:0
+<< John 12:16
 
 > Historic quote
 
