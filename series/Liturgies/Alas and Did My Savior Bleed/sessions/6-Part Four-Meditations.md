@@ -548,7 +548,7 @@ Early on the first day of the week, while it was still dark, Mary Magdalene went
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Here comes Mary running to Pet
+Here comes Mary running to Peter and John. She has seen the rolled stone and brings tidings of an empty tomb.
 
 The disciple Jesus loved is first to arrive at the tomb. The lead disciples who d
 
