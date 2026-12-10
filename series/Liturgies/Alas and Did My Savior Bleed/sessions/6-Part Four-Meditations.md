@@ -431,7 +431,7 @@ Notice the beginning and the end—two acts that call us to faith. See Simon car
 
 ### RESPONSIVE PRAYER (75 words)
 
-Merciful Savior, thank you for the cross. My guilt makes me deserve 
+Merciful Savior, thank you for the cross. My guilt makes me deserving of condemnation. Yet in your grace you placed the crushing weight of divine wrath on your Son. He became curse and sin for me, although he is righteous and holy. I cling to the cross as my life. I trust in the cross for my salvation. I surrender my life my crucified Lord. Like Simon, I take up the cross to follow Christ. Like the centurion, I confess Christ as the Son of God. Help me to walk the narrow road to life. Amen.
 
 ### REFLECTION QUESTIONS
 
