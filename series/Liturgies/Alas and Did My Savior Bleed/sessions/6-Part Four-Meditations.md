@@ -568,7 +568,7 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 
 ## Third Day of Resurrection Week (Emmaus)
 
-**Then Their Eyes Were Openend**
+**Then Their Eyes Were Opened**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -580,7 +580,7 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 
 <<Ephrem, _Nativity Hymn IV_ 
 
-The singular event of Christ's resurrection defines human history and reshapes the world. He burst the bonds of death and renews broken lives. Grave seemed to devour the Son of God, but Jesus had swallowed death to its demise. In Christ, tragedy need no longer define our reality. Christ's victory over the death is our triumph. On the road to Emmaus, two disciples learned what it means to really see Christ through his resurrection glory. They viewed the recent events of Christ's suffering and death with sadness and disappointment. But, when they gained the eyes of faith, the saw the hope of Israel fulfilled and the promises of God come to fruition. They encountered the risen Jesus as a companion for life's journey. They discovered the glorious resurrection makes its way into our ordinary lives. Journey on the path to Emmaus. Listen in to the hope-filled gospel. Interpret the happenings of that fateful week as promised events that must take place. Divine necessity had predetermined Christ's suffering and glory, making his resurrection power and risen presence a daily companion for all who believe.
+The singular event of Christ's resurrection defines human history and reshapes the world. He burst the bonds of death and renews broken lives. Grave seemed to devour the Son of God, but Jesus had swallowed death to its demise. In Christ, tragedy need no longer define our reality. Christ's victory over the death is our triumph. On the road to Emmaus, two disciples learned what it means to really see Christ through his resurrection glory. They viewed the recent events of Christ's suffering and death with sadness and disappointment. But, when they gained the eyes of faith, the saw the hope of Israel fulfilled and the promises of God come to fruition. They encountered the risen Jesus as a companion for life's journey. They discovered the glorious resurrection makes its way into our ordinary lives. Journey on the path to Emmaus. Listen in as they discuss the hope-filled gospel. Interpret the happenings of that fateful week as promised events that must take place. Divine necessity had predetermined Christ's suffering and glory, making his resurrection power and risen presence a daily companion for all who believe. Dine in the village with welcoming hosts. But become a guest in your own real and let Christ be a host to you, welcoming you to feast on himself.
 
 ### SCRIPTURE READING (360 words)
 
