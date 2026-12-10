@@ -419,7 +419,7 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-On Calvary's hill Christ won salvation for mankind. See each event unfold. Hear each word spoken. Take in the scene—it is your salvation being accomplished this day. He was led to the hill of crucifixion and nailed to the cross. The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him. The world was against the Son of God. Had they known the truth their words would be confessions rather than jeers, for he came that the temple of his body woudl be destroye and be raised again to new life in three days.  and rebuild the temple
+On Calvary's hill Christ won salvation for mankind. See each event unfold. Hear each word spoken. Take in the scene—it is your salvation being accomplished this day. He was led to the hill of crucifixion and nailed to the cross. The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him. The world was against the Son of God. Had they known the truth their words would be confessions rather than jeers, for he came that the temple of his body would be destroyed so he could be raised again to new life in three days. Mankind gave their speech, "Come down from the cross." This they said in  th threefold the 
 
 save yourself
 
