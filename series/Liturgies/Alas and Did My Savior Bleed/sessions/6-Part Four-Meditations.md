@@ -419,7 +419,8 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-d
+Simon carrying cross
+soldiers divide clothes
 
 ### RESPONSIVE PRAYER (75 words)
 
