@@ -409,7 +409,7 @@ Glorious God, I live under the weighty cloud of disgrace and shame. I daily face
 
 << d
 
-Jesus' march to the cross maps the disciple's path. His summit of Golgotha marks the necessity of his death for sin. Being lifted high on the cross, Jesus endured curse
+This day of crucifixion is the crux of our faith—the death of a perfect substitute to save sinful mankind. Jesus' march to the cross maps the disciple's path. His summit of Golgotha marks the necessity of his death for sin. Being lifted high on the cross, Jesus endured curse and divine wrath. His abusers and revilers taunted him as weak, but it was through his self-denying weakness and self-emptying sacrifice that we would powerfully defeat sin and grave. 
 wrath
 
 ### SCRIPTURE READING (360 words)
