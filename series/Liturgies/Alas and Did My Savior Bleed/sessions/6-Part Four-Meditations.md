@@ -439,10 +439,6 @@ Gracious God, thank you for the cross. My guilt makes me deserving of condemnati
 2. What did people say of Jesus as he hung on the cross? What false things were said? What true things were said? 
 3. How did Jesus' crucifixion fulfill God's word? What promises were being fulfilled on the cross?
 
-
-
-
-
 ## Seventh Day of Holy Week (Saturday)
 
 **High Sabbath**
