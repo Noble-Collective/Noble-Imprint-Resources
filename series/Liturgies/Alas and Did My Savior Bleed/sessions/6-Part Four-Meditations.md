@@ -419,15 +419,15 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Keep the hours. See the day unfold. The time of salvation is at hand. In the third hour of the morning, the Christ was crucified—nailed to a Roman cross as a criminal. The innocent one took our sin upon himself. He suffered. He bled. He endured. At midday, at the sixth hour, darkness came upon the land. Creation itself was grieving the death of its Creator. Night overshadowed the afternoon light. Sin has reached its dastardly depths with the death of the incarnate God. In the ninth hour of the day, Christ died, breathing his last breath. 
+Keep the hours. See the day unfold. The time of salvation is at hand. In the third hour of the morning, the Christ was crucified—nailed to a Roman cross as a criminal. The innocent one took our sin upon himself. He suffered. He bled. He endured. At midday, at the sixth hour, darkness came upon the land. Creation itself was grieving the death of its Creator. Night overshadowed the afternoon light. The wages of sin is death and God has provided his own substitute in his Son. Sin has reached its dastardly depths with the death of the incarnate God. In the ninth hour of the day, Christ died, breathing his last breath. His final breath expiring was accomplishing life eternal for all who believe in the crucified One. 
 
-hours
+
 drinks
 words
 
 juvenile humanity flaunts its
 
-These hoThe soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him.  
+On Calvary's hill the Christ won salvation for mankind. See each event unfold. Hear each word spoken. The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him.  
 
 The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. He is crucified—nailed to the cross. This sorrowful reality is our jubilee. This tragic event is our rescue and liberation. With hands and feet pierced on the cursed tree, the dying Christ brings the blessing of salvation to mankind. What priests and scribes said in mockery would prove to be true, "He saved others." The indicting placard above his head and the condemning words of the Jewish leaders both profess truth of Jesus: "The King of the Jews" and "the Christ, the King of Israel." The charge that he could not save himself is only true in that Christ could not save himself if he wanted to save sinners. The Son of God had all power to vanquish his enemies and cripple his executors, but he willingly submitted to this painful execution. Nails did not hold him on the cross. Centurions did not force him on the tree. Divine justice and inestimable love constrained Christ, by merciful choice, to stay on the tree.
 
