@@ -397,7 +397,7 @@ Glorious God, I live under the weighty cloud of disgrace and shame. I daily face
 
 ## Sixth Day of Holy Week (Friday), III: The Crucifixion and Death
 
-**d**
+**He Breathed His Last**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -409,7 +409,8 @@ Glorious God, I live under the weighty cloud of disgrace and shame. I daily face
 
 << d
 
-d
+Jesus' march to the cross maps the disciple's path. His summit of Golgotha marks the necessity of his death for sin. Being lifted high on the cross, Jesus endured curse
+wrath
 
 ### SCRIPTURE READING (360 words)
 
@@ -419,8 +420,7 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-On Calvary's hill Christ won salvation for mankind. See each event unfold. Hear each word spoken. Take in the scene—it is your salvation being accomplished this day. He was led to the hill of crucifixion and nailed to the cross. The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him. The world was against the Son of God. They first offered him wine and myrrh, but Jesus needed not human tinctures. At the end, they offered him sour wine, but Jesus' had already drank the bitter cup of his suffering for our sin. No human elixir could take away the suffering for human sin. Jesus himself was the holy tonicJesus felt the full crushing weight of our misery. 
-
+On Calvary's hill Christ won salvation for mankind. See each event unfold. Hear each word spoken. Take in the scene—it is your salvation being accomplished this day. He was led to the hill of crucifixion and nailed to the cross. The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him. The world was against the Son of God. They first offered him wine and myrrh, but Jesus needed not human tinctures. At the end, they offered him sour wine, but Jesus' had already drank the bitter cup of his suffering for our sin. No human elixir could take away the suffering for human sin. Jesus himself was the holy tonic to remedy human misery.
 
 Had they known the truth their words would be confessions rather than jeers, for he came that the temple of his body would be destroyed so he could be raised again to new life in three days. Mankind gave their speech, "Come down from the cross." This they said in derision and pride. Had they known Christ's love for them, they would known the love of God that held him on that tree. But then Jesus speaks. He takes up the psalmists words spoken about him, "My God, My God, why have You forsaken Me?" The Son of God forsaken so sinners can be reconciled to God. The Son of Man rejected so humans can find favor with God.
 
