@@ -510,7 +510,7 @@ The pains of Friday and the tomb of Saturday are past. Now it is Sunday, the fir
 
 Why are you so surprised? It has happened just as Jesus had said. Why are you not more surprised? The crucified Christ is not here. He has risen. Have you ever seen such a sight? Death is unmanned. Tomb is emptied. Grave is undone. Take up the tidings as the angel instructs. Go and tell others: "He has risen from the dead." Spread the news near and far. Become a herald of this glorious account. Take haste to share what the Lord has done! Go forth in reverence and joy! Let the magnitude of this seismic event shake your last nerve of pride, bringing you to your knees. Tremble not at the world's meager threats while you quake at the consequence of our Lord's resurrection. Let the promise of life beyond the grave empower you in this earthly pilgrimage. Equally, let this world-altering incident fill you with overwhelming joy. Let your joy be great. Bring this day of jubilee into your every waking hour. Exult each moment with the happenings of this blessed Sunday morning. 
 
-But come and see him for yourself. The resurrected Christ does not stay hidden. He is not in the grave, but he appears to his disciples. As the woman race app
+But come and see him for yourself. The resurrected Christ does not stay hidden. He is not in the grave, but he appears to his disciples. As the women messengers race to share the news, Jesus meets them. This is no apparition. This is no bodiless Christ. They see him in bodily form. They hear his greetings. They grasp his feet, earlier pierced for their sin.
 
 of this world with a 
 
