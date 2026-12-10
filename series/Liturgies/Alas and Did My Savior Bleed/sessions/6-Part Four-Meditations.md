@@ -590,6 +590,8 @@ That same day two of them were going to a village called Emmaus, about seven mil
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
+Jesus walks along the Emmaus road with When John saw inside the empty tomb, he saw and believed. Not
+
 
 ### RESPONSIVE PRAYER (75 words)
 
