@@ -492,9 +492,9 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 
 << Philippians 3:10–11
 
-> Historic quote
+> On the third day the friends of Christ coming at daybreak to the place found the grave empty and the stone rolled away. In varying ways they realized the new wonder; but even they hardly realized that the world had died in the night. What they were looking at was the first day of a new creation, with a new heaven and a new earth; and in a semblance of the gardener God walked again in the garden, in the cool not of the evening but the dawn."
 
-<< Author, _Book Title_
+<< G. K. Chesterton, _The Everlasting Man_
 
 On this Sunday morning, the light breaks through the dark night of Friday's crucifixion. On this blessed day, the silence of Saturday is awakened by the quaking near the empty tomb. The dawn of resurrection morning shakes the earth and rejoices heaven. It terrifies the unbelieving and comforts the saint. It creates panic for the skeptic and is most welcomed news for those with childlike faith. It is a stench to God's enemies and an beautiful aroma to God's companions. It implants heavenly jubilee in Christian disciples and sends them into the world as messengers of joy. Christ has risen! The tomb is empty! The grave is defeated! New life is promised to fallen sinners. New creation is launched in this cursed world. The redemption of at the cross is emphatically sealed with the unsealed tomb. The world tries to cover the miracle and disparage the claim. But Christ rose again before a watching world. The empty tomb, the rolled stone, the visible Christ, and the eyewitness testimony all evidence the crucified Christ come back from the dead. Hear the report and believe! Witness the sight and rejoice! Receive the message and bear witness to the ends of the earth!
 
