@@ -596,10 +596,7 @@ Resurrection morning
 
 When John saw inside the empty tomb, he saw and believed. Now, the eyes of these disciples keep them from recognizing Christ. They are foolish ones slow to believe what the prophets had already spoken. 
 
-Hear the gospel spoken by these traveling disciples. Listen to them recount the good news about Jesus of Nazareth: powerful in speech and deed, delivered to Jewish authorities, sentenced to death, crucified on the cross, the hope of redemption, the long awaited Messiah. Listen in as they 
-
-
-the promise of the third day. 
+Hear the gospel spoken by these traveling disciples. Listen to them recount the good news about Jesus of Nazareth: powerful in speech and deed, delivered to Jewish authorities, sentenced to death, crucified on the cross, the hope of redemption, the long awaited Messiah. Consider their words when they speak about the promise of the third day: astounding news of a graveside visit with an empty tomb, bodiless grave, angelic appearance
 
 ### RESPONSIVE PRAYER (75 words)
 
