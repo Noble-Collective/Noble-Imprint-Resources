@@ -419,8 +419,9 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Golgotha/skull
-Keep the hours. See the day unfold. In the third hour of the morning, the Christ was crucified—nailed to a Roman cross as a criminal. He suffered. He bled. He endured. At midday, at the sixth hour, darkness came upon the land. Creation itself was grieving the death of its Creator  hours
+Keep the hours. See the day unfold. The time of salvation is at hand. In the third hour of the morning, the Christ was crucified—nailed to a Roman cross as a criminal. The innocent one took our sin upon himself. He suffered. He bled. He endured. At midday, at the sixth hour, darkness came upon the land. Creation itself was grieving the death of its Creator. Night overshadowed the afternoon light. Sin has reached its dastardly depths with the death of the incarnate God. In the ninth hour of the day, Christ died, breathing his last breath. 
+
+hours
 drinks
 words
 
