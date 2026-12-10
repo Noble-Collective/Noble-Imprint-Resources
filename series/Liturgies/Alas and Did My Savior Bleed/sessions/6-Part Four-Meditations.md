@@ -548,7 +548,7 @@ Early on the first day of the week, while it was still dark, Mary Magdalene went
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Here comes Mary running to Peter and John. She has seen the rolled stone and brings tidings of an empty tomb. Her testimony causes their haste. Sabbath rest Sunday race. The disciple whom Jesus loved is first to arrive at the tomb. The disciple who thrice denied Jesus is first to enter the tomb.
+Here comes Mary running to Peter and John. She has seen the rolled stone and brings tidings of an empty tomb. Her testimony causes their haste. The Sabbath rest has ended; a Sunday race has begun. The eager disciples rush to the grave. The disciple whom Jesus loved is first to arrive at the tomb. The disciple who thrice denied his Master is first to enter the tomb. See what they see
 
 The disciple Jesus loved is first to arrive at the tomb. The lead disciples who d
 
