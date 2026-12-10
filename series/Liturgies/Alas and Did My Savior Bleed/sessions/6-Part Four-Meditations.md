@@ -600,7 +600,7 @@ But eventually these disciples come to see with new eyes. Come and acquire their
 
 ### RESPONSIVE PRAYER (75 words)
 
-[no more than 75 words]
+All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us from the blindness of a foolish heart. Help us to see Jesus for who he really is. 
 
 ### REFLECTION QUESTIONS
 
