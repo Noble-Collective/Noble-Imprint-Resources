@@ -538,7 +538,7 @@ Resurrected Christ, we cling to you as our only hope. We worship you as the exal
 
 << Author, _Book Title_
 
-Beloved John becomes an paradigm of our Christian faith. Peter of belief. earnest faith. 
+Easter morning claims credibility Beloved John becomes a paradigm of Christian belief. Earnest Peter endures as an example of sincere faith. Weeping Mary is turned into a gospel witness.
 
 ### SCRIPTURE READING (360 words)
 
