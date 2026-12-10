@@ -618,7 +618,9 @@ All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us fro
 
 << 1 John 1:1–2
 
-> Historic quote
+> Death has been brought to nought, and that the Cross of the Lord is a sign of victory over him. But of the Resurrection of the body to immortality thereupon accomplished by Christ, the common Saviour and true Life of all, the demonstration by facts is clearer than arguments to those whose mental vision is sound. 2. For if, as our argument shewed, death has been brought to nought, and because of Christ all tread him under foot, much more did He Himself first tread him down with His own body, and bring him to nought. But supposing death slain by Him, what could have happened save the rising again of His body, and its being displayed as a monument of victory against death? or how could death have been shewn to be brought to nought unless the Lord’s body had risen
+
+ Athanasius of Alexandria, “[On the Incarnation of the Word](https://ref.ly/logosres/npnf18?ref=Athanasius.De+inc.+30.1&off=0&ctx=heir+power+is+alive%0a~What+we+have+so+far+),” in _St. Athanasius: Select Works and Letters_, ed. Philip Schaff and Henry Wace, trans. Archibald T. Robertson, vol. 4, A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church, Second Series (New York: Christian Literature Company, 1892), 52.
 
 << Author, _Book Title_
 
