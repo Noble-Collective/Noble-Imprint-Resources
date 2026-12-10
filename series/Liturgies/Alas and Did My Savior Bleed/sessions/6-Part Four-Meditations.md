@@ -484,7 +484,7 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 
 ## First Day of Resurrection Week (Resurrection)
 
-**Title**
+**He Has Risen**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -516,13 +516,13 @@ But as the women bear the tidings, the worldly authorities seek to discredit the
 
 ### RESPONSIVE PRAYER (75 words)
 
-Resurrected Christ, we cling to you as our only hope. We worship you as the exalted Lord. We celebrate you as our perfect Savior. We embrace you as our only true comfort. Help us speak of you without regard for our personal safety, ease, or well-being. In your resurrection, you have already secured for us world without end. 
+Resurrected Christ, we cling to you as our only hope. We worship you as the exalted Lord. We celebrate you as our perfect Savior. We embrace you as our only true comfort. Help us speak of you without regard for our personal safety, ease, or well-being. In your resurrection, you have already secured for us world without end. Make us your joy-filled heralds to the ends of the earth. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. 
-2. 
-3. 
+1. What events took place on the morning of the resurrection? What is significant about the resurrection for the Christian faith?
+2. Why is it important that the bodily resurrection of Christ was an actual historical event?
+3. Why do people discount the resurrection? How are the events of the resurrection evidence of its own credibility and historical reliability? 
 
 ## Second Day of Resurrection Week (At the Tomb)
 
