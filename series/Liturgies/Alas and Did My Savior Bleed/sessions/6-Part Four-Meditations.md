@@ -604,9 +604,9 @@ But eventually these disciples come to see with new eyes. Come and acquire their
 
 ### REFLECTION QUESTIONS
 
-1. Why was
-2. 
-3. 
+1. What did Jesus and the two travelers discuss on the road to Damascus? What is important about these accounts?
+2. Why was it difficult for the two disciples to see Jesus for who he really was? How is this a warning to us?
+3. What caused them to finally recognized Christ? How does this teach us about the nature of true faith?
 
 ## Fourth Day of Resurrection Week (In the House)
 
