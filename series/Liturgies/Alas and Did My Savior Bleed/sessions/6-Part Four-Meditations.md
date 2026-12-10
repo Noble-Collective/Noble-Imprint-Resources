@@ -580,7 +580,7 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 
 <<Ephrem, _Nativity Hymn IV_ 
 
-The singular event of thevery day resurrection Christ companion
+The singular event of Christ's resurrection defines human history and reshapes the world. On the road to Emmaus, disciples learned what it means to really see. The tragic events of Christ's suffering and death It is by Christ's resurrection that we can truly see. But the glorious resurrection makes its way into our ordinary lives. defining every day resurrection Christ companion
 
 ### SCRIPTURE READING (360 words)
 
