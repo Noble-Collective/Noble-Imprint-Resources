@@ -488,9 +488,9 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> Scripture epigraph
+> I want to know Christ and the power of His resurrection and the fellowship of His sufferings, being conformed to Him in His death, and so, somehow, to attain to the resurrection from the dead.
 
-<< Book 0:0
+<< Philippians 3:10–11
 
 > Historic quote
 
