@@ -496,7 +496,7 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 
 << Author, _Book Title_
 
-On this Sunday morning, the light breaks through the dark night of Friday's crucifixion. On this blessed day, the silence of Saturday is awakened by the quaking near the empty tomb. The dawn of resurrection morning shakes the earth and rejoices heaven. It terrifies the unbelieving and comforts the saint. It creates panic for the skeptic and is most welcomed news for those with childlike faith. It is a stench to God's enemies and an aromaIt implants heavenly jubilee in Christian disciples and sends them into the world as messengers of joy. Christ has risen! The tomb is empty! The grave is defeated! The world tries to cover the miracle and disparage the claim. But Christ's rose again before a watching world. They  
+On this Sunday morning, the light breaks through the dark night of Friday's crucifixion. On this blessed day, the silence of Saturday is awakened by the quaking near the empty tomb. The dawn of resurrection morning shakes the earth and rejoices heaven. It terrifies the unbelieving and comforts the saint. It creates panic for the skeptic and is most welcomed news for those with childlike faith. It is a stench to God's enemies and an beautiful aroma to God's companions. It implants heavenly jubilee in Christian disciples and sends them into the world as messengers of joy. Christ has risen! The tomb is empty! The grave is defeated! The world tries to cover the miracle and disparage the claim. But Christ rose again before a watching world. The empty tomb, the rolled stone, the visible Christ, and the eyewitness testimony evidence the crucified Christ come back from the dead. 
 
 ### SCRIPTURE READING (360 words)
 
