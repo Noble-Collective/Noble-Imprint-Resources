@@ -419,26 +419,13 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-On Calvary's hill Christ won salvation for mankind. See each event unfold. Hear each word spoken. Take in the scene—it is your salvation being accomplished this day. He was led to the hill of crucifixion and nailed to the cross. The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him. The world was against the Son of God. Had they known the truth their words would be confessions rather than jeers, for he came that the temple of his body would be destroyed so he could be raised again to new life in three days. Mankind gave their speech, "Come down from the cross." This they said in derision and pride. Had they known Christ's love for them, they would known the love of God that held him on that tree. But then Jesus speaks. He takes up the psalmists words spoken about him, "My God, My God, why have You forsaken Me?" The Son of God forsaken so sinners can be reconciled to God. The Son of Man rejected so humans can find favor with God.   th threefold the 
-veil
-save yourself
-
+On Calvary's hill Christ won salvation for mankind. See each event unfold. Hear each word spoken. Take in the scene—it is your salvation being accomplished this day. He was led to the hill of crucifixion and nailed to the cross. The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him. The world was against the Son of God. Had they known the truth their words would be confessions rather than jeers, for he came that the temple of his body would be destroyed so he could be raised again to new life in three days. Mankind gave their speech, "Come down from the cross." This they said in derision and pride. Had they known Christ's love for them, they would known the love of God that held him on that tree. But then Jesus speaks. He takes up the psalmists words spoken about him, "My God, My God, why have You forsaken Me?" The Son of God forsaken so sinners can be reconciled to God. The Son of Man rejected so humans can find favor with God.
+wine mixed with m
 Keep the hours. See the day unfold. The time of salvation is at hand. In the third hour of the morning, the Christ was crucified—nailed to a Roman cross as a criminal. The innocent one took our sin upon himself. He suffered. He bled. He endured. At midday, at the sixth hour, darkness came upon the land. Creation itself was grieving the death of its Creator. Night overshadowed the afternoon light. The wages of sin is death and God has provided his own substitute in his Son. Sin has reached its dastardly depths with the death of the incarnate God. In the ninth hour of the day, Christ died, breathing his last breath. His final breath expiring was accomplishing life eternal for all who believe in the crucified One. The veil in the temple was torn. No longer is there a barrier between God and men. The outstretched arms of our crucified Lord has spanned the breach. Believers in Christ can be restored to relationship with God. 
-
-
-drinks
-words
-
-juvenile humanity flaunts its
-
-
 
 The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. He is crucified—nailed to the cross. This sorrowful reality is our jubilee. This tragic event is our rescue and liberation. With hands and feet pierced on the cursed tree, the dying Christ brings the blessing of salvation to mankind. What priests and scribes said in mockery would prove to be true, "He saved others." The indicting placard above his head and the condemning words of the Jewish leaders both profess truth of Jesus: "The King of the Jews" and "the Christ, the King of Israel." The charge that he could not save himself is only true in that Christ could not save himself if he wanted to save sinners. The Son of God had all power to vanquish his enemies and cripple his executors, but he willingly submitted to this painful execution. Nails did not hold him on the cross. Centurions did not force him on the tree. Divine justice and inestimable love constrained Christ, by merciful choice, to stay on the tree.
 
 Notice the beginning and the end—two acts that call us to faith. See Simon carrying the cross for our Lord. On his way from the country, he enters the road with Christ—a course of suffering, a path of crucifixion, a way to salvation. Along with Jesus, Simon embraces the self-denying way, taking up the cross as would a follower of the way. He is compelled into this work, becoming a servant of Christ. Then hear the testimony of the centurion. This Roman soldier had come to learn the true identity of the man on the cross. Now Jesus' last breath has expired, and the centurion is convinced about Christ. He knows him for who he really is. In contrast to the derision from the crowd, the taunts of Jewish leaders, and the ridicule from the robbers, he offers a true confession of our Lord, "Truly this man was the Son of God!" Heed these examples of faith. Follow Christ on the road of salvation and suffering. Confess Christ as King and Lord—God's one and only Son sent for the salvation of sinful men.
-
-An African two foreigners Cyrene and Roman
-
 
 ### RESPONSIVE PRAYER (75 words)
 
