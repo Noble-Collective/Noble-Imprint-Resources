@@ -568,7 +568,7 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 
 ## Third Day of Resurrection Week (Emmaus)
 
-**Title**
+**Then Their Eyes Were Openend**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -576,11 +576,11 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 
 << John 12:16
 
-> Historic quote
+> With Thee I will flee, that I may gain in Thee Life in every place. The prison with Thee is no prison, for in Thee man goes up unto Heaven: the grave with Thee is no grave, for Thou art the Resurrection!
 
-<< Author, _Book Title_
+<<Ephrem, _Nativity Hymn IV_ 
 
-every day resurrection Christ companion
+The singular event of thevery day resurrection Christ companion
 
 ### SCRIPTURE READING (360 words)
 
