@@ -419,7 +419,9 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-On Calvary's hill Christ won salvation for mankind. See each event unfold. Hear each word spoken. Take in the scene—it is your salvation being accomplished this day. He was leThe soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him. 
+On Calvary's hill Christ won salvation for mankind. See each event unfold. Hear each word spoken. Take in the scene—it is your salvation being accomplished this day. He was led to the hill of crucifixion and nailed to the cross. The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him. The destroy and rebuild the temple
+
+save yourself
 
 Keep the hours. See the day unfold. The time of salvation is at hand. In the third hour of the morning, the Christ was crucified—nailed to a Roman cross as a criminal. The innocent one took our sin upon himself. He suffered. He bled. He endured. At midday, at the sixth hour, darkness came upon the land. Creation itself was grieving the death of its Creator. Night overshadowed the afternoon light. The wages of sin is death and God has provided his own substitute in his Son. Sin has reached its dastardly depths with the death of the incarnate God. In the ninth hour of the day, Christ died, breathing his last breath. His final breath expiring was accomplishing life eternal for all who believe in the crucified One. 
 
