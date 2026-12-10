@@ -592,7 +592,7 @@ That same day two of them were going to a village called Emmaus, about seven mil
 
  
 
-After the events of the glorious resurrection morning, Jesus walks along the Emmaus road with two unassuming disciples. The extraordinary an
+After the events of the glorious resurrection morning, Jesus walks along the Emmaus road with two unassuming disciples. The sojourn is Spectacular resurrection tread on ordinary roads. Risen Christ speaks with common disciples. Extraordinary everday
 
 
 
