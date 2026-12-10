@@ -614,9 +614,9 @@ All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us fro
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> Scripture epigraph
+> That which was from the beginning, which we have heard, which we have seen with our own eyes, which we have gazed upon and touched with our own hands—this is the Word of life
 
-<< Book 0:0
+<< 1 John 1:1
 
 > Historic quote
 
@@ -634,7 +634,7 @@ While they were describing these events, Jesus Himself stood among them and said
 
 Back in Jerusalem
 
-peace, frightened, startled trouble
+peace, frightened, startled trouble doubts
 
 ### RESPONSIVE PRAYER (75 words)
 
