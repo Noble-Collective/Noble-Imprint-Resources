@@ -590,13 +590,6 @@ That same day two of them were going to a village called Emmaus, about seven mil
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
 
 ### RESPONSIVE PRAYER (75 words)
 
