@@ -614,9 +614,9 @@ All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us fro
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> That which was from the beginning, which we have heard, which we have seen with our own eyes, which we have gazed upon and touched with our own hands—this is the Word of life
+> That which was from the beginning, which we have heard, which we have seen with our own eyes, which we have gazed upon and touched with our own hands—this is the Word of life. And this is the life that was revealed; we have seen it and testified to it, and we proclaim to you the eternal life that was with the Father and was revealed to us
 
-<< 1 John 1:1
+<< 1 John 1:1–2
 
 > Historic quote
 
