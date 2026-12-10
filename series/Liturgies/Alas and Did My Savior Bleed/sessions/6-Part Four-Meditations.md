@@ -421,6 +421,10 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 Simon carrying cross
 soldiers divide clothes
+passersby
+Jewish leaders
+robbers
+centurion
 
 ### RESPONSIVE PRAYER (75 words)
 
