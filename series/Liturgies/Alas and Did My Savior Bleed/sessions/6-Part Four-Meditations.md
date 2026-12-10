@@ -548,12 +548,13 @@ Early on the first day of the week, while it was still dark, Mary Magdalene went
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Here comes Mary running to Peter and John. She has seen the rolled stone and brings tidings of an empty tomb. Her testimony causes their haste. The Sabbath rest has ended; a Sunday race has begun. The eager disciples rush to the grave. They start together but one outpaces the other. The disciple whom Jesus loved is first to arrive at the tomb. The disciple who thrice denied his Master is first to enter the tomb. Love outpaces infidelity, but the contrite unfaithful are most uninhibited. See what they see during this most miraculous dawn. The tomb's stone is rolled away. The burial linens lying inside the tomb. The cloth around the head rolled up, separate from the linens. 
+Here comes Mary running to Peter and John. She has seen the rolled stone and brings tidings of an empty tomb. Her testimony causes their haste. The Sabbath rest has ended; a Sunday race has begun. The eager disciples rush to the grave. They start together but one outpaces the other. The disciple whom Jesus loved is first to arrive at the tomb. The disciple who thrice denied his Master is first to enter the tomb. Love outpaces infidelity, but the contrite unfaithful are most uninhibited. See what they see during this most miraculous dawn. The tomb's stone is rolled away. The burial linens lying inside the tomb. The cloth around the head rolled up, separate from the linens. No grave robber heist has taken place in this tomb. This is a sheer 
 
 The disciple Jesus loved is first to arrive at the tomb. The lead disciples who d
 
 
-Their sight 
+Their witness is our sight. Their trustworthy testimony gives us a clear vision of this 
+
 ### RESPONSIVE PRAYER (75 words)
 
 [no more than 75 words]
