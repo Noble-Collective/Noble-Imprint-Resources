@@ -506,7 +506,7 @@ After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-It is a bright new morning. It is a brand new week. A new creation has come. Christ hasa new week 
+It is a bright new morning. It is a brand new week. A new creation has come. The world being remade. Christ has risen from the dead! The pains of Friday and the   The But now it is Sunday, the first day of the week. a new week 
 
 earthquake
 stone
