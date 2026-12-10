@@ -538,7 +538,7 @@ Resurrected Christ, we cling to you as our only hope. We worship you as the exal
 
 << Author, _Book Title_
 
-[no more than 250 words]
+Weeping Mary is turned into a gospel witness. Beloved John is
 
 ### SCRIPTURE READING (360 words)
 
@@ -558,13 +558,13 @@ Mary cannot quite see who is directly in front of her. Her vision is obscured by
 
 ### RESPONSIVE PRAYER (75 words)
 
-Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe with a childlike faith. Comfort my weeping and wipe away my tears of this long, dark night. Let the dawn of resurrection hope break into this sinful world. Roll away the stone of my hardened heart so I can rest in  my stony heart. Roll away thive me faith to believe like
+Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe with a childlike faith. Comfort my weeping and wipe away my tears of this long, dark night. Let the dawn of resurrection hope break into this sinful world. Roll away the stone of my hardened heart so I can rest in risen Christ. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. 
-2. 
-3. 
+1. What did Peter and John experience at the empty tomb? What is the significance of these events?
+2. How is the resurrection the lens by which believers see the world and live their faith?
+3. How did Jesus appear to Mary in the garden? Why is this such a meaningful Christ encounter?
 
 ## Third Day of Resurrection Week (Emmaus)
 
