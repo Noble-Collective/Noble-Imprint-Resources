@@ -516,7 +516,7 @@ But as the women bear the tidings, the worldly authorities seek to discredit the
 
 ### RESPONSIVE PRAYER (75 words)
 
-Resurrected Christ, 
+Resurrected Christ, we cling to you as our only hope. We worship you as the exalted Lord. We celebrate you as our perfect Savior. We embrace you as our only true comfort. Help us speak of you without regard for our personal safety, ease, or well-being. In your resurrection, you have already secured for us world without end. 
 
 ### REFLECTION QUESTIONS
 
