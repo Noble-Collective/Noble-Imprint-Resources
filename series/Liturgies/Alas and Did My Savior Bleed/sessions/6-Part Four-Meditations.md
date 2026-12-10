@@ -530,9 +530,9 @@ Resurrected Christ, we cling to you as our only hope. We worship you as the exal
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> Scripture epigraph
+> But Christ has indeed been raised from the dead, the firstfruits of those who have fallen asleep. For since death came through a man, the resurrection of the dead comes also through a man. For as in Adam all die, so in Christ all will be made alive.
 
-<< Book 0:0
+<< 1 Corinthians 15:20–22
 
 > Historic quote
 
