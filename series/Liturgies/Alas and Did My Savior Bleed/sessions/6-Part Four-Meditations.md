@@ -419,13 +419,21 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
+
+Golgotha/skull
+hours
+drinks
+words
+
 soldiers divide clothes
 passersby
 Jewish leaders
 robbers
 centurion
 
-Notice the beginning and the end—two acts that call us to faith. See Simon carrying the cross for our Lord. On his way from the country, he enters the road with Christ—a course of suffering, a path of crucifixion, a way to salvation. Along with Jesus, Simon embraces the self-denying way, taking up the cross as would a follower of the way. Then hear the testimony of the centurion. This Roman soldier had come to learn the true identity of the man on the cross. Now Jesus' last breath has expired, and the centurion is convinced about Christ. He knows him for who he really is. In contrast to the derision from the crowd, the taunts of Jewish leaders, and the ridicule from the robbers, he offers a true confession of our Lord, "Truly this man was the Son of God!" Heed these examples of faith. Follow Christ. Confess Christ
+Notice the beginning and the end—two acts that call us to faith. See Simon carrying the cross for our Lord. On his way from the country, he enters the road with Christ—a course of suffering, a path of crucifixion, a way to salvation. Along with Jesus, Simon embraces the self-denying way, taking up the cross as would a follower of the way. Then hear the testimony of the centurion. This Roman soldier had come to learn the true identity of the man on the cross. Now Jesus' last breath has expired, and the centurion is convinced about Christ. He knows him for who he really is. In contrast to the derision from the crowd, the taunts of Jewish leaders, and the ridicule from the robbers, he offers a true confession of our Lord, "Truly this man was the Son of God!" Heed these examples of faith. Follow Christ on the road of salvation and suffering. Confess Christ as King and Lord—God's one and only Son sent for the salvation of sinful men.
+
+
 
 
 ### RESPONSIVE PRAYER (75 words)
