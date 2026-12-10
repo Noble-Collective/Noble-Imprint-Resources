@@ -428,11 +428,9 @@ words
 
 juvenile humanity flaunts its
 
-The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. He is crucified—nailed to the cross. Hands and feet pierced on the cursed tree, he brings the blessing of salvation to mankind. 
+The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. He is crucified—nailed to the cross. With hands and feet pierced on the cursed tree, he brings the blessing of salvation to mankind. 
 
-The soldiers divide clothes
-passersby
-Jewish leaders
+The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders
 robbers
 centurion
 
