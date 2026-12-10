@@ -428,7 +428,7 @@ words
 
 juvenile humanity flaunts its
 
-The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. He is crucified—nailed to the cross. With hands and feet pierced on the cursed tree, he brings the blessing of salvation to mankind. What priests and scribes said in mockery would prove to be true, "He saved othe"
+The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. He is crucified—nailed to the cross. This sorrowful reality is our jubilee. This tragic event is our rescue and With hands and feet pierced on the cursed tree, he brings the blessing of salvation to mankind. What priests and scribes said in mockery would prove to be true, "He saved others." The indicting placard and the condemning words of the Jewish leaders 
 
 The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him.  
 robbers
