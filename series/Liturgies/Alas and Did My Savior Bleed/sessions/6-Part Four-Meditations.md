@@ -512,7 +512,7 @@ Why are you so surprised? It has happened just as Jesus had said. Why are you no
 
 But come and see him for yourself. The resurrected Christ does not stay hidden. He is not in the grave, but he appears to his disciples. As the women messengers race to share the news, Jesus meets them. This is no apparition. This is no bodiless Christ. This is no ghost. They see the Lord in bodily form. They hear his welcomed greetings. They grasp his feet, three days earlier pierced for their sin. They worship him—the God-Man raised to new life. He is their joy and the true hope of the whole world. He is the blessed firstfruits from the dead. He is our reigning King and living Master. He is the anchor of our life and faith. He is our message to a lost and dying world.
 
-But as the women bear the tidings, the worldly authorities seek to discredit the news. They plot
+But as the women bear the tidings, the worldly authorities seek to discredit the news. The chief priests and elders pay the soldiers—this lot of Judas-like malefactors—to spread a rumor. The purport the body is stolen. They seek to deceive the world that grave robbers took the crucified Christ. 
 of this world with a 
 
 earthquake
