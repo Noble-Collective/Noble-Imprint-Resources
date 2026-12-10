@@ -409,7 +409,7 @@ Glorious God, I live under the weighty cloud of disgrace and shame. I daily face
 
 << Ephrem, Nativity Hymn III
 
-This day of crucifixion is the crux of our faith—the death of a perfect substitute to save sinful mankind. Jesus' march to the cross maps the disciple's path. His summit of Golgotha marks the necessity of his death for sin. Being lifted high on the cross, Jesus endured curse and divine wrath. His abusers and revilers taunted him as weak, but it was through his self-denying weakness and self-emptying sacrifice that he would powerfully defeat sin and grave. For hours, his body hung on the cross. Eventually, it was taken down, but only when the deed was fully accomplished. The path to life is a narrow road. The road to destruction is wide. On this day, most mocked and derided. Unbelief seemed to prevail. But this very same day, faith was put on display—cross carrying and faith confession. Take the narrow road. Follow Christ up to Golgotha. Claim his death as your life. Trust in him as your sufficient substitute. Discover the joy of God's wrath satisfied with the punishment of his innocent Son. See the temple veil torn. Enter into reconciled life with God. Embrace his cross as your only path to unending life.
+This day of crucifixion is the crux of our faith—the death of a perfect substitute to save sinful mankind. Jesus' march to the cross maps the disciple's path. His summit of Golgotha marks the necessity of his death for sin. Being lifted high on the cross, Jesus endured curse and divine wrath. His abusers and revilers taunted him as weak, but it was through his self-denying weakness and self-emptying sacrifice that he would powerfully defeat sin and grave. For hours, his body hung on the cross. Eventually, it was taken down, but only when the deed was fully accomplished. The path to life is a narrow road. The road to destruction is wide. On this day, most mocked and derided. Unbelief seemed to prevail. But this very same day, faith was put on display—cross carrying and faith confession. Take the narrow road. Follow Christ up to Golgotha. Claim his death as your life. Trust in him as your sufficient substitute. Discover the joy of peace with God—divine God's wrath satisfied with the punishment of his innocent Son. See the temple veil torn. Enter into reconciled life with God. Embrace his cross as your only path to unending life.
 
 ### SCRIPTURE READING (360 words)
 
@@ -431,13 +431,16 @@ Notice the beginning and the end—two acts that call us to faith. See Simon car
 
 ### RESPONSIVE PRAYER (75 words)
 
-Merciful Savior, thank you for the cross. My guilt makes me deserving of condemnation. Yet in your grace you placed the crushing weight of divine wrath on your Son. He became curse and sin for me, although he is righteous and holy. I cling to the cross as my life. I trust in the cross for my salvation. I surrender my life my crucified Lord. Like Simon, I take up the cross to follow Christ. Like the centurion, I confess Christ as the Son of God. Help me to walk the narrow road to life. Amen.
+Gracious God, thank you for the cross. My guilt makes me deserving of condemnation. Yet in your grace you placed the crushing weight of divine wrath on your Son. He became curse and sin for me, although he is righteous and holy. I cling to the cross as my life. I trust in the cross for my salvation. I surrender my life my crucified Lord. Like Simon, I take up the cross to follow Christ. Like the centurion, I confess Christ as the Son of God. Help me to walk the narrow road to life. Amen.
 
 ### REFLECTION QUESTIONS
 
 1. What did Jesus endure on the cross? How did he endure these things as our substitute and sacrifice?
 2. What did people say of Jesus as he hung on the cross? What false things were said? What true things were said? 
 3. How did Jesus' crucifixion fulfill God's word? What promises were being fulfilled on the cross?
+
+
+
 
 
 ## Seventh Day of Holy Week (Saturday)
