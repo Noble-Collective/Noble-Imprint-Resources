@@ -598,7 +598,9 @@ Resurrection morning
 
 Hear the gospel spoken by these traveling disciples. Listen to them recount the good news about Jesus of Nazareth: powerful in speech and deed, delivered to Jewish authorities, sentenced to death, crucified on the cross, the hope of redemption, the long awaited Messiah. Consider their words when they speak about the promise of the third day—astounding news of a graveside visit to an empty tomb, a bodiless grave with angelic messengers who announced that Jesus had risen. Receive the Savior's proclamation. Jesus gives his own testimony—a word attested by holy Scripture. The happenings recounted the two on the Emmaus road were events of divine necessity: Christ first to suffer and then to enter glory. Jesus unfolded how Scripture—Moses and the Prophets—speak of him.
 
-But the disciples cannot seeWhen John looked inside the empty tomb, he saw and believed. Now, the eyes of these preoccupied disciples keep them from recognizing Christ before them. They are foolish ones slow to believe what the prophets had already spoken. Their eyes cannot make up for what they lack in their hearts. They speak to Jesus but do not really see who he is. Just like the disciples who first visited the tomb, "they did not see him." Their hearts are slow. Their spiritual faculties are dull. Their accurate knowledge of the recent events has not yet become faith in the Christ event.
+But the disciples cannot see who is with them. When John looked inside the empty tomb, he saw and believed. Now, the eyes of these preoccupied disciples keep them from recognizing Christ before them. They are foolish ones slow to believe what the prophets had already spoken. Their eyes cannot make up for what they lack in their hearts. They speak to Jesus but do not really see who he is. Just like the disciples who first visited the tomb, "they did not see him." Their hearts are slow. Their spiritual faculties are dull. Their accurate knowledge of the recent events has not yet matured into faith in the Christ event.
+
+The disciples and Jesus reach the end of the road. The seven-mile journey from Jerusalem to Emmaus
 
 ### RESPONSIVE PRAYER (75 words)
 
