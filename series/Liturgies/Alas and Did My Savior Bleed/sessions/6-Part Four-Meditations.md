@@ -548,7 +548,9 @@ Early on the first day of the week, while it was still dark, Mary Magdalene went
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-At the first break of day
+Here comes Mary running to Pet
+
+The disciple Jesus loved is first to arrive at the tomb. The lead disciples who d
 
 ### RESPONSIVE PRAYER (75 words)
 
