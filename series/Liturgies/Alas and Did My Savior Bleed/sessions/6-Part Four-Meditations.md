@@ -594,9 +594,9 @@ Jesus walks along the Emmaus road with
 
 Resurrection morning
 
-When John looked inside the empty tomb, he saw and believed. Now, the eyes of these preoccupied disciples keep them from recognizing Christ before them. They are foolish ones slow to believe what the prophets had already spoken. The speak to Jesus but do not really see who he is. Just like the disciples who first visited the tomb, "they did not see him." Their hearts are slow and dull. 
+When John looked inside the empty tomb, he saw and believed. Now, the eyes of these preoccupied disciples keep them from recognizing Christ before them. They are foolish ones slow to believe what the prophets had already spoken. They speak to Jesus but do not really see who he is. Just like the disciples who first visited the tomb, "they did not see him." Their hearts are slow. Their spiritual faculties are dull. Their knowledge of 
 
-Hear the gospel spoken by these traveling disciples. Listen to them recount the good news about Jesus of Nazareth: powerful in speech and deed, delivered to Jewish authorities, sentenced to death, crucified on the cross, the hope of redemption, the long awaited Messiah. Consider their words when they speak about the promise of the third day—astounding news of a graveside visit to an empty tomb, a bodiless grave with angelic messengers who announced that Jesus had risen. Jesus gives his own testimony—a word attested by holy Scripture. The happenings recounted the two on the Emmaus road were events of divine necessity. According to God's word, thesethings
+Hear the gospel spoken by these traveling disciples. Listen to them recount the good news about Jesus of Nazareth: powerful in speech and deed, delivered to Jewish authorities, sentenced to death, crucified on the cross, the hope of redemption, the long awaited Messiah. Consider their words when they speak about the promise of the third day—astounding news of a graveside visit to an empty tomb, a bodiless grave with angelic messengers who announced that Jesus had risen. Jesus gives his own testimony—a word attested by holy Scripture. The happenings recounted the two on the Emmaus road were events of divine necessity. According to God's word, these things had to take place: Jesus' suffering that 
 
 ### RESPONSIVE PRAYER (75 words)
 
