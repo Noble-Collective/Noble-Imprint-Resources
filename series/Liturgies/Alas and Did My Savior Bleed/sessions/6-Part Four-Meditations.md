@@ -526,7 +526,7 @@ Resurrected Christ, we cling to you as our only hope. We worship you as the exal
 
 ## Second Day of Resurrection Week (At the Tomb)
 
-**Title**
+**Inside and Outside the Tomb**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
