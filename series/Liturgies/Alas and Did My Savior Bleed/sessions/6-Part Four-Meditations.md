@@ -428,7 +428,7 @@ words
 
 juvenile humanity flaunts its
 
-The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. He is crucified—nailed to the cross. This sorrowful reality is our jubilee. This tragic event is our rescue and liberation. With hands and feet pierced on the cursed tree, the dying Christ brings the blessing of salvation to mankind. What priests and scribes said in mockery would prove to be true, "He saved others." The indicting placard above his head and the condemning words of the Jewish leaders both profess truth of Jesus: "The King of the Jews" and "the Christ, the King of Israel." 
+The scourged Christ is led to mountain of death—Golgotha, The Place of the Skull. He is crucified—nailed to the cross. This sorrowful reality is our jubilee. This tragic event is our rescue and liberation. With hands and feet pierced on the cursed tree, the dying Christ brings the blessing of salvation to mankind. What priests and scribes said in mockery would prove to be true, "He saved others." The indicting placard above his head and the condemning words of the Jewish leaders both profess truth of Jesus: "The King of the Jews" and "the Christ, the King of Israel." The charge that he could not save himself is only true in that Christ could not save himself if he wanted to save sinners. The Son of God had all power to vanquish his enemies and cripple his executors, but he willingly submitted to gallows
 
 The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him.  
 robbers
