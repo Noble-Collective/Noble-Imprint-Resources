@@ -420,7 +420,7 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
 Golgotha/skull
-In the third hour of the morning, the Christ was crucified—nailed to a Roman cross as a criminal would be. He suffered. He bled. He  hours
+Keep the hours. See the day unfold. In the third hour of the morning, the Christ was crucified—nailed to a Roman cross as a criminal. He suffered. He bled. He endured. At midday, at the sixth hour, darkness came upon the land. Creation itself was grieving the death of its Creator  hours
 drinks
 words
 
