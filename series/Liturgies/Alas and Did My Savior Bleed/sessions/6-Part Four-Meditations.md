@@ -425,7 +425,7 @@ Jewish leaders
 robbers
 centurion
 
-Notice the See Simon carrying the cross for our Lord. On his way from the country, he enters the road with Christ. He embraces the self-denying way, taking up the cross as would a follower of the way. 
+Notice the beginning and the end—two acts that call us to faith. See Simon carrying the cross for our Lord. On his way from the country, he enters the road with Christ—a road of suffering, a path of crucifixion, a . He embraces the self-denying way, taking up the cross as would a follower of the way. 
 
 
 
