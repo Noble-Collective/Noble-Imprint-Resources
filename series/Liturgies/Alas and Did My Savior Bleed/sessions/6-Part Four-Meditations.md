@@ -592,8 +592,9 @@ That same day two of them were going to a village called Emmaus, about seven mil
 
 Jesus walks along the Emmaus road with 
 
-When John saw inside the empty tomb, he saw and believed. Now, these disciples eyes keep them from recognizing Christ. 
+Resurrection morning When John saw inside the empty tomb, he saw and believed. Now, these disciples eyes keep them from recognizing Christ. 
 
+Hear the gospel spoken by these traveling disciples. Christ delivered. Christ 
 
 ### RESPONSIVE PRAYER (75 words)
 
