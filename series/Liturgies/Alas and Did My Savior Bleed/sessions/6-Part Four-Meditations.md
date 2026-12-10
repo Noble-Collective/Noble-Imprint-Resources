@@ -552,6 +552,8 @@ Here comes Mary running to Peter and John. She has seen the rolled stone and bri
 
 Do not leave the tomb yet. Even though Peter and John have returned home, linger with Mary. She has a message for us all. Hear her weeping outside the tomb. She grieves the loss of her Lord. See the sight when she enters: two angels sitting where Jesus was lain. But still she sees not his body. She grieves that her Christ has been taken. Mary laments with us all the sinful, God-forsaking world in which we live. But suddenly a most amazing happening. A man appears to weeping Mary: "Why are you weeping?" and "Whom are you seeking?" Like Mary, our grief is a clue to our searching heart. Look for Christ with humble faith. Seek for Christ in your deepest pain. Search for the resurrected Lord in childlike belief.
 
+Mary cannot quite see who is directly in front of her. Her vision is obscured by the flurry of astonishing events, the rush of heavy emotion, and the limits of human sight
+
 ### RESPONSIVE PRAYER (75 words)
 
 [no more than 75 words]
