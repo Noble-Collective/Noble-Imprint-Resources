@@ -632,13 +632,7 @@ While they were describing these events, Jesus Himself stood among them and said
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
+Back in Jerusalem
 
 ### RESPONSIVE PRAYER (75 words)
 
