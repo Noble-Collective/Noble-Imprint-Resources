@@ -538,7 +538,7 @@ Resurrected Christ, we cling to you as our only hope. We worship you as the exal
 
 << Author, _Book Title_
 
-Easter morning claims credibility Beloved John becomes a paradigm of Christian belief. Earnest Peter endures as an example of sincere faith. Weeping Mary is turned into a gospel witness.
+Easter morning claims credibility and summons faith. On the resurrection morning, it was still dark, the night trying to hang on to its  was still dark Beloved John becomes a paradigm of Christian belief. Earnest Peter endures as an example of sincere faith. Weeping Mary is turned into a gospel witness.
 
 ### SCRIPTURE READING (360 words)
 
