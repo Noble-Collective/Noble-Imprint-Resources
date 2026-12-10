@@ -580,7 +580,7 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 
 <<Ephrem, _Nativity Hymn IV_ 
 
-The singular event of Christ's resurrection defines human history and reshapes the world. He burst the bonds of death and renews broken lives. Grave seemed to devour the Son of God, but Jesus had swallowed death to its demise. In Christ, tragedy need no longer define our reality. Christ's victory over the death is our triumph. On the road to Emmaus, disciples learned what it means to really see Christ through his resurrection. The tragic events of Christ's suffering and death It is by Christ's resurrection that we can truly see. But the glorious resurrection makes its way into our ordinary lives. defining every day resurrection Christ companion
+The singular event of Christ's resurrection defines human history and reshapes the world. He burst the bonds of death and renews broken lives. Grave seemed to devour the Son of God, but Jesus had swallowed death to its demise. In Christ, tragedy need no longer define our reality. Christ's victory over the death is our triumph. On the road to Emmaus, disciples learned what it means to really see Christ through his resurrection glory. Two Emmaus travelers viewed the recent events of Christ's suffering and death with sadness and disappointment. But, when they gained the eyes of faith, the saw But the glorious resurrection makes its way into our ordinary lives. defining every day resurrection Christ companion
 
 ### SCRIPTURE READING (360 words)
 
