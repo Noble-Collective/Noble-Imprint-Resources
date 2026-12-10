@@ -594,9 +594,9 @@ Jesus walks along the Emmaus road with
 
 Resurrection morning
 
-When John saw inside the empty tomb, he saw and believed. Now, these disciples eyes keep them from recognizing Christ. They are foolish ones slow to believe what the prophets had already spoken. 
+When John saw inside the empty tomb, he saw and believed. Now, the eyes of these disciples keep them from recognizing Christ. They are foolish ones slow to believe what the prophets had already spoken. 
 
-Hear the gospel spoken by these traveling disciples. Jesus of Nazareth was powerful in speech and deed. Christ delivered  delivered. Christ 
+Hear the gospel spoken by these traveling disciples. Listen to them recount the events about Jesus of Nazareth: powerful in speech and deed, delivered to Jewish authorities, sentenced to death, crucified on the cross. 
 
 ### RESPONSIVE PRAYER (75 words)
 
