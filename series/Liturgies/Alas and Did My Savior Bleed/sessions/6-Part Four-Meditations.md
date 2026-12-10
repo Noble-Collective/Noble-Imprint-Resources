@@ -580,7 +580,7 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 
 << Author, _Book Title_
 
-[no more than 250 words]
+every day resurrection Christ companion
 
 ### SCRIPTURE READING (360 words)
 
@@ -600,7 +600,7 @@ But eventually these disciples come to see with new eyes. Come and acquire their
 
 ### RESPONSIVE PRAYER (75 words)
 
-All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us from the blindness of a foolish heart. Help us to see Jesus for who he really is. 
+All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us from the blindness of a foolish heart. Help us to see Jesus for who he really is. Help us to live our ordinary days in the power of Christ's resurrection. Enable us to sojourn each day with the living Christ as our companion. Amen.
 
 ### REFLECTION QUESTIONS
 
