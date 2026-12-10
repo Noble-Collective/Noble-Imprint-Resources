@@ -401,9 +401,9 @@ Glorious God, I live under the weighty cloud of disgrace and shame. I daily face
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> d
+> Let us fix our eyes on Jesus, the author and perfecter of our faith, who for the joy set before Him endured the cross, scorning its shame, and sat down at the right hand of the throne of God. 
 
-<< d
+<< Hebrews 12:2
 
 > d
 
@@ -435,7 +435,7 @@ d
 
 ### REFLECTION QUESTIONS
 
-1. d
+1. What did Jesus endure on the cross? How did he endure these things as our substitute and
 2. d
 3. d
 
