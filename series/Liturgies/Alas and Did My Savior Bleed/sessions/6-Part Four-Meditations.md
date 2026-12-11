@@ -730,7 +730,7 @@ He calls them breakfast. He asks for some of the fish from the haul. Witness thi
 
 ### RESPONSIVE PRAYER (75 words)
 
-Loving Lord, 
+Loving Lord, show me your true glory fully revealed in the incarnate Son. Help me learn of your compassion from the forgiving Christ. Secure me in divine power by the accompanying presence of the resurrected Jesus. Nourish me by the abundant provisions graciously offered in the risen Messiah. Use me for your worldwide harvest. Amen.
 
 ### REFLECTION QUESTIONS
 
