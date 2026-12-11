@@ -686,7 +686,7 @@ The transformation happens. Thomas is given fresh eyes. The resurrected Christ b
 
 ### RESPONSIVE PRAYER (75 words)
 
-[no more than 75 words]
+All-Powerful God, help me to see by the light of Jesus' resurrection. Give you peace for this harrowing journey. Grant your joy that our trouble would turn to holy gladness. Forgive us our sins
 
 ### REFLECTION QUESTIONS
 
