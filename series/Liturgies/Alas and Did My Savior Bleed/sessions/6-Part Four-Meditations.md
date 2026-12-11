@@ -740,13 +740,13 @@ Loving Lord, show me your true glory fully revealed in the incarnate Son. Help m
 
 ## Seventh Day of Resurrection Week (Follow Me)
 
-**Title**
+**Feed My Sheep**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> Scripture epigraph
+> He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.
 
-<< Book 0:0
+<< Isaiah 40:11
 
 > Historic quote
 
@@ -778,5 +778,4 @@ Good Shepherd, deepen my love for you. Let it be wholehearted and sincere. Empow
 
 1. What did Jesus and Peter discuss after breakfast? What is significant about the threefold nature of this conversation?
 2. How did Jesus describe a disciple's life and Christian ministry? How do we know when we are trusting him and following his commands? 
-3. How does John end his gospel? How is this a fitting word for does John's conclusion of the gospel become a life of a disciple and the ministry 
-4. 
+3. How does John end his gospel? How is this a fitting word for living a life of faith in Jesus' resurrection power?
