@@ -682,7 +682,7 @@ But Thomas was not there for this blessed meeting. By the time he returns, the L
 
 Once again, the disciples are behind locked doors. Consider the gravity of their fear: eight days barricading themselves from the outside world. But do not miss the worse blockade: Thomas has locked up his hesitant heart and will not give it to the risen Christ. His seeming resolve may appear virtuous and responsible on the surface, but it is plagued with the greatest vice: unbelief. But thanks be to God! The Christ who can pass through a latched door can easily penetrate a doubting heart. Suddenly, Jesus appears again with words of peace and evidence of his resurrection flesh. He summons Thomas to himself. He invites the skeptic to see: "look at My hands." He calls the cynic to touch: "Put your finger here." He welcomes the questioner to find his answer: "Reach out your hand." He enjoins the doubter to faith: "Stop doubting and believe."
 
-The transformation happens. Thomas is given new eyes. The resurrected Christ becomes the new way he will see the world. Christ is Lord! Christ is God! Christ is his Lord and his God! Will you follow Thomas in his journey of belie
+The transformation happens. Thomas is given fresh eyes. The resurrected Christ becomes the new way he will see the world. Christ is Lord! Christ is God! But now Christ is his Lord and his God! Will you follow Thomas in his journey from doubt to faith? His blessing is great, but yours is greater. Truly, through Scripture, we can see what Thomas has seen. But those who have not seen the resurrected Lord in the flesh are not lacking a blessing. believe and have 
 
 ### RESPONSIVE PRAYER (75 words)
 
