@@ -726,7 +726,7 @@ The disciples listen to the man on the shore. They cast their nets on the other 
 
 While they bring in the sea-harvest haul, Jesus has already set on fire what he provided for his disciples in the net. Jesus has prepared a meal of fish and bread on this charcoal flames. But this is not any fire. This charcoal fire was of the same kind where Peter had earlier thrice denied his Lord. Why has the Lord come in this fashion? Is this the time when the Lord will bring down a damning word on his denying disciple? Will he renounce Peter as Peter has rejected him? Are these early morning hours the day of judgment? But be amazed at our Lord's love! Stand in awe at Jesus' compassion! No rebuke is found on Jesus' lips. He is no vindictive or harsh Lord. No, he comes to restore, to heal, to forgive. He calls them 
 
-Jesus seeks a larger and greater harvest than the hundredfold untorn net
+Jesus seeks a larger and greater harvest than a full net of large fish. He seeks a harvest of the nations of the world, believers from every nation and tongue. The net of this harvest will not tear.  untorn. He will not lose one of his own. tender power and  net
 
 come
 
