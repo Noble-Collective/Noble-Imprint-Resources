@@ -646,7 +646,7 @@ But hear the final words of the risen Christ. The historical events are good new
 
 ### RESPONSIVE PRAYER (75 words)
 
-God, speak peace into my troubled heart. Let me experience the gift of joy in the risen Ch 
+Risen Christ, speak peace into my troubled heart. Let me experience the gift of joy in the risen Christ. Make me an unashamed witness of the gospel everywhere I go. Empower me by the Holy Spirit to speak boldly of the good news. Help me to preach Christ's death and resurrection without regard for my personal safety. 
 
 ### REFLECTION QUESTIONS
 
