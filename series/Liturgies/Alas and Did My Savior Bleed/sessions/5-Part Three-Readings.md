@@ -5076,7 +5076,6 @@ How can we be so foolish as to set so much by this world, knowing that it shall 
 Therefore let us repent in time of our wicked life; for God wills not the death of a sinner, but rather that he shall turn from his wickedness and live. These are most comfortable words; for now we may be sure, that when we will leave our sins and wickedness, and turn unto him with all our hearts earnestly, then he will turn himself unto us, and will show himself a loving father. And to the intent that we should believe this, he swears an oath—we ought to believe God without an oath, yet he swears to make us more sure. What will he have us to do? Truly, to rise up from this sleep of sin, to leave wickedness, to forsake all hatred and malice, that we have had towards our neighbors, to turn from envying, from stealing, and make restitution; from slothfulness, to diligence and painfulness; from gluttony and drunkenness, to soberness and abstinence; from chambering and filthy living, to an honest and pure life. And so finally from all kinds of vices, to virtue and godliness. And whatsoever has been in times past, to be sorry for it, cry to God for mercy, believe in Christ, and rise up from sleep—do no more wickedly, but live as God would have you to live.
 
 << Hugh Latimer, "Sermon on Repentance"
-
 ## - Thirty-Sixth Day of Lent
 
 ### SCRIPTURE READING
@@ -5093,21 +5092,47 @@ On the third day a wedding took place at Cana in Galilee. Jesus’ mother was th
 
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+Wake, awake, for night is flying;  
+The watchmen on the heights are crying,  
+Awake, Jerusalem, at last!  
+Midnight hears the welcome voices,  
+And at the thrilling cry rejoices:  
+Come forth, ye virgins, night is past!  
+The Bridegroom comes; awake,  
+Your lamps with gladness take;  
+Alleluia!  
+And for His marriage-feast prepare,  
+For ye must go to meet Him there.
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+Zion hears the watchmen singing,  
+And all her heart with joy is springing;  
+She wakes, she rises from her gloom:  
+For her Lord comes down all glorious,  
+The Strong in grace, in truth Victorious,  
+Her Star is risen, her Light is come.  
+Ah, come, Thou blessèd Lord,  
+O Jesus, Son of God;  
+Alleluia!  
+We follow till the halls we see  
+Where Thou hast bid us sup with Thee.
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+Now let all the heavens adore Thee,  
+And men and angels sing before Thee,  
+With harp and cymbal’s clearest tone;  
+Of one pearl each shining portal,  
+Where we are with the choir immortal  
+Of angels round Thy dazzling throne;  
+Nor eye hath seen, nor ear  
+Hath yet attained to hear  
+What there is ours;  
+But we rejoice and sing to Thee  
+Our hymn of joy eternally.
+
+<< Philipp Nicolai, “Wake, Awake, for Night Is Flying” (tr. Catherine Winkworth)
 
 ### HISTORIC WITNESS
 
@@ -5177,21 +5202,61 @@ Some time later there was a feast of the Jews, and Jesus went up to Jerusalem. N
 
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+Beside the Gospel pool,  
+Appointed for the poor,  
+From year to year my helpless soul  
+Has waited for a cure.
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+How often have I seen  
+The healing waters move;  
+And others round me, stepping in,  
+Their efficacy prove!
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+But my complaints remain;  
+I feel the very same;  
+As full of guilt, and fear, and pain,  
+As when at first I came.
+
+##### VERSE 4
+
+O would the Lord appear  
+My malady to heal!  
+He knows how long I’ve languish’d here,  
+And what distress I feel.
+
+##### VERSE 5
+
+How often have I thought,  
+Why should I longer lie?  
+Surely the mercy I have sought  
+Is not for such as I.
+
+##### VERSE 6
+
+But whither can I go?  
+There is no other pool  
+Where streams of sov’reign virtue flow,  
+To make a sinner whole.
+
+##### VERSE 7
+
+Here, then, from day to day,  
+I’ll wait, and hope, and try;  
+Can Jesus hear a sinner pray,  
+Yet suffer him to die?
+
+##### VERSE 8
+
+No: He is full of grace;  
+He never will permit  
+A soul that fain would see His face  
+To perish at His feet.
+
+<< John Newton, “Beside the Gospel Pool”
 
 ### HISTORIC WITNESS
 
@@ -5252,21 +5317,47 @@ After this, Jesus crossed to the other side of the Sea of Galilee (that is, the 
 
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+Here, O my Lord, I see Thee face to face;  
+Here would I touch and handle things unseen,  
+Here grasp with firmer hand the eternal grace,  
+And all my weariness upon Thee lean.
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+Here would I feed upon the bread of God,  
+Here drink with Thee the royal wine of heaven;  
+Here would I lay aside each earthly load,  
+Here taste afresh the calm of sin forgiven.
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+This is the hour of banquet and of song;  
+This is the heavenly table spread for me:  
+Here let me feast, and, feasting, still prolong  
+The brief, bright hour of fellowship with Thee.
+
+##### VERSE 4
+
+I have no help but Thine, nor do I need  
+Another arm save Thine to lean upon:  
+It is enough, my Lord, enough indeed;  
+My strength is in Thy might, Thy might alone.
+
+##### VERSE 5
+
+Mine is the sin, but Thine the righteousness;  
+Mine is the guilt, but Thine the cleansing blood;  
+Here is my robe, my refuge, and my peace,  
+Thy blood, Thy righteousness, O Lord my God.
+
+##### VERSE 6
+
+Feast after feast thus comes, and passes by;  
+Yet, passing, points to the glad feast above,  
+Giving sweet foretaste of the festal joy,  
+The Lamb’s great bridal feast of bliss and love.
+
+<< Horatius Bonar, “Here, O My Lord, I See Thee Face to Face”
 
 ### HISTORIC WITNESS
 
@@ -5327,21 +5418,38 @@ After this, Jesus traveled throughout Galilee. He did not want to travel in Jude
 
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+I heard the voice of Jesus say,  
+“Come unto Me and rest;  
+Lay down, thou weary one, lay down  
+Thy head upon My breast.”  
+I came to Jesus as I was,  
+Weary, and worn, and sad;  
+I found in Him a resting-place,  
+And He has made me glad.
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+I heard the voice of Jesus say,  
+“Behold, I freely give  
+The living water; thirsty one,  
+Stoop down, and drink, and live.”  
+I came to Jesus, and I drank  
+Of that life-giving stream;  
+My thirst was quench’d, my soul revived,  
+And now I live in Him.
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+I heard the voice of Jesus say,  
+“I am this dark world’s Light;  
+Look unto Me, thy morn shall rise,  
+And all thy day be bright.”  
+I look’d to Jesus, and I found  
+In Him my Star, my Sun;  
+And in that Light of life I’ll walk,  
+Till travelling days are done.
+
+<< Horatius Bonar, “I Heard the Voice of Jesus Say”
 
 ### HISTORIC WITNESS
 
@@ -5402,21 +5510,55 @@ Prayer text [180–300 words]
 
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+Shepherd of tender youth,  
+Guiding in love and truth  
+Through devious ways:  
+Christ, our triumphant King,  
+We come Thy Name to sing;  
+Hither our children bring,  
+To shout Thy praise.
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+Thou art our Holy Lord,  
+The all-subduing Word,  
+Healer of strife:  
+Thou didst Thyself abase,  
+That from sin’s deep disgrace  
+Thou mightest save our race,  
+And give us life.
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+Thou art the Great High Priest,  
+Thou hast prepared the feast  
+Of heavenly love:  
+While in our mortal pain,  
+None calls on Thee in vain:  
+Help Thou dost not disdain,  
+Help from above.
+
+##### VERSE 4
+
+Ever be Thou our Guide,  
+Our Shepherd and our Pride,  
+Our Staff and Song:  
+Jesus, Thou Christ of God,  
+By Thy perennial word,  
+Lead us where Thou hast trod;  
+Make our faith strong.
+
+##### VERSE 5
+
+So now and till we die,  
+Sound we Thy praises high,  
+And joyful sing:  
+Infants, and the glad throng  
+Who to Thy Church belong,  
+Unite to swell the song  
+To Christ our King.
+
+<< Clement of Alexandria, “Shepherd of Tender Youth” (tr. Henry Martyn Dexter)
 
 ### HISTORIC WITNESS
 
@@ -5477,21 +5619,47 @@ Therefore many of the Jews who had come to Mary, and had seen what Jesus did, be
 
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
+My Lord, my Love, was crucified,  
+He all the pains did bear;  
+But in the sweetness of His rest  
+He makes His servants share.
 
 ##### VERSE 2
 
-Line
-Line
-Line
-Line
+How sweetly rest Thy saints above  
+Which in Thy bosom lie;  
+The Church below doth rest in hope  
+Of that felicity.
 
-[3–5 stanzas, no more than 25 lines]
+##### VERSE 3
 
-<< Author, “Hymn Title”
+Thou, Lord, who daily feed’st Thy sheep,  
+Mak’st them a weekly feast;  
+Thy flocks meet in their several folds  
+Upon this day of rest.
+
+##### VERSE 4
+
+Welcome and dear unto my soul  
+Are these sweet feasts of love;  
+But what a Sabbath shall I keep  
+When I shall rest above!
+
+##### VERSE 5
+
+I bless Thy wise and wondrous love,  
+Which binds us to be free;  
+Which makes us leave our earthly snares,  
+That we may come to Thee.
+
+##### VERSE 6
+
+I come, I wait, I hear, I pray,  
+Thy footsteps, Lord, I trace;  
+I sing to think this is the way  
+Unto my Saviour’s face.
+
+<< John Mason, “My Lord, My Love, Was Crucified”
 
 ### HISTORIC WITNESS
 
@@ -5552,517 +5720,6 @@ It was now just before the Passover Feast, and Jesus knew that His hour had come
 
 ##### VERSE 1
 
-Line
-Line
-Line
-Line
-
-##### VERSE 2
-
-Line
-Line
-Line
-Line
-
-[3–5 stanzas, no more than 25 lines]
-
-<< Author, “Hymn Title”
-
-### HISTORIC WITNESS
-
-#### Title From the Excerpt
-
-Excerpt text [250–450 words; the one to lengthen or shorten]
-
-<< Author, _Book Title_
-
-### POETICAL VERSE
-
-#### Title From the Poem
-
-<Poem>
-
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
-
-Confession text [120–220 words]
-
-<< Confession or Catechism Name
-
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
-
-Prayer text [180–300 words]
-
-<< Author, _Book Title_
-
-
-
-
-
-# Called to the Feast by the King Are We
-
-#### VERSE 1
-
-Called to the feast by the King are we,  
-Sitting, perhaps, where his people be,  
-How will it fare, friend, with thee and me,  
-When the King comes in?
-
-#### REFRAIN
-
-When the King comes in, brother,  
-When the King comes in!  
-How will it fare with thee and me  
-When the King comes in?
-
-#### VERSE 2
-
-Crowns on the head where the thorns have been,  
-Glorified he who once died for men,  
-Splendid the vision before us then,  
-When the King comes in.
-
-#### VERSE 3
-
-Like lightning’s flash will that instant show  
-Things hidden long from both friend and foe,  
-Just what we are will each neighbor know,  
-When the King comes in.
-
-#### VERSE 4
-
-Joyful his eye shall on each one rest  
-Who is in white wedding garments dressed,  
-Ah, well for us if we stand the test,  
-When the King comes in.
-
-#### VERSE 5
-
-Endless the separation then,  
-Bitter the cry of deluded men,  
-Awful that moment beyond all ken,  
-When the King comes in.
-
-#### VERSE 6
-
-Lord, grant us all, we implore thee, grace,  
-So to await thee each in his place,  
-That we may fear not to see thy face  
-When thou comest in.
-
-J. E. Landor, “Called to the Feast by the King Are We”
-
-# At the Lamb's High Feast We Sing (John 11-12)
-
-#### VERSE 1
-
-At the Lamb’s high feast we sing  
-Praise to our victorious King,  
-Who hath washed us in the tide  
-Flowing from His piercèd side;  
-Praise we Him whose love Divine  
-Gives His sacred blood for wine,  
-Gives His body for the feast,  
-Christ the Victim, Christ the Priest.
-
-#### VERSE 2
-
-Where the paschal blood is poured,  
-Death’s dark angel sheathes his sword;  
-Israel’s hosts triumphant go  
-Through the wave that drowns the foe.  
-Praise we Christ, whose blood is shed,  
-Paschal Victim, Paschal Bread;  
-With sincerity and love  
-Eat we manna from above.
-
-#### VERSE 3
-
-Mighty Victim from the sky,  
-Powers of hell beneath Thee lie;  
-Death is conquered in the fight,  
-Thou hast brought us life and light:  
-Paschal triumph, paschal joy,  
-Only sin can this destroy;  
-From the death of sin set free  
-Souls re-born, dear Lord, in Thee.
-
-
-# Come, for the Feast Is Spread (John 6)
-
-#### VERSE 1
-
-Come, for the feast is spread;  
-Hark to the call!  
-Come to the Living Bread,  
-Broken for all;  
-Come to His house of wine,  
-Lo, on the brink recline,  
-All that He hath is thine;  
-Come, sinner, come.
-
-#### VERSE 2
-
-Come where the fountain flows—  
-River of life—  
-Healing for all thy woes,  
-Doubting and strife;  
-Millions have been supplied,  
-No one was e’er denied:  
-Come to the crimson tide,  
-Come, sinner, come.
-
-#### VERSE 3
-
-Come to the throne of grace,  
-Boldly draw near;  
-He who would win the race  
-Must tarry here;  
-Whate’er thy want may be,  
-Here is the grace for thee,  
-Jesus thy only plea,  
-Come, Christian, come.
-
-#### VERSE 4
-
-Come to the Better Land,  
-Pilgrim, make haste!  
-Earth is a foreign strand—  
-Wilderness, waste!  
-Here are the harps of gold,  
-Here are the joys untold—  
-Crowns for the young and old;  
-Come, pilgrim, come.
-
-
-
-John 5
-1 Come, sinners, to the gospel feast;  
-let ev'ry soul be Jesus’ guest.  
-Ye need not one be left behind,  
-for God hath bid all human-kind.  
-
-2 Sent by my Lord, on you I call;  
-the invitation is to all.  
-Come, all the world! Come, sinner, thou!  
-All things in Christ are ready now.  
-
-3 Come, all ye souls by sin oppressed,  
-ye restless wand'rers after rest;  
-ye poor, and maimed, disabled, and blind,  
-in Christ a hearty welcome find.  
-
-4 Come and partake the gospel feast,  
-be saved from sin, in Jesus rest;  
-O taste the goodness of our God,  
-and eat His flesh and drink His blood.  
-
-5 This is the time, no more delay!  
-This is the Lord’s accepted day.  
-Come thou, this moment, at His call,  
-and live for Him who died for all.
-
-<< Charles Wesley, "Come, sinners, to the gospel feast"
-
-
-### DEVOTIONAL HYMN
-
-#### John 11-12
-
-##### VERSE 1
-
-My Lord, my Love, was crucified,  
-He all the pains did bear;  
-But in the sweetness of His rest  
-He makes His servants share.
-
-##### VERSE 2
-
-How sweetly rest Thy saints above  
-Which in Thy bosom lie;  
-The Church below doth rest in hope  
-Of that felicity.
-
-##### VERSE 3
-
-Thou, Lord, who daily feed’st Thy sheep,  
-Mak’st them a weekly feast;  
-Thy flocks meet in their several folds  
-Upon this day of rest.
-
-##### VERSE 4
-
-Welcome and dear unto my soul  
-Are these sweet feasts of love;  
-But what a Sabbath shall I keep  
-When I shall rest above!
-
-##### VERSE 5
-
-I bless Thy wise and wondrous love,  
-Which binds us to be free;  
-Which makes us leave our earthly snares,  
-That we may come to Thee.
-
-##### VERSE 6
-
-I come, I wait, I hear, I pray,  
-Thy footsteps, Lord, I trace;  
-I sing to think this is the way  
-Unto my Saviour’s face.
-
-<< John Mason, “My Lord, My Love, Was Crucified”
-
-
-### DEVOTIONAL HYMN
-
-#### John 10
-
-##### VERSE 1
-
-Shepherd of tender youth,  
-Guiding in love and truth  
-Through devious ways:  
-Christ, our triumphant King,  
-We come Thy Name to sing;  
-Hither our children bring,  
-To shout Thy praise.
-
-##### VERSE 2
-
-Thou art our Holy Lord,  
-The all-subduing Word,  
-Healer of strife:  
-Thou didst Thyself abase,  
-That from sin’s deep disgrace  
-Thou mightest save our race,  
-And give us life.
-
-##### VERSE 3
-
-Thou art the Great High Priest,  
-Thou hast prepared the feast  
-Of heavenly love:  
-While in our mortal pain,  
-None calls on Thee in vain:  
-Help Thou dost not disdain,  
-Help from above.
-
-##### VERSE 4
-
-Ever be Thou our Guide,  
-Our Shepherd and our Pride,  
-Our Staff and Song:  
-Jesus, Thou Christ of God,  
-By Thy perennial word,  
-Lead us where Thou hast trod;  
-Make our faith strong.
-
-##### VERSE 5
-
-So now and till we die,  
-Sound we Thy praises high,  
-And joyful sing:  
-Infants, and the glad throng  
-Who to Thy Church belong,  
-Unite to swell the song  
-To Christ our King.
-
-<< Clement of Alexandria, “Shepherd of Tender Youth” (tr. Henry Martyn Dexter)
-
-### DEVOTIONAL HYMN
-
-#### John 2
-
-##### VERSE 1
-
-Wake, awake, for night is flying;  
-The watchmen on the heights are crying,  
-Awake, Jerusalem, at last!  
-Midnight hears the welcome voices,  
-And at the thrilling cry rejoices:  
-Come forth, ye virgins, night is past!  
-The Bridegroom comes; awake,  
-Your lamps with gladness take;  
-Alleluia!  
-And for His marriage-feast prepare,  
-For ye must go to meet Him there.
-
-##### VERSE 2
-
-Zion hears the watchmen singing,  
-And all her heart with joy is springing;  
-She wakes, she rises from her gloom:  
-For her Lord comes down all glorious,  
-The Strong in grace, in truth Victorious,  
-Her Star is risen, her Light is come.  
-Ah, come, Thou blessèd Lord,  
-O Jesus, Son of God;  
-Alleluia!  
-We follow till the halls we see  
-Where Thou hast bid us sup with Thee.
-
-##### VERSE 3
-
-Now let all the heavens adore Thee,  
-And men and angels sing before Thee,  
-With harp and cymbal’s clearest tone;  
-Of one pearl each shining portal,  
-Where we are with the choir immortal  
-Of angels round Thy dazzling throne;  
-Nor eye hath seen, nor ear  
-Hath yet attained to hear  
-What there is ours;  
-But we rejoice and sing to Thee  
-Our hymn of joy eternally.
-
-<< Philipp Nicolai, “Wake, Awake, for Night Is Flying” (tr. Catherine Winkworth)
-
-
-### DEVOTIONAL HYMN
-
-#### John 6
-
-##### VERSE 1
-
-My God, and is Thy table spread?  
-And does Thy cup with love o’erflow?  
-Thither be all Thy children led,  
-And let them all its sweetness know.
-
-##### VERSE 2
-
-Hail, sacred feast which Jesus makes,  
-Rich banquet of His flesh and blood!  
-Thrice happy he who here partakes  
-That sacred stream, that heavenly food!
-
-##### VERSE 3
-
-Why are its dainties all in vain  
-Before unwilling hearts displayed?  
-Was not for you the Victim slain?  
-Are you forbid the children’s bread?
-
-##### VERSE 4
-
-O let Thy table honored be,  
-And furnished well with joyful guests;  
-And may each soul salvation see  
-That here its sacred pledges tastes.
-
-<< Philip Doddridge, “My God, and Is Thy Table Spread”
-
-### DEVOTIONAL HYMN
-
-#### John 6
-
-##### VERSE 1
-
-Here, O my Lord, I see Thee face to face;  
-Here would I touch and handle things unseen,  
-Here grasp with firmer hand the eternal grace,  
-And all my weariness upon Thee lean.
-
-##### VERSE 2
-
-Here would I feed upon the bread of God,  
-Here drink with Thee the royal wine of heaven;  
-Here would I lay aside each earthly load,  
-Here taste afresh the calm of sin forgiven.
-
-##### VERSE 3
-
-This is the hour of banquet and of song;  
-This is the heavenly table spread for me:  
-Here let me feast, and, feasting, still prolong  
-The brief, bright hour of fellowship with Thee.
-
-##### VERSE 4
-
-I have no help but Thine, nor do I need  
-Another arm save Thine to lean upon:  
-It is enough, my Lord, enough indeed;  
-My strength is in Thy might, Thy might alone.
-
-##### VERSE 5
-
-Mine is the sin, but Thine the righteousness;  
-Mine is the guilt, but Thine the cleansing blood;  
-Here is my robe, my refuge, and my peace,  
-Thy blood, Thy righteousness, O Lord my God.
-
-##### VERSE 6
-
-Feast after feast thus comes, and passes by;  
-Yet, passing, points to the glad feast above,  
-Giving sweet foretaste of the festal joy,  
-The Lamb’s great bridal feast of bliss and love.
-
-<< Horatius Bonar, “Here, O My Lord, I See Thee Face to Face”
-
-### DEVOTIONAL HYMN
-
-#### John 7
-
-##### VERSE 1
-
-I heard the voice of Jesus say,  
-“Come unto Me and rest;  
-Lay down, thou weary one, lay down  
-Thy head upon My breast.”  
-I came to Jesus as I was,  
-Weary, and worn, and sad;  
-I found in Him a resting-place,  
-And He has made me glad.
-
-##### VERSE 2
-
-I heard the voice of Jesus say,  
-“Behold, I freely give  
-The living water; thirsty one,  
-Stoop down, and drink, and live.”  
-I came to Jesus, and I drank  
-Of that life-giving stream;  
-My thirst was quench’d, my soul revived,  
-And now I live in Him.
-
-##### VERSE 3
-
-I heard the voice of Jesus say,  
-“I am this dark world’s Light;  
-Look unto Me, thy morn shall rise,  
-And all thy day be bright.”  
-I look’d to Jesus, and I found  
-In Him my Star, my Sun;  
-And in that Light of life I’ll walk,  
-Till travelling days are done.
-
-<< Horatius Bonar, “I Heard the Voice of Jesus Say”
-
-
-### DEVOTIONAL HYMN
-
-#### John 13
-
-##### VERSE 1
-
 Saviour, Thy dying love  
 Thou gavest me,  
 Nor should I aught withhold,  
@@ -6107,65 +5764,45 @@ Something for Thee.
 
 << Sylvanus Dryden Phelps, “Saviour, Thy Dying Love”
 
+### HISTORIC WITNESS
 
-### DEVOTIONAL HYMN
+#### Title From the Excerpt
 
-#### John 5
+Excerpt text [250–450 words; the one to lengthen or shorten]
 
-##### VERSE 1
+<< Author, _Book Title_
 
-Beside the Gospel pool,  
-Appointed for the poor,  
-From year to year my helpless soul  
-Has waited for a cure.
+### POETICAL VERSE
 
-##### VERSE 2
+#### Title From the Poem
 
-How often have I seen  
-The healing waters move;  
-And others round me, stepping in,  
-Their efficacy prove!
+<Poem>
 
-##### VERSE 3
+Line
+Line
+    Indented line
 
-But my complaints remain;  
-I feel the very same;  
-As full of guilt, and fear, and pain,  
-As when at first I came.
+Line
+Line
 
-##### VERSE 4
+</Poem>
 
-O would the Lord appear  
-My malady to heal!  
-He knows how long I’ve languish’d here,  
-And what distress I feel.
+[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
 
-##### VERSE 5
+<< Author, “Poem Title”
 
-How often have I thought,  
-Why should I longer lie?  
-Surely the mercy I have sought  
-Is not for such as I.
+### CONFESSIONAL INSTRUCTION
 
-##### VERSE 6
+#### Title From the Text
 
-But whither can I go?  
-There is no other pool  
-Where streams of sov’reign virtue flow,  
-To make a sinner whole.
+Confession text [120–220 words]
 
-##### VERSE 7
+<< Confession or Catechism Name
 
-Here, then, from day to day,  
-I’ll wait, and hope, and try;  
-Can Jesus hear a sinner pray,  
-Yet suffer him to die?
+### REFLECTIVE PRAYER
 
-##### VERSE 8
+#### Title From the Prayer
 
-No: He is full of grace;  
-He never will permit  
-A soul that fain would see His face  
-To perish at His feet.
+Prayer text [180–300 words]
 
-<< John Newton, “Beside the Gospel Pool”
+<< Author, _Book Title_
