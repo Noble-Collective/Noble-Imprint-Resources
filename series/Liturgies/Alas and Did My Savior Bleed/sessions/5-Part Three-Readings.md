@@ -5615,7 +5615,58 @@ Prayer text [180–300 words]
 
 
 
+# Called to the Feast by the King Are We
 
+#### VERSE 1
+
+Called to the feast by the King are we,  
+Sitting, perhaps, where his people be,  
+How will it fare, friend, with thee and me,  
+When the King comes in?
+
+#### REFRAIN
+
+When the King comes in, brother,  
+When the King comes in!  
+How will it fare with thee and me  
+When the King comes in?
+
+#### VERSE 2
+
+Crowns on the head where the thorns have been,  
+Glorified he who once died for men,  
+Splendid the vision before us then,  
+When the King comes in.
+
+#### VERSE 3
+
+Like lightning’s flash will that instant show  
+Things hidden long from both friend and foe,  
+Just what we are will each neighbor know,  
+When the King comes in.
+
+#### VERSE 4
+
+Joyful his eye shall on each one rest  
+Who is in white wedding garments dressed,  
+Ah, well for us if we stand the test,  
+When the King comes in.
+
+#### VERSE 5
+
+Endless the separation then,  
+Bitter the cry of deluded men,  
+Awful that moment beyond all ken,  
+When the King comes in.
+
+#### VERSE 6
+
+Lord, grant us all, we implore thee, grace,  
+So to await thee each in his place,  
+That we may fear not to see thy face  
+When thou comest in.
+
+J. E. Landor, “Called to the Feast by the King Are We”
 
 # At the Lamb's High Feast We Sing
 
@@ -5651,3 +5702,50 @@ Paschal triumph, paschal joy,
 Only sin can this destroy;  
 From the death of sin set free  
 Souls re-born, dear Lord, in Thee.
+
+
+# Come, for the Feast Is Spread
+
+#### VERSE 1
+
+Come, for the feast is spread;  
+Hark to the call!  
+Come to the Living Bread,  
+Broken for all;  
+Come to His house of wine,  
+Lo, on the brink recline,  
+All that He hath is thine;  
+Come, sinner, come.
+
+#### VERSE 2
+
+Come where the fountain flows—  
+River of life—  
+Healing for all thy woes,  
+Doubting and strife;  
+Millions have been supplied,  
+No one was e’er denied:  
+Come to the crimson tide,  
+Come, sinner, come.
+
+#### VERSE 3
+
+Come to the throne of grace,  
+Boldly draw near;  
+He who would win the race  
+Must tarry here;  
+Whate’er thy want may be,  
+Here is the grace for thee,  
+Jesus thy only plea,  
+Come, Christian, come.
+
+#### VERSE 4
+
+Come to the Better Land,  
+Pilgrim, make haste!  
+Earth is a foreign strand—  
+Wilderness, waste!  
+Here are the harps of gold,  
+Here are the joys untold—  
+Crowns for the young and old;  
+Come, pilgrim, come.
