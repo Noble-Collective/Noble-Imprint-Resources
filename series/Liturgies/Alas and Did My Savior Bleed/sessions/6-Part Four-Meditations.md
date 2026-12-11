@@ -748,9 +748,9 @@ Loving Lord, show me your true glory fully revealed in the incarnate Son. Help m
 
 << Isaiah 40:11
 
-> Historic quote
+>  Sick, we truly stand in need of the Saviour; having wandered, of one to guide us; blind, of one to lead us to the light; thirsty, of the fountain of life, of which whosoever partakes, shall no longer thirst; dead, we need life; sheep, we need a shepherd; we who are children need a tutor, while universal humanity stands in need of Jesus.
 
-<< Author, _Book Title_
+<< Clement of Alexandria, _The Instructor_
 
 The breakfast meal becomes a private conversation. Thanks be to God that these inspired words are faithfully recorded in God's word. They are merciful messages to the saints of all generations. In this sacred discourse, we discover a tender and loving Lord. He is eager to restore and reinstate. His grace is more than sufficient for this task. In this holy conversation, we hear a call to gospel ministry. The Good Shepherd appoints under-shepherds to his work—using broken vessels as redemptive instruments in the hand of a mighty God. In this intimate discussion, we receive our basic call to discipleship: follow Jesus wherever he leads. During this prophetic speech, we become aware of the risk and sacrifice involved in following and serving our Lord. His work is a self-denying ministry—suffering before salvation, cross before resurrection, grave before glory. But we also hear of Christ's two comings. We come to hear of the many things that Christ had done in his first coming. We leave the conversation in hope of all the Jesus will doing in his second coming. Finish breakfast and follow Peter and Jesus as they walk and talk together. Let these words graciously minister to you so that you can become a useful minister to others. 
 
