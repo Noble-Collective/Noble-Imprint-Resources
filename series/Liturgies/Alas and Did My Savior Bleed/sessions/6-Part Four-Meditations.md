@@ -722,9 +722,9 @@ The disciples gathered by the sea. They had spent many days on these Galilean wa
 
 See the empty nets. Witness the tired disciples. But look on the shoreline. In the early morning half-light, Jesus appeared to them. O hidden glory! O concealed majesty! O veiled deity! Was it the dim light that prevented them from knowing it was Jesus? Was it dark sadness that lingered in their discouraged hearts obscuring their vision? Was it the fishless nets or unfruitful midnight hours that made Jesus unrecognizable to them? Was it remnants of unbelief or memories of shameful denial that veiled our Lord from his beloved companions? Or was it Jesus himself restraining quickening sight until there was a deep stirring of hearts? But the nets are not empty for long. And their eyes will not be dim much longer. 
 
-The disciples listen to the man on the shore. They cast their nets on the other side of the boat. So big was the catch. 
+The disciples listen to the man on the shore. They cast their nets on the other side of the boat. So big was the catch, the disciples had not the strength to bring it in the boat. This surprising provision of abundance is the Lord's doing. These fishers of men amply supplied with food provisions
 
-The beloved John recognizes it first. Who else could it be but Jesus? He gives us our joyful confession of faith: "It is the Lord!" It is a common confession, shared by all the believing. Peter hear
+The beloved John recognizes it first. Who else could it be but Jesus? He gives us our joyful confession of faith: "It is the Lord!" It is a common confession, shared by all the believing. Peter hears, dresses, and races to the shore through the watery waves. The 
 
 children friends
 
