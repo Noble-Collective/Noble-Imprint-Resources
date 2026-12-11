@@ -640,7 +640,7 @@ Back in Jerusalem, the Emmaus road travelers give their testimony: the risen Jes
 
 But Jesus offers more than comforting words. He offers himself to his people. He invites them to see his pierced hands and wounded feet. He calls them to touch his resurrected body. He shows them his resurrected body in the flesh. This is not mere spirit or apparition. This is the crucified Christ bodily raised to life again. And there is more. He asks for food. What spirit needs to eat? But this is the risen One who has conquered death. Jesus eats broiled fish in front of their eyes. Ordinary wonder! Unremarkable astonishment! Such a common meal becomes a sign for an extraordinary reality. Let the credible sight calm your fears, answer your questions, remove your doubts, and stir your hope. 
 
-But plead with Christ to give you illumination. On the road, he opened the Scriptures
+But plead with Christ to give you illumination. Seek God for spiritual understanding. On the Emmaus road, Scriptures were opened. During the breaking of bread, eyes were opened. Now, Jesus opens the minds of his disciples to understand the Scriptures. Remember the words Jesus had spoken during his earthly life. Go back and read what was written in the Scriptures 
 
 prophets, opened minds
 thus it is written
