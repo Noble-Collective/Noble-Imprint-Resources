@@ -762,7 +762,7 @@ When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Listen to Peter and Jesus talk after breakfast. Should such a personal dialogue have visitors? Yet we must attend this meeting with disciple and Master. The denying Peter gains a private audience with his resurrected Master. Jesus comes to his disciple with words of affection, not harsh tones of reproach. Hear Jesus' threefold question, "Do you love me?" Consider Peter's affirmations
+Listen to Peter and Jesus talk after breakfast. Should such a personal dialogue have visitors? Yet we must attend this meeting with disciple and Master. The denying Peter gains a private audience the forgiving Christ. It is an amazing event: Jesus comes to his disciple with words of affection, not harsh tones of reproach. Hear Jesus' threefold question, "Do you love me?" Consider Peter's predictable affirmations: "You know I love you." But see in the pauses that Peter is deeply hurt. How could the Lord thrice question his servant? But more, how could Peter have thrice denied his Lord? 
 
 martyrdom
 
