@@ -691,8 +691,8 @@ All-Powerful God, help me to see by the light of Jesus' resurrection. Give you p
 ### REFLECTION QUESTIONS
 
 1. How did Jesus appear to this disciples as they were locked behind the door? What did he offer them in their moment of fear?
-2. What kept Thomas from believing in Jesus? What is the nature of doubt and skepticism when it comes to t
-3. 
+2. What kept Thomas from believing in Jesus? What is the nature of doubt and skepticism when it comes to the faith?
+3. How are reason and faith rightly related to one another? How does this narrative help us understand the nature of true belief?
 
 ## Sixth Day of Resurrection Week (Breakfast by the Sea)
 
