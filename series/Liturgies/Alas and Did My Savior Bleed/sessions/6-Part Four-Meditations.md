@@ -624,7 +624,7 @@ All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us fro
 
 << Jonathan Edwards, _History of Redemption_
 
-Jesus appeared to this disciples on many different occasions. 
+Jesus appeared to this disciples on many different occasions. Jesus offers himself as the credible proof that the resurrection has taken place. The disciples see, touch, watch, and hear. Their faith is deepened by their senses, but it is not born out of th the gospel is good news  
 
 ### SCRIPTURE READING (360 words)
 
