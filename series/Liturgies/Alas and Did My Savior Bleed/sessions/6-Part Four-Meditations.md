@@ -696,7 +696,7 @@ All-Powerful God, help me to see by the light of Jesus' resurrection. Give you p
 
 ## Sixth Day of Resurrection Week (Breakfast by the Sea)
 
-**Title**
+**Come, Have Breakfast**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
@@ -708,7 +708,7 @@ All-Powerful God, help me to see by the light of Jesus' resurrection. Give you p
 
 << Author, _Book Title_
 
-[no more than 250 words]
+During the shoreline breakfast, Jesus shows forth his gracious provision with as much bounty as he did with the oversupply of the net in the sea.
 
 ### SCRIPTURE READING (360 words)
 
@@ -724,7 +724,7 @@ See the empty nets. Witness the tired disciples. But look on the shoreline. In t
 
 The disciples listen to the man on the shore. They cast their nets on the other side of the boat. So big was the catch, the disciples had not the strength to bring it in the boat. This surprising provision of abundance is the Lord's doing. Who was this man on the shoreline? These fishers of men are amply supplied with food provisions. Who is that man? The beloved John recognizes it first. Who else could it be but Jesus? He gives us our joyful confession of faith: "It is the Lord!" It is a common confession, shared by all the believing—those Jesus calls children and friends. Peter hears, dresses, and races to the shore through the watery waves. The others follow him ashore, dragging their surfeit of fish.
 
-While they bring in the sea-harvest haul, Jesus has already set on fire what he provided for his disciples in the net. Jesus has prepared a meal of fish and bread on this charcoal flames. But this is not any fire. This charcoal fire was of the same kind where Peter had earlier thrice denied his Lord. Why has the Lord come in this fashion? Is this the time when the Lord will bring down a damning word on his denying disciple? Will he renounce Peter as Peter has rejected him? Will he chastise the disciples who scattered at the moment the Shepherd was struck? Are these early morning hours the day of judgment? But be amazed at our Lord's love! Stand in awe at Jesus' compassion! No rebuke is found on Jesus' lips. He is no vindictive or harsh Lord. No, he comes to restore, to heal, to forgive. 
+While they bring in the sea-harvest haul, Jesus has already set on fire what he provided for his disciples in the net. Jesus has graciously provided for them on the shore as much as he provided for them at sea. Jesus has prepared a meal of fish and bread on this charcoal flames. But this is not any fire. This charcoal fire was of the same kind where Peter had earlier thrice denied his Lord. Why has the Lord come in this fashion? Is this the time when the Lord will bring down a damning word on his denying disciple? Will he renounce Peter as Peter has rejected him? Will he chastise the disciples who scattered at the moment the Shepherd was struck? Are these early morning hours the day of judgment? But be amazed at our Lord's love! Stand in awe at Jesus' compassion! No rebuke is found on Jesus' lips. He is no vindictive or harsh Lord. No, he comes to restore, to heal, to forgive. 
 
 He calls them breakfast. He asks for some of the fish from the haul. Witness this incredible act! Jesus asks his disciples to share in the meal but also to contribute to the meal, using the very resources he has provided for them. Jesus seeks a larger and greater harvest than a full net of large fish. He seeks a harvest from the nations of the world—believers from every nation and tongue. The net of this harvest will not tear. He will not lose one of his own, not even Peter and the others. Behold his tender power! Witness his gracious work! Join his this meal of restoration and commissioning feast! As the disciples, we must learn of Christ's restoring love for us before we become witnesses of his redeeming love to the world.
 
