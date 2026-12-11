@@ -5783,7 +5783,7 @@ and live for Him who died for all.
 
 ### DEVOTIONAL HYMN
 
-#### Joh
+#### John ???
 
 ##### VERSE 1
 
@@ -5828,3 +5828,60 @@ I sing to think this is the way
 Unto my Saviour’s face.
 
 << John Mason, “My Lord, My Love, Was Crucified”
+
+
+### DEVOTIONAL HYMN
+
+#### John 10
+
+##### VERSE 1
+
+Shepherd of tender youth,  
+Guiding in love and truth  
+Through devious ways:  
+Christ, our triumphant King,  
+We come Thy Name to sing;  
+Hither our children bring,  
+To shout Thy praise.
+
+##### VERSE 2
+
+Thou art our Holy Lord,  
+The all-subduing Word,  
+Healer of strife:  
+Thou didst Thyself abase,  
+That from sin’s deep disgrace  
+Thou mightest save our race,  
+And give us life.
+
+##### VERSE 3
+
+Thou art the Great High Priest,  
+Thou hast prepared the feast  
+Of heavenly love:  
+While in our mortal pain,  
+None calls on Thee in vain:  
+Help Thou dost not disdain,  
+Help from above.
+
+##### VERSE 4
+
+Ever be Thou our Guide,  
+Our Shepherd and our Pride,  
+Our Staff and Song:  
+Jesus, Thou Christ of God,  
+By Thy perennial word,  
+Lead us where Thou hast trod;  
+Make our faith strong.
+
+##### VERSE 5
+
+So now and till we die,  
+Sound we Thy praises high,  
+And joyful sing:  
+Infants, and the glad throng  
+Who to Thy Church belong,  
+Unite to swell the song  
+To Christ our King.
+
+<< Clement of Alexandria, “Shepherd of Tender Youth” (tr. Henry Martyn Dexter)
