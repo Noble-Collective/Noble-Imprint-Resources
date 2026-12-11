@@ -718,7 +718,8 @@ Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The disciples gathered by the sea. They had spent many days on these Galilean waters. In an old life, they were fishermen by trade. When they met Christ, they had become fishers of men. Not too long ago, their Lord had been crucified. Over many days, Christ has appeared in the flesh. But they still did not know what to do. Jesus had committed them to a time of seeing, hearing, and waiting. These important moments would prepare them for a future work. For now, they go back to their old work: They had seen him risen in the flesh. 
+The disciples gathered by the sea. They had spent many days on these Galilean waters. In an old life, they were fishermen by trade. When they met Christ, they had become fishers of men. Not too long ago, their Lord had been crucified. Over many days, Christ has appeared in the flesh. But they still did not know what to do. Jesus had committed them to a time of seeing, hearing, and waiting. He was making their faith solid. He was galvanizing their eyewitness testimony. He was also healing their spiritual wounds. These important moments would prepare them for a future work. For now, they go back to their old work: fishing on the waters of the Sea of Tiberias. 
+
 
 ### RESPONSIVE PRAYER (75 words)
 
