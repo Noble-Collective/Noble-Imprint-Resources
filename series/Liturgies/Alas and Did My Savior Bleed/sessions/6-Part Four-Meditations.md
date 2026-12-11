@@ -676,9 +676,13 @@ It was the first day of the week, and that very evening, while the disciples wer
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Locked doors could not 
+Locked doors were no barrier for the risen Lord. Locked doors fear 
 
 mission of forgiveness
+
+Seeing, believing doubt
+
+Faith/belief
 
 ### RESPONSIVE PRAYER (75 words)
 
