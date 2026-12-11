@@ -654,19 +654,19 @@ Mighty God, speak Christ's peace into my troubled heart. Let me experience the g
 
 ## Fifth Day of Resurrection Week (Peace, and Thomas)
 
-**Title**
+**My Lord and My God**
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> Scripture epigraph
+> Now faith is the assurance of what we hope for and the certainty of what we do not see. This is why the ancients were commended.
 
-<< Book 0:0
+<< Hebrews 11:1–2
 
 > The heart has its reasons, which reason does not know. We feel it in a thousand things. It is the heart which experiences God, and not the reason. This, then, is faith: God felt by the heart, not by the reason.
 
 << Blaise Pascal, _Thoughts_
 
-[no more than 250 words]
+Once again we see the grace of Jesus' appearances in a way that shows the glorious power of his resurrection.
 
 ### SCRIPTURE READING (360 words)
 
