@@ -676,9 +676,9 @@ It was the first day of the week, and that very evening, while the disciples wer
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Locked doors were no barrier for the risen Lord. Locked doors fear 
+Behind the locked doors, the disciples shutter in fear. They dread a break-in from attacking Jews. But their emblem of fear is Jesus' sign of power. He enters the room without opening the door. The one who loosed the bonds of death need not unfasten bolt or latch. No earthly barrier can obstruct the resurrected Lord. Behold what gracious gifts he brings! See what wonderful mercies he bequeaths! Observe what unexpected kindnesses come from the risen Christ! He speaks comfort to his quivering disciples, "Peace be with you." He brings joy by his very presence. He offers the promised gift from on high, "Receive the Holy Spirit." He announces forgiveness. He gives a commission into the world. Both spoken word and exhaled breath become blessing and purpose from the Word of Life.
 
-Behind the locked doors, the disciples shutter in fear. They dread a break-in from attacking Jews. But their emblem of fear is Jesus' sign of power. He enters the room without opening the door. The one who loosed the bonds of death need not unfasten bolt or latch. No earthly barrier can obstruct the resurrected Lord. Behold what gracious gifts he brings! See what wonderful mercies he bequeaths! Observe what unexpected kindnesses come from the risen Christ! He speaks comfort to his quivering disciples, "Peace be with you." He brings joy by his very presence. He offers the promised gift from on high, "Receive the Holy Spirit." He announces forgiveness. He gives a commission into the world. Both spoken word and exhaled breath a Word of Life
+But Thomas was not there for this meeting. By the time he returns, the Lord is gone. Their eyewitness testimony stokes his interest but strengthens his demand. 
 
 mission of forgiveness
 
