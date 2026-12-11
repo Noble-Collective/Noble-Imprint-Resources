@@ -678,9 +678,13 @@ It was the first day of the week, and that very evening, while the disciples wer
 
 Locked doors were no barrier for the risen Lord. Locked doors fear 
 
+What gracious gifts he brings!
+
 mission of forgiveness
 
 Seeing, believing doubt
+
+
 
 Faith/belief
 
