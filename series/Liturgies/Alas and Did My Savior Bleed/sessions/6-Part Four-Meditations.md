@@ -718,13 +718,7 @@ Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-[no more than 160 words]
 
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
 
 ### RESPONSIVE PRAYER (75 words)
 
