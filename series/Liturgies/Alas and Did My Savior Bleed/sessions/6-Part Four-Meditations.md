@@ -772,7 +772,7 @@ So much has been recorded in Holy Scripture. But so much of Jesus' deeds were un
 
 ### RESPONSIVE PRAYER (75 words)
 
-Good Shepherd, Deepen my love for you. Let it be wholehearted and sincere. Outfit me for your shepherding work. Make me tender and true. Make my life a living witness to your glorious gospel. 
+Good Shepherd, deepen my love for you. Let it be wholehearted and sincere. Empower me to follow you every day. Outfit me for your shepherding work. Make me tender and true. Make my life a living witness to your glorious gospel. May it play a small part in filling the world with an abundant supply of your resurrection power.
 
 ### REFLECTION QUESTIONS
 
