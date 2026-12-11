@@ -676,13 +676,9 @@ It was the first day of the week, and that very evening, while the disciples wer
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-[no more than 160 words]
+Locked doors could not 
 
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
+mission of forgiveness
 
 ### RESPONSIVE PRAYER (75 words)
 
