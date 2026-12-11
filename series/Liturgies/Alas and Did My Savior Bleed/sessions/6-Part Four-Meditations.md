@@ -624,7 +624,7 @@ All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us fro
 
 << Jonathan Edwards, _History of Redemption_
 
-
+Jesus appeared to this disciples on many different occasions. 
 
 ### SCRIPTURE READING (360 words)
 
@@ -652,7 +652,7 @@ Mighty God, speak Christ's peace into my troubled heart. Let me experience the g
 
 1. What mixture of emotions were the disciples feeling when Christ appeared to them? How can you resonate with this blend of emotions?
 2. How did Jesus confirm his the reality of his resurrection and the truth of the gospel to his disciples?
-3. 
+3. What mission did Jesus give his disciples? How is this mission the cause of all Christians in all generations?
 
 ## Fifth Day of Resurrection Week (Peace, and Thomas)
 
