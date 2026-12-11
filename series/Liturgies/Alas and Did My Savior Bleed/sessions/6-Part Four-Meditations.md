@@ -636,7 +636,7 @@ While they were describing these events, Jesus Himself stood among them and said
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Back in Jerusalem, the Emmaus road travelers give their testimony: the risen Jesus has appeared to us. The two disciples tell the eleven apostles about the conversation on the road, the breaking of bread, the evening meal, and the appearance of Christ. In Emmaus, he suddenly vanished from their sight; in Jerusalem, he unexpectedly appears to his followers. Without announcement, he is standing there next to his own. Could this be Jesus? Is this a spirit? Who is this that has suddenly appeared in their midst? They are startled by the sight. They are frightened by the appearance. They are troubled by this happening. They doubt in their hearts what they see with their eyes.
+Back in Jerusalem, the Emmaus road travelers give their testimony: the risen Jesus has appeared to us. The two disciples tell the eleven apostles about the conversation on the road, the breaking of bread, the evening meal, and the appearance of Christ. In Emmaus, he suddenly vanished from their sight, but now in Jerusalem, he unexpectedly appears to his followers. Without announcement, Christ is standing there next to his own. Could this be Jesus, who was crucified on the tree? Is this a spirit, a vision of our own imagination? Who is this that has suddenly appeared in their midst? They are startled by the sight. Their eyes are in conflict with their hearts. They are frightened by the appearance. They are troubled by this happening. They doubt in their hearts what they see with their eyes.
 
 
 Jesus appears to 
