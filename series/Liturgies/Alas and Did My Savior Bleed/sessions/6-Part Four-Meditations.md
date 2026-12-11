@@ -632,9 +632,11 @@ While they were describing these events, Jesus Himself stood among them and said
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Back in Jerusalem
+Back in Jerusalem, the Emmaus road travelers recount Jesus' visit during the evening meal. They 
+Jesus appears to 
+peace, 
 
-peace, frightened, startled trouble doubts
+frightened, startled trouble doubts
 joy and amazement
 
 Touch, see, flesh, showed
