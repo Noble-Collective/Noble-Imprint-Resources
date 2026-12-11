@@ -762,13 +762,9 @@ When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-[no more than 160 words]
+Listen to Peter and Jesus talk after breakfast. 
 
-[no more than 160 words]
-
-[no more than 160 words]
-
-[no more than 160 words]
+martyrdom
 
 ### RESPONSIVE PRAYER (75 words)
 
