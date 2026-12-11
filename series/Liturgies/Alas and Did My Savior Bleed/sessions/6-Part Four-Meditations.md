@@ -662,9 +662,9 @@ Mighty God, speak Christ's peace into my troubled heart. Let me experience the g
 
 << Book 0:0
 
-> Historic quote
+> The heart has its reasons, which reason does not know. We feel it in a thousand things. It is the heart which experiences God, and not the reason. This, then, is faith: God felt by the heart, not by the reason.
 
-<< Author, _Book Title_
+<< Blaise Pascal, _Thoughts_
 
 [no more than 250 words]
 
