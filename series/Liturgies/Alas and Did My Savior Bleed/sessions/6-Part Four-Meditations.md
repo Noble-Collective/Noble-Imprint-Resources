@@ -766,6 +766,10 @@ Listen to Peter and Jesus talk after breakfast.
 
 martyrdom
 
+John 
+
+So much has been recorded in Holy Scripture. But so much of Jesus' deeds were unwritten. We have sufficient testimony in God's word. But fill the world with your own life as a Gospel account.   Let your life be a record of the many more things Jesus continues to do in the world. So fill the world with accounts fo Christ in your lives.
+
 ### RESPONSIVE PRAYER (75 words)
 
 [no more than 75 words]
