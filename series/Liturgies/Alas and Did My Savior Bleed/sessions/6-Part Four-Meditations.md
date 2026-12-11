@@ -678,7 +678,9 @@ It was the first day of the week, and that very evening, while the disciples wer
 
 Behind the locked doors, the disciples shutter in fear. They dread a break-in from attacking Jews. But their emblem of fear is Jesus' sign of power. He enters the room without opening the door. The one who loosed the bonds of death need not unfasten bolt or latch. No earthly barrier can obstruct the resurrected Lord. Behold what gracious gifts he brings! See what wonderful mercies he bequeaths! Observe what unexpected kindnesses come from the risen Christ! He speaks comfort to his quivering disciples, "Peace be with you." He brings joy by his very presence. He offers the promised gift from on high, "Receive the Holy Spirit." He announces forgiveness. He gives a commission into the world. Both spoken word and exhaled breath become blessing and purpose from the Word of Life.
 
-But Thomas was not there for this blessed meeting. By the time he returns, the Lord is gone. What the other disciples have seen is a nagging account to doubting Thomas. Certainly, their eyewitness testimony stokes his interest but it also strengthens his demand. He withholds faith unless he sees the nail marks and touches the wounds. Have you not seen his heart in countless persons? Have his words been found on your tongue? Could it be that eyes are a barrier to faith? 
+But Thomas was not there for this blessed meeting. By the time he returns, the Lord is gone. What the other disciples have seen is a nagging account to doubting Thomas. Certainly, their eyewitness testimony stokes his interest but it also strengthens his demand. He withholds faith unless he sees the nail marks and touches the wounds. Have you not seen his heart in countless persons? Have his words been found on your tongue? Could it be that eyes are a barrier to faith?
+
+Once again, the disciples are again behind locked doors. Eight days of feareven as Thomas has locked up his doubting heart from 
 
 The Christ who can pass through a latched door can easily penetrate a doubting heart. 
 
