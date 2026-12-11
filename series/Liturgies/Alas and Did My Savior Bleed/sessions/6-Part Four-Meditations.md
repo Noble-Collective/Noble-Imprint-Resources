@@ -666,7 +666,7 @@ Mighty God, speak Christ's peace into my troubled heart. Let me experience the g
 
 << Blaise Pascal, _Thoughts_
 
-Once again we see the grace of Jesus' appearances in a way that shows the glorious power of his bodily resurrection. The Christ who has unlocked the grave meets his disciples behind bolted doors. He is not condemning in his voice. He is not harsh in his words. Three times he speaks peace to the fearful disciples. He patiently addresses the demands of doubting Thomas. 
+Once again we see the grace of Jesus' appearances in a way that shows the glorious power of his bodily resurrection. The Christ who has unlocked the grave meets his disciples behind bolted doors. He is not condemning in his voice. He is not harsh in his words. His compassion is tender just as his power is indomitable. A shepherd to his cowering community, Jesus speaks three times peace to the fearful disciples. He patiently addresses the demands of doubting Thomas. 
 
 ### SCRIPTURE READING (360 words)
 
