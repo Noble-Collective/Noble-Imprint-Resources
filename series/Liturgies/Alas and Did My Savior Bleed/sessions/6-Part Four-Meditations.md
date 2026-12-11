@@ -636,16 +636,9 @@ While they were describing these events, Jesus Himself stood among them and said
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Back in Jerusalem, the Emmaus road travelers give their testimony: the risen Jesus has appeared to us. The two disciples tell the eleven apostles about the conversation on the road, the breaking of bread, the evening meal, and the appearance of Christ. In Emmaus, he suddenly vanished from their sight, but now in Jerusalem, he unexpectedly appears to his followers. Without announcement, Christ is standing there next to his own. Can you see what they see? Do you feel what they feel? Could this be Jesus, who was crucified on the tree? Is this a spirit, a vision of our own imagination? Who is this that has suddenly appeared in their midst? They are startled by the sight. Their eyes are in conflict with their hearts. They are frightened by the appearance. They are troubled by this happening. They doubt in their hearts what they see with their eyes. O hidden mystery! O comforting word! Their disbelief is mixed with joy and amazement. To his startled companions and to our own unsettled hearts, hear the caring words of Jesus, "Peace be with you."
+Back in Jerusalem, the Emmaus road travelers give their testimony: the risen Jesus has appeared to us. The two disciples tell the eleven apostles about the conversation on the road, the breaking of bread, the evening meal, and the appearance of Christ. In Emmaus, he suddenly vanished from their sight, but now in Jerusalem, he unexpectedly appears to his followers. Without announcement, Christ is standing there next to his own. Can you see what they see? Do you feel what they feel? Could this be Jesus, who was crucified on the tree? Is this a spirit, a vision of our own imagination? Who is this that has suddenly appeared in their midst? They are startled by the sight. Their eyes are in conflict with their hearts. They are frightened by the appearance. They are troubled by this happening. They doubt in their hearts what they see with their eyes. O hidden mystery! O comforting word! Their disbelief is mixed with joy, alarm with amazement, confusion with hope. To his startled companions and to our own unsettled hearts, hear the caring words of Jesus, "Peace be with you."
 
-
-Jesus appears to 
-peace, 
-
-frightened, startled trouble doubts
-joy and amazement
-
-Touch, see, flesh, showed
+But Jesus offers more than comforting words. He offers himself to his people. He invites them to see his pierced hands and wounded feet. He calls them to touch his Touch, see, flesh, showed
 broiled fish, ate
 
 prophets, opened minds
