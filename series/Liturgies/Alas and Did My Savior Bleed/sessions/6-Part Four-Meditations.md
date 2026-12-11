@@ -762,13 +762,13 @@ When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Listen to Peter and Jesus talk after breakfast. 
+Listen to Peter and Jesus talk after breakfast. Here Jesus' 
 
 martyrdom
 
 John 
 
-So much has been recorded in Holy Scripture. But so much of Jesus' deeds were unwritten. The world could not contain all that happened. Still, we have sufficient testimony in God's word—enough to know Christ, trust Christ, and share Christ. But let us continue to fill the world with true testimonies of Christ's deeds. For he continues to work in the world. Let your transformed life be a Gospel account, a true testimony of the Lord. Let the lives of the saints living records of the many more things Jesus continues to do in the world. So fill the world with accounts fo Christ in your lives.
+So much has been recorded in Holy Scripture. But so much of Jesus' deeds were unwritten. The world could not contain full records of all that happened. We have sufficient testimony in God's word—enough to know Christ, trust Christ, and share Christ. But let us continue to fill the world with true testimonies of Christ's deeds. For he continues to work in the world. Let your transformed life be a Gospel account—a living epistle and a true testimony of the Lord. Let the lives of the saints living records of the many more things Jesus continues to do in the world.
 
 ### RESPONSIVE PRAYER (75 words)
 
