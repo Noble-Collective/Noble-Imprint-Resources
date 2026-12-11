@@ -622,6 +622,8 @@ All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us fro
 
 << Jonathan Edwards, _History of Redemption_
 
+
+
 ### SCRIPTURE READING (360 words)
 
 While they were describing these events, Jesus Himself stood among them and said, “Peace be with you.” But they were startled and frightened, thinking they had seen a spirit. “Why are you troubled,” Jesus asked, “and why do doubts arise in your hearts? Look at My hands and My feet. It is I Myself. Touch Me and see — for a spirit does not have flesh and bones, as you see I have.” And when He had said this, He showed them His hands and feet. While they were still in disbelief because of their joy and amazement, He asked them, “Do you have anything here to eat?” So they gave Him a piece of broiled fish, and He took it and ate it in front of them. Jesus said to them, “These are the words I spoke to you while I was still with you: Everything must be fulfilled that is written about Me in the Law of Moses, the Prophets, and the Psalms.” Then He opened their minds to understand the Scriptures. And He told them, “This is what is written: The Christ will suffer and rise from the dead on the third day, and in His name repentance and forgiveness of sins will be proclaimed to all nations, beginning in Jerusalem. You are witnesses of these things. And behold, I am sending the promise of My Father upon you. But remain in the city until you have been clothed with power from on high.”
