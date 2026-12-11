@@ -678,7 +678,7 @@ It was the first day of the week, and that very evening, while the disciples wer
 
 Locked doors were no barrier for the risen Lord. Locked doors fear 
 
-What gracious gifts he brings!
+What gracious gifts he brings! What mercies he bequeaths! What kindnesses come from the risen Christ! 
 
 mission of forgiveness
 
