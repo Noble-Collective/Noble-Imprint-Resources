@@ -5885,3 +5885,87 @@ Unite to swell the song
 To Christ our King.
 
 << Clement of Alexandria, “Shepherd of Tender Youth” (tr. Henry Martyn Dexter)
+
+### DEVOTIONAL HYMN
+
+#### John 2
+
+##### VERSE 1
+
+Wake, awake, for night is flying;  
+The watchmen on the heights are crying,  
+Awake, Jerusalem, at last!  
+Midnight hears the welcome voices,  
+And at the thrilling cry rejoices:  
+Come forth, ye virgins, night is past!  
+The Bridegroom comes; awake,  
+Your lamps with gladness take;  
+Alleluia!  
+And for His marriage-feast prepare,  
+For ye must go to meet Him there.
+
+##### VERSE 2
+
+Zion hears the watchmen singing,  
+And all her heart with joy is springing;  
+She wakes, she rises from her gloom:  
+For her Lord comes down all glorious,  
+The Strong in grace, in truth Victorious,  
+Her Star is risen, her Light is come.  
+Ah, come, Thou blessèd Lord,  
+O Jesus, Son of God;  
+Alleluia!  
+We follow till the halls we see  
+Where Thou hast bid us sup with Thee.
+
+##### VERSE 3
+
+Now let all the heavens adore Thee,  
+And men and angels sing before Thee,  
+With harp and cymbal’s clearest tone;  
+Of one pearl each shining portal,  
+Where we are with the choir immortal  
+Of angels round Thy dazzling throne;  
+Nor eye hath seen, nor ear  
+Hath yet attained to hear  
+What there is ours;  
+But we rejoice and sing to Thee  
+Our hymn of joy eternally.
+
+<< Philipp Nicolai, “Wake, Awake, for Night Is Flying” (tr. Catherine Winkworth)
+
+
+### DEVOTIONAL HYMN
+
+#### John 6
+
+##### VERSE 1
+
+My God, and is Thy table spread?  
+And does Thy cup with love o’erflow?  
+Thither be all Thy children led,  
+And let them all its sweetness know.
+
+##### VERSE 2
+
+Hail, sacred feast which Jesus makes,  
+Rich banquet of His flesh and blood!  
+Thrice happy he who here partakes  
+That sacred stream, that heavenly food!
+
+##### VERSE 3
+
+Why are its dainties all in vain  
+Before unwilling hearts displayed?  
+Was not for you the Victim slain?  
+Are you forbid the children’s bread?
+
+##### VERSE 4
+
+O let Thy table honored be,  
+And furnished well with joyful guests;  
+And may each soul salvation see  
+That here its sacred pledges tastes.
+
+<< Philip Doddridge, “My God, and Is Thy Table Spread”
+
