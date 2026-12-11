@@ -635,7 +635,15 @@ While they were describing these events, Jesus Himself stood among them and said
 Back in Jerusalem
 
 peace, frightened, startled trouble doubts
+joy and amazement
 
+Touch, see, flesh, showed
+broiled fish, ate
+
+prophets, opened minds
+thus it is written
+
+witnesses, power of Holy Spirit
 ### RESPONSIVE PRAYER (75 words)
 
 [no more than 75 words]
