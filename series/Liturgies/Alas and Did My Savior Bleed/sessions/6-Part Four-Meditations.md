@@ -680,15 +680,9 @@ Behind the locked doors, the disciples shutter in fear. They dread a break-in fr
 
 But Thomas was not there for this blessed meeting. By the time he returns, the Lord is gone. What the other disciples have seen is a nagging account to doubting Thomas. Certainly, their eyewitness testimony stokes his interest but it also strengthens his demand. He withholds faith unless he sees the nail marks and touches the wounds. Have you not seen his heart in countless persons? Have his words been found on your tongue? Could it be that eyes are a barrier to faith?
 
-Once again, the disciples are behind locked doors. Consider the gravity of their fear: eight days barricading themselves from the outside world. But do not miss the worse blockade: Thomas has locked up his hesitant heart and will not give it to the risen Christ. His seeming resolve may appear virtuous and responsible on the surface, but it is plagued with the greatest vice: unbelief. But thanks be to God! The Christ who can pass through a latched door can easily penetrate a doubting heart. Suddenly, Jesus appears again with words of peace and evidence of his resurrection flesh. He summons Thomas to himself. He invites the skeptic to see. He calls the cynic to touch. He welcomes the questioner to  He commands the doubter, "Stop doubting and believe."
+Once again, the disciples are behind locked doors. Consider the gravity of their fear: eight days barricading themselves from the outside world. But do not miss the worse blockade: Thomas has locked up his hesitant heart and will not give it to the risen Christ. His seeming resolve may appear virtuous and responsible on the surface, but it is plagued with the greatest vice: unbelief. But thanks be to God! The Christ who can pass through a latched door can easily penetrate a doubting heart. Suddenly, Jesus appears again with words of peace and evidence of his resurrection flesh. He summons Thomas to himself. He invites the skeptic to see: "look at My hands." He calls the cynic to touch: "Put your finger here." He welcomes the questioner to find his answer: "Reach out your hand." He enjoins the doubter to faith: "Stop doubting and believe."
 
-mission of forgiveness
-
-Seeing, believing doubt
-
-
-
-Faith/belief
+The transformation happens
 
 ### RESPONSIVE PRAYER (75 words)
 
