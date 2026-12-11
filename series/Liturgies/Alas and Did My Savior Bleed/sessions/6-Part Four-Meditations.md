@@ -752,7 +752,7 @@ Loving Lord, show me your true glory fully revealed in the incarnate Son. Help m
 
 << Author, _Book Title_
 
-The breakfast meal becomes a private conversation. Thanks be to God that these words are recorded. They are merciful messages to the saints of all generations. In this sacred discourse, we discover a tender and loving Lord. He is eager to restore and reinstate. In this holy conversation, we
+The breakfast meal becomes a private conversation. Thanks be to God that these inspired words recorded in God's word. They are merciful messages to the saints of all generations. In this sacred discourse, we discover a tender and loving Lord. He is eager to restore and reinstate. His grace is sufficient for this task. In this holy conversation, we receive a call to gospel ministry. The Good Shepherd appoints under-shepherds 
 
 ### SCRIPTURE READING (360 words)
 
