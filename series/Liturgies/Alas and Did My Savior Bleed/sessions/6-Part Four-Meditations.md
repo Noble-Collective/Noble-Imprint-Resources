@@ -734,9 +734,9 @@ Loving Lord, show me your true glory fully revealed in the incarnate Son. Help m
 
 ### REFLECTION QUESTIONS
 
-1. 
-2. 
-3. 
+1. How does Jesus meet his disciples as they are out at sea? What takes place as they finally are able to recognize Jesus on the shoreline?
+2. What did Jesus provide for his disciples at sea and on the shoreline? How are both of these provisions signs of Jesus' grace and restoration?
+3. What is significant about the breakfast meal Jesus shares with his disciples? What is Jesus trying to communicated to his disciples and to us?
 
 ## Seventh Day of Resurrection Week (Follow Me)
 
