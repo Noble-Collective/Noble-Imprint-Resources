@@ -704,7 +704,9 @@ All-Powerful God, help me to see by the light of Jesus' resurrection. Give you p
 
 << Book 0:0
 
-> Historic quote
+> Those that would have supplies from Christ must own themselves empty and needy.
+
+Matthew Henry, Matthew Henry’s Commentary on the Whole Bible: Complete and Unabridged in One Volume (Peabody: Hendrickson, 1994), 2056.
 
 << Author, _Book Title_
 
