@@ -686,12 +686,12 @@ The transformation happens. Thomas is given fresh eyes. The resurrected Christ b
 
 ### RESPONSIVE PRAYER (75 words)
 
-All-Powerful God, help me to see by the light of Jesus' resurrection. Give you peace for this harrowing journey. Grant your joy that our trouble would turn to holy gladness. Forgive us our sins
+All-Powerful God, help me to see by the light of Jesus' resurrection. Give you peace for this harrowing journey. Grant your joy that our trouble would turn to holy gladness. Forgive us our sins. Help us extend forgiveness to others. Empower us by the Holy Spirit to be witnesses in your world. Heal any doubt or demands that have plagued our hearts. Bring us to uninhibited faith in your Son. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. 
-2. 
+1. How did Jesus appear to this disciples as they were locked behind the door? What did he offer them in their moment of fear?
+2. What kept Thomas from believing in Jesus? What is the nature of doubt and skepticism when it comes to t
 3. 
 
 ## Sixth Day of Resurrection Week (Breakfast by the Sea)
