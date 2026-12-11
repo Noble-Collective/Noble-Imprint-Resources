@@ -642,9 +642,7 @@ But Jesus offers more than comforting words. He offers himself to his people. He
 
 But plead with Christ to give you illumination. Seek God for spiritual understanding. Petition for the knowledge that only comes through faith. On the Emmaus road, Scriptures were opened. During the breaking of bread, eyes were opened. Now, Jesus opens the minds of his disciples to understand the Scriptures. Do you see the words of the Holy Writ with the eyes of faith? Have you learned the thesis of these many pages of divine revelation? All the Scripture speaks of Christ. Remember the words Jesus had spoken during his earthly life. He foretold the events of these recent days: passion, crucifixion, and resurrection. Go back and read what was written in the ancient Scriptures long ago. Moses, the Prophets, and the Psalms speak of Christ. The events were prophesied and now have been fulfilled. It has been written in God's word: Christ's suffering, death, and resurrection.
 
-Seeing Christ's wounded hands, touching Christ's resurrected flesh, and watching the 
-
-Thes historical events are not antiquated  than history Gospel  relics
+Seeing Christ's wounded hands, touching Christ's resurrected flesh, and watching Christ eat the broiled fish, proves the fulfillment of these ancient words. God's prophecies are not antiquated or irrelevant. These two thousand year's old events in Jerusalem are Certainly, these historical events are not antiquated  than history Gospel  relics
 
 prophets, opened minds
 thus it is written
