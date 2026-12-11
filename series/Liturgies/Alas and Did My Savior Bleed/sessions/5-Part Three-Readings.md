@@ -5668,7 +5668,7 @@ When thou comest in.
 
 J. E. Landor, “Called to the Feast by the King Are We”
 
-# At the Lamb's High Feast We Sing
+# At the Lamb's High Feast We Sing (John 11-12)
 
 #### VERSE 1
 
@@ -5704,7 +5704,7 @@ From the death of sin set free
 Souls re-born, dear Lord, in Thee.
 
 
-# Come, for the Feast Is Spread
+# Come, for the Feast Is Spread (John 6)
 
 #### VERSE 1
 
@@ -5752,7 +5752,7 @@ Come, pilgrim, come.
 
 
 
-
+John 5
 1 Come, sinners, to the gospel feast;  
 let ev'ry soul be Jesus’ guest.  
 Ye need not one be left behind,  
