@@ -678,7 +678,7 @@ It was the first day of the week, and that very evening, while the disciples wer
 
 Locked doors were no barrier for the risen Lord. Locked doors fear 
 
-What gracious gifts he brings! What mercies he bequeaths! What kindnesses come from the risen Christ! 
+What gracious gifts he brings! What wonderful mercies he bequeaths! What unexpected kindnesses come from the risen Christ! Behind the locked doors, the disciples shutter in fear. They dread a break-in from attacking Jews.  if the Jews will Their emblem of fear is Jesus' sign of power.
 
 mission of forgiveness
 
