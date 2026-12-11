@@ -632,7 +632,7 @@ While they were describing these events, Jesus Himself stood among them and said
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Back in Jerusalem, the Emmaus road travelers give their testimony: Jesus has appeared to us. The two tell the Eleven disciples about the conversation on the road, the breaking of bread, and the appearance of Christ.
+Back in Jerusalem, the Emmaus road travelers give their testimony: the risen Jesus has appeared to us. The two disciples tell the Eleven apostles about the conversation on the road, the breaking of bread, the evening meal, and the appearance of Christ. In Emmaus, he suddenly vanished from their sight; in Jerusalem, he unexpectedly appears to his followers. 
 
 
 Jesus appears to 
