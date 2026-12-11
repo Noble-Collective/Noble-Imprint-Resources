@@ -762,7 +762,9 @@ When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-Listen to Peter and Jesus talk after breakfast. The denying Peter gains a private audience the forgiving Christ. Should such a personal dialogue have visitors? Can we intrude on this intimate discourse? We must attend this meeting with disciple and Master, for our good and God's glory. It is an amazing event: Jesus comes to his disciple with words of affection, not harsh tones of reproach. Hear Jesus' threefold question, "Do you love me?" Then, consider Peter's predictable affirmations: "You know I love you." But see in the pauses that Peter is deeply hurt. How could the Lord thrice question his servant? But more, how could Peter have thrice denied his Lord? Jesus proves true that the wounds of a friend are faithful while the kisses of an enemy are devious.
+Listen to Peter and Jesus talk after breakfast. The denying Peter gains a private audience with the forgiving Christ. Should such a personal dialogue have visitors? Can we intrude on this intimate discourse? We must attend this meeting with disciple and Master, for our good and God's glory. It is an amazing event: Jesus comes to his disciple with words of affection, not harsh tones of reproach. Hear Jesus' threefold question, "Do you love me?" Then, consider Peter's predictable affirmations: "You know I love you." But see in the pauses that Peter is deeply hurt. How could the Lord thrice question his servant? But more, how could Peter have thrice denied his Lord? Jesus proves true that the wounds of a friend are faithful while the kisses of an enemy are devious. 
+
+Far from renouncing his lead disciple, Jesus is restoring him.
 
 martyrdom
 
