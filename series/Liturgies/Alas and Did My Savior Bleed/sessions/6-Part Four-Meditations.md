@@ -724,7 +724,8 @@ See the empty nets. Witness the tired disciples. But look on the shoreline. In t
 
 The disciples listen to the man on the shore. They cast their nets on the other side of the boat. So big was the catch, the disciples had not the strength to bring it in the boat. This surprising provision of abundance is the Lord's doing. Who was this man on the shoreline? These fishers of men are amply supplied with food provisions. Who is that man? The beloved John recognizes it first. Who else could it be but Jesus? He gives us our joyful confession of faith: "It is the Lord!" It is a common confession, shared by all the believing—those Jesus calls children and friends. Peter hears, dresses, and races to the shore through the watery waves. The others follow him ashore, dragging their surfeit of fish.
 
-While they bring in the sea-have haul
+While they bring in the sea-harvest haul, Jesus has already set on fire what he provided for his disciples in the net. But this is not any fire. This charcoal fire was of the same kind where Peter had earlier denied his Lord. Why has the Lord come in this fashion? Will he finally come to vindictive No, he comes to restore
+
 come
 
 Breakfast
