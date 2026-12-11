@@ -6106,3 +6106,66 @@ Through all eternity,
 Something for Thee.
 
 << Sylvanus Dryden Phelps, “Saviour, Thy Dying Love”
+
+
+### DEVOTIONAL HYMN
+
+#### KJ
+
+##### VERSE 1
+
+Beside the Gospel pool,  
+Appointed for the poor,  
+From year to year my helpless soul  
+Has waited for a cure.
+
+##### VERSE 2
+
+How often have I seen  
+The healing waters move;  
+And others round me, stepping in,  
+Their efficacy prove!
+
+##### VERSE 3
+
+But my complaints remain;  
+I feel the very same;  
+As full of guilt, and fear, and pain,  
+As when at first I came.
+
+##### VERSE 4
+
+O would the Lord appear  
+My malady to heal!  
+He knows how long I’ve languish’d here,  
+And what distress I feel.
+
+##### VERSE 5
+
+How often have I thought,  
+Why should I longer lie?  
+Surely the mercy I have sought  
+Is not for such as I.
+
+##### VERSE 6
+
+But whither can I go?  
+There is no other pool  
+Where streams of sov’reign virtue flow,  
+To make a sinner whole.
+
+##### VERSE 7
+
+Here, then, from day to day,  
+I’ll wait, and hope, and try;  
+Can Jesus hear a sinner pray,  
+Yet suffer him to die?
+
+##### VERSE 8
+
+No: He is full of grace;  
+He never will permit  
+A soul that fain would see His face  
+To perish at His feet.
+
+<< John Newton, “Beside the Gospel Pool”
