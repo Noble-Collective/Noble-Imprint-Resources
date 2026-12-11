@@ -752,7 +752,7 @@ Loving Lord, show me your true glory fully revealed in the incarnate Son. Help m
 
 << Author, _Book Title_
 
-[no more than 250 words]
+The breakfast meal becomes a private conversation. Thanks be to God that these words are recorded. They are merciful messages to the saints of all generations. In this sacred discourse, we discover a tender and loving Lord. He is eager to restore and reinstate. In this holy conversation, we
 
 ### SCRIPTURE READING (360 words)
 
@@ -768,7 +768,7 @@ Far from renouncing his lead disciple, Jesus is restoring him. Take in the three
 
 Peter nearly lost his focus. During his redeployment into God's work, he caught a glimpse of John behind them. Discontent with Jesus' bare summons, Peter intrigue go the better of him. He imagined what Jesus had for his fellow disciple. He became distracted by another's plight. He fell prey to comparison. When would Peter learn? How often do we need to relearn? With the resurrected Christ before us, we simply need to follow him. We should bear another's burden and serve as our brother's keeper, but we must not become entangled in another's calling. Do not listen to rumors. Do not spread gossip. Instead, spread the gospel. Whisper its good news. Herald its glorious promise. Shout the message of Christ crucified and risen again.
 
-So much has been recorded in Holy Scripture. But so much of Jesus' deeds were unwritten. The world could not contain full records of all that happened. We have sufficient testimony in God's word—enough to know Christ, trust Christ, and share Christ. But let us continue to fill the world with true testimonies of Christ's deeds. For he continues to work in the world. Let your transformed life be a Gospel account—a living epistle of the Lord. Let the lives of the saints living records of the many more things Jesus continues to do in the world. Let the world be filled with them. Make the world overcrowded with true testimonies and a true testimony
+So much has been recorded in Holy Scripture. But so much of Jesus' deeds were unwritten. The world could not contain full records of all that happened. We have sufficient testimony in God's word—enough to know Christ, trust Christ, and share Christ. But let us continue to fill the world with true testimonies of Christ's deeds. For he continues to work in the world. Let your transformed life be a Gospel account—a living epistle of the Lord. Let the lives of the saints living records of the many more things Jesus continues to do in the world. Let the world be filled with them. Make the world overcrowded with true testimonies of God's grace to unworthy sinners. Let your life and your word announce the love and mercy of Christ—the resurrected Lord who will soon return for his own.
 
 ### RESPONSIVE PRAYER (75 words)
 
