@@ -718,7 +718,7 @@ Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The disciples gathered by the sea
+The disciples gathered by the sea. They had spent many days on these Galilean waters. In an old life, they were fishermen by trade. When they met Christ, they had become fishers of men. But now their Lord was crucified. They had seen him risen in the flesh. 
 
 ### RESPONSIVE PRAYER (75 words)
 
