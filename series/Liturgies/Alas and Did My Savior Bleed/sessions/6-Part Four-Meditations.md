@@ -700,15 +700,13 @@ All-Powerful God, help me to see by the light of Jesus' resurrection. Give you p
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
-> Scripture epigraph
+> And after you have suffered for a little while, the God of all grace, who has called you to His eternal glory in Christ, will Himself restore you, secure you, strengthen you, and establish you. To Him be the power forever and ever. Amen.
 
-<< Book 0:0
+<< 1 Peter 5:10–11
 
 > Those that would have supplies from Christ must own themselves empty and needy.
 
-Matthew Henry, Matthew Henry’s Commentary on the Whole Bible: Complete and Unabridged in One Volume (Peabody: Hendrickson, 1994), 2056.
-
-<< Author, _Book Title_
+<< Matthew Henry, _Commentary_
 
 Over the previous days and weeks, Jesus has appeared to his disciples at empty tombs, on village roads, at evening meals, and behind locked doors. Now, Jesus meets his disciples by the open sea. At the shore of the Sea of Tiberias, Jesus serves a breakfast meal to his beloved disciples. But he does this only after he performs a miraculous sign on these Galilean waters. During the shoreline breakfast, Jesus shows forth his gracious provision with as much bounty as he did with the oversupply of the net in the sea. Jesus is giving the disciples something we all need: restoration, forgiveness, community, and mission. Do not mistake these repeated appearances as redundant and unnecessary. This was the third time Christ revealed himself to his disciples after his resurrection. It was a very important moment that we are invited to join. Stand throughout that long night and empathize with the drifting and fishless disciples. Hear the tender words come from Jesus' mouth as he calls out to his friends. Gaze on the shoreline and see that it is the Lord standing with the breaking dawn. Rush into the waters to meet him on the shoreline for breakfast. Join him in a meal of his making. He has given you an abundant haul to prepare you for a larger harvest. But first take the moment to commune with the Lord. For only as deep as your intimacy is with Christ will your power be in his service.
 
