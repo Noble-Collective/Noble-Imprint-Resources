@@ -5783,7 +5783,7 @@ and live for Him who died for all.
 
 ### DEVOTIONAL HYMN
 
-#### John 13
+#### John 11-12
 
 ##### VERSE 1
 
@@ -6110,7 +6110,7 @@ Something for Thee.
 
 ### DEVOTIONAL HYMN
 
-#### KJ
+#### John 5
 
 ##### VERSE 1
 
