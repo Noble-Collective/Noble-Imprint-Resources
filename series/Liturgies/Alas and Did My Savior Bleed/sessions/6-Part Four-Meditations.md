@@ -646,12 +646,12 @@ But hear the final words of the risen Christ. The historical events are good new
 
 ### RESPONSIVE PRAYER (75 words)
 
-Risen Christ, speak peace into my troubled heart. Let me experience the gift of joy in the risen Christ. Make me an unashamed witness of the gospel everywhere I go. Empower me by the Holy Spirit to speak boldly of the good news. Help me to preach Christ's death and resurrection without regard for my personal safety. 
+Mighty God, speak Christ's peace into my troubled heart. Let me experience the gift of joy in the risen Christ. What I read in Scripture help me to joyously embrace with a believing heart. Make me an unashamed witness of the gospel everywhere I go. Empower me by the Holy Spirit to boldly speak the good news. Help me to preach Christ's death and resurrection without regard for my personal safety. Make me a faithful witness of the Lord. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. 
-2. 
+1. What mixture of emotions were the disciples feeling when Christ appeared to them? How can you resonate with this blend of emotions?
+2. How did Jesus confirm his the reality of his resurrection and the truth of the gospel to his disciples?
 3. 
 
 ## Fifth Day of Resurrection Week (Peace, and Thomas)
