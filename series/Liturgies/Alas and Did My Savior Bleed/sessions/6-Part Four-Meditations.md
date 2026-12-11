@@ -708,7 +708,7 @@ All-Powerful God, help me to see by the light of Jesus' resurrection. Give you p
 
 << Author, _Book Title_
 
-During the shoreline breakfast, Jesus shows forth his gracious provision with as much bounty as he did with the oversupply of the net in the sea.
+Over the previous days and weeks, Jesus has appeared to his disciples at empty tombs, on village roads, at evening meals, and behind locked doors. Now, Jesus meets his disciples During the shoreline breakfast, Jesus shows forth his gracious provision with as much bounty as he did with the oversupply of the net in the sea.
 
 ### SCRIPTURE READING (360 words)
 
