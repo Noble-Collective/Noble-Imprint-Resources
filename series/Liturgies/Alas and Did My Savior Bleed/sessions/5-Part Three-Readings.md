@@ -5807,18 +5807,15 @@ Come, all you who are thirsty, come to the waters; and you without money, come, 
 
 << Isaiah 55:1–3
 
-
 ### REFLECTIVE PRAYER
 
-#### Title From the Prayer
+#### My Desire Is Not Thereby Diminished
 
-Oh, the blessed condition of those people that are in* covenant with God! Blessed art thou, O Israel, who is like unto thee a people saved of the Lord! Happy is the people that are in such a case, yea, happy is that people whose God is the Lord. — But ah, what can I say! No sin like unto my sin, no misery like unto my misery. Alas, I die for hunger, whilst those that I that were are in in their my condition Father’s! house Never have did David bread enough. long more Oh, for the waters of the well of Bethlehem, than my soul, now touched with the sense of sin, doth desire to be at peace with God, and in covenant with him. Oh! I thirst, I pant, I gasp after him, I long for communion and peace with him; with my soul do J desire thee in the night, yea, ivith my spirit within me do I seek
+Oh, the blessed condition of those people that are in covenant with God! Blessed art thou, O Israel, who is like unto thee a people saved of the Lord! Happy is the people that are in such a case, yea, happy is that people whose God is the Lord.—But ah, what can I say! No sin like unto my sin, no misery like unto my misery. Alas, I die for hunger, whilst those that are in my Father’s house have bread enough. Oh, that I were in their condition! Never did David long more for the waters of the well of Bethlehem, than my soul, now touched with the sense of sin, doth desire to be at peace with God, and in covenant with him. Oh! I thirst, I pant, I gasp after him, I long for communion and peace with him; with my soul do I desire thee in the night, yea, with my spirit within me do I seek thee early.
 
-thee 2. early
+O Lord, thou hast begun to shew grace unto thy servant; but oh! manifest to me all thy goodness: thou hast given me a drop, and I feel it so sweet that now I thirst, and long to enjoy the fountain: thou hast given me a taste, but my desire is not thereby diminished, but enlarged; and good reason, for what are these drops, and tastes, but only the first-fruits and earnests of the Spirit. Oh! then, what are those harvests of joy? What are those treasures of wisdom and free grace hid in God? I have indeed beheld a feast of fat things, of fat things full of marrow, of wines on the lees, of wines on the lees well refined: but oh! what a famine is yet in my spirit!—O Lord, I have longed for thy salvation. Come, Lord Jesus, come quickly!
 
-O Lord, thou hast begun to shew grace unto thy servant; but oh! manifest to me all thy goodness: thou hast given me a drop, and I feel it so sweet that now I thirst, and long-to enjoy the fountain: thou hast given me a taste, but my desire is not thereby diminished, but enlarged; and good reason, for what are these drops, and tastes, but only the first-fruits and earnests of the Spirit. Oh! then, what are those harvests of joy? What are those treasures of wisdom and free grace hid in God? I have indeed beheld a feast of fat things, of fat things full of marroiv, of wines on the lees, of ivines on the lees well refined: but oh! what a famine is yet in my spirit! — OLord, I have longed for thy salvation. Come, Lord Jesus, come quickly /'
-
-<< Author, _Book Title_
+<< Isaac Ambrose, _Looking unto Jesus_
 
 ## - Fortieth Day of Lent
 
