@@ -6186,11 +6186,8 @@ Something for Thee.
 
 As Christ is infinitely glorious and exalted in himself, so is he admirably humble and condescending to his people; for our high Lord rises from supper, and began to wash his disciples’ feet. Christ’s humility will stoop to do meanest things for his people, were it even to become a servant to them; for he acts all the parts of a mean servant here; and he did this, being on earth, to give proof what mean necessities of ours he will stoop to take notice of, though he be absent in body. True humility is the compendious way to true honour, and to be least in Christ’s house is the way to become greatest; for so doth he teach us, in that when he is about to go to God, he most eminently looks at his humility. He took this pains, not only to stoop to them, but to cast them a copy, and give them a lesson of humility.
 
-The admirableness of Christ’s condescendence will appear, if we consider, either how glorious he is who stoops, even the Lord, or how low he does stoop, even to wash feet; or to whom he stoops, even to them who are unworthy of what he does, and whom it beseems not to be so dealt with, though it beseem him well so to deal. “Dost thou wash my feet?” saith humble Peter.
+The admirableness of Christ’s condescendence will appear, if we consider, either how glorious he is who stoops, even the Lord, or how low he does stoop, even to wash feet; or to whom he stoops, even to them who are unworthy of what he does.
 
-6. As it is commendable to fear, even at Christ’s manifested goodness, Hos. iii. 5, so saints ordinarily run to an extremity in that case, and do so fear and tremble at it as they are ready to decline and not to embrace it; for Peter’s question imports not only his admiration at, but his desire to shun this condescendence, and doth put a stop to Christ’s washing and conferring this favour on him. (See Luke, v. 8.)
-
-7. Albeit Christ’s stooping to us be a great abasement of himself, yet it is the great error of saints to think that he will not account it his great glory to serve them; for herein also Peter failed, in thinking Christ had forgot himself in this condescendence.
 
 
 << George Hutcheson, _An Exposition of the Gospel of Jesus Christ According to John_
