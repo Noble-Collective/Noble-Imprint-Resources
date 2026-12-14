@@ -5465,8 +5465,6 @@ For it was not a mere man who died for us, as I said before, but the Son of God,
 
 Being then in the flesh like others, He was crucified, but not for the like sins. For He was not led to death for covetousness, since He was a Teacher of poverty; not for smiting or striking hastily, for He turned the other cheek: not for despising the Law, for He was the fulfiller of the Law; not for reviling a prophet, for it was Himself who was proclaimed by the Prophets; not for defrauding any of their hire, for He ministered without reward and freely; not for sinning in words, or deeds, or thoughts, He _who did no sin, neither was guile found in His mouth; who when He was reviled, reviled not again; when He suffered, threatened not; who came to His passion, not unwillingly, but willing; yea, if any dissuading Him say even now, Be it far from Thee, Lord_, He will say again, _Get thee behind Me, Satan_.
 
-
-
 << Cyril of Jerusalem, _Catechetical Lectures_
 
 ### POETICAL VERSE
