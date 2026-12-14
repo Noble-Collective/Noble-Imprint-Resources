@@ -5257,7 +5257,6 @@ Our lot with Thine, to trust Thy word,
 
 << John Keble, _The Christian Year_
 
-
 ### CONFESSIONAL INSTRUCTION
 
 #### Even So the Son Quickens Whom He Will
