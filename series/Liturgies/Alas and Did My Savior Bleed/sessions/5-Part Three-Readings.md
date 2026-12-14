@@ -6136,7 +6136,13 @@ Next after that, also, the death of Christ doth teach us patience and the mortif
 
 #### Title From the Prayer
 
-Prayer text [180–300 words]
+' Lord, give me Christ, and deny me whatever else thou pleascst. Pardon my sin, save my soul; and, in order to both, unite me with Christ, and I will never repine or open my mouth. Do what thou wilt with me: let me be friendless, let me be childless, let me be poor, let me be any thing rather than a Christless, graceless, hopeless soul/ And when the Lord hearkened to thy cry, and showed thee mercy; when he drew thee off from the world into thy closet, and there treated with thee in secret; when he was working up thy heart to the terms of his covenant, and made thee wiUing to accept Christ upon his own terms — O then, how heartily didst thou submit to his yoke, as most reasonable and easy at that time it seemed to thee!
+
+ Lord Jesus, here am I, a poor guilty sinner, deeply laden with sin, fear, and trouble, upon one hand; and there is a just God, a severe law, and everlasting burning, upon the other hand, — but blessed be God, O blessed be God for Jesus the Mediator, who intcrposeth betwixt me and it! Thou art the only door of hope at which I can escape; thy blood, the only means of my pardon and salvation. Thou hast said, “Come unto me, all ye that labour and are heavy laden.” Thou hast promised, that he that cometh to thee shall in nowise be cast out
+ 
+Blessed Jesus, thy poor creature cometh to thee upon these encouragements. I come: O but it is with many staggerings, with many doubts and fears of the issue! yet I am wilUng to come and make a covenant with thee this day.
+
+' 1 take thee this day to be my Lord, and submit heartily to all thy disposals: do what thou w41t with me, or with mine; let me be rich or poor, any thing or nothing, in this world. I am wilUng to be as thou wouldst have me. And I do likewise o mve myself to thee this day, to be thine: all I am, all I have, shall be thine; thine to serve thee, and thine to be disposed at thy pleasure. Thou shalt henceforth be my highest Lord, my chiefest good, my last end.’
 
 << Author, _Book Title_
 
