@@ -5443,7 +5443,16 @@ To find remission of iniquity!
 
 #### Title From the Text
 
-Confession text [120–220 words]
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Furthermore it is necessary to everlasting salvation: that he also believe rightly the Incarnation of our Lord Jesus Christ. For the right Faith is, that we believe and confess: that our Lord Jesus Christ, the Son of God, is God and Man; God, of the Substance of the Father, begotten before the worlds: and Man, of the Substance of his Mother, born in the world; perfect God, and perfect Man, of a reasonable soul and human flesh subsisting; equal to the Father, as touching his Godhead: and inferior to the Father, as touching his Manhood.
+
+Who although he be God and Man: yet he is not two, but one Christ; one, not by conversion of the Godhead into flesh: but by taking of the Manhood into God; one altogether, not by confusion of Substance: but by unity of Person. For as the reasonable soul and flesh is one man: so God and Man is one Christ; who suffered for our salvation: descended into hell, rose again the third day from the dead. He ascended into heaven, he sitteth on the right hand of the Father, God Almighty, from whence he shall come to judge the quick and the dead.
+
+<< The Athanasian Creed
+
 
 << Confession or Catechism Name
 
