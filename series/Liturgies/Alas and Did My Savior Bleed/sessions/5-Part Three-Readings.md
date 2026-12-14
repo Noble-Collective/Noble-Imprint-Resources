@@ -5574,9 +5574,7 @@ He that bore up the earth was borne up on a tree. The Lord was subjected to igno
 
  Alexander Roberts, James Donaldson, and A. Cleveland Coxe, eds., “[Remains of the Second and Third Centuries: Melito, the Philosopher](https://ref.ly/logosres/anf08?ref=Page.p+758&off=939&ctx=VI%EF%BB%BF1%0a~He+that+bore+up+the+earth+was+borne),” in _Fathers of the Third and Fourth Centuries: The Twelve Patriarchs, Excerpts and Epistles, the Clementina, Apocrypha, Decretals, Memoirs of Edessa and Syriac Documents, Remains of the First Ages_, trans. B. P. Pratten, vol. 8, The Ante-Nicene Fathers (Buffalo, NY: Christian Literature Company, 1886), 758.
 
- Alexander Roberts, James Donaldson, and A. Cleveland Coxe, eds., “[Remains of the Second and Third Centuries: Melito, the Philosopher](https://ref.ly/logosres/anf08?ref=Page.p+757&off=1824&ctx=V%EF%BB%BF1%0a~This+is+He+who+took+a+bodily+form+in),” in _Fathers of the Third and Fourth Centuries: The Twelve Patriarchs, Excerpts and Epistles, the Clementina, Apocrypha, Decretals, Memoirs of Edessa and Syriac Documents, Remains of the First Ages_, trans. B. P. Pratten, vol. 8, The Ante-Nicene Fathers (Buffalo, NY: Christian Literature Company, 1886), 757–58.
-
-<< Author, _Book Title_
+<< Melito of Sardis, _Remains_
 
 ### POETICAL VERSE
 
