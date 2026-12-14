@@ -5976,7 +5976,14 @@ Not for my sake then, but thine own, be pleased
 
 #### Title From the Text
 
-Seek often, devoutly and reverentially, to contemplate this sacrificial work herd. and atonement of your Great Shep- Beware of the theology that is now-a-clays creep- ing stealthily in under subtle of Bible vain, disguises and ingenious which would rob us of that great central truth fallacies, without which teaching, — the vicarious — wounded all others would be sufferings of our blessed Lord our Substitute though personally sinless, for yet, said to be "made sin for us" ; our transgressions Christ ; raid as our Surety-Bedeemer, We do not undervalue the precious truth of Christ our Example — Christ, as we shall immediately come to consider Him, as our guiding Shep- herd, "going before His sheep," "leading marking out for them their pasture. them out" and But we would place, in peerless importance, in the foreground of these Shep- herd-picturings, the Altar of Sacrifice, the crown of thorns, and the bitter cross sheathed weapon; suspense — " Awake, white-robed Justice with her un- ; — Heaven and Earth listening in hushed in mysterious silence, to the terrific summons — sword, against my Shepherd, and against the Man that is my fellow ; smite the Shepherd !"
+### CONFESSIONAL INSTRUCTION
+
+#### Title From the Text
+
+Seek often, devoutly and reverentially, to contemplate this sacrificial work and atonement of your Great Shepherd. Beware of the theology that is nowadays creeping stealthily in under subtle disguises and ingenious fallacies, which would rob us of that great central truth of Bible teaching, without which all others would be vain—the vicarious sufferings of our blessed Lord; Christ our Substitute—wounded for our transgressions; and though personally sinless, yet, as our Surety-Redeemer, said to be “made sin for us.” We do not undervalue the precious truth of Christ our Example—Christ, as we shall immediately come to consider Him, as our guiding Shepherd, “going before His sheep,” “leading them out” and marking out for them their pasture. But we would place, in peerless importance, in the foreground of these Shepherd-picturings, the _Altar of Sacrifice_, the crown of thorns, and the bitter cross; white-robed Justice with her unsheathed weapon—Heaven and Earth listening in hushed suspense—in mysterious silence, to the terrific summons—“Awake, O sword, against my Shepherd, and against the Man that is my fellow; smite the Shepherd!”
+
+<< John Ross Macduff, _The Shepherd and His Flock_
+
 
 << Confession or Catechism Name
 
