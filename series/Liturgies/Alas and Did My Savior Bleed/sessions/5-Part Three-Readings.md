@@ -5454,15 +5454,7 @@ Who although he be God and Man: yet he is not two, but one Christ; one, not by c
 << The Athanasian Creed
 
 
-<< Confession or Catechism Name
 
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
-
-Prayer text [180–300 words]
-
-<< Author, _Book Title_
 
 ## - Thirty-Eighth Day of Lent
 
