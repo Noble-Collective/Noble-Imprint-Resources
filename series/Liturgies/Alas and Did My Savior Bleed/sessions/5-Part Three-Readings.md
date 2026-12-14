@@ -5136,9 +5136,6 @@ Our hymn of joy eternally.
 
 ### HISTORIC WITNESS
 
-#### Title From the Excerpt
-
-
 #### A Star-Light of Christ
 
 Such ceremonies were unto them as an ABC, to learn to spell and read; and as a nurse, to feed them with milk and pap, and to speak unto them after their own capacity, and to lisp the words unto them, according as the babes and children of that age might sound them again. For all that were before Christ were in the infancy and childhood of the world, and saw that sun, which we see openly, but through a cloud, and had but feeble and weak imaginations of Christ, as children have of men’s deeds, a few prophets except, which yet described him unto others in sacrifices and ceremonies, likenesses, riddles, proverbs, and dark and strange speaking, until the full age were come, that God would show him openly unto the whole world, and deliver them from their shadows and cloud-light, and the heathen out of their dead sleep of stark blind ignorance. And as the shadow vanishes away at the coming of the light, even so do the ceremonies and sacrifices at the coming of Christ; and are henceforth no more necessary than a token left in remembrance of a bargain is necessary when the bargain is fulfilled.
