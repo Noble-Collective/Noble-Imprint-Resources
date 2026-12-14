@@ -6281,6 +6281,6 @@ Christ’s humiliation consisted in his being born, and that in a low condition,
 
 #### Title From the Prayer
 
-Prayer text [180–300 words]
+Give me leave, O God, to mention before Thee the death of Thy Son, and the infinite blessings I have received thereby: add this to all Thy favours, I beseech Thee, that I may never forget these mercies; never forget to be thankful for them; but that I may preserve the remembrance of them in the manner which He hath ordained. I thank Thee, O God, for that word, in which Thou hast caused these Thy mercies, and His example, to be recorded. Make me truly sensible of that love which brought Him down from Heaven; and how sad our condition was, which required such a sacrifice. May I learn by His patience, humility, self-denial, and resignation, what virtues are most acceptable to Thy Divine Majesty! And may I take Him for my Lord and Master, and Teacher, and Example; and dedicate myself to Thee, and to Thy service, for His sake! Amen.
 
-<< Author, _Book Title_
+<< Thomas Wilson, _A Short and Plain Instruction for the Better Understanding of the Lord’s Supper_
