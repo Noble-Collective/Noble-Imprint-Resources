@@ -6241,7 +6241,7 @@ And for our past denials weep.
 
 ### CONFESSIONAL INSTRUCTION
 
-#### Title From the Text
+#### As Our Redeemer
 
 Christ, as our Redeemer, executes the offices of a prophet, of a priest, and of a king, both in his state of humiliation and exaltation. Christ executes the office of a prophet, in revealing to us, by his word and Spirit, the will of God for our salvation. Christ executes the office of a priest, in his once offering up of himself a sacrifice to satisfy divine justice, and to reconcile us to God, and in making continual intercession for us. Christ executes the office of a king, in subduing us to himself, in ruling and defending us, and in restraining and conquering all his and our enemies.
 
