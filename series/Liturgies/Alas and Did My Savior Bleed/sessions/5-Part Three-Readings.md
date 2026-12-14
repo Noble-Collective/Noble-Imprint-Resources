@@ -5141,26 +5141,15 @@ Our hymn of joy eternally.
 
 
 
-O Saviour, none of thy miracles is more worthy of astonishment, than thy not doing of miracles! 
+O Saviour, none of thy miracles is more worthy of astonishment, than thy not doing of miracles! Happy is that wedding where Christ is a guest! O Saviour, those that marry in thee, cannot marry without thee. There is no holy marriage whereat thou art not however invisible, yet truly present by thy Spirit, by thy gracious benediction. Thou makest marriages in heaven, thou blessest them from heaven. O thou that hast betrothed us to thyself in truth and righteousness, do thou consummate that happy marriage of ours in the highest heavens!
 
 
-
-Happy is that wedding where Christ is a guest! O Saviour, those that marry in thee, cannot marry without thee. There is no holy marriage whereat thou art not however invisible, yet truly present by thy Spirit, by thy gracious benediction. Thou makest marriages in heaven, thou blessest them from heaven. O thou that hast betrothed us to thyself in truth and righteousness, do thou consummate that happy marriage of ours in the highest heavens!
-
-It was no rich or sumptuous bridal to which Christ, with his mother and disciples, vouchsafed to come from the farther parts of Galilee. I find him not at the magnificent feasts or triumphs of the great. The proud pomp of the world did not agree with the state of a servant. This poor needy bridegroom wants drink for his guests. The blessed Virgin, though a stranger to the house, out of a charitable compassion, and a friendly desire to maintain the decency of an hospitable entertainment, inquires into the wants of her host, pities them, bemoans them, where there was power of redress. “When the wine failed, the mother of Jesus said unto him, They have no wine.” How well doth it beseem the eyes of piety and Christian love, to look into the necessities of others! She that conceived the God of mercies both in her heart and in her womb, doth not fix her eyes upon her own trencher, but searcheth into the penury of a poor Israelite, and feels those wants whereof he complains not. They are made for themselves, whose thoughts are only taken up with their own store or indigence.
 
 There was wine enough for a meal, though not for a feast; and if there were not wine enough, there was enough of water: yet the holy Virgin complains of the want of wine, and is troubled with the very lack of superfluity. The bounty of our God reaches not to our life only, but to our contentment: neither hath he thought good to allow us only the bread of sufficiency, but sometimes of pleasure. One while that is but necessary, which some other time were superfluous. It is a scrupulous injustice to scant ourselves where God hath been liberal.
 
 
 
 There is a marriage whereto we are invited; yea, wherein we are already interested, not as the guests only, but as the bride, in which there shall be no want of the wine of gladness. It is marvel, if in these earthly banquets there be not some lack. Blessed are they that are called to the marriage-supper of the Lamb.
-
-
-
-
-
-
-
 
 
 He that could have created wine immediately in those vessels, will rather turn water into wine. In all the course of his miracles, I do never find him making aught of nothing; all his great works are grounded upon former existences. He multiplied the bread, he changed the water, he restored the withered limbs, he raised the dead, and still wrought upon that which was, and did not make that which was not. What doth he in the ordinary way of nature, but turn the watery juice that arises up from the root into wine? He will only do this now suddenly and at once, which he doth usually by sensible degrees. It is ever duly observed by the Son of God, not to do more miracle than he needs.
