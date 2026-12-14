@@ -6034,8 +6034,48 @@ Excerpt text [250–450 words; the one to lengthen or shorten]
 
 ### POETICAL VERSE
 
-#### Title From the Poem
+#### A Blest Memorial of Thy Death
 
+<Poem>
+
+A holy Sacrament this day,
+To us thou didst, oh Lord, bequeath;
+That by the same preserve we may
+A blest memorial of thy death;
+Whereof, oh, let us so partake,
+We may with thee one body make.
+
+Thy Holy Supper being done,
+The last which thou vouchsafed’st here,
+By thee the feet of every one
+Of thy disciples washed were;
+To which humility of thine,
+Our haughty minds do thou incline.
+
+The rest of that day thou didst use,
+To pray, to comfort, and advise:
+None might, when thou wert gone, abuse
+Thy friends, or make of them a prize;
+Yet when thy pleasure thou hadst said,
+By one of thine thou wert betray’d.
+
+And lo, that night they all did fly,
+Who sate so kindly by thy side;
+E’en he, that for thy love would die,
+With oaths, and curses, thee deny’d;
+Which to thy soul more nigh did go,
+Than all the wrongs thy foes could do.
+
+Sweet Jesus, teach us to conceive,
+How near unto thy heart it strook,
+When thy beloved thee did leave,
+And thou didst back upon him look:
+We may hereafter nigh thee keep,
+And for our past denials weep.
+
+</Poem>
+
+<< George Wither, “Thursday before Easter”
 
 ### CONFESSIONAL INSTRUCTION
 
