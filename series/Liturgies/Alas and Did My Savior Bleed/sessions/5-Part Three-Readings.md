@@ -5262,9 +5262,7 @@ Our lot with Thine, to trust Thy word,
 
 #### Title From the Text
 
-And therefore in the Scriptures the raising of Christ is attributed to God the Father (according to those words of the apostle, Paul an apostle, not of men, neither by man, but by Jesus Christ, and God the Father who raised him from the dead;) but is not attributed to the Father alone.
-
-For to whomsoever that infinite power doth belong, by which Christ was raised, that person must be acknowledged to have raised him. And because we have already proved that the eternal Son of God is of the same essence, and consequently of the same power with the Father, and shall hereafter shew the same true also of the Holy Ghost; therefore we must likewise acknowledge that the Father, Son, and Holy Ghost raised Christ from the dead? Nor is this only true by
+And therefore in the Scriptures the raising of Christ is attributed to God the Father (according to those words of the apostle, Paul an apostle, not of men, neither by man, but by Jesus Christ, and God the Father who raised him from the dead;) but is not attributed to the Father alone. For to whomsoever that infinite power doth belong, by which Christ was raised, that person must be acknowledged to have raised him. And because we have already proved that the eternal Son of God is of the same essence, and consequently of the same power with the Father, and shall hereafter shew the same true also of the Holy Ghost; therefore we must likewise acknowledge that the Father, Son, and Holy Ghost raised Christ from the dead? 
 
 << Confession or Catechism Name
 
