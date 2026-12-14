@@ -5514,9 +5514,15 @@ The Lamb’s great bridal feast of bliss and love.
 
 #### Title From the Excerpt
 
-Excerpt text [250–450 words; the one to lengthen or shorten]
+Jesus Christ is all, and in all; and where he is wanting there can be no good. Hunger cannot truly be satisfied without manna, the bread of life, which is Jesus Christ;—and what shall a hungry man do that hath no bread? Thirst cannot be quenched without that water or living spring, which is Jesus Christ;—and what shall a thirsty soul do without water? A captive, as we are all, cannot be delivered without redemption, which is Jesus Christ;—and what shall the prisoner do without his ransom? Fools, as we are all, cannot be instructed without wisdom, which is Jesus Christ;—without him we perish in our folly. All building without him is on the sand, which will surely fall. All working without him is in the fire, where it will be consumed. All riches without him have wings, and will away. 
 
-<< Author, _Book Title_
+A dungeon with Christ, is a throne; and a throne without Christ, a hell. Nothing so ill, but Christ will compensate. The greatest evil in the world is sin, and the greatest sin was the first; and yet Gregory feared not to cry, “O felix culpa, quæ talem meruit redemptorem!”—“O happy fault, which found such a Redeemer!” All mercies without Christ are bitter; and every cup is sweet that is seasoned but with a drop of his blood;—he truly is “amor et deliciæ humani generis,”—the love and delight of the sons of men,—without whom they must perish eternally.
+
+He is the Way; men without him are Cains, wanderers, vagabonds:—he is the Truth; men without him are liars, like the devil, who was so of old:—he is the Life; without him men are dead, dead in trespasses and sins:—he is the Light; without him men are in darkness, and go they know not whither:—he is the Vine; those that are not grafted in him are withered branches, prepared for the fire:—he is the Rock; men not built on him are carried away with a flood:—he is Alpha and Omega, the first and the last, the author and the ender, the founder and the finisher of our salvation. He that hath not him, hath neither beginning of good, nor shall have end of misery. O blessed Jesus! how much better were it not to be, than to be without thee!—never to be born, than not to die in thee! A thousand hells come short of this, eternally to want Jesus Christ, as men do that want the gospel.
+
+ John Owen, [_The Works of John Owen_](https://ref.ly/logosres/worksowen08?ref=Page.p+35&off=1246&ctx=%EF%BB%BF1+of+Jesus+Christ.+~Jesus+Christ+is+all%2c), ed. William H. Goold, vol. 8 (Edinburgh: T&T Clark, n.d.), 35–36.
+
+<< John Owen, "A VISION OF UNCHANGEABLE""
 
 ### POETICAL VERSE
 
