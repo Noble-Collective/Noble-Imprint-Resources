@@ -5268,22 +5268,83 @@ Excerpt text [250–450 words; the one to lengthen or shorten]
 
 ### POETICAL VERSE
 
-#### Title From the Poem
+#### Forgive the Foul Transgressions I Have Done
 
 <Poem>
 
-Line
-Line
-    Indented line
+        Whence shall my tears begin?
+        What first-fruits shall I bear
+    Of earnest sorrow for my sin?
+        Or how my woes declare?
+Oh Thou! the Merciful and Gracious One!
+Forgive the foul transgressions I have done.
 
-Line
-Line
+        With Adam I have vied,
+        Yea, pass’d him, in my fall;
+    And I am naked now, by pride
+        And lust made bare of all;
+Of Thee, O God, and that Celestial Band,
+And all the glory of the Promised Land.
+
+        No earthly Eve beguil’d
+        My body into sin:
+    A spiritual temptress smiled,
+        Concupiscence within:
+Unbridled passion grasp’d the unhallow’d sweet:
+Most bitter—ever bitter—was the meat.
+
+        If Adam’s righteous doom,
+        Because he dared transgress
+    Thy one decree, lost Eden’s bloom
+        And Eden’s loveliness:
+What recompence, O Lord, must I expect,
+Who all my life Thy quickening laws neglect?
+
+        By mine own act, like Cain,
+        A murderer was I made:
+    By mine own act my soul was slain,
+        When Thou wast disobeyed:
+And lusts each day are quickened, warring still
+Against Thy grace with many a deed of ill.
+
+        Thou formed’st me of clay,
+        O Heav’nly Potter! Thou
+    In fleshly vesture didst array,
+        With life and breath endow.
+Thou Who didst make, didst ransom, and dost know,
+To Thy repentant creature pity show!
+
+        My guilt for vengeance cries;
+        But yet Thou pardonest all,
+    And whom Thou lov’st Thou dost chastise,
+        And mourn’st for them that fall:
+Thou, as a Father, mark’st our tears and pain,
+And welcomest the prodigal again.
+
+        I lie before Thy door,
+        O turn me not away!
+    Nor in mine old age give me o’er
+        To Satan for a prey!
+But ere the end of life and term of grace,
+Thou Merciful! my many sins efface!
+
+        The Priest beheld, and pass’d
+        The way he had to go:
+    A careless glance the Levite cast,
+        And left me to my woe:
+But Thou, O Jesu, Mary’s Son, console,
+Draw nigh, and succour me, and make me whole!
+
+        Thou Spotless Lamb divine,
+        Who takest sins away,
+    Remove, remove, the load that mine
+        Upon my conscience lay:
+And, of Thy tender mercy, grant Thou me
+To find remission of iniquity!
 
 </Poem>
 
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
-
-<< Author, “Poem Title”
+<< Andrew of Crete, “The Great Canon” (tr. John Mason Neale)
 
 ### CONFESSIONAL INSTRUCTION
 
