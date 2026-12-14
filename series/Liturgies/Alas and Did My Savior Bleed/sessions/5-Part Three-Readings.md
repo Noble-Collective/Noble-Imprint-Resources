@@ -5691,22 +5691,59 @@ Whoever you are who approach, and are entering the precincts of the middle of th
 
 ### POETICAL VERSE
 
-#### Title From the Poem
+#### She Tells How Death Was Conquered Then
 
 <Poem>
 
-Line
-Line
-    Indented line
+How would your little hearts be pained,
+    What grief would fill your eye,
+If father loved, or mother kind,
+    Or brother dear, should die!
 
-Line
-Line
+And, when their spirits passed away,
+    If cruel pains they bore,
+And died in lingering agony,
+    Would you not weep them more?
+
+To-day died One, who loved you more
+    Than even the fondest breast
+That ever soothed your infant cares,
+    Or cradled you to rest.
+
+And, oh! as He hung lingering through
+    Those hours so slow and long,
+Your thoughts have never pictured pain
+    So fierce, and deep, and strong.
+
+’Tis meet repentant prayers should rise,
+    ’Tis meet our tears should flow
+For sins that cost such precious price,
+    That brought such bitter woe.
+
+But not, like others’, without hope,
+    The Christian’s saddest grief;
+For faith looks smiling through his tears,
+    And points the sure relief;
+
+She tells how joy, and triumph high,
+    And sure salvation came,
+Even by that bitter agony,
+    And in that death of shame;
+
+She tells how death was conquered then,
+    How sin no more has power
+O’er them, redeemed and cleansed by Him
+    Who died in that dread hour.
+
+And therefore, mindful of the joys
+    Won by that outpoured blood,
+Still have we hope in penitence,
+    Still call we this day good.
 
 </Poem>
 
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+<< Cecil Frances Alexander, “Good Friday”
 
-<< Author, “Poem Title”
 
 ### CONFESSIONAL INSTRUCTION
 
