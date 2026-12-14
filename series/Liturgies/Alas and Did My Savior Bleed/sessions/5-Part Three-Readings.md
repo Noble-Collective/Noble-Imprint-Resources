@@ -5976,7 +5976,7 @@ Not for my sake then, but thine own, be pleased
 
 #### Title From the Text
 
-Confession text [120–220 words]
+Seek often, devoutly and reverentially, to contemplate this sacrificial work herd. and atonement of your Great Shep- Beware of the theology that is now-a-clays creep- ing stealthily in under subtle of Bible vain, disguises and ingenious which would rob us of that great central truth fallacies, without which teaching, — the vicarious — wounded all others would be sufferings of our blessed Lord our Substitute though personally sinless, for yet, said to be "made sin for us" ; our transgressions Christ ; raid as our Surety-Bedeemer, We do not undervalue the precious truth of Christ our Example — Christ, as we shall immediately come to consider Him, as our guiding Shep- herd, "going before His sheep," "leading marking out for them their pasture. them out" and But we would place, in peerless importance, in the foreground of these Shep- herd-picturings, the Altar of Sacrifice, the crown of thorns, and the bitter cross sheathed weapon; suspense — " Awake, white-robed Justice with her un- ; — Heaven and Earth listening in hushed in mysterious silence, to the terrific summons — sword, against my Shepherd, and against the Man that is my fellow ; smite the Shepherd !"
 
 << Confession or Catechism Name
 
