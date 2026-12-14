@@ -5562,7 +5562,7 @@ To Christ our King.
 
 ### HISTORIC WITNESS
 
-#### Title From the Excerpt
+#### This Is He Who Was Put to Death
 
 On these accounts He came to us; on these accounts, though He was incorporeal, He formed for Himself a body after our fashion,—appearing as a sheep, yet still remaining the Shepherd; being esteemed a servant, yet not renouncing the Sonship; being carried _in the womb_ of Mary, yet arrayed in _the nature of_ His Father; treading upon the earth, yet filling heaven; appearing as an infant, yet not discarding the eternity of His nature; being invested with a body, yet not circumscribing the unmixed simplicity of His Godhead; being esteemed poor, yet not divested of His riches; needing sustenance inasmuch as He was man, yet not ceasing to feed the entire world inasmuch as He is God; putting on the likeness of a servant, yet not impairing the likeness of His Father. He sustained every character9 _belonging to Him_ in an immutable nature: He was standing before Pilate, and _at the same time_ was sitting with His Father; He was nailed upon the tree, and _yet_ was the Lord of all things.
 
