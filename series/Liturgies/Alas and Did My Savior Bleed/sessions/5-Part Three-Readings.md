@@ -6184,6 +6184,8 @@ Something for Thee.
 
 #### Title From the Excerpt
 
+Christ, whom he loves once he loves ever, and though we break often with him, yet he abides faithful
+
 He calls his death his glory, esteems his crown of thorns more precious than Solomon's diadem; looks upon his welts as spangles, his blows on the face as ingots, his wounds as gems, his spittings on as sweet ointment, his cross as his throne.”
 
 << Author, _Book Title_
