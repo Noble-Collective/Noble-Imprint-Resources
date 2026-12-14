@@ -6243,9 +6243,12 @@ And for our past denials weep.
 
 #### Title From the Text
 
-Confession text [120–220 words]
+Christ, as our Redeemer, executes the offices of a prophet, of a priest, and of a king, both in his state of humiliation and exaltation. Christ executes the office of a prophet, in revealing to us, by his word and Spirit, the will of God for our salvation. Christ executes the office of a priest, in his once offering up of himself a sacrifice to satisfy divine justice, and to reconcile us to God, and in making continual intercession for us. Christ executes the office of a king, in subduing us to himself, in ruling and defending us, and in restraining and conquering all his and our enemies.
 
-<< Confession or Catechism Name
+Christ’s humiliation consisted in his being born, and that in a low condition, made under the law, undergoing the miseries of this life, the wrath of God, and the cursed death of the cross, in being buried, and continuing under the power of death for a time. Christ’s exaltation consists in his rising again from the dead on the third day, in ascending up into heaven, in sitting at the right hand of God the Father, and in coming to judge the world at the last day.
+
+<< The Baptist Catechism (Keach’s Catechism), Questions 26–31
+
 
 ### REFLECTIVE PRAYER
 
