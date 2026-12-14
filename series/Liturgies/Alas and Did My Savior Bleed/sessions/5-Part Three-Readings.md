@@ -5799,14 +5799,14 @@ And heavenly pleasures; all the rest are toys:
 
 << Thomas Traherne, “Desire”
 
-
 ### CONFESSIONAL INSTRUCTION
 
-#### Title From the Text
+#### Come, All You Who Are Thirsty
 
-Confession text [120–220 words]
+Come, all you who are thirsty, come to the waters; and you without money, come, buy, and eat! Come, buy wine and milk without money and without cost! Why spend money on that which is not bread, and your labor on that which does not satisfy? Listen carefully to Me, and eat what is good, and your soul will delight in the richest of foods. Incline your ear and come to Me; listen, so that your soul may live. I will make with you an everlasting covenant—My loving devotion promised to David.
 
-<< Confession or Catechism Name
+<< Isaiah 55:1–3
+
 
 ### REFLECTIVE PRAYER
 
