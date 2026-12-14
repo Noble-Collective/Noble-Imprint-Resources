@@ -5983,18 +5983,73 @@ Excerpt text [250–450 words; the one to lengthen or shorten]
 
 <Poem>
 
-Line
-Line
-    Indented line
+This day my Saviour died: and do I live?
+    What, hath not sorrow slain me yet?
+Did the immortal God vouchsafe to give
+    His life for mine, and do I set
+More by my wretched life, than he by his,
+    So full of glory, and of bliss?
 
-Line
-Line
+Did his free mercy, and mere love to me,
+    Make him forsake his glorious throne,
+And mount a cross, the stage of infamy,
+    That so he might not die alone;
+But dying suffer more through grief and shame,
+    Than mortal men have power to name?
+
+And can ingratitude so far prevail,
+    To keep me living still? Alas!
+Methinks some thorn out of his crown, some nail,
+    At least his spear, might pierce, and pass
+Thorough, and thorough, till it rived mine heart,
+    As the right death-deserving part.
+
+And doth he not expect it should be so?
+    Would he lay down a price so great,
+And not look that his purchases should grow
+    Accordingly? Shall I defeat
+His just desire? O no, it cannot be:
+    His death must needs be death to me.
+
+My life’s not mine, but his: for he did die
+    That I might live: yet died so,
+That being dead he was alive; and I
+    Thorough the gates of death must go
+To live with him: yea, to live by him here
+    Is a part in his death to bear.
+
+Die then, dull soul, and if thou canst not die,
+    Dissolve thyself into a Sea
+Of living tears, whose streams may ne’er go dry,
+    Nor turned be another way,
+Till they have drown’d all joys, but those alone,
+    Which sorrow claimeth for its own.
+
+For sorrow hath its joys: and I am glad
+    That I would grieve, if I do not:
+But, if I neither could, nor would, be sad
+    And sorrowful, this day, my lot
+Would be to grieve for ever, with a grief
+    Uncapable of all relief.
+
+No grief was like that, which he grieved for me,
+    A greater grief than can be told:
+And like my grief for him no grief should be,
+    If I could grieve so, as I would:
+But what I would, and cannot, he doth see,
+    And will accept, that died for me.
+
+Lord, as thy grief and death for me are mine,
+    For thou hast given them unto me;
+So my desires to grieve and die are thine,
+    For they are wrought only by thee.
+Not for my sake then, but thine own, be pleased
+    With that, which thou thyself hast raised.
 
 </Poem>
 
-[20–32 lines; blank line between stanzas; no stanza over 16 lines; indent 4 / 8 / 12 spaces by depth]
+<< Christopher Harvey, “The Passion, or Good Friday”
 
-<< Author, “Poem Title”
 
 ### CONFESSIONAL INSTRUCTION
 
