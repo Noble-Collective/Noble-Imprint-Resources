@@ -142,7 +142,7 @@ Sin has separated God and man, fracturing the intimate communion once enjoyed by
 
 Divine pardon is made possible by Christ's sinless life being offered on the cross. He alone is the sufficient sacrifice to make satisfaction for sin. In Christ, God's wrath is appeased, guilt atoned, and shame is removed. Forgiveness of sins is offered to those who confess their sin in faith.
 
-During Lent, we own our guilt before God. This week we recount Old Testament sacrifices that served as shadows our pardon in Jesus Christ. PassoverPassover Passover lamb and substitute ram, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, warrior-patriarch and kinsman-redeemer, and freed captive and royal priest will be our faithful guides on this journey toward Christlike humility.
+During Lent, we own our guilt before God. This week we recount Old Testament sacrifices that served as shadows our pardon in Jesus Christ. The Passover Lamb intimates Christ our Redeemer. The Atonement scapegoat Passover Passover lamb and substitute ram, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, warrior-patriarch and kinsman-redeemer, and freed captive and royal priest will be our faithful guides on this journey toward Christlike humility.
 
 
 human have pined for a means to alleviate their guilt, remove their shame, and cleanse the spot of sin. The payment of his life on the cross secured our salvation.
