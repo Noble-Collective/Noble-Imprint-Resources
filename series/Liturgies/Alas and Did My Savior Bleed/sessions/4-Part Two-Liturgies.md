@@ -137,7 +137,12 @@ Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are
 
 << John Calvin, _Commentary on Isaiah_
 
-Sin has separated God and man, fracturing the intimate communion once enjoyed by Creator and his human creation. Defying God's command, we have offended God's holiness and violated God's justice. We traded God's good government for our own self-rule. Our own hands have shipwrecked God's perfect cosmos. Now, we live in a shroud of guilt, shame, and impurity. We must answer to God as Judge for our wrongdoing. So wretched is our condition, we are infected by sin in body and soul, flesh and spirit, deed and thought, word and intention. In vain humans have sought a way to make payment for their sin, to ease divine anger for sin. To be made right with God, there must be an offering for sin—payment for rebellion, satisfcation for guilt, substitution for punishment, sacrifice for wrongdoing, covering for shame.
+Sin has separated God and man, fracturing the intimate communion once enjoyed by Creator and his human creation. Defying God's command, we have offended God's holiness and violated God's justice. We traded God's good government for our own self-rule. Our own hands have shipwrecked God's perfect cosmos. Now, we live in a shroud of guilt, shame, and impurity. We must answer to God as Judge for our wrongdoing. So wretched is our condition, we are infected by sin in body and soul, flesh and spirit, deed and thought, word and intention. In vain humans have sought a way to make payment for their sin, to ease divine anger for sin. To be made right with God, there must be an offering for sin—payment for rebellion, satisfaction for guilt, substitution for punishment, sacrifice for wrongdoing, covering for shame.
+
+
+Divine pardon is made possible by Christ's sinless life being offered on the cross. He alone is the sufficient sacrifice to make satisfaction for sin. In Christ, God's wrath is appeased, guilt atoned, and shame is removed. Forgiveness of sins is offered to those who confess their sin in faith.
+
+During Lent, we own our guilt before God. This week we recount Old Testament sacrifices that served as shadows our pardon in Jesus Christ. PassoverPassover Passover lamb and substitute ram, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, warrior-patriarch and kinsman-redeemer, and freed captive and royal priest will be our faithful guides on this journey toward Christlike humility.
 
 
 human have pined for a means to alleviate their guilt, remove their shame, and cleanse the spot of sin. The payment of his life on the cross secured our salvation.
@@ -148,9 +153,7 @@ During Lent, we remember how payment for sin.
 
 The world is broken. Humanity has fallen. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse. Our pride, a lofty grasp at what alone belongs to God, sent us into a desperate and deadly descent. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Even before the foundations of the world were laid, God had orchestrated a promised plan to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. 
 
-Divine pardon is made possible by Christ's sinless life being offered on the cross. He alone is the sufficient sacrifice to make satisfaction for sin. In Christ, God's wrath is appeased, guilt atoned, and shame is removed. Forgiveness of sins is offered to those who confess their sin in faith.
 
-During Lent, we own our guilt before God. This week we recount Old Testament sacrifices that served as shadows our pardon in Jesus Christ. Passover Passover lamb and substitute ram, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, warrior-patriarch and kinsman-redeemer, and freed captive and royal priest will be our faithful guides on this journey toward Christlike humility.
 
 ### LENT PREAMBLE
 
