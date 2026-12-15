@@ -22,7 +22,7 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 
 ##### LEADER
 
-We approach the season of Lent with a heart of humility: only the lowly and meek can enjoy God's promised rescue. Unworthy and desperate, we writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God is preparing a feast for the undeserving—a banquet for the outcast and the undignified. In his grace, God sent his Son on a rescue mission, calling the lowly and lost to join in his glorious feast. Let us learn from the parables and ministry of Jesus how humility is a hallmark of Jesus' kingdom.
+We approach the season of Lent with a heart of humility: only the lowly and meek can enjoy God's promised rescue. Unworthy and desperate, we writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God is preparing a feast for the undeserving—a banquet for the outcast and the undignified. In his grace, God sent his Son on a rescue mission, calling the lowly and lost to join in his glorious feast. Let us learn from of a great banquet in which lowliness and humility is a hallmark of i.
 
 
 how humble us own their unworthiness and come to him in lowliness of spirit. 
