@@ -124,14 +124,14 @@ God is preparing a feast
 ##### LEADER
 
 Take a lowly seat, for your glorious crowns have fallen from your heads. Jeremiah 13:18
-Blessed are the poor in spirit, for theirs is the kingdom of heaven. Matthew 5:3
-Blessed are the meek, for they will inherit the earth. Matthew 5:5
+
 
 Though the Lord is on high, He attends to the lowly; but the proud He knows from afar. Psalm 138:6 
 He mocks the mockers, but gives grace to the humble. Proverbs 3:34
 The One who does great and unsearchable things, wonders without number. He sets the lowly on high, so that mourners are lifted to safety. Job 5:9, 11
 For He has looked with favor on the humble state of His servant. Luke 1:48
 He chose the lowly and despised things of the world, and the things that are not, to nullify the things that are, so that no one may boast in His presence. It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. 1 Corinthians 1:27–29
+
 Let this mind be in you which was also in Christ Jesus: Who, existing in the form of God, did not consider equality with God something to be grasped, but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death—even death on a cross. Philippians 2:5–8
 Seek the Lord, all you humble of the earth who carry out His justice. Seek righteousness; seek humility. Perhaps you will be sheltered on the day of the Lord’s anger. Zephaniah 2:3
 My heart is not proud, O Lord, my eyes are not haughty. I do not aspire to great things or matters too lofty for me. Surely I have stilled and quieted my soul; like a weaned child with his mother, like a weaned child is my soul within me. Psalm 131:1–2 
@@ -157,6 +157,8 @@ I will bless the Lord at all times; His praise will always be on my lips. My sou
 #### He Gathers the Exiles
 
 ##### LEADER
+
+Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are those who mourn, for they will be comforted. Blessed are the meek, for they will inherit the earth. Blessed are those who hunger and thirst for righteousness, for they will be filled. Matthew 5:3–6
 
 Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him! The Lord builds up Jerusalem; He gathers the exiles of Israel. He heals the brokenhearted and binds up their wounds. He determines the number of the stars; He calls them each by name. Great is our Lord, and mighty in power; His understanding has no limit. The Lord sustains the humble, but casts the wicked to the ground. Psalm 147:1–6
 
