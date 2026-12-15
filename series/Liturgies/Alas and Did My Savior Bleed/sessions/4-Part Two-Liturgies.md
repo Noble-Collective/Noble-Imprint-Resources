@@ -136,6 +136,12 @@ Blessed are the meek, for they will inherit the earth. Matthew 5:5
 
 Blessed are the poor in spirit, for theirs is the kingdom of heaven. Matthew 5:3
 
+The One who does great and unsearchable things, wonders without number. He sets the lowly on high, so that mourners are lifted to safety. Job 5:9, 11
+
+
+
+
+
 ### SCRIPTURAL CANTICLE
 
 #### 
