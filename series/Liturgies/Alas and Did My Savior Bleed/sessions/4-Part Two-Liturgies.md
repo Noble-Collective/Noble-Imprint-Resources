@@ -6,9 +6,9 @@
 [[No Text in Clipboard]]
 ### LENT PRELUDE
 
-> Scripture epigraph [no more than 30 words]
+> And it will be said, “Build it up, build it up, prepare the way, take every obstacle out of the way of My people.” For thus says the One who is high and lifted up, who inhabits eternity, whose name is Holy: “I dwell in a high and holy place, and with the oppressed and humble in spirit, to restore the spirit of the lowly and revive the heart of the contrite.
 
-<< Book 0:0–0
+<< Isaiah 57:14–15
 
 > Humility—the place of total dependence on God—is our primary duty and highest good. That’s just how the universe is put together! Humility is the original and only true basis of relationship a human being can have with God. Jesus came to bring humility back to earth, to make us sharers in it, and by it to save us.
 
