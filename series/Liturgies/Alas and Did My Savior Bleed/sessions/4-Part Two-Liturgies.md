@@ -91,7 +91,7 @@ On the other side of the sea, they arrived in the region of the Gerasenes. As so
 
 ##### ALL
 
-We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. Our noble crown of dignity has cracked upon our own heads. We are desperate for divine help without which we face eternal judgment, estrangement from God, and everlasting despair. The grace of God invites us to come! A glorious feast is prepared! The Son of God has stooped down to take on flesh—to inhabit the earthly realm and restore creation it to its maiden glory. The mercy of God summons us to join his blessed feast. We heed his gracious call, hiding ourselves in invitation We come in lowliness, acknowledging our condition.   and needy. Save us, O God, from our pride. We endure
+We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. Our noble crown of dignity has cracked upon our own heads. We are desperate for divine help without which we face eternal judgment, estrangement from God, and everlasting despair. The grace of God invites us to come! A glorious feast is prepared! The Son of God has stooped down to our earthly realm—to take on human flesh, to endure evil's roughest blows, to undergo shameful crucifixion— and  creation it to its maiden glory. The mercy of God summons us to join his blessed feast. We heed his gracious call, hiding ourselves in invitation We come in lowliness, acknowledging our condition.   and needy. Save us, O God, from our pride. We endure
 
 Our pride has 
 
