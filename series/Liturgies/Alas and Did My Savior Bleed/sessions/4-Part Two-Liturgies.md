@@ -122,19 +122,11 @@ God is preparing a feast
 #### To the Humble and Lowly
 
 ##### LEADER
+Take a lowly seat, for your glorious crowns have fallen from your heads. Though the Lord is on high, He attends to the lowly; but the proud He knows from afar. He sets the lowly on high, so that mourners are lifted to safety. He chose the lowly and despised things of the world, and the things that are not, to nullify the things that are, so that no one may boast in His presence. It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. Let this mind be in you which was also in Christ Jesus: Who, existing in the form of God, did not consider equality with God something to be grasped, but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death—even death on a cross. Seek the Lord, all you humble of the earth who carry out His justice. Seek righteousness; seek humility. Perhaps you will be sheltered on the day of the Lord’s anger. “Because you have humbled yourself before Me and have torn your clothes and wept before Me, I have heard you,” declares the Lord. On that day you will not be put to shame for any of the deeds by which you have transgressed against Me. For then I will remove from among you those who rejoice in their pride, and you will never again be haughty on My holy mountain. But I will leave within you a meek and humble people, and they will trust in the name of the Lord.
 
-Take a lowly seat, for your glorious crowns have fallen from your heads. Jeremiah 13:18
-
-Though the Lord is on high, He attends to the lowly; but the proud He knows from afar. Psalm 138:6 
-He sets the lowly on high, so that mourners are lifted to safety. Job 5:11
-He chose the lowly and despised things of the world, and the things that are not, to nullify the things that are, so that no one may boast in His presence. It is because of Him that you are in Christ Jesus, who has become for us wisdom from God: our righteousness, holiness, and redemption. 1 Corinthians 1:28–30
-
-Let this mind be in you which was also in Christ Jesus: Who, existing in the form of God, did not consider equality with God something to be grasped, but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death—even death on a cross. Philippians 2:5–8
-Seek the Lord, all you humble of the earth who carry out His justice. Seek righteousness; seek humility. Perhaps you will be sheltered on the day of the Lord’s anger. Zephaniah 2:3
- "Because you have humbled yourself before Me and have torn your clothes and wept before Me, I have heard you," declares the Lord. 2 Chronicles 34:27
-
-
-On that day you will not be put to shame for any of the deeds by which you have transgressed against Me. For then I will remove from among you those who rejoice in their pride, and you will never again be haughty on My holy mountain. But I will leave within you a meek and humble people, and they will trust in the name of the Lord. Zephaniah 3:11–12
+<< Jeremiah 13:18; Psalm 138:6; Job 5:11; 1 Corinthians 1:28–30;
+<< Philippians 2:5–8; Zephaniah 2:3; 2 Chronicles 34:27;
+<< Zephaniah 3:11–12
 
 
 ### SCRIPTURAL CANTICLE
