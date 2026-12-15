@@ -133,6 +133,7 @@ He mocks the mockers, but gives grace to the humble. Proverbs 3:34
 The One who does great and unsearchable things, wonders without number. He sets the lowly on high, so that mourners are lifted to safety. Job 5:9, 11
 For He has looked with favor on the humble state of His servant. Luke 1:48
 
+Let this mind be in you which was also in Christ Jesus: Who, existing in the form of God, did not consider equality with God something to be grasped, but emptied Himself, taking the form of a servant, being made in human likeness. And being found in appearance as a man, He humbled Himself and became obedient to death—even death on a cross. Philippians 2:5–8
 
 My heart is not proud, O Lord, my eyes are not haughty. I do not aspire to great things or matters too lofty for me. Surely I have stilled and quieted my soul; like a weaned child with his mother, like a weaned child is my soul within me. Psalm 131:1–2 
 
