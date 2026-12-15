@@ -123,6 +123,7 @@ God is preparing a feast
 
 ##### LEADER
 
+Take a lowly seat, for your glorious crowns have fallen from your heads. Jeremiah 13:18
 
 Though the Lord is on high, He attends to the lowly; but the proud He knows from afar. Psalm 138:6
 
