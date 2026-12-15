@@ -32,7 +32,9 @@ We humble ourselves because we live as creatures in God's good world. He is sove
 
 But all is not lost. In his grace, God has orchestrated a promised plan of divine rescue. He has been working out this plan throughout the ages.
 
-This week we remember Old Testament figures that Through offering and sacrifice, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, death and resurrection, God has foreshadowed the divine victory and gracious rescue in his Son. What these shadows signal we celebrate in Christ. God sent his Son into the world to save those far from God. During Lent, we remember the figures and  time of waiting, when God brought his redemptive plan to fruition in his Son. 
+This week we remember Old Testament figures that found their fulfillment in Jesus Christ—offering and sacrifice, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, Passover lkinsman-redeemerdeath and resurrection.
+
+, God has foreshadowed the divine victory and gracious rescue in his Son. What these shadows signal we celebrate in Christ. God sent his Son into the world to save those far from God. During Lent, we remember the figures and  time of waiting, when God brought his redemptive plan to fruition in his Son. 
 
 , meekness, and  a fit We .  Before the foundations of the world, God has 
 
