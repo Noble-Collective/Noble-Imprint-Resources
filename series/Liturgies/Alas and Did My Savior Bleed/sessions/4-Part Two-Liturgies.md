@@ -137,7 +137,9 @@ Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are
 
 << John Calvin, _Commentary on Isaiah_
 
-Sin has separated God and man, fracturing the intimate communion once enjoyed by Creator and his human creation. Defying God's command, we have offended God's holiness and violated God's justice. We traded God's good government for our own self-rule. Our own hands have shipwrecked God's perfec cosmos. We live in a shroud of guilt and shame. So wretched is our condition, our sinful   is infection grave We are  guilt
+Sin has separated God and man, fracturing the intimate communion once enjoyed by Creator and his human creation. Defying God's command, we have offended God's holiness and violated God's justice. We traded God's good government for our own self-rule. Our own hands have shipwrecked God's perfect cosmos. Now, we live in a shroud of guilt, shame, and impurity. We must answer to God as Judge. So wretched is our condition, we are infected by sin body and soul, flesh and spirit, deed and thought, word and intention. 
+
+sinful   is infection grave We are  guilt
 
 violation of justice and bliss  Was not possible without atonement for sin. In vain humans have sought a way to make payment for their sin. Sinful human have pined for a means to alleviate their guilt, remove their shame, and cleanse the spot of sin. The payment of his life on the cross secured our salvation.
 
