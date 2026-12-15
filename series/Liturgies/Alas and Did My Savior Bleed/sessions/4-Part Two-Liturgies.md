@@ -25,7 +25,7 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 PREAMBLE
 
 
-We approach the season of Lent with a heart of humility. We live in God's world. He is sovereign over all. We live as finite beings on the stage of human history. God is orchestrating a divine rescue of sinners. God sent his Son into the world to save those far from God. 
+We approach the season of Lent with a heart of humility. We humble ourselves because we live in God's world. He is sovereign over all, and we live as finite, created beings on the stage of human history. God is orchestrating a divine rescue of sinners. God sent his Son into the world to save those far from God. Before the foundations of the world, God has 
 
 The season of Lent remember God's saving work across the ages. 
 
