@@ -24,6 +24,8 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 
 PREAMBLE
 
+
+We approach th
 The season of Lent remember God's saving work across the ages. 
 
 The saints of old experienced: manna from heaven, righteous suffering 
