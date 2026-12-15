@@ -92,6 +92,7 @@ On the other side of the sea, they arrived in the region of the Gerasenes. As so
 ##### ALL
 
 We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. Our noble crown of dignity has cracked upon our own heads. We are desperate for divine help without which we face eternal judgment, estrangement from God, and everlasting despair. Thanks be to God! The Son of God has stooped down to our earthly realm—to take on human flesh, to endure evil's roughest blows, to undergo shameful crucifixion—so that he could restore all that has fallen. He has visited our tombs and turned them into a festal garden. In Jesus, gentle and lowly, a glorious feast is prepared! The grace of God invites us to come! We have given many excuses not to come to your feast. We ask the Lord to forgive us. We heed his gracious call. We lower ourselves in humility, eager to receive what we do not deserve. We humble ourselves in faith and repentance, casting ourselves on the incarnate Son of God. We embrace a life of descent, knowing God exalts those of humbled estate. We come to the feast only to go out into the world and call the lowly—the humble and meek, the outcast and sinner, the broken and bruised—to heed the words of our gracious Lord.
+
 ### BIBLICAL MEDLEY
 
 #### To the Humble and Lowly
@@ -141,6 +142,12 @@ Sin has separated God and man, fracturing the Was not possible without atonement
 There must be an offering for sin—payment for human rebellion, substitution, guilt-removing, shame-covering, fear conquering,
 
 During Lent, we remember how payment for sin.
+
+The world is broken. Humanity has fallen. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse. Our pride, a lofty grasp at what alone belongs to God, sent us into a desperate and deadly descent. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Even before the foundations of the world were laid, God had orchestrated a promised plan to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. 
+
+To bring about this rescue, God sent his Son to condescend to the pit of human weakness in order to raise us out of our prideful collapse. Only the humble share in God's salvation. 
+
+During Lent, we acknwoledge our gui our own guilt in the loss of Eden. This week we remember Old Testament figures that foreshadow our ultimate rescue fulfilled in Jesus Christ. Passover lamb and substitute ram, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, warrior-patriarch and kinsman-redeemer, and freed captive and royal priest will be our faithful guides on this journey toward Christlike humility.
 
 ### LENT PREAMBLE
 
