@@ -6280,7 +6280,6 @@ Christ’s humiliation consisted in his being born, and that in a low condition,
 
 << The Baptist Catechism (Keach’s Catechism), Questions 26–31
 
-
 ### REFLECTIVE PRAYER
 
 #### Title From the Prayer
