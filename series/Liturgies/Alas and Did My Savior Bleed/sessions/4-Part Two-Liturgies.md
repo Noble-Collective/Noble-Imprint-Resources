@@ -25,7 +25,9 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 PREAMBLE
 
 
-We approach the season of Lent with a heart of humility. We humble ourselves because we live as creatures in God's world. He is sovereign over all; we are finite beings on the stage of human history. But we humble ourselves becauseWe God is orchestrating a divine rescue of sinners. God sent his Son into the world to save those far from God. Before the foundations of the world, God has 
+We approach the season of Lent with a heart of humility. Only the lowly and meek can enjoy God's promised victory. We humble ourselves because we live as creatures in God's good world. He is sovereign over all; we are finite beings on the vast and storied stage of human history. But we humble ourselves because we know our guilt in the world coming to ruins. Lowly and unworthy, we remember the time of waiting, when God brought his redemptive plan to fruition in his Son. 
+
+, meekness, and  a fit We God is orchestrating a divine rescue of sinners. God sent his Son into the world to save those far from God. Before the foundations of the world, God has 
 
 We live a life of descent, knowing that God condescended to save us.
 
