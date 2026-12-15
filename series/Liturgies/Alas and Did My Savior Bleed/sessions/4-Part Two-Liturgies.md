@@ -155,7 +155,7 @@ I will bless the Lord at all times; His praise will always be on my lips. My sou
 
 ### BLESSING AND BENEDICTION
 
-#### He Gathers the Exiles
+#### Blessed Are 
 
 ##### LEADER
 
