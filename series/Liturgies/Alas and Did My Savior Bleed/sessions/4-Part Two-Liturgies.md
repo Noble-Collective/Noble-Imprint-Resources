@@ -70,7 +70,7 @@ As long as life endures.
 
 ### GOSPEL NARRATIVE
 
-#### 
+#### Went Away and Began to Proclaim
 
 ##### READER
 
@@ -83,7 +83,6 @@ On the other side of the sea, they arrived in the region of the Gerasenes. As so
 #### 
 
 ##### ALL
-
 
 
 how humble us own their unworthiness and come to him in lowliness of spirit. 
@@ -124,6 +123,10 @@ God is preparing a feast
 
 ##### LEADER
 
+
+Though the Lord is on high, He attends to the lowly; but the proud He knows from afar.
+
+Psalm 138:6
 ### SCRIPTURAL CANTICLE
 
 #### 
