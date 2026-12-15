@@ -91,7 +91,7 @@ On the other side of the sea, they arrived in the region of the Gerasenes. As so
 
 ##### ALL
 
-We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. We are desperate for divine help.  and needy. Save us, O God, from our pride. We 
+We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. We are desperate for divine help without which we face eternal judgment. The grace of God invites us to come.  and needy. Save us, O God, from our pride. We endure
 
 Our pride has 
 
