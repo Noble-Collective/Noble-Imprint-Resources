@@ -124,7 +124,6 @@ God is preparing a feast
 ##### LEADER
 
 
-
 Though the Lord is on high, He attends to the lowly; but the proud He knows from afar. Psalm 138:6
 
 He mocks the mockers, but gives grace to the humble. Proverbs 3:34
@@ -132,6 +131,10 @@ He mocks the mockers, but gives grace to the humble. Proverbs 3:34
 My heart is not proud, O Lord, my eyes are not haughty. I do not aspire to great things or matters too lofty for me. Surely I have stilled and quieted my soul; like a weaned child with his mother, like a weaned child is my soul within me. Psalm 131:1–2 
 
 For He has looked with favor on the humble state of His servant. Luke 1:48
+
+Blessed are the meek, for they will inherit the earth. Matthew 5:5
+
+Blessed are the poor in spirit, for theirs is the kingdom of heaven. Matthew 5:3
 
 ### SCRIPTURAL CANTICLE
 
