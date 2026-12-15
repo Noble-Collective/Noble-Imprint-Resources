@@ -124,20 +124,17 @@ God is preparing a feast
 ##### LEADER
 
 Take a lowly seat, for your glorious crowns have fallen from your heads. Jeremiah 13:18
+Blessed are the poor in spirit, for theirs is the kingdom of heaven. Matthew 5:3
+Blessed are the meek, for they will inherit the earth. Matthew 5:5
+
 
 Though the Lord is on high, He attends to the lowly; but the proud He knows from afar. Psalm 138:6 
 He mocks the mockers, but gives grace to the humble. Proverbs 3:34
-
-My heart is not proud, O Lord, my eyes are not haughty. I do not aspire to great things or matters too lofty for me. Surely I have stilled and quieted my soul; like a weaned child with his mother, like a weaned child is my soul within me. Psalm 131:1–2 
-
+The One who does great and unsearchable things, wonders without number. He sets the lowly on high, so that mourners are lifted to safety. Job 5:9, 11
 For He has looked with favor on the humble state of His servant. Luke 1:48
 
-Blessed are the meek, for they will inherit the earth. Matthew 5:5
 
-Blessed are the poor in spirit, for theirs is the kingdom of heaven. Matthew 5:3
-
-The One who does great and unsearchable things, wonders without number. He sets the lowly on high, so that mourners are lifted to safety. Job 5:9, 11
-
+My heart is not proud, O Lord, my eyes are not haughty. I do not aspire to great things or matters too lofty for me. Surely I have stilled and quieted my soul; like a weaned child with his mother, like a weaned child is my soul within me. Psalm 131:1–2 
 
 On that day you will not be put to shame for any of the deeds by which you have transgressed against Me. For then I will remove from among you those who rejoice in their pride, and you will never again be haughty on My holy mountain. But I will leave within you a meek and humble people, and they will trust in the name of the Lord. Zephaniah 3:11–12
 
