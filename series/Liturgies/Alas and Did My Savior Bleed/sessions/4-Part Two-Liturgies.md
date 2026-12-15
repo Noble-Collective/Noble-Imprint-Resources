@@ -139,12 +139,16 @@ My heart is not proud, O Lord, my eyes are not haughty. I do not aspire to great
 
 On that day you will not be put to shame for any of the deeds by which you have transgressed against Me. For then I will remove from among you those who rejoice in their pride, and you will never again be haughty on My holy mountain. But I will leave within you a meek and humble people, and they will trust in the name of the Lord. Zephaniah 3:11–12
 
+Seek the Lord, all you humble of the earth who carry out His justice. Seek righteousness; seek humility. Perhaps you will be sheltered on the day of the Lord’s anger.
 
 ### SCRIPTURAL CANTICLE
 
 #### 
 
 ##### ALL
+
+Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him! The Lord builds up Jerusalem; He gathers the exiles of Israel. He heals the brokenhearted and binds up their wounds. He determines the number of the stars; He calls them each by name. Great is our Lord, and mighty in power; His understanding has no limit. The LORD sustains the humble,
+but casts the wicked to the ground.
 
 ### BLESSING AND BENEDICTION
 
