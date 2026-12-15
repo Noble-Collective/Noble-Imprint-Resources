@@ -93,6 +93,8 @@ On the other side of the sea, they arrived in the region of the Gerasenes. As so
 
 We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. Our noble crown of dignity has cracked upon our own heads. We are desperate for divine help without which we face eternal judgment, estrangement from God, and everlasting despair. The Son of God has stooped down to our earthly realm—to take on human flesh, to endure evil's roughest blows, to undergo shameful crucifixion—so that he could restore all that has fallen. In Jesus, gentle and lowly, a glorious feast is prepared! The grace of God invites us to come! The mercy of God summons us to join his blessed banquet. We heed his gracious call. We lower ourselves in humility, eager to receive what we do not deserve. We humble ourselves in faith and repentance, casting ourselves on the incarnate Son of God. We embrace a life of descent, knowing God exalts those of humbled estate.
 
+We have given many excuses not to come to your feast. We have 
+We come 
 ### BIBLICAL MEDLEY
 
 #### To the Humble and Lowly
