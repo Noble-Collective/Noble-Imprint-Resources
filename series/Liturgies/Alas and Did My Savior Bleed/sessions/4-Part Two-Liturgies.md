@@ -25,13 +25,16 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 PREAMBLE
 
 
-We approach th
+We approach the season of Lent with a heart of humility. We live in God's world. He is sovereign over all. We live as finite beings on the stage of human history. God is orchestrating a divine rescue of sinners. God sent his Son into the world to save those far from God. 
+
 The season of Lent remember God's saving work across the ages. 
 
-The saints of old experienced: manna from heaven, righteous suffering 
+
 
 DECLARATION
 The world is enslaved 
+The saints of old experienced: manna from heaven, righteous suffering 
+
 kinsman-redeemer, healing, victory
 
 This all begins with the hope of death and resurrection: 
