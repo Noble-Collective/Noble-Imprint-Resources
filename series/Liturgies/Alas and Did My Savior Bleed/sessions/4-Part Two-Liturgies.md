@@ -147,7 +147,7 @@ During Lent, we remember how payment for sin.
 
 The world is broken. Humanity has fallen. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse. Our pride, a lofty grasp at what alone belongs to God, sent us into a desperate and deadly descent. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Even before the foundations of the world were laid, God had orchestrated a promised plan to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. 
 
-To bring about this rescue, God sent his Son to condescend to the pit of human weakness in order to raise us out of our prideful collapse. Only the humble share in God's salvation. 
+Divine pardon is made possible by Christ's sinless life being offered on the cross. He alone is the sufficient sacrifice for make Divine wrath  bring about this rescue, God sent his Son to condescend to the pit of human weakness in order to raise us out of our prideful collapse. Only the humble share in God's salvation. 
 
 During Lent, we own our guilt before God. This week we recount Old Testament sacrifices that served as shadows our pardon in Jesus Christ. Passover Passover lamb and substitute ram, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, warrior-patriarch and kinsman-redeemer, and freed captive and royal priest will be our faithful guides on this journey toward Christlike humility.
 
