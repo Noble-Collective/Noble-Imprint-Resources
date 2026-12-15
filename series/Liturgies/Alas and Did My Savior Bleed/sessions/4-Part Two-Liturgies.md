@@ -137,7 +137,9 @@ Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are
 
 << John Calvin, _Commentary on Isaiah_
 
-Sin has separated God and man, fracturing the intimate communion once enjoyed by Creator and his human crea and bliss  Was not possible without atonement for sin. In vain humans have sought a way to make payment for their sin. Sinful human have pined for a means to alleviate their guilt, remove their shame, and cleanse the spot of sin. The payment of his life on the cross secured our salvation.
+Sin has separated God and man, fracturing the intimate communion once enjoyed by Creator and his human creation. In our defiance of God's command, we have offended God's holiness and violated God's justice. We live in a shroud of guilt and shame. We are  
+
+violation of justice and bliss  Was not possible without atonement for sin. In vain humans have sought a way to make payment for their sin. Sinful human have pined for a means to alleviate their guilt, remove their shame, and cleanse the spot of sin. The payment of his life on the cross secured our salvation.
 
 There must be an offering for sin—payment for human rebellion, substitution, guilt-removing, shame-covering, fear conquering,
 
