@@ -91,6 +91,7 @@ On the other side of the sea, they arrived in the region of the Gerasenes. As so
 
 ##### ALL
 
+Our pride has 
 
 how humble us own their unworthiness and come to him in lowliness of spirit. 
 
@@ -111,18 +112,6 @@ We live a life of descent, knowing that God condescended to save us.
 
 The season of Lent remember God's saving work across the ages. 
 
-
-
-DECLARATION
-The world is enslaved 
-The saints of old experienced: manna from heaven, righteous suffering 
-
-kinsman-redeemer, healing, victory
-
-This all begins with the hope of death and resurrection: 
-Divine rescue
-
-God is preparing a feast
 
 ### BIBLICAL MEDLEY
 
