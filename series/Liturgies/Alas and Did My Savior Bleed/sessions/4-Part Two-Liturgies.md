@@ -147,12 +147,16 @@ Seek the Lord, all you humble of the earth who carry out His justice. Seek right
 
 ##### ALL
 
-Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him! The Lord builds up Jerusalem; He gathers the exiles of Israel. He heals the brokenhearted and binds up their wounds. He determines the number of the stars; He calls them each by name. Great is our Lord, and mighty in power; His understanding has no limit. The Lord sustains the humble, but casts the wicked to the ground. Psalm 147:1–6
+I will bless the Lord at all times; His praise will always be on my lips. My soul boasts in the Lord; let the oppressed hear and rejoice. Magnify the Lord with me; let us exalt His name together. Psalm 34:1–3
+
+
 ### BLESSING AND BENEDICTION
 
-#### 
+#### He Gathers the Exiles
 
 ##### LEADER
+
+Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him! The Lord builds up Jerusalem; He gathers the exiles of Israel. He heals the brokenhearted and binds up their wounds. He determines the number of the stars; He calls them each by name. Great is our Lord, and mighty in power; His understanding has no limit. The Lord sustains the humble, but casts the wicked to the ground. Psalm 147:1–6
 
 ## Week Two: Offerings
 
