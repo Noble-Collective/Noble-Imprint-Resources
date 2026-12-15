@@ -5995,11 +5995,22 @@ Seek often, devoutly and reverentially, to contemplate this sacrificial work and
 
 #### Title From the Prayer
 
+Let us remember our sins, and confess them to our Father in heaven.—Lord, we are Thy people, and the sheep of Thy pasture; bought with the precious blood of Thy dear Son; bound to Thee in an everlasting covenant. But we have not behaved as the children of Thy family; we have not walked as becometh the sheep of Thy flock; we have not followed where our Good Shepherd went before, but have turned aside after our own desires and pleasures, and have forgotten Thee. Other lords have had dominion over us. Thy service has appeared to us dull and uninviting; Thy word has lost its interest for us; we have gone to Thy house merely from custom, or to satisfy our conscience, and not to seek Thee, and gain blessings from Thee. We have prayed too little, and given thanks too seldom. And thus our faith has been weakened, our hope has become less sure, our love has waxed cold.
+
+O heavenly Father, draw us anew unto Thee.  
+O blessed Jesus, turn Thou and look upon us.  
+O Holy Ghost the Comforter, shine inwardly in our hearts again.
+
+O heavenly Father, renew Thy pardon; for we need it this day and ever.  
+O blessed Jesus, wash us afresh in Thine atoning Blood; for we need it this day and ever.  
+O Holy Spirit, quicken us again unto repentance; for we need it this day and ever.
+
 O Thou Lamb of God, that takest away the sin of the world, we bless Thy holy name for Thy meek and lowly sufferings. O Thou Good Shepherd, who laidst down Thy life for the sheep, heavily wast Thou afflicted in these days of Thine agony and passion—not for Thine own transgression, but to bring us near to God, that we might have boldness to enter into His presence through Thy most precious blood. In Thee we stand accepted: in Thee we are well-pleasing unto God: because Thou didst bow Thine head, and give up Thy soul unto sorrow. Thou holy and gentle Saviour: Thou kind and watchful Shepherd: Thou who didst lay down Thy life that Thy flock might feed in safety: Thou who canst be touched with a feeling of our infirmities: give unto us a portion of Thy Spirit, that we may suffer with Thee. For the disciple is not above his Master, nor the servant better than his Lord. Let it be enough for us, O Lord Jesus, that we be as Thou, our Master.
 
 Thou Good Shepherd, who knowest Thy sheep, and art known of them: we praise Thee, that Thou hast brought us into that flock which Thou hast purchased with Thy most precious blood. Thou art the door of the sheep: by Thee may we go in and out and find pasture. Teach us to know Thy voice, and to follow Thee whithersoever Thou goest, and to listen to no other call but Thine. Thou, O Lord, art our Shepherd: we shall not want. Thou makest us to lie down in green pastures: and leadest us forth beside the waters of comfort. Thou comfortest our soul: Thou leadest us in the paths of righteousness for Thy Name’s sake. Yea, though we walk through the valley of the shadow of death we will fear no evil, for Thou art with us: Thy rod and Thy staff they comfort us. Surely goodness and mercy shall follow us all the days of our life: and we will dwell in the house of the Lord for ever. Amen.
 
 << Henry Alford, _The Year of Prayer_
+
 
 
 ## - Forty-First Day of Lent
