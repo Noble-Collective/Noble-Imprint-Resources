@@ -125,7 +125,6 @@ God is preparing a feast
 
 Take a lowly seat, for your glorious crowns have fallen from your heads. Jeremiah 13:18
 
-
 Though the Lord is on high, He attends to the lowly; but the proud He knows from afar. Psalm 138:6 
 He mocks the mockers, but gives grace to the humble. Proverbs 3:34
 The One who does great and unsearchable things, wonders without number. He sets the lowly on high, so that mourners are lifted to safety. Job 5:9, 11
@@ -146,11 +145,13 @@ On that day you will not be put to shame for any of the deeds by which you have 
 
 ### SCRIPTURAL CANTICLE
 
-#### Let the Oppressed Hear and Rejoice
+#### This Poor Man Called Out, and the Lord Heard Him
 
 ##### ALL
 
-I will bless the Lord at all times; His praise will always be on my lips. My soul boasts in the Lord; let the oppressed hear and rejoice. Magnify the Lord with me; let us exalt His name together. Psalm 34:1–3
+I will bless the Lord at all times; His praise will always be on my lips. My soul boasts in the Lord; let the oppressed hear and rejoice. Magnify the Lord with me; let us exalt His name together. I sought the Lord, and He answered me; He delivered me from all my fears. Those who look to Him are radiant with joy; their faces shall never be ashamed. This poor man called out, and the Lord heard him; He saved him from all his troubles. The angel of the Lord encamps around those who fear Him, and he delivers them. Taste and see that the Lord is good; blessed is the man who takes refuge in Him!
+
+<< Psalm 34:1–8
 
 ### BLESSING AND BENEDICTION
 
