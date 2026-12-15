@@ -119,14 +119,17 @@ God is preparing a feast
 
 ### BIBLICAL MEDLEY
 
-#### 
+#### To the Humble and Lowly
 
 ##### LEADER
 
 
-Though the Lord is on high, He attends to the lowly; but the proud He knows from afar.
 
-Psalm 138:6
+Though the Lord is on high, He attends to the lowly; but the proud He knows from afar. Psalm 138:6
+
+He mocks the mockers, but gives grace to the humble. Proverbs 3:34
+
+
 ### SCRIPTURAL CANTICLE
 
 #### 
