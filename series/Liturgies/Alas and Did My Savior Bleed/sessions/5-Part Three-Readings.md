@@ -5649,11 +5649,16 @@ Well then, there is a manifestation of life in Christ’s low descent to death; 
 
 ### REFLECTIVE PRAYER
 
-#### Title From the Prayer
+#### You Are the Living Bread That Came Down
 
-Prayer text [180–300 words]
+O Saviour, You are the living bread that came down from heaven; thy flesh is meat indeed, and thy blood is drink indeed: oh that I may so eat of this bread, that I may live for ever. He that cometh to thee shall never hunger; he that believeth in thee shall never thirst: oh that I could now so hunger, and so thirst for thee, that my soul could be for ever satisfied with thee. Thy people of old were fed with manna in the wilderness, yet they died; that food of angels could not keep them from perishing; but oh, for the hidden manna, which giveth life to the world, even thy blessed self: give me ever of this bread, and my soul shall not die but live.
 
-<< Author, _Book Title_
+Oh the precious juice of the fruit of the vine, wherewith thou refreshest my soul! Is this the blood of the grape? Is it not rather thy blood of the New Testament, that is poured out for me? Thou speakest, O Saviour, of new wine that thou wouldest drink with thy disciples in thy Father’s kingdom; can there be any more precious and pleasant than this, wherewith thou cheerest the believing soul? Our palate is now dull and earthly, which shall then be exquisite and celestial; but surely, no liquor can be of equal price or sovereignty with thy blood. Oh how unsavoury are all earthly delicacies to this heavenly draught! O God, let not the sweet taste of this spiritual nectar ever go out of the mouth of my soul; let the comfortable warmth of this blessed cordial ever work upon my soul, even till, and in, the last moment of my dissolution.
+
+Dost thou bid me, O Saviour, do this in remembrance of thee? Oh, how can I forget thee? How can I enough celebrate thee for this thy unspeakable mercy? Can I see thee thus crucified before my eyes, and for my sake thus crucified, and not remember thee? Can I find my sins accessary to this thy death, and thy death meritoriously expiating all these my grievous sins, and not remember thee? Can I hear thee freely offering thyself to me, and feel thee graciously conveying thyself into my soul, and not remember thee? I do remember thee, O Saviour; but oh that I could yet more effectually remember thee, with all the passionate affections of a soul sick of thy love, with all zealous desires to glorify thee, with all fervent longings after thee and thy salvation. I remember thee in thy sufferings; oh do thou remember me in thy glory.
+
+<< Joseph Hall, _The Devout Soul_
+
 
 ## - Thirty-Ninth Day of Lent
 
