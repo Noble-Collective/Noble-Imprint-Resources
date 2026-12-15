@@ -5995,9 +5995,12 @@ Seek often, devoutly and reverentially, to contemplate this sacrificial work and
 
 #### Title From the Prayer
 
-Prayer text [180–300 words]
+O Thou Lamb of God, that takest away the sin of the world, we bless Thy holy name for Thy meek and lowly sufferings. O Thou Good Shepherd, who laidst down Thy life for the sheep, heavily wast Thou afflicted in these days of Thine agony and passion—not for Thine own transgression, but to bring us near to God, that we might have boldness to enter into His presence through Thy most precious blood. In Thee we stand accepted: in Thee we are well-pleasing unto God: because Thou didst bow Thine head, and give up Thy soul unto sorrow. Thou holy and gentle Saviour: Thou kind and watchful Shepherd: Thou who didst lay down Thy life that Thy flock might feed in safety: Thou who canst be touched with a feeling of our infirmities: give unto us a portion of Thy Spirit, that we may suffer with Thee. For the disciple is not above his Master, nor the servant better than his Lord. Let it be enough for us, O Lord Jesus, that we be as Thou, our Master.
 
-<< Author, _Book Title_
+Thou Good Shepherd, who knowest Thy sheep, and art known of them: we praise Thee, that Thou hast brought us into that flock which Thou hast purchased with Thy most precious blood. Thou art the door of the sheep: by Thee may we go in and out and find pasture. Teach us to know Thy voice, and to follow Thee whithersoever Thou goest, and to listen to no other call but Thine. Thou, O Lord, art our Shepherd: we shall not want. Thou makest us to lie down in green pastures: and leadest us forth beside the waters of comfort. Thou comfortest our soul: Thou leadest us in the paths of righteousness for Thy Name’s sake. Yea, though we walk through the valley of the shadow of death we will fear no evil, for Thou art with us: Thy rod and Thy staff they comfort us. Surely goodness and mercy shall follow us all the days of our life: and we will dwell in the house of the Lord for ever. Amen.
+
+<< Henry Alford, _The Year of Prayer_
+
 
 ## - Forty-First Day of Lent
 
