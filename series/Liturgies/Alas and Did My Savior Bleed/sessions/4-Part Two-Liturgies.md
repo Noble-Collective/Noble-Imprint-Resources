@@ -6,15 +6,15 @@
 [[No Text in Clipboard]]
 ### LENT PRELUDE
 
-> For thus says the One who is high and lifted up, who inhabits eternity, whose name is Holy: “I dwell in a high and holy place, and with the oppressed and humble in spirit, to restore the spirit of the lowly and revive the heart of the contrite.
+> For thus says the One who is high and lifted up, who inhabits eternity, whose name is Holy: "I dwell in a high and holy place, and with the oppressed and humble in spirit, to restore the spirit of the lowly and revive the heart of the contrite."
 
 << Isaiah 57:15
 
-> Nothing can be our redemption, but the restoration of the lost humility, the original and only true relation of the creature to its God. And so Jesus came to bring humility back to earth, to make us par takers of it, and by it to save us ... His humility is our salvation. His salvation is our humility.
+> Nothing can be our redemption, but the restoration of the lost humility, the original and only true relation of the creature to its God. And so Jesus came to bring humility back to earth, to make us partakers of it, and by it to save us ... His humility is our salvation. His salvation is our humility.
 
 << Andrew Murray, _Humility_
 
-The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse, condemnation, and corruption. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Condemned sinners will experience gracious emancipation. In the end, all that is wrong will be set right. Even before the foundations of the world were laid, God had orchestrated such a promised plan—to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. The spectacular goodness of God in creation is only magnified as we consider his unmerited favor in salvation. Only the humble share in God's salvation. During Lent, we remember how sin has deeply marred and painfully ruined all that God has made. We own our own guilt in this lamentable travesty. But our sober reflections of this catastrophic fall are met with a steeled hope in God’s deliverance. This week we remember Old Testament figures which foreshadow our ultimate rescue fulfilled in Jesus Christ. Passover lamb and sacrifice, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, warrior-patriarch and kinsman-redeemer, and freed captive and royal priest will be our faithful guides on this humble journey.
+The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse, condemnation, and corruption. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Condemned sinners will experience gracious emancipation. In the end, all that is wrong will be set right. Even before the foundations of the world were laid, God had orchestrated such a promised plan—to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. The spectacular goodness of God in creation is only magnified as we consider his unmerited favor in salvation. Only the humble share in God's salvation. During Lent, we remember how sin has deeply marred and painfully ruined all that God has made. We own our own guilt in this lamentable travesty. But our sober reflections of this catastrophic fall are met with a steeled hope in God’s deliverance. This week we remember Old Testament figures that foreshadow our ultimate rescue fulfilled in Jesus Christ. Passover lamb and ram substitute, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, warrior-patriarch and kinsman-redeemer, and freed captive and royal priest will be our faithful guides on this humble journey.
 
 ### LENT PREAMBLE
 
@@ -22,7 +22,7 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 
 ##### LEADER
 
-We approach the season of Lent with a heart of humility: only the lowly and meek can enjoy God's promised rescue. Unworthy and desperate, humans writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God is preparing a feast for the undeserving—a banquet for the unseemly and the undignified. In his grace, God sent his Son on a rescue mission, calling the lowly and lost to join in his glorious feast. Let us learn from the parables and ministry of Jesus how humility is a hallmark of Jesus' kingdom.
+We approach the season of Lent with a heart of humility: only the lowly and meek can enjoy God's promised rescue. Unworthy and desperate, we writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God is preparing a feast for the undeserving—a banquet for the outcast and the undignified. In his grace, God sent his Son on a rescue mission, calling the lowly and lost to join in his glorious feast. Let us learn from the parables and ministry of Jesus how humility is a hallmark of Jesus' kingdom.
 
 
 how humble us own their unworthiness and come to him in lowliness of spirit. 
