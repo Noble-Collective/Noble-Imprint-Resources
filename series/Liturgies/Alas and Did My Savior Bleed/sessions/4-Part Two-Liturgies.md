@@ -22,9 +22,18 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 
 ##### LEADER
 
+PREAMBLE
+
 The season of Lent remember God's saving work across the ages. 
 
-The saints of old experienced: manna from heaven, righteous suffering Divine rescue
+The saints of old experienced: manna from heaven, righteous suffering 
+
+DECLARATION
+The world is enslaved 
+kinsman-redeemer, healing, victory
+
+This all begins with the hope of death and resurrection: 
+Divine rescue
 
 God is preparing a feast
 
