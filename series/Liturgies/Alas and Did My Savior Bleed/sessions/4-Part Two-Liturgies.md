@@ -18,13 +18,11 @@ The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the per
 
 ### LENT PREAMBLE
 
-#### 
+#### A Season of Humility
 
 ##### LEADER
 
-PREAMBLE
-
-We approach the season of Lent with a heart of humility: only the lowly and meek can enjoy God's promised rescue. Unworthy and desperate, humans writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God is preparing a feast for all who own their unworthiness and come to him in lowliness of spirit.
+We approach the season of Lent with a heart of humility: only the lowly and meek can enjoy God's promised rescue. Unworthy and desperate, humans writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God is preparing a feast for all those who are undeserving. Let us own their unworthiness and come to him in lowliness of spirit. 
 
 We humble ourselves because we live as creatures in God's good world. He is sovereign Lord over all; we are finite beings on the vast and thorny stage of human history. But we humble ourselves because we know our guilt in the world coming to ruins. Human sin has corrupted the world and led her into deadly captivity. 
 
