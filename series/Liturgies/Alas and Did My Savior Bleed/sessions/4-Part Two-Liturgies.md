@@ -91,11 +91,16 @@ On the other side of the sea, they arrived in the region of the Gerasenes. As so
 
 ##### ALL
 
-We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. Our noble crown of dignity has cracked upon our own heads. We are desperate for divine help without which we face eternal judgment, estrangement from God, and everlasting despair. The grace of God invites us to come! A glorious feast is prepared! The Son of God has stooped down to our earthly realm—to take on human flesh, to endure evil's roughest blows, to undergo shameful crucifixion— and  creation it to its maiden glory. The mercy of God summons us to join his blessed feast. We heed his gracious call, hiding ourselves in invitation We come in lowliness, acknowledging our condition.   and needy. Save us, O God, from our pride. We endure
+We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. Our noble crown of dignity has cracked upon our own heads. We are desperate for divine help without which we face eternal judgment, estrangement from God, and everlasting despair. The Son of God has stooped down to our earthly realm—to take on human flesh, to endure evil's roughest blows, to undergo shameful crucifixion—so that he could restore all that has fallen. In Jesus, a glorious feast is prepared! The grace of God invites us to come! The mercy of God summons us to join his blessed banquet. We heed his gracious call,
+We lower ourselves in humility, eager to receive what we do not deserve. We humble ourselves in faith and repentance, casting ourselves on the incarnate Son of God. We live a life of descent, knowing that God condescended to save us.
+
+hiding ourselves
+
+in invitation We come in lowliness, acknowledging our condition.   and needy. Save us, O God, from our pride. We endure
 
 Our pride has 
 
-We live a life of descent, knowing that God condescended to save us.
+
 
 how humble us own their unworthiness and come to him in lowliness of spirit. 
 
