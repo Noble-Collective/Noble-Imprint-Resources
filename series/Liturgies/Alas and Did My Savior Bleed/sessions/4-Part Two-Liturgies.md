@@ -143,13 +143,11 @@ Seek the Lord, all you humble of the earth who carry out His justice. Seek right
 
 ### SCRIPTURAL CANTICLE
 
-#### 
+#### He Gathers the Exiles
 
 ##### ALL
 
-Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him! The Lord builds up Jerusalem; He gathers the exiles of Israel. He heals the brokenhearted and binds up their wounds. He determines the number of the stars; He calls them each by name. Great is our Lord, and mighty in power; His understanding has no limit. The LORD sustains the humble,
-but casts the wicked to the ground.
-
+Hallelujah! How good it is to sing praises to our God, how pleasant and lovely to praise Him! The Lord builds up Jerusalem; He gathers the exiles of Israel. He heals the brokenhearted and binds up their wounds. He determines the number of the stars; He calls them each by name. Great is our Lord, and mighty in power; His understanding has no limit. The Lord sustains the humble, but casts the wicked to the ground. Psalm 147:1–6
 ### BLESSING AND BENEDICTION
 
 #### 
