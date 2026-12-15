@@ -36,37 +36,44 @@ When one of those reclining with Him heard this, he said to Jesus, “Blessed is
 
 ### SACRED SONG
 
-### Amazing Grace
+#### Come, Ye Sinners, Poor and Needy
 
-#### VERSE 1
+##### VERSE 1
 
-Amazing grace! how sweet the sound,  
-That saved a wretch like me!  
-I once was lost, but now am found,  
-Was blind, but now I see.
+Come, ye sinners, poor and needy,  
+Weak and wounded, sick and sore;  
+Jesus ready stands to save you,  
+Full of pity, love, and pow’r.
 
-#### VERSE 2
+##### VERSE 2
 
-’Twas grace that taught my heart to fear,  
-And grace my fears relieved:  
-How precious did that grace appear,  
-The hour I first believed!
+Come, ye thirsty, come, and welcome,  
+God’s free bounty glorify;  
+True belief and true repentance,  
+Every grace that brings you nigh.
 
-#### VERSE 3
+##### VERSE 3
 
-Through many dangers, toils, and snares  
-I have already come;  
-’Tis grace has brought me safe thus far,  
-And grace will lead me home.
+Let not conscience make you linger,  
+Nor of fitness fondly dream;  
+All the fitness He requireth  
+Is to feel your need of Him.
 
-#### VERSE 4
+##### VERSE 4
 
-The Lord has promised good to me,  
-His word my hope secures;  
-He will my shield and portion be,  
-As long as life endures.
+Come, ye weary, heavy laden,  
+Lost and ruined by the fall;  
+If you tarry till you’re better,  
+You will never come at all.
 
-<< John Newton, "Amazing Grace"
+##### VERSE 5
+
+Lo! th’incarnate God, ascended,  
+Pleads the merit of His blood;  
+Venture on Him, venture wholly;  
+Let no other trust intrude.
+
+<< Joseph Hart, “Come, Ye Sinners, Poor and Needy”
 
 ### GOSPEL NARRATIVE
 
