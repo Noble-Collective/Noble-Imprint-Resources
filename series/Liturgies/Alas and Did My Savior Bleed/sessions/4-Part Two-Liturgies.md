@@ -91,26 +91,19 @@ On the other side of the sea, they arrived in the region of the Gerasenes. As so
 
 ##### ALL
 
+We are weak and worn, flawed products of our own pride and conceit. Save us, O God, from our pride. We 
+
 Our pride has 
+
+We live a life of descent, knowing that God condescended to save us.
 
 how humble us own their unworthiness and come to him in lowliness of spirit. 
 
 We humble ourselves because we live as creatures in God's good world. He is sovereign Lord over all; we are finite beings on the vast and thorny stage of human history. But we humble ourselves because we know our guilt in the world coming to ruins. Human sin has corrupted the world and led her into deadly captivity. 
 
-
-But all is not lost. In his grace, God has orchestrated a promised plan of divine rescue. He has been working out this plan throughout the ages.
-
+death and resurrection
 
 
-death and resurrection.
-
-, God has foreshadowed the divine victory and gracious rescue in his Son. What these shadows signal we celebrate in Christ. God sent his Son into the world to save those far from God. During Lent, we remember the figures and  time of waiting, when God brought his redemptive plan to fruition in his Son. 
-
-, meekness, and  a fit We .  Before the foundations of the world, God has 
-
-We live a life of descent, knowing that God condescended to save us.
-
-The season of Lent remember God's saving work across the ages. 
 
 
 ### BIBLICAL MEDLEY
