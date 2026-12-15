@@ -14,7 +14,7 @@
 
 << Andrew Murray, _Humility_
 
-The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse, condemnation, and corruption. Since then, sorrow, sadness, and grief have tormented God’s good creation. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Paradise will be regained. The world will be reclaimed. Goodness will be restored. And condemned sinners will experience gracious emancipation. In the end, all that is wrong will be set right. Even before the foundations of the world were laid, God had orchestrated such a promised plan—to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. The spectacular goodness of God in creation is only magnified as we consider his unmerited favor in salvation. Only the humble share in God's salvation. During Lent, we remember how sin has deeply marred and painfully ruined all that God has made. We own our own guilt in this lamentable travesty. But our sober reflections of this catastrophic fall are met with a steeled hope in God’s deliverance—a divine rescue foreshadowed by saints of old, whose true and timeless stories prefigure and intimate the full and final relief that God’s one and only Son could exclusively bring.
+The world is broken. Humanity has fallen. Sin has invaded the cosmos. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse, condemnation, and corruption. Since then, sorrow, sadness, and grief have tormented God’s good creation. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Paradise will be regained. The world will be reclaimed. Goodness will be restored. And condemned sinners will experience gracious emancipation. In the end, all that is wrong will be set right. Even before the foundations of the world were laid, God had orchestrated such a promised plan—to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. This week we remember Old Testament figures foreshadow ultimate rescue fulfilled Jesus Christ—offering and sacrifice, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, Passover lamb and kinsman-redeemer. The spectacular goodness of God in creation is only magnified as we consider his unmerited favor in salvation. Only the humble share in God's salvation. During Lent, we remember how sin has deeply marred and painfully ruined all that God has made. We own our own guilt in this lamentable travesty. But our sober reflections of this catastrophic fall are met with a steeled hope in God’s deliverance—a divine rescue foreshadowed by saints of old, whose true and timeless stories prefigure and intimate the full and final relief that God’s one and only Son could exclusively bring.
 
 ### LENT PREAMBLE
 
@@ -32,7 +32,9 @@ We humble ourselves because we live as creatures in God's good world. He is sove
 
 But all is not lost. In his grace, God has orchestrated a promised plan of divine rescue. He has been working out this plan throughout the ages.
 
-This week we remember Old Testament figures that found their fulfillment in Jesus Christ—offering and sacrifice, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, Passover lkinsman-redeemerdeath and resurrection.
+
+
+death and resurrection.
 
 , God has foreshadowed the divine victory and gracious rescue in his Son. What these shadows signal we celebrate in Christ. God sent his Son into the world to save those far from God. During Lent, we remember the figures and  time of waiting, when God brought his redemptive plan to fruition in his Son. 
 
