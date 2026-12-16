@@ -457,7 +457,7 @@ O Lord, You have seen it; be not silent. O Lord, be not far from me.
 
 
 [CHRIST]
-Therefore, since we have a great high priest who has passed through the heavens, Jesus the Son of God, let us hold firmly to what we profess. For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.
+Therefore, since we have a great high priest who has passed through the heavens, Jesus the Son of God, let us hold firmly to what we profess. For we do not have a high priest who is unable to sympathize with our weaknesses
 << Hebrews 4:14–15
 
 Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil,
@@ -475,16 +475,13 @@ For this reason He had to be made like His brothers in every way, so that He mig
 To the Lord I cry aloud, and He answers me from His holy mountain.
 << Psalm 3:4
 
-In my distress I called upon the Lord; I cried to my God for help. From His temple He heard my voice, and my cry for His help reached His ears.
-<< Psalm 18:6
-
 Be merciful to me, O Lord; see how my enemies afflict me! Lift me up from the gates of death,
 << Psalm 9:13
 Turn to me and be gracious, for I am lonely and afflicted. The troubles of my heart increase; free me from my distress. Consider my affliction and trouble, and take away all my sins.
 << Psalm 25:16–18
 
 [RESTORATION]
-Psalm 30:11
+Psalm 30:11-12
 
 
 
