@@ -390,7 +390,7 @@ lament
 grieve
 pain
 
-During Lent, we grieve
+During Lent, we grieve our sinful state. This week we investigate the matters of the heart—the deep waters of human emotion and grief. We read the Psalms to learn about Christ as the fulfillment of our
 
 The world is broken. Humanity has fallen. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse. Our pride, a lofty grasp at what alone belongs to God, sent us into a desperate and deadly descent. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Even before the foundations of the world were laid, God had orchestrated a promised plan to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. To bring about this rescue, God sent his Son to condescend to the pit of human weakness in order to raise us out of our prideful collapse. Only the humble share in God's salvation. 
 
@@ -400,7 +400,7 @@ During Lent, lament the loss of Eden. This week we remember Old Testament figure
 
 #### 
 
-We take our seat in the last place, the low place of contrition and sorrow. We wait for the Lord to lift us out of our sorrow, to bring us from shame to honor, to move us to a better place. God has sent his Son to share in our sorrows and experience our griefs. As we remember has God has exalted us from our lowly position, we are eager to invite the lowly and cast down to come to him. All who suffer can find healing in Christ. 
+We take our seat in the last place, the low place of contrition and sorrow. We wait for the Lord to lift us out of our sorrow, to bring us from shame to honor, to move us to a better place. God has sent his Son to share in our sorrows and experience our griefs. As we remember has God has exalted us from our lowly position, we are eager to invite the lowly and cast down to come to him. All who suffer can find healing in Christ. We seek not repayment on this earthly terrain; we fix our eyes on the sure and certain hope of resurrection. He has descended so we can ascend with him. He has 
 
 ##### LEADER
 
