@@ -336,7 +336,7 @@ Jesus left that place and went to the region of Tyre. Not wanting anyone to know
 
 ### COMMUNITY DECLARATION
 
-#### To the Penitent and Powerless
+#### We Have Abandoned God
 
 ##### ALL
 
@@ -344,10 +344,9 @@ In our sin, we have abandoned God. We have left him in a most hostile way—reje
 
 ### BIBLICAL MEDLEY
 
-#### 
+#### To the Penitent and Powerless
 
 ##### LEADER
-
 
 
 ### SCRIPTURAL CANTICLE
