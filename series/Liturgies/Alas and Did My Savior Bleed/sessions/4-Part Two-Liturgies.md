@@ -380,23 +380,23 @@ For if, when we were enemies of God, we were reconciled to Him through the death
 << Romans 5:10–11
 
 [RESPONSE]
-Come, let us return to the Lord. For He has torn us to pieces, but He will heal us; He has wounded us, but He will bind up our wounds.
-<< Hosea 6:1
-
-and when you and your children return to the Lord your God and obey His voice with all your heart and all your soul according to everything I am giving you today, then He will restore you from captivity and have compassion on you and gather you from all the nations to which the Lord your God has scattered you.
-<< Deuteronomy 30:2–3
-
-And I prayed to the Lord my God and confessed, “O, Lord, the great and awesome God, who keeps His covenant of loving devotion to those who love Him and keep His commandments, we have sinned and done wrong. We have acted wickedly and rebelled. We have turned away from Your commandments and ordinances.
-<< Daniel 9:4–5
-
-“Yet even now,” declares the Lord, “return to Me with all your heart, with fasting, weeping, and mourning.” So rend your hearts and not your garments, and return to the Lord your God. For He is gracious and compassionate, slow to anger, abounding in loving devotion. And He relents from sending disaster.
-<< Joel 2:12–13
-
 So tell the people that this is what the Lord of Hosts says: ‘Return to Me, declares the Lord of Hosts, and I will return to you, says the Lord of Hosts.’
 << Zechariah 1:3
 
+When you and your children return to the Lord your God and obey His voice with all your heart and all your soul according to everything I am giving you today, then He will restore you from captivity and have compassion on you and gather you from all the nations to which the Lord your God has scattered you.
+<< Deuteronomy 30:2–3
+
+O, Lord, the great and awesome God, who keeps His covenant of loving devotion to those who love Him and keep His commandments, we have sinned and done wrong. We have acted wickedly and rebelled. We have turned away from Your commandments and ordinances.
+<< Daniel 9:4–5
+
+So rend your hearts and not your garments, and return to the Lord your God. For He is gracious and compassionate, slow to anger, abounding in loving devotion. And He relents from sending disaster.
+<< Joel 2:12–13
+
 Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded.
 << James 4:8
+
+Come, let us return to the Lord. For He has torn us to pieces, but He will heal us; He has wounded us, but He will bind up our wounds.
+<< Hosea 6:1
 
 Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come! All this is from God, who reconciled us to Himself through Christ and gave us the ministry of reconciliation: that God was reconciling the world to Himself in Christ, not counting men’s trespasses against them. And He has committed to us the message of reconciliation.
 << 2 Corinthians 5:17–19
