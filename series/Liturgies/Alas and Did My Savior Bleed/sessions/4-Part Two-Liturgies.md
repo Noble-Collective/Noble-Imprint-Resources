@@ -256,7 +256,7 @@ Blessed are they whose lawless acts are forgiven, whose sins are covered. Blesse
 
 << Romans 4:7–8
 
-Hey Justin! Great to hear from you, brother! I'm so glad the Advent book has been an encouragement to your family. As we speak, I'm trying to put together a similar one for the Good Friday and Easter season. I trust that the it
+Hey Justin! Great to hear from you, brother! I'm so glad the Advent book has been an encouragement to your family. Praise God! As we speak, I'm trying to put together a similar one for the Good Friday and Easter season. Hopefully, I can get it done in time. :) I trust that your family is basking in God's grace and mercy as you celebrate the coming of our Lord. Our family is doing well, by God's grace. The summer was a busy and blessed time of international travel. The fall has been a nice reprieve from travel, but I'm planning to head back out to North Africa at the end of January 2027.  
 
 ## Week Three: Foretellings
 
