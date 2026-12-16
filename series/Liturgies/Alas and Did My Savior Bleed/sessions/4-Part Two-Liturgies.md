@@ -389,7 +389,9 @@ Blessed are you, O Israel! Who is like you, a people saved by the Lord? He is th
 lament
 grieve
 pain
-Sin has hollowed out our inner being, making us thirst and long for something better. We have traded the satisfaction we once had in God for cheap pleasures and vain delights. Sin has marred our spirits as much as it is maimed the created world. We grieve our loss. We lament our lowly estate. We feel the pain of suffering and evil. We recognized that we are both outlaw and offended in this tragedy of human history.  and villain
+
+Sin has hollowed out our inner being, making us thirst and long for something better. We have traded the joy we once had in God for cheap pleasures and vain delights. Sin has marred our spirits as much as it is maimed the created world. We grieve our loss. We lament our lowly estate. We feel the pain of suffering and evil. Under the We recognized that we are both outlaw and offended in this horrible tragedy of human history. But God has a remedy for heartache and 
+
 Christ, the satisfaction for human guilt, is the fulfillment of human longing. 
 
 During Lent, we grieve our sinful state. This week we investigate the matters of the heart—the deep waters of human emotion and grief. We read the Psalms to learn about Christ as the fulfillment of our our longings. 
