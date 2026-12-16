@@ -392,9 +392,7 @@ Sin has hollowed out our inner being, making us thirst and long for something be
 
 #### A Season of Lament
 
-We take our seat in the last place, the low place of contrition and sorrow. We sit in the seat of ashes. We wait for the Lord to lift us out of our sorrow, to bring us from shame to honor, to move us to a better place. God has heard our lament. God has sent his Son to share in our sorrows and experience our griefs, so that we could share in his glory and honor. All who suffer can find healing and satisfaction in Christ. God is preparing a feast for the wounded, the suffering, and the grieving. We are the lowly and broken—lamenting our sinful estate—who find a place at Gods' table. When we experience God exalt the humble, we go out and search for the lowly and cast down. We seek not repayment on this earthly terrain; we fix our eyes on the sure and certain hope of resurrection. Let us listen to Jesus' parable about feasts in which the lowly are exalted, celebrating the joy of God bring the He has descended so we can ascend with him. He has 
-
-Lent is a season of lowliness and humility: only the meek can enjoy God's promised rescue. Unworthy and desperate, we writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God's Son left heavenly heights to rescue people in the world's highways and hedges. God is preparing a feast for the undeserving—a banquet for the outcast and the undignified. The proud and preoccupied disinvite themselves; the meek and lowly find ample room at God's table. Let us listen to Jesus' parable about this great banquet that teaches humility as a hallmark of his kingdom.
+We take our seat in the last place, the low place of contrition and sorrow. We sit in the seat of ashes. We wait for the Lord to lift us out of our sorrow, to bring us from shame to honor, to move us to a better place. God has heard our lament. God has sent his Son to share in our sorrows and experience our griefs, so that we could share in his glory and honor. All who suffer can find healing and satisfaction in Christ. God is preparing a feast for the wounded, the suffering, and the grieving. We are the lowly and broken—lamenting our sinful estate—who find a place at Gods' table. When we experience God exalt the humble, we go out and search for the lowly and cast down. We seek not repayment on this earthly terrain; we fix our eyes on the sure and certain hope of resurrection. Let us listen to Jesus' parable about feasts in which the lowly are exalted, celebrating the joy of God bring the He has descended so we can ascend with him. 
 
 ##### LEADER
 
@@ -431,6 +429,8 @@ Next, they came to Jericho. And as Jesus and His disciples were leaving Jericho 
 #### 
 
 ##### ALL
+
+We grieve our loss, knowing that Christ is our eternal joy and everlasting delight. We protest evil, trusting Jesus to defeat pr
 
 ### BIBLICAL MEDLEY
 
