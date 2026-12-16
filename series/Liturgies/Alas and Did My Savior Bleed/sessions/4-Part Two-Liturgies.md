@@ -276,10 +276,11 @@ estranged
 alienated
 hostile
 relationship
+lost 
 
-During Lent, recall the prophetic word, receiving these divine oracles as calls to repentance and visions of hope. This week we recline at the feet of these ancient seers to remember the suffering Servant and pierced Shepherd, the desert forerunner and infernal betrayer, the scattering sheep and ignoble donkey, the cleansing fountain and New Covenant assurance. May these lead us on the path of repentance from sin and hope of restored relationship with God.
+God sent his Son, the Good Shepherd shepherd to
 
-shepherd struck and the she promised Messiah announced predicted. We come to restore relationship with God, calling all to faith and repentance. This week 
+During Lent, recall the prophetic word, receiving these divine oracles as calls to repentance and visions of hope. This week we recline at the feet of these ancient seers to remember predictions about the coming of the Messiah—the suffering Servant and pierced Shepherd, the desert forerunner and infernal betrayer, the scattering sheep and ignoble donkey, the cleansing fountain and New Covenant assurance. May these lead us on the path of repentance from sin and hope of restored relationship with God.
 
 
 
