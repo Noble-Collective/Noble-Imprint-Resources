@@ -277,9 +277,10 @@ alienated
 hostile
 relationship
 
-During Lent, we recall the prophet word, receiving these divine oracles as a 
+During Lent, we recall the prophet word, receiving these divine oracles
 
-suffering servant
+suffering Servant and pierced Shepherd, desert forerunner and 
+
 shepherd struck
 pierced
 betrayal 30 pieces of silver
