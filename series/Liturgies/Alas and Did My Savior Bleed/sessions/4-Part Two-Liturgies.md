@@ -277,7 +277,7 @@ alienated
 hostile
 relationship
 
-During Lent, hear owe recall the prophet word, receiving these divine oracles in warning and hope. The promised Messiah has come to restore relationship with God, calling all to faith and repentance. This week 
+During Lent, recall the prophetic word, receiving these divine oracles as calls to repentance and visions of hope. This week we remember the promised Messiah announced through  come to restore relationship with God, calling all to faith and repentance. This week 
 
 suffering Servant and pierced Shepherd, desert forerunner and betrayer
 
