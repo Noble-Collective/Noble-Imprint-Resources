@@ -279,7 +279,13 @@ relationship
 
 During Lent, we receive the prophet word 
 
-suffering ser
+suffering servant
+shepherd struck
+pierced
+betrayal 30 pieces of silever
+humble donkey
+
+voice calling in wilderness
 
 like the Old Testament saint, admitting blame and receiving the pardon of a sufficient sacrifice. This week we recount Old Testament sacrifices that served as shadows our pardon in Jesus Christ. The Passover Lamb, the Levitical offerings, and the Day of Atonement will serve as ancient escorts for our lenten journey—passage from humility to confession of sin.
 
