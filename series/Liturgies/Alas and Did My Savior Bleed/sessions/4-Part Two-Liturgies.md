@@ -594,6 +594,8 @@ Then Jesus’ mother and brothers came and stood outside. They sent someone in t
 
 ##### LEADER
 
+
+
 # NOTES (TO BE REMOVED LATER)
 
 Leviticus 23
