@@ -378,9 +378,9 @@ Blessed are you, O Israel! Who is like you, a people saved by the Lord? He is th
 
 ### LENT PRELUDE
 
-> Scripture epigraph [no more than 30 words]
+> I will exalt You, O Lord, for You have lifted me up and have not allowed my foes to rejoice over me. Lord my God, I cried to You for help, and You healed me. Lord, You pulled me up from Sheol; You spared me from descending into the Pit.
 
-<< Book 0:0–0
+<< Psalm 30:1–3
 
 > Historic quote [no more than 90 words]
 
