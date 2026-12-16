@@ -437,6 +437,61 @@ We grieve our loss, knowing that Christ is our eternal joy and everlasting delig
 #### To Sufferers and Mourners
 
 
+[FALL]
+How lonely lies the city, once so full of people! She who was great among the nations has become a widow. The princess of the provinces has become a slave. She weeps aloud in the night, with tears upon her cheeks. Among all her lovers there is no one to comfort her. All her friends have betrayed her; they have become her enemies.
+<< Lamentations 1:1–2
+
+O Lord, how my foes have increased! How many rise up against me! Many say of me, “God will not deliver him.”
+<< Psalm 3:1–2
+
+As the deer pants for streams of water, so my soul longs after You, O God. My soul thirsts for God, the living God. When shall I come and appear in God’s presence?
+<< Psalm 42:1–2
+
+O God, You are my God. Earnestly I seek You; my soul thirsts for You. My body yearns for You in a dry and weary land without water.
+<< Psalm 63:1
+
+[GOD'S WAYS]
+
+O Lord, You have seen it; be not silent. O Lord, be not far from me.
+<< Psalm 35:22
+
+The Lord is near to the brokenhearted; He saves the contrite in spirit.
+<< Psalm 34:18
+
+He raises the poor from the dust and lifts the needy from the dump to seat them with nobles, with the princes of His people.
+<< Psalm 113:7–8
+
+[CHRIST]
+Therefore, since we have a great high priest who has passed through the heavens, Jesus the Son of God, let us hold firmly to what we profess. For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.
+<< Hebrews 4:14–15
+
+Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil,
+<< Hebrews 2:14
+
+For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people.
+<< Hebrews 2:17
+
+During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence.
+<< Hebrews 5:7
+
+[RESPONSE]
+To the Lord I cry aloud, and He answers me from His holy mountain.
+<< Psalm 3:4
+
+In my distress I called upon the Lord; I cried to my God for help. From His temple He heard my voice, and my cry for His help reached His ears.
+<< Psalm 18:6
+
+To You, O Lord, I call; be not deaf to me, O my Rock. For if You remain silent, I will be like those descending to the Pit. Hear my cry for mercy when I call to You for help, when I lift up my hands toward Your holy sanctuary.
+<< Psalm 28:1–2
+Be merciful to me, O Lord; see how my enemies afflict me! Lift me up from the gates of death,
+<< Psalm 9:13
+Turn to me and be gracious, for I am lonely and afflicted. The troubles of my heart increase; free me from my distress. Consider my affliction and trouble, and take away all my sins.
+<< Psalm 25:16–18
+
+[RESTORATION]
+I waited patiently for the Lord; He inclined to me and heard my cry. He lifted me up from the pit of despair, out of the miry clay; He set my feet upon a rock, and made my footsteps firm. He put a new song in my mouth, a hymn of praise to our God. Many will see and fear and put their trust in the Lord.
+<< Psalm 40:1–3
+
 
 
 
