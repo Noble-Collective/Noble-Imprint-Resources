@@ -222,7 +222,9 @@ A few days later Jesus went back to Capernaum. And when the people heard that He
 ##### ALL
 
 
-We are guilty as charged, culpable of the most vile crimes. We have forsaken God and worshiped created things. We have rebelled against our Maker, who had made for us We have stolen  inheritance. 
+We are guilty as charged, culpable of the most vile crimes. We have forsaken God and worshiped created things. We have rebelled against our Maker, who had made for us a perfect paradise. We have robbed God of his glory and squandered the inheritance of his blessings. Guilty as charged, we face God's 
+
+We are dead We are lame guilty 
 
 We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. Our noble crown of dignity has cracked upon our own heads. We are desperate for divine help without which we face eternal judgment, estrangement from God, and everlasting despair. Thanks be to God! The Son of God has stooped down to our earthly realm—to take on human flesh, to endure evil's roughest blows, to undergo shameful crucifixion—so that he could restore all that has fallen. He has visited our tombs and turned them into a festal garden. In Jesus, gentle and lowly, a glorious feast is prepared! The grace of God invites us to come! We have given many excuses not to come to your feast. We ask the Lord to forgive us. We heed his gracious call. We lower ourselves in humility, eager to receive what we do not deserve. We humble ourselves in faith and repentance, casting ourselves on the incarnate Son of God. We embrace a life of descent, knowing God exalts those of humbled estate. We come to the feast only to go out into the world and call the lowly—the humble and meek, the outcast and sinner, the broken and bruised—to heed the words of our gracious Lord.
 
