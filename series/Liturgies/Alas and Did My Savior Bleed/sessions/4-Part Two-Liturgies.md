@@ -463,11 +463,13 @@ Therefore, since we have a great high priest who has passed through the heavens,
 Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil,
 << Hebrews 2:14
 
+During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence.
+<< Hebrews 5:7
+
 For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people.
 << Hebrews 2:17
 
-During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence.
-<< Hebrews 5:7
+
 
 [RESPONSE]
 To the Lord I cry aloud, and He answers me from His holy mountain.
@@ -476,8 +478,6 @@ To the Lord I cry aloud, and He answers me from His holy mountain.
 In my distress I called upon the Lord; I cried to my God for help. From His temple He heard my voice, and my cry for His help reached His ears.
 << Psalm 18:6
 
-To You, O Lord, I call; be not deaf to me, O my Rock. For if You remain silent, I will be like those descending to the Pit. Hear my cry for mercy when I call to You for help, when I lift up my hands toward Your holy sanctuary.
-<< Psalm 28:1–2
 Be merciful to me, O Lord; see how my enemies afflict me! Lift me up from the gates of death,
 << Psalm 9:13
 Turn to me and be gracious, for I am lonely and afflicted. The troubles of my heart increase; free me from my distress. Consider my affliction and trouble, and take away all my sins.
