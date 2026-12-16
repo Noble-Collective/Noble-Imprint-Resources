@@ -270,32 +270,7 @@ Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the
 
 << Author, _Book Title_
 
-We have rejected God to our own demise. In our sin, we have become exiles of Eden, estranged from the just and loving God who made us. Intimate fellowship with God is broken, and humans have become God's hostile enemies. We are lost in the world—Jew and Gentile alike are banished as wandering outsiders, strangers, and vagrants. We have wandered far and wide off the narrow way. Our exile is lonely, painful, and bleak. We long for reconciliation, but we cannot bridge the deadly canyon that separates us from God. Only God himself can restore what has been lost. In the fullness of time, God sent his Son—the servant of Israel, the good Shepherd God, the promised Messiah
-
-but 
-
-estranged
-alienated
-hostile
-relationship
-lost 
-Gentiles/outsiders
-
-We are lost need a shepher to  sent his Son, the Good Shepherd shepherd to
-
-During Lent, we recall the prophetic word, receiving these divine oracles as calls to repentance and visions of hope. This week we recline at the feet of these ancient seers to remember predictions about the coming of the Messiah—the suffering Servant and pierced Shepherd, the desert forerunner and infernal betrayer, the scattering sheep and ignoble donkey, the cleansing fountain and New Covenant assurance. May these lead us on the path of repentance from sin and hope of restored relationship with God.
-
-
-
-restored relationship with God
-
-like the Old Testament saint, admitting blame and receiving the pardon of a sufficient sacrifice. This week we recall Old Testament prophecies that served as shadows our pardon in Jesus Christ. The Passover Lamb, the Levitical offerings, and the Day of Atonement will serve as ancient escorts for our lenten journey—passage from humility to confession of sin.
-
-foretell
-
-Sin has separated God and man, fracturing the intimate communion once enjoyed by Creator and his human creation. Defying God's command, we have offended God's holiness and violated God's justice. We traded God's good government for our own self-rule. Our own hands have shipwrecked God's perfect cosmos. Now, we live in a shroud of guilt, shame, and impurity. We must answer to God as Judge for our wrongdoing. There is blood on our hands. So wretched is our condition, we are infected by sin in body and soul, flesh and spirit, deed and thought, word and intention. In vain humans have sought a way to make payment for their sin, to ease divine anger for sin. But there is no human fix to this ruin of our own making. Our crime is too great. To be made right with God, there must be an offering for sin—payment for rebellion, satisfaction for guilt, substitution for punishment, sacrifice for wrongdoing, covering for shame. And this God has provided. Divine pardon is made possible through the sacrifice of God's one and only Son. He alone is the sufficient offering to make satisfaction for sin. In Christ, God's wrath is appeased, guilt atoned, and shame is removed. God has achieved what we could not. In confession, we acknowledge the guilt of our sins—sins which have been laid upon Christ. 
-
-During Lent, we act like the Old Testament saint, admitting blame and receiving the pardon of a sufficient sacrifice. This week we recount Old Testament sacrifices that served as shadows our pardon in Jesus Christ. The Passover Lamb, the Levitical offerings, and the Day of Atonement will serve as ancient escorts for our lenten journey—passage from humility to confession of sin.
+We have rejected God to our own demise. In our sin, we have become exiles of Eden, estranged from the just and loving God who made us. Intimate fellowship with God is broken, and humans have become God's hostile enemies. We are lost in the world—Jew and Gentile alike are banished as wandering outsiders, strangers, and vagrants. We have wandered far and wide off the narrow way. Our exile is lonely, painful, and bleak. We long for reconciliation, but we cannot bridge the deadly canyon that separates us from God. Only God himself can restore what has been lost. In the fullness of time, God sent his Son—the servant of Israel, the good Shepherd God, the promised Messiah—to lead us back to God. For those who turn to God in faith and repentance, God promises the blessings and security of covenant relationship. During Lent, we recall the prophetic word, receiving these divine oracles as calls to repentance and visions of hope. This week we recline at the feet of these ancient seers to remember predictions about the coming of the Messiah—the suffering Servant and pierced Shepherd, the desert forerunner and infernal betrayer, the scattering sheep and ignoble donkey, the cleansing fountain and New Covenant assurance. May these lead us on the path of repentance from sin and hope of restored relationship with God.
 
 ### LENT PREAMBLE
 
