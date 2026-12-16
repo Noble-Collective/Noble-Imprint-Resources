@@ -359,12 +359,13 @@ You adulteresses! Do you not know that friendship with the world is hostility to
 Surely the arm of the Lord is not too short to save, nor His ear too dull to hear.
 << Isaiah 59:1
 
-I, the Lord, have called you for a righteous purpose, and I will take hold of your hand. I will keep you and appoint you to be a covenant for the people and a light to the nations,
-<< Isaiah 42:6
+
 
 Who is a God like You, who pardons iniquity and passes over the transgression of the remnant of His inheritance—who does not retain His anger forever, because He delights in loving devotion? He will again have compassion on us; He will vanquish our iniquities. You will cast out all our sins into the depths of the sea. You will show faithfulness to Jacob and loving devotion to Abraham, as You swore to our fathers from the days of old.
 << Micah 7:18–20
 
+I, the Lord, have called you for a righteous purpose, and I will take hold of your hand. I will keep you and appoint you to be a covenant for the people and a light to the nations,
+<< Isaiah 42:6
 Jesus has become the guarantee of a better covenant.
 << Hebrews 7:22
 
@@ -384,9 +385,6 @@ When you and your children return to the Lord your God and obey His voice with a
 
 O, Lord, the great and awesome God, who keeps His covenant of loving devotion to those who love Him and keep His commandments, we have sinned and done wrong. We have acted wickedly and rebelled. We have turned away from Your commandments and ordinances.
 << Daniel 9:4–5
-
-Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded.
-<< James 4:8
 
 So rend your hearts and not your garments, and return to the Lord your God. For He is gracious and compassionate, slow to anger, abounding in loving devotion. And He relents from sending disaster.
 << Joel 2:12–13
