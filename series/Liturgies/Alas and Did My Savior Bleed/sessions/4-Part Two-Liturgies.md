@@ -278,7 +278,7 @@ We have rejected God to our own demise. In our sin, we have become exiles of Ede
 
 ##### LEADER
 
-Lent is a season of repentance: turning from evil and turning to God. When we renounce our sin as an expression of genuine faith, we can enter into a covenant relationship with God. In our sin, we have abandoned God. We have left him in a most hostile way—rejecting his rule, disowning his glory, and estranging ourselves from his inestimable love. We are deserters and antagonists against the Most High. Our sin is flagrant and has broken communion with our Creator. 
+Lent is a season of repentance: turning from evil and turning to God. When we renounce our sin as an expression of genuine faith, we can enter into a covenant relationship with God. In our sin, we have abandoned God. We have left him in a most hostile way—rejecting his rule, disowning his glory, and estranging ourselves from his inestimable love. We have sought for first place and have resigned God as last importance. We are deserters and antagonists against the Most High. Our sin is flagrant and has broken communion with our Creator. Left to ourselves, we are destined to cast out where there is weeping and gnashing of teeth. 
 
 God  have tried to reenter into communion 
 
