@@ -217,7 +217,7 @@ A few days later Jesus went back to Capernaum. And when the people heard that He
 
 ### COMMUNITY DECLARATION
 
-#### We Deserve All the Blame
+#### We Deserve All the Blame/The Son of God Has Stepped In
 
 ##### ALL
 
