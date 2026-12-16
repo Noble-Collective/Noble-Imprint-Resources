@@ -264,7 +264,7 @@ Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the
 
 > But you are a chosen people, a royal priesthood, a holy nation, a people for God’s own possession, to proclaim the virtues of Him who called you out of darkness into His marvelous light. Once you were not a people, but now you are the people of God; once you had not received mercy, but now you have received mercy.
 
-<< 1 
+<< 1 Peter 2:9–10
 
 > Jesus Christ is mine. I can with the greatest confidence and boldness affirm it: he is my head, my husband, my Lord, my Redeemer, my Justifier, my Saviour; and I am his. I am as sure that I am his, as I am sure that I live. I am his by purchase, and I am his by conquest; I am his by donation, and I am his by election; I am his by covenant, and I am his by marriage. I am wholly his; I am peculiarly his; I am universally his; I am eternally his.
 
