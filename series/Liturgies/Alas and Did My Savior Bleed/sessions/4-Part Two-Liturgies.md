@@ -231,17 +231,21 @@ We deserve all the blame. Our guilty is ever before us. We are culpable of the m
 
 For I know my transgressions, and my sin is always before me. Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge.
 << Psalm 51:3–4
-
 This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst.
 << 1 Timothy 1:15
-
 Because I have sinned against Him, I must endure the rage of the Lord, until He argues my case and executes justice for me. He will bring me into the light; I will see His righteousness.
 << Micah 7:9
 
-When I kept silent, my bones became brittle from my groaning all day long. For day and night Your hand was heavy upon me; my strength was drained as in the summer heat. Then I acknowledged my sin to You and did not hide my iniquity. I said, “I will confess my transgressions to the Lord,” and You forgave the guilt of my sin. 
+He who conceals his sins will not prosper, but whoever confesses and renounces them will find mercy.
+<< Proverbs 28:13
+
+When I kept silent, my bones became brittle from my groaning all day long. For day and night Your hand was heavy upon me; my strength was drained as in the summer heat. Then I acknowledged my sin to You and did not hide my iniquity.
 << Psalm 32:3–5
 
-If we say we have no sin, we deceive ourselves, and the truth is not in us. If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.
+ I have sinned greatly in what I have done. Now, O Lord, I beg You to take away the iniquity of Your servant, for I have acted very foolishly.
+<< 2 Samuel 24:10
+
+If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.
 << 1 John 1:8–9
 
 Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions. Wash me clean of my iniquity and cleanse me from my sin.
@@ -259,15 +263,15 @@ Create in me a clean heart, O God, and renew a right spirit within me.
 Jesus, Son of David, have mercy on me!
 << Luke 18:38
 
-
-
-
-
-I said, “O Lord, be gracious to me; heal me, for I have sinned against You.”
+O Lord, be gracious to me; heal me, for I have sinned against You.
 << Psalm 41:4
 
- I have sinned greatly in what I have done. Now, O Lord, I beg You to take away the iniquity of Your servant, for I have acted very foolishly.
-<< 2 Samuel 24:10
+
+He has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself.
+<< Hebrews 9:26
+
+
+
 
 And I prayed to the Lord my God and confessed, “O, Lord, the great and awesome God, who keeps His covenant of loving devotion to those who love Him and keep His commandments, we have sinned and done wrong. We have acted wickedly and rebelled. We have turned away from Your commandments and ordinances.
 << Daniel 9:4–5
@@ -276,8 +280,7 @@ And I prayed to the Lord my God and confessed, “O, Lord, the great and awesome
 
 
 
-Otherwise, Christ would have had to suffer repeatedly since the foundation of the world. But now He has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself.
-<< Hebrews 9:26
+
 
 
 
