@@ -222,7 +222,7 @@ A few days later Jesus went back to Capernaum. And when the people heard that He
 ##### ALL
 
 
-We are guilty as charged, culpable of the most vile crimes. We have forsaken God and worshiped created things. We have rebelled against our Maker, who had made for us a perfect paradise. We have robbed God of his glory and squandered the inheritance of his blessings. Guilty as charged, we face God's 
+We deserve the blame for wrongs we have done. Our guilty is ever before us. We are culpable of the most vile crimes. We have forsaken God and worshiped created things. We have rebelled against our Maker, who had made for us a perfect paradise. We have robbed God of his glory and squandered the inheritance of his blessings. Guilty as charged, we face God's just punishment and holy wrath. All praise be to God! The Son has stepped into our p
 
 We are dead We are lame guilty 
 
