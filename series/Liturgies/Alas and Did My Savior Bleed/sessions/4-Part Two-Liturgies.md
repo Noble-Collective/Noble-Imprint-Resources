@@ -348,6 +348,8 @@ In our sin, we have abandoned God. We have left him in a most hostile way—reje
 
 ##### LEADER
 
+
+
 ### SCRIPTURAL CANTICLE
 
 #### 
