@@ -149,7 +149,7 @@ Lent is a season of confession: those who own their guilt before a holy God disc
 
 ### OFFERINGS AND FULFILLMENTS
 
-#### Father, I have sinned
+#### Father, I Have Sinned
 
 ##### READER
 
@@ -159,15 +159,57 @@ Then Jesus said, “There was a man who had two sons. The younger son said to hi
 
 ### SACRED SONG
 
-#### 
 
-##### VERSE 1
 
-##### VERSE 2
+### There Is a Fountain
+
+#### VERSE 1
+
+There is a fountain filled with blood,  
+Drawn from Immanuel’s veins,  
+And sinners plunged beneath that flood,  
+Lose all their guilty stains.
+
+#### REFRAIN
+
+Oh, glorious fountain!  
+Here will I stay,  
+And in thee ever  
+Wash my sins away.
+
+#### VERSE 2
+
+The dying thief rejoiced to see,  
+That fountain in his day,  
+And there may I, though vile as he,  
+Wash all my sins away.
+
+#### VERSE 3
+
+Thou dying Lamb, thy precious blood,  
+Shall never lose its power,  
+Till all the ransomed church of God,  
+Are saved to sin no more.
+
+#### VERSE 4
+
+E’er since by faith I saw the stream  
+Thy flowing wounds supply,  
+Redeeming love has been my theme,  
+And shall be till I die.
+
+#### VERSE 5
+
+And when this feeble, faltering tongue  
+Lies silent in the grave,  
+Then in a nobler, sweeter song,  
+I’ll sing thy power to save.
+
+<< William Cowper, “There Is a Fountain Filled with Blood”
 
 ### GOSPEL NARRATIVE
 
-#### 
+#### Son, your sins are forgiven
 
 ##### READER
 
