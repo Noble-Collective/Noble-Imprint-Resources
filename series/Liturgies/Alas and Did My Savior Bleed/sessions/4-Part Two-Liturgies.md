@@ -440,15 +440,21 @@ We grieve our loss, knowing that Christ is our eternal joy and everlasting delig
 
 ### SCRIPTURAL CANTICLE
 
-#### 
+#### In My Distress I Called to the Lord
 
 ##### ALL
+
+In my distress I called to the Lord, and He answered me. From the belly of Sheol I called for help, and You heard my voice. For You cast me into the deep, into the heart of the seas, and the current swirled about me; all Your breakers and waves swept over me. At this, I said, “I have been banished from Your sight; yet I will look once more toward Your holy temple.” The waters engulfed me to take my life; the watery depths closed around me; the seaweed wrapped around my head. To the roots of the mountains I descended; the earth beneath me barred me in forever! But You raised my life from the pit, O Lord my God! As my life was fading away, I remembered the Lord. My prayer went up to You, to Your holy temple. Those who cling to worthless idols forsake His loving devotion. But I, with the voice of thanksgiving, will sacrifice to You. I will fulfill what I have vowed. Salvation is from the Lord!
+
+<< Jonah 2:2–9
 
 ### BLESSING AND BENEDICTION
 
 #### 
 
 ##### LEADER
+
+
 
 ## Week Five: Teachings
 
