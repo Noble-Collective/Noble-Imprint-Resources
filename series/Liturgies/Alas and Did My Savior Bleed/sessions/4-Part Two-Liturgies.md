@@ -289,7 +289,7 @@ voice calling in wilderness
 
 restored relationship with God
 
-like the Old Testament saint, admitting blame and receiving the pardon of a sufficient sacrifice. This week we review Old Testament prophecies that served as shadows our pardon in Jesus Christ. The Passover Lamb, the Levitical offerings, and the Day of Atonement will serve as ancient escorts for our lenten journey—passage from humility to confession of sin.
+like the Old Testament saint, admitting blame and receiving the pardon of a sufficient sacrifice. This week we recall Old Testament prophecies that served as shadows our pardon in Jesus Christ. The Passover Lamb, the Levitical offerings, and the Day of Atonement will serve as ancient escorts for our lenten journey—passage from humility to confession of sin.
 
 foretell
 
