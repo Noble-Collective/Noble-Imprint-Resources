@@ -390,9 +390,7 @@ lament
 grieve
 pain
 
-Sin has hollowed out our inner being, making us thirst and long for something better. We have traded the joy we once had in God for cheap pleasures and vain delights. Sin has marred our spirits as much as it is maimed the created world. We grieve our loss. We lament our lowly estate. We feel the pain of suffering and evil. Under the We recognized that we are both outlaw and offended in this horrible tragedy of human history. But God has a remedy for heartache and 
-
-Christ, the satisfaction for human guilt, is the fulfillment of human longing. 
+Sin has hollowed out our inner being, making us thirst and long for something better. We have traded the joy we once had in God for cheap pleasures and vain delights. Sin has marred our spirits as much as it is maimed the created world. We grieve our loss. We lament our lowly estate. We feel the pain of suffering and evil. In our affliction, we moan, we groan, we wail. Our lament comes from deep waters. We recognized that we are both outlaw and offended in this horrible tragedy of human history. But God has a remedy for suffering and grief. Christ, the once-for-all satisfaction for human guilt, is also the promised fulfillment of all human longing. Jesus is the living water that quenches thirst, satisfies hunger, and lifts us out of our 
 
 During Lent, we grieve our sinful state. This week we investigate the matters of the heart—the deep waters of human emotion and grief. We read the Psalms to learn about Christ as the fulfillment of our our longings. 
 
