@@ -416,7 +416,7 @@ When Jesus noticed how the guests chose the places of honor, He told them a para
 
 ### GOSPEL NARRATIVE
 
-#### 
+#### Son of David, Have Mercy on Me
 
 ##### READER
 
@@ -435,56 +435,12 @@ We grieve our loss, knowing that Christ is our eternal joy and everlasting delig
 ### BIBLICAL MEDLEY
 
 #### To Sufferers and Mourners
+How lonely lies the city, once so full of people! She who was great among the nations has become a widow. The princess of the provinces has become a slave. She weeps aloud in the night, with tears upon her cheeks. Among all her lovers there is no one to comfort her. All her friends have betrayed her; they have become her enemies. O Lord, how my foes have increased! How many rise up against me! Many say of me, “God will not deliver him.” As the deer pants for streams of water, so my soul longs after You, O God. My soul thirsts for God, the living God. When shall I come and appear in God’s presence? O God, You are my God. Earnestly I seek You; my soul thirsts for You. My body yearns for You in a dry and weary land without water. The Lord is near to the brokenhearted; He saves the contrite in spirit. He raises the poor from the dust and lifts the needy from the dump to seat them with nobles, with the princes of His people. O Lord, You have seen it; be not silent. O Lord, be not far from me. Since we have a great high priest who has passed through the heavens, Jesus the Son of God, let us hold firmly to what we profess. For we do not have a high priest who is unable to sympathize with our weaknesses. Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil. During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence. For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people. To the Lord I cry aloud, and He answers me from His holy mountain. Be merciful to me, O Lord; see how my enemies afflict me! Lift me up from the gates of death. Turn to me and be gracious, for I am lonely and afflicted. The troubles of my heart increase; free me from my distress. Consider my affliction and trouble, and take away all my sins. You turned my mourning into dancing; You peeled off my sackcloth and clothed me with joy, that my heart may sing Your praises and not be silent. O Lord my God, I will give thanks forever.
 
-
-[FALL]
-How lonely lies the city, once so full of people! She who was great among the nations has become a widow. The princess of the provinces has become a slave. She weeps aloud in the night, with tears upon her cheeks. Among all her lovers there is no one to comfort her. All her friends have betrayed her; they have become her enemies.
-<< Lamentations 1:1–2
-O Lord, how my foes have increased! How many rise up against me! Many say of me, “God will not deliver him.”
-<< Psalm 3:1–2
-As the deer pants for streams of water, so my soul longs after You, O God. My soul thirsts for God, the living God. When shall I come and appear in God’s presence?
-<< Psalm 42:1–2
-O God, You are my God. Earnestly I seek You; my soul thirsts for You. My body yearns for You in a dry and weary land without water.
-<< Psalm 63:1
-
-[GOD'S WAYS]
-The Lord is near to the brokenhearted; He saves the contrite in spirit.
-<< Psalm 34:18
-He raises the poor from the dust and lifts the needy from the dump to seat them with nobles, with the princes of His people.
-<< Psalm 113:7–8
-O Lord, You have seen it; be not silent. O Lord, be not far from me.
-<< Psalm 35:22
-
-
-[CHRIST]
-Therefore, since we have a great high priest who has passed through the heavens, Jesus the Son of God, let us hold firmly to what we profess. For we do not have a high priest who is unable to sympathize with our weaknesses
-<< Hebrews 4:14–15
-
-Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil,
-<< Hebrews 2:14
-
-During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence.
-<< Hebrews 5:7
-
-For this reason He had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God, in order to make atonement for the sins of the people.
-<< Hebrews 2:17
-
-
-
-[RESPONSE]
-To the Lord I cry aloud, and He answers me from His holy mountain.
-<< Psalm 3:4
-
-Be merciful to me, O Lord; see how my enemies afflict me! Lift me up from the gates of death,
-<< Psalm 9:13
-Turn to me and be gracious, for I am lonely and afflicted. The troubles of my heart increase; free me from my distress. Consider my affliction and trouble, and take away all my sins.
-<< Psalm 25:16–18
-
-[RESTORATION]
-Psalm 30:11-12
-
-
-
+<< Lamentations 1:1–2; Psalm 3:1–2; Psalm 42:1–2; Psalm 63:1;
+<< Psalm 34:18; Psalm 113:7–8; Psalm 35:22; Hebrews 4:14–15;
+<< Hebrews 2:14; Hebrews 5:7; Hebrews 2:17; Psalm 3:4; Psalm 9:13;
+<< Psalm 25:16–18; Psalm 30:11–12
 
 ##### LEADER
 
