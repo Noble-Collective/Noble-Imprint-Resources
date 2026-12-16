@@ -146,7 +146,7 @@ Sin has separated God and man, fracturing the intimate communion once enjoyed by
 ##### LEADER
 
 
-Lent is a season of confession: those who own their guilt before a holy God discover his gracious forgiveness and complete pardon. Infected by Adam's sin and blameworthy of our own wrongdoing, we have defied and disowned our Creator. We have exchanged the Creator for his creation, forsaking our heavenly Father for  We face God's righteous judgment and are deserving of divine wrath. We  But God's Son became a sacrifice heavenly heights to rescue people in the world's highways and hedges. God is preparing a feast for the undeserving—a banquet for the outcast and the undignified. The proud and preoccupied disinvite themselves; the meek and lowly find ample room at God's table. Let us listen to Jesus' parable about this great banquet that teaches humility as a hallmark of his kingdom.
+Lent is a season of confession: those who own their guilt before a holy God discover his gracious forgiveness and complete pardon. Infected by Adam's sin and blameworthy of our own wrongdoing, we have defied and disowned our Creator. We have exchanged the Creator for his created things—forsaking our heavenly Father, squandering his good world, and hiring our  We face God's righteous judgment and are deserving of divine wrath. We  But God's Son became a sacrifice heavenly heights to rescue people in the world's highways and hedges. God is preparing a feast for the undeserving—a banquet for the outcast and the undignified. The proud and preoccupied disinvite themselves; the meek and lowly find ample room at God's table. Let us listen to Jesus' parable about this great banquet that teaches humility as a hallmark of his kingdom.
 
 ### OFFERINGS AND FULFILLMENTS
 
