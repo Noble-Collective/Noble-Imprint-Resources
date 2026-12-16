@@ -222,7 +222,7 @@ A few days later Jesus went back to Capernaum. And when the people heard that He
 ##### ALL
 
 
-We deserve the blame for wrongs we have done. Our guilty is ever before us. We are culpable of the most vile crimes. We have forsaken God and worshiped created things. We have rebelled against our Maker, who had made for us a perfect paradise. We have robbed God of his glory and squandered the inheritance of his blessings. Guilty as charged, we face God's just punishment and holy wrath. All praise be to God! The Son of God has stepped into our place. He has become our substitute—a fitting sacrifice for sin. He has become our payment—remission of sin. He has called us out of the pigsty of our rebellion into his 
+We deserve all the blame. Our guilty is ever before us. We are culpable of the most vile crimes. We have forsaken God and worshiped created things. We have rebelled against our Maker, who had made for us a perfect paradise. We have robbed God of his glory and squandered the inheritance of his blessings. Guilty as charged, we face God's just punishment and holy wrath. But all praise be to God! The Son of God has stepped into our place. He has become our substitute—a fitting sacrifice for sin. He has absorbed the wrath of God to pay for crimes we have committed. Now, he calls us out of the pigsty of selfishness and rebellion. 
 
 We are dead We are lame guilty 
 
