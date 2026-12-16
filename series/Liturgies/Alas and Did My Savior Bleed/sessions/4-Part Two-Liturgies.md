@@ -222,7 +222,9 @@ A few days later Jesus went back to Capernaum. And when the people heard that He
 ##### ALL
 
 
-We deserve all the blame. Our guilty is ever before us. We are culpable of the most vile crimes. We have forsaken God and worshiped created things. We have rebelled against our Maker, who had made for us a perfect paradise. We have robbed God of his glory and squandered the inheritance of his blessings. Guilty as charged, we face God's just punishment and holy wrath. But all praise be to God! The Son of God has stepped into our place. He has become our substitute—a fitting sacrifice for sin. He has absorbed the wrath of God, making payment for our wrongdoing. Now, he calls us out of the pigsty of our selfishness and rebellion into the Father's open arms. He calls the dead back to life. He invites the guilty to find pardon. He  those la He speaks to us of a celebration prepared for
+We deserve all the blame. Our guilty is ever before us. We are culpable of the most vile crimes. We have forsaken God and worshiped created things. We have rebelled against our Maker, who had made for us a perfect paradise. We have robbed God of his glory and squandered the inheritance of his blessings. Guilty as charged, we face God's just punishment and holy wrath. But all praise be to God! The Son of God has stepped into our place. He has become our substitute—a fitting sacrifice for sin. He has absorbed the wrath of God, making payment for our wrongdoing. In his Son, the Father has prepared a feast of celebration and rejoicing for all those who return—to all who come to the Son and find their sins forgiven.
+
+Now, he calls us out of the pigsty of our selfishness and rebellion into the Father's open arms. He calls the dead back to life. He invites the guilty to find pardon. He summons the spotted and impure to be cleansed. He beckons the lame to become whole.  those la He speaks to us of a celebration prepared for
 
 We are dead We are lame guilty 
 
