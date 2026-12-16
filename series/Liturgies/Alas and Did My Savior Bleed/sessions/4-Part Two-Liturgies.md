@@ -277,7 +277,7 @@ alienated
 hostile
 relationship
 
-During Lent, we recall the prophet word 
+During Lent, we recall the prophet word, receiving these divine oracles as a 
 
 suffering servant
 shepherd struck
