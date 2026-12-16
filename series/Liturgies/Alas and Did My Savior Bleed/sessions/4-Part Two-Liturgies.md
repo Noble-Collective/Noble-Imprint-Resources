@@ -400,7 +400,7 @@ During Lent, lament the loss of Eden. This week we remember Old Testament figure
 
 #### 
 
-We take our seat in the last place, the low place of contrition and sorrow.
+We take our seat in the last place, the low place of contrition and sorrow. We wait for the Lord to lift us out of our sorrow, to bring us from shame to honor, to move us to a better place. God has sent his Son to share in our sorrows and experience our griefs. As we remember has God has exalted us from our lowly position, we are eager to invite the lowly and cast down to come to him. All who suffer can find healing in Christ. 
 
 ##### LEADER
 
