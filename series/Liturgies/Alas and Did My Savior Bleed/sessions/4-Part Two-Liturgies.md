@@ -149,7 +149,7 @@ Lent is a season of confession: those who own their guilt before a holy God disc
 
 ### OFFERINGS AND FULFILLMENTS
 
-#### 
+#### Father, I have sinned
 
 ##### READER
 
