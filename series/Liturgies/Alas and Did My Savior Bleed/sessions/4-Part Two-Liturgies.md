@@ -382,9 +382,9 @@ Blessed are you, O Israel! Who is like you, a people saved by the Lord? He is th
 
 << Psalm 30:1–3
 
-> Historic quote [no more than 90 words]
+> Be it mine to look up to Your light, even from afar, even from the depths. Teach me to seek You, and reveal Yourself to me, when I seek You, for I cannot seek You, except You teach me, nor find You, except You reveal Yourself. Let me seek You in longing, let me long for You in seeking; let me find You in love, and love You in finding.
 
-<< Author, _Book Title_
+<< Anselm of Canterbury, _Proslogium_
 
 Sin has hollowed out our inner being, making us thirst and long for something better. We have traded the joy we once had in God for cheap pleasures and vain delights. Sin has marred our spirits as much as it is maimed the created world. We grieve our loss. We lament our lowly estate. We feel the pain of suffering and evil. In our affliction, we moan, we groan, we wail. Our lament comes from deep waters. We recognized that we are both outlaw and offended in this horrible tragedy of human history. But God has a remedy for suffering and grief. Christ, the once-for-all satisfaction for human guilt, is also the promised fulfillment of all human longing. Jesus is the living water that quenches thirst, satisfies hunger, and lifts us out of our grief. He did not do this at a safe, heavenly distance. Christ plummeted into human misery and shared in human grief, offering laments of his own. It is through the Man of Sorrows, that we can escape the miry pit of own grief. During Lent, we grieve our sinful state. This week we investigate the matters of the heart—the deep waters of human emotion and grief. We read the Psalms to learn about Christ as the fulfillment of our our longings, our Savior who lifts us from our lament. Through the voice of the psalmists, we become witnesses to the pit of Sheol and paths of life, brutal betrayal and divine grace, human suffering and godly zeal, bodily sacrifice and merciful deliverance, holy wrath and gracious salvation, death and redemption, attack and victory. 
 
