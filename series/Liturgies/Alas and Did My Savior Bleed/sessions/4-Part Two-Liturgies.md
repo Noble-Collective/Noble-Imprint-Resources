@@ -450,11 +450,13 @@ In my distress I called to the Lord, and He answered me. From the belly of Sheol
 
 ### BLESSING AND BENEDICTION
 
-#### 
+#### Blessed Is the One You Choose
 
 ##### LEADER
 
+Blessed is the one You choose and bring near to dwell in Your courts! We are filled with the goodness of Your house, the holiness of Your temple. With awesome deeds of righteousness You answer us, O God of our salvation, the hope of all the ends of the earth and of the farthest seas.
 
+<< Psalm 65:4–5
 
 ## Week Five: Teachings
 
