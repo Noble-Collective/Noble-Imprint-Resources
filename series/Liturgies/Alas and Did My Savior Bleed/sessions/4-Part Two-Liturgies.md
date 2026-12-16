@@ -238,54 +238,31 @@ Because I have sinned against Him, I must endure the rage of the Lord, until He 
 
 He who conceals his sins will not prosper, but whoever confesses and renounces them will find mercy.
 << Proverbs 28:13
+If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.
+<< 1 John 1:9
 
 When I kept silent, my bones became brittle from my groaning all day long. For day and night Your hand was heavy upon me; my strength was drained as in the summer heat. Then I acknowledged my sin to You and did not hide my iniquity.
 << Psalm 32:3–5
-
  I have sinned greatly in what I have done. Now, O Lord, I beg You to take away the iniquity of Your servant, for I have acted very foolishly.
 << 2 Samuel 24:10
 
-If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.
-<< 1 John 1:8–9
 
 Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions. Wash me clean of my iniquity and cleanse me from my sin.
 << Psalm 51:1–2
-
-Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit. 
-<< Psalm 32:1–2
-
 Purify me with hyssop, and I will be clean; wash me, and I will be whiter than snow.
 << Psalm 51:7
-
 Create in me a clean heart, O God, and renew a right spirit within me.
 << Psalm 51:10
-
-Jesus, Son of David, have mercy on me!
-<< Luke 18:38
-
 O Lord, be gracious to me; heal me, for I have sinned against You.
 << Psalm 41:4
 
-
+Jesus, Son of David, have mercy on me!
+<< Luke 18:38
 He has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself.
 << Hebrews 9:26
 
-
-
-
-And I prayed to the Lord my God and confessed, “O, Lord, the great and awesome God, who keeps His covenant of loving devotion to those who love Him and keep His commandments, we have sinned and done wrong. We have acted wickedly and rebelled. We have turned away from Your commandments and ordinances.
-<< Daniel 9:4–5
-
-
-
-
-
-
-
-
-
-
-
+Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit. 
+<< Psalm 32:1–2
 
 ### SCRIPTURAL CANTICLE
 
