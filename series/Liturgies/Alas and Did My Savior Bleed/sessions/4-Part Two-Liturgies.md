@@ -262,13 +262,13 @@ Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the
 
 ### LENT PRELUDE
 
-> Scripture epigraph [no more than 30 words]
+> But you are a chosen people, a royal priesthood, a holy nation, a people for God’s own possession, to proclaim the virtues of Him who called you out of darkness into His marvelous light. Once you were not a people, but now you are the people of God; once you had not received mercy, but now you have received mercy.
 
-<< Book 0:0–0
+<< 1 
 
-> Historic quote [no more than 90 words]
+> Jesus Christ is mine. I can with the greatest confidence and boldness affirm it: he is my head, my husband, my Lord, my Redeemer, my Justifier, my Saviour; and I am his. I am as sure that I am his, as I am sure that I live. I am his by purchase, and I am his by conquest; I am his by donation, and I am his by election; I am his by covenant, and I am his by marriage. I am wholly his; I am peculiarly his; I am universally his; I am eternally his.
 
-<< Author, _Book Title_
+<< Thomas Watson, _Works_
 
 We have rejected God to our own demise. In our sin, we have become exiles of Eden, estranged from the just and loving God who made us. Intimate fellowship with God is broken, and humans have become God's hostile enemies. We are lost in the world—Jew and Gentile alike are banished as wandering outsiders, strangers, and vagrants. We have wandered far and wide off the narrow way. Our exile is lonely, painful, and bleak. We long for reconciliation, but we cannot bridge the deadly canyon that separates us from God. Only God himself can restore what has been lost. In the fullness of time, God sent his Son—the servant of Israel, the good Shepherd God, the promised Messiah—to lead us back to God. For those who turn to God in faith and repentance, God promises the blessings and security of covenant relationship. During Lent, we recall the prophetic word, receiving these divine oracles as calls to repentance and visions of hope. This week we recline at the feet of these ancient seers to remember predictions about the coming of the Messiah—the suffering Servant and pierced Shepherd, the desert forerunner and infernal betrayer, the scattering sheep and ignoble donkey, the cleansing fountain and New Covenant assurance. May these lead us on the path of repentance from sin and hope of restored relationship with God.
 
