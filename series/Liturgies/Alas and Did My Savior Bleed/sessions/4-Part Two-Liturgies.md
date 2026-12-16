@@ -277,9 +277,9 @@ alienated
 hostile
 relationship
 
-During Lent, we recall the prophet word, receiving these divine oracles
+During Lent, we recall the prophet word, receiving these divine oracles in warning and hope. In these  promised Messiah has come to 
 
-suffering Servant and pierced Shepherd, desert forerunner and 
+suffering Servant and pierced Shepherd, desert forerunner and betrayer
 
 shepherd struck
 pierced
