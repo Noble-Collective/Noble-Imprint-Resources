@@ -389,8 +389,10 @@ Blessed are you, O Israel! Who is like you, a people saved by the Lord? He is th
 lament
 grieve
 pain
+Sin has hollowed out our inner being, making us thirst and long for something better. We grieve our loss. We lament our lowly estate. We feel the pain of suffering and evil. We victim and villain
+Christ, the satisfaction for human guilt, is the fulfillment of human longing. 
 
-During Lent, we grieve our sinful state. This week we investigate the matters of the heart—the deep waters of human emotion and grief. We read the Psalms to learn about Christ as the fulfillment of our
+During Lent, we grieve our sinful state. This week we investigate the matters of the heart—the deep waters of human emotion and grief. We read the Psalms to learn about Christ as the fulfillment of our our longings. 
 
 The world is broken. Humanity has fallen. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse. Our pride, a lofty grasp at what alone belongs to God, sent us into a desperate and deadly descent. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Even before the foundations of the world were laid, God had orchestrated a promised plan to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. To bring about this rescue, God sent his Son to condescend to the pit of human weakness in order to raise us out of our prideful collapse. Only the humble share in God's salvation. 
 
