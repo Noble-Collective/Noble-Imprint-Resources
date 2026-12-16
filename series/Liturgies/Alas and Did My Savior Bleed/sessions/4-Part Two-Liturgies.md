@@ -229,15 +229,24 @@ We deserve all the blame. Our guilty is ever before us. We are culpable of the m
 
 ##### LEADER
 
+For I know my transgressions, and my sin is always before me. Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge.
+<< Psalm 51:3–4
 
-Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit. When I kept silent, my bones became brittle from my groaning all day long. For day and night Your hand was heavy upon me; my strength was drained as in the summer heat. Then I acknowledged my sin to You and did not hide my iniquity. I said, “I will confess my transgressions to the Lord,” and You forgave the guilt of my sin. 
+This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst.
+<< 1 Timothy 1:15
+
+Because I have sinned against Him, I must endure the rage of the Lord, until He argues my case and executes justice for me. He will bring me into the light; I will see His righteousness.
+<< Micah 7:9
+
+Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit. 
+<< Psalm 32:1–5
+When I kept silent, my bones became brittle from my groaning all day long. For day and night Your hand was heavy upon me; my strength was drained as in the summer heat. Then I acknowledged my sin to You and did not hide my iniquity. I said, “I will confess my transgressions to the Lord,” and You forgave the guilt of my sin. 
 << Psalm 32:1–5
 
 Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions. Wash me clean of my iniquity and cleanse me from my sin.
 << Psalm 51:1–2
 
-For I know my transgressions, and my sin is always before me. Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge.
-<< Psalm 51:3–4
+
 
 Purify me with hyssop, and I will be clean; wash me, and I will be whiter than snow.
 << Psalm 51:7
@@ -251,20 +260,18 @@ So he called out, “Jesus, Son of David, have mercy on me!”
 If we say we have no sin, we deceive ourselves, and the truth is not in us. If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.
 << 1 John 1:8–9
 
-Because I have sinned against Him, I must endure the rage of the Lord, until He argues my case and executes justice for me. He will bring me into the light; I will see His righteousness.
-<< Micah 7:9
+
 
 I said, “O Lord, be gracious to me; heal me, for I have sinned against You.”
 << Psalm 41:4
 
-After David had numbered the troops, his conscience was stricken and he said to the Lord, “I have sinned greatly in what I have done. Now, O Lord, I beg You to take away the iniquity of Your servant, for I have acted very foolishly.”
+ I have sinned greatly in what I have done. Now, O Lord, I beg You to take away the iniquity of Your servant, for I have acted very foolishly.
 << 2 Samuel 24:10
 
 And I prayed to the Lord my God and confessed, “O, Lord, the great and awesome God, who keeps His covenant of loving devotion to those who love Him and keep His commandments, we have sinned and done wrong. We have acted wickedly and rebelled. We have turned away from Your commandments and ordinances.
 << Daniel 9:4–5
 
-This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst.
-<< 1 Timothy 1:15
+
 
 He who conceals his sins will not prosper, but whoever confesses and renounces them will find mercy.
 << Proverbs 28:13
@@ -284,15 +291,17 @@ Otherwise, Christ would have had to suffer repeatedly since the foundation of th
 ##### ALL
 
 Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the Lord, O my soul, and do not forget all His kind deeds—He who forgives all your iniquities and heals all your diseases, who redeems your life from the Pit and crowns you with loving devotion and compassion, who satisfies you with good things, so that your youth is renewed like the eagle’s.
+
 << Psalm 103:1–5
 
 ### BLESSING AND BENEDICTION
 
-#### 
+#### Blessed Are the Forgiven
 
 ##### LEADER
 
 “Blessed are they whose lawless acts are forgiven, whose sins are covered. Blessed is the man whose sin the Lord will never count against him.”
+
 << Romans 4:7–8
 
 ## Week Three: Foretellings
