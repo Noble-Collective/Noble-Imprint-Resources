@@ -348,20 +348,86 @@ In our sin, we have abandoned God. We have left him in a most hostile way—reje
 
 ##### LEADER
 
+[FALL]
+But your iniquities have built barriers between you and your God, and your sins have hidden His face from you, so that He does not hear.
+<< Isaiah 59:2
 
+Your iniquities have diverted these from you; your sins have deprived you of My bounty.
+<< Jeremiah 5:25
+
+But they, like Adam, have transgressed the covenant; there they were unfaithful to Me.
+<< Hosea 6:7
+
+You adulteresses! Do you not know that friendship with the world is hostility toward God? Therefore, whoever chooses to be a friend of the world renders himself an enemy of God.
+<< James 4:4
+
+[GOD'S WAYS]
+Surely the arm of the Lord is not too short to save, nor His ear too dull to hear.
+<< Isaiah 59:1
+
+“I, the Lord, have called you for a righteous purpose, and I will take hold of your hand. I will keep you and appoint you to be a covenant for the people and a light to the nations,
+<< Isaiah 42:6
+
+Who is a God like You, who pardons iniquity and passes over the transgression of the remnant of His inheritance—who does not retain His anger forever, because He delights in loving devotion? He will again have compassion on us; He will vanquish our iniquities. You will cast out all our sins into the depths of the sea. You will show faithfulness to Jacob and loving devotion to Abraham, as You swore to our fathers from the days of old.
+<< Micah 7:18–20
+
+[CHRIST]
+Because of this oath, Jesus has become the guarantee of a better covenant.
+<< Hebrews 7:22
+
+Therefore Christ is the mediator of a new covenant, so that those who are called may receive the promised eternal inheritance, now that He has died to redeem them from the transgressions committed under the first covenant.
+<< Hebrews 9:15
+
+For if, when we were enemies of God, we were reconciled to Him through the death of His Son, how much more, having been reconciled, shall we be saved through His life! Not only that, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received reconciliation.
+<< Romans 5:10–11
+
+[RESPONSE]
+Come, let us return to the Lord. For He has torn us to pieces, but He will heal us; He has wounded us, but He will bind up our wounds.
+<< Hosea 6:1
+
+“Return, O faithless children, and I will heal your faithlessness.” “Here we are. We come to You, for You are the Lord our God.
+<< Jeremiah 3:22
+
+and when you and your children return to the Lord your God and obey His voice with all your heart and all your soul according to everything I am giving you today, then He will restore you from captivity and have compassion on you and gather you from all the nations to which the Lord your God has scattered you.
+<< Deuteronomy 30:2–3
+
+And I prayed to the Lord my God and confessed, “O, Lord, the great and awesome God, who keeps His covenant of loving devotion to those who love Him and keep His commandments, we have sinned and done wrong. We have acted wickedly and rebelled. We have turned away from Your commandments and ordinances.
+<< Daniel 9:4–5
+
+“Yet even now,” declares the Lord, “return to Me with all your heart, with fasting, weeping, and mourning.” So rend your hearts and not your garments, and return to the Lord your God. For He is gracious and compassionate, slow to anger, abounding in loving devotion. And He relents from sending disaster.
+<< Joel 2:12–13
+
+So tell the people that this is what the Lord of Hosts says: ‘Return to Me, declares the Lord of Hosts, and I will return to you, says the Lord of Hosts.’
+<< Zechariah 1:3
+
+Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded.
+<< James 4:8
+
+Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come! All this is from God, who reconciled us to Himself through Christ and gave us the ministry of reconciliation: that God was reconciling the world to Himself in Christ, not counting men’s trespasses against them. And He has committed to us the message of reconciliation.
+<< 2 Corinthians 5:17–19
+
+[EXTRAS]
+Now may the God of peace, who through the blood of the eternal covenant brought back from the dead our Lord Jesus, that great Shepherd of the sheep, equip you with every good thing to do His will. And may He accomplish in us what is pleasing in His sight through Jesus Christ, to whom be glory forever and ever. Amen.
+<< Hebrews 13:20–21
 
 fall, God’s ways, Christ, response, restoration
 ### SCRIPTURAL CANTICLE
 
-#### 
+#### To Remember His Holy Covenant
 
 ##### ALL
 
+Blessed be the Lord, the God of Israel, because He has visited and redeemed His people. He has raised up a horn of salvation for us in the house of His servant David, as He spoke through His holy prophets, those of ages past, salvation from our enemies and from the hand of all who hate us, to show mercy to our fathers and to remember His holy covenant, the oath He swore to our father Abraham, to grant us deliverance from hostile hands, that we may serve Him without fear, in holiness and righteousness before Him all the days of our lives.
+<< Luke 1:68–75
+
 ### BLESSING AND BENEDICTION
 
-#### 
+#### A People Saved by the Lord
 
 ##### LEADER
+
+Blessed are you, O Israel! Who is like you, a people saved by the Lord? He is the shield that protects you, the sword in which you boast. Your enemies will cower before you, and you shall trample their high places.”
+<< Deuteronomy 33:29
 
 ## Week Four: Longings
 
