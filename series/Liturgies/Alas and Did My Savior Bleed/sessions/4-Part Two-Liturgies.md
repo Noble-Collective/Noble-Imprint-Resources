@@ -418,9 +418,9 @@ When Jesus noticed how the guests chose the places of honor, He told them a para
 
 ##### READER
 
-Then James and John, the sons of Zebedee, came to Jesus and declared, “Teacher, we want You to do for us whatever we ask.” “What do you want Me to do for you?” He inquired. They answered, “Grant that one of us may sit at Your right hand and the other at Your left in Your glory.” “You do not know what you are asking,” Jesus replied. “Can you drink the cup I will drink, or be baptized with the baptism I will undergo?” “We can,” the brothers answered. “You will drink the cup that I drink,” Jesus said, “and you will be baptized with the baptism that I undergo. But to sit at My right or left is not Mine to grant. These seats belong to those for whom they have been prepared.” When the ten heard about this, they became indignant with James and John. So Jesus called them together and said, “You know that those regarded as rulers of the Gentiles lord it over them, and their superiors exercise authority over them. But it shall not be this way among you. Instead, whoever wants to become great among you must be your servant, and whoever wants to be first must be the slave of all. For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”
+Next, they came to Jericho. And as Jesus and His disciples were leaving Jericho with a large crowd, a blind beggar named Bartimaeus, the son of Timaeus, was sitting beside the road. When he heard that it was Jesus of Nazareth, he began to cry out, “Jesus, Son of David, have mercy on me!” Many people admonished him to be silent, but he cried out all the louder, “Son of David, have mercy on me!” Jesus stopped and said, “Call him.” So they called the blind man. “Take courage!” they said. “Get up! He is calling for you.” Throwing off his cloak, Bartimaeus jumped up and came to Jesus. “What do you want Me to do for you?” Jesus asked. “Rabboni,” said the blind man, “let me see again.” “Go,” said Jesus, “your faith has healed you.” And immediately he received his sight and followed Jesus along the road.
 
-<< Mark 10:35–45
+<< Mark 10:46–52
 
 ### COMMUNITY DECLARATION
 
