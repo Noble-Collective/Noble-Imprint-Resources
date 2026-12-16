@@ -278,14 +278,7 @@ We have rejected God to our own demise. In our sin, we have become exiles of Ede
 
 ##### LEADER
 
-Lent is a season of repentance: turning from evil and turning to God. When we renounce our sin as an expression of genuine faith, we can enter into a covenant relationship with God. In our sin, we have abandoned God. We have left him in a most hostile way—rejecting his rule, disowning his glory, and estranging ourselves from his inestimable love. We have sought for first place and have resigned God to a place of last importance. We are deserters and antagonists against the Most High. Our sin is flagrant and has broken precious communion with our Creator. Left to ourselves, we are destined to be cast out where there is weeping and gnashing of teeth. But God sent his Son as a Shepherd who will gather his people from the ends of the earth. His blood is the new covenant mark that will unite all the faithful and repentant—those who enter through the narrow door 
-
-God  have tried to reenter into communion 
-
-who own their guilt before a holy God discover his gracious forgiveness and complete pardon. Infected by Adam's sin and blameworthy of our own wrongdoing, we have defied and disowned our Maker. We have exchanged the Creator for his created things—forsaking our heavenly Father, squandering his good gifts, and wallowing in the muck of sin and rebellion. We face God's righteous judgment, deserve divine wrath, and suffer spiritual death. 
-
-But God sent his one and only Son as a sacrifice for sin. God unleashed the full force of his punishing wrath on his sinless Son. In the death of the Son, sinners can come back to life. 
-
+Lent is a season of repentance: turning from evil and turning to God. When we renounce our sin as an expression of genuine faith, we can enter into a covenant relationship with God. In our sin, we have abandoned God. We have left him in a most hostile way—rejecting his rule, disowning his glory, and estranging ourselves from his inestimable love. We have sought for first place and have resigned God to a place of last importance. We are deserters and antagonists against the Most High. Our sin is flagrant and has broken precious communion with our Creator. Left to ourselves, we are destined to be cast out where there is weeping and gnashing of teeth. But God sent his Son as a Shepherd who will gather his people from the ends of the earth—from east, west, north, and south. His blood is the new covenant mark that will unite all the faithful and repentant—those who enter through the narrow door. Only those who plead for God's mercy—like dogs begging from crumbs—can recline at his table.
 God is preparing a feast for the guilty who are pardoned—a celebration banquet for those who come to their senses, acknowledge their sin, and return to the Father. The self-righteous and hardhearted decline God's invitation. But those who confess their sins will find the Father's open arms and a banquet of rejoicing. Let us listen to Jesus' parable about this celebration feast that teaches confession as a spiritual mark of God's true children.
 
 ### FORETELLINGS AND FULFILLMENTS
