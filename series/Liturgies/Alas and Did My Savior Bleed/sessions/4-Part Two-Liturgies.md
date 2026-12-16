@@ -238,15 +238,17 @@ This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into 
 Because I have sinned against Him, I must endure the rage of the Lord, until He argues my case and executes justice for me. He will bring me into the light; I will see His righteousness.
 << Micah 7:9
 
-Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit. 
-<< Psalm 32:1–5
 When I kept silent, my bones became brittle from my groaning all day long. For day and night Your hand was heavy upon me; my strength was drained as in the summer heat. Then I acknowledged my sin to You and did not hide my iniquity. I said, “I will confess my transgressions to the Lord,” and You forgave the guilt of my sin. 
-<< Psalm 32:1–5
+<< Psalm 32:3–5
+
+If we say we have no sin, we deceive ourselves, and the truth is not in us. If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.
+<< 1 John 1:8–9
 
 Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions. Wash me clean of my iniquity and cleanse me from my sin.
 << Psalm 51:1–2
 
-
+Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit. 
+<< Psalm 32:1–2
 
 Purify me with hyssop, and I will be clean; wash me, and I will be whiter than snow.
 << Psalm 51:7
@@ -254,11 +256,10 @@ Purify me with hyssop, and I will be clean; wash me, and I will be whiter than s
 Create in me a clean heart, O God, and renew a right spirit within me.
 << Psalm 51:10
 
-So he called out, “Jesus, Son of David, have mercy on me!”
+Jesus, Son of David, have mercy on me!
 << Luke 18:38
 
-If we say we have no sin, we deceive ourselves, and the truth is not in us. If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.
-<< 1 John 1:8–9
+
 
 
 
@@ -273,8 +274,7 @@ And I prayed to the Lord my God and confessed, “O, Lord, the great and awesome
 
 
 
-He who conceals his sins will not prosper, but whoever confesses and renounces them will find mercy.
-<< Proverbs 28:13
+
 
 Otherwise, Christ would have had to suffer repeatedly since the foundation of the world. But now He has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself.
 << Hebrews 9:26
