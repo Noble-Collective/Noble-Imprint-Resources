@@ -282,7 +282,7 @@ Lent is a season of repentance: turning from evil, turning to God, and entering 
 
 ### FORETELLINGS AND FULFILLMENTS
 
-#### 
+#### Enter Through the Narrow Door
 
 ##### READER
 
@@ -292,11 +292,37 @@ Then Jesus traveled throughout the towns and villages, teaching as He made His w
 
 ### SACRED SONG
 
-#### 
+### Just As I Am
 
-##### VERSE 1
+#### VERSE 1
 
-##### VERSE 2
+Just as I am, without one plea,  
+But that thy blood was shed for me,  
+And that thou bidd’st me come to thee,  
+O Lamb of God, I come, I come.
+
+#### VERSE 2
+
+Just as I am, and waiting not  
+To rid my soul of one dark blot,  
+To thee, whose blood can cleanse each spot,  
+O Lamb of God, I come, I come.
+
+#### VERSE 3
+
+Just as I am, though tossed about  
+With many a conflict, many a doubt,  
+Fightings and fears within, without,  
+O Lamb of God, I come, I come.
+
+#### VERSE 4
+
+Just as I am, thou wilt receive,  
+Wilt welcome, pardon, cleanse, relieve;  
+Because thy promise I believe,  
+O Lamb of God, I come, I come.
+
+<< Charlotte Elliott, “Just As I Am”
 
 ### GOSPEL NARRATIVE
 
