@@ -270,7 +270,7 @@ Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the
 
 << Author, _Book Title_
 
-We have rejected God to our own demise. 
+We have rejected God to our own demise. In our sin, we have become exiles of Eden, estranged from the just and loving God who made us. Fellowship 
 estranged
 alienated
 hostile
