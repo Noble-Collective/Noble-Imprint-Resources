@@ -256,8 +256,6 @@ Create in me a clean heart, O God, and renew a right spirit within me.
 O Lord, be gracious to me; heal me, for I have sinned against You.
 << Psalm 41:4
 
-Jesus, Son of David, have mercy on me!
-<< Luke 18:38
 He has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself.
 << Hebrews 9:26
 
