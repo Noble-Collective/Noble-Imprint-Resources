@@ -440,26 +440,21 @@ We grieve our loss, knowing that Christ is our eternal joy and everlasting delig
 [FALL]
 How lonely lies the city, once so full of people! She who was great among the nations has become a widow. The princess of the provinces has become a slave. She weeps aloud in the night, with tears upon her cheeks. Among all her lovers there is no one to comfort her. All her friends have betrayed her; they have become her enemies.
 << Lamentations 1:1–2
-
 O Lord, how my foes have increased! How many rise up against me! Many say of me, “God will not deliver him.”
 << Psalm 3:1–2
-
 As the deer pants for streams of water, so my soul longs after You, O God. My soul thirsts for God, the living God. When shall I come and appear in God’s presence?
 << Psalm 42:1–2
-
 O God, You are my God. Earnestly I seek You; my soul thirsts for You. My body yearns for You in a dry and weary land without water.
 << Psalm 63:1
 
 [GOD'S WAYS]
-
+The Lord is near to the brokenhearted; He saves the contrite in spirit.
+<< Psalm 34:18
+He raises the poor from the dust and lifts the needy from the dump to seat them with nobles, with the princes of His people.
+<< Psalm 113:7–8
 O Lord, You have seen it; be not silent. O Lord, be not far from me.
 << Psalm 35:22
 
-The Lord is near to the brokenhearted; He saves the contrite in spirit.
-<< Psalm 34:18
-
-He raises the poor from the dust and lifts the needy from the dump to seat them with nobles, with the princes of His people.
-<< Psalm 113:7–8
 
 [CHRIST]
 Therefore, since we have a great high priest who has passed through the heavens, Jesus the Son of God, let us hold firmly to what we profess. For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin.
@@ -489,8 +484,7 @@ Turn to me and be gracious, for I am lonely and afflicted. The troubles of my he
 << Psalm 25:16–18
 
 [RESTORATION]
-I waited patiently for the Lord; He inclined to me and heard my cry. He lifted me up from the pit of despair, out of the miry clay; He set my feet upon a rock, and made my footsteps firm. He put a new song in my mouth, a hymn of praise to our God. Many will see and fear and put their trust in the Lord.
-<< Psalm 40:1–3
+Psalm 30:11
 
 
 
