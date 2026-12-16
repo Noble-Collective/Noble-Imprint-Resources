@@ -277,12 +277,12 @@ alienated
 hostile
 relationship
 
-During Lent, we receive the prophet word 
+During Lent, we recall the prophet word 
 
 suffering servant
 shepherd struck
 pierced
-betrayal 30 pieces of silever
+betrayal 30 pieces of silver
 humble donkey
 
 voice calling in wilderness
