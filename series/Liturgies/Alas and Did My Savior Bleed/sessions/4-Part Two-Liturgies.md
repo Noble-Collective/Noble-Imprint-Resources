@@ -430,7 +430,7 @@ Next, they came to Jericho. And as Jesus and His disciples were leaving Jericho 
 
 ##### ALL
 
-We grieve our loss, knowing that Christ is our eternal joy and everlasting delight. We protest evil, trusting Jesus to defeat pr
+We grieve our loss, knowing that Christ is our eternal joy and everlasting delight. We protest evil, trusting Jesus to defeat our proud enemies and conquer sin in our own hearts. We lament our suffering, seeking for Jesus to heal and redeem. We plead or mercy, aching for forgiveness in the Son of David. We groan in our sin, calling out to the God who saves.
 
 ### BIBLICAL MEDLEY
 
