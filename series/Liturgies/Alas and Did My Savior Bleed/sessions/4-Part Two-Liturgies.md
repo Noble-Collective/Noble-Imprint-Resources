@@ -231,8 +231,7 @@ We deserve all the blame. Our guilty is ever before us. We are culpable of the m
 
 For I know my transgressions, and my sin is always before me. Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge.
 << Psalm 51:3–4
-This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst.
-<< 1 Timothy 1:15
+
 Because I have sinned against Him, I must endure the rage of the Lord, until He argues my case and executes justice for me. He will bring me into the light; I will see His righteousness.
 << Micah 7:9
 
@@ -246,7 +245,10 @@ When I kept silent, my bones became brittle from my groaning all day long. For d
  I have sinned greatly in what I have done. Now, O Lord, I beg You to take away the iniquity of Your servant, for I have acted very foolishly.
 << 2 Samuel 24:10
 
-
+This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst.
+<< 1 Timothy 1:15 But God proves His love for us in this: While we were still sinners, Christ died for us.
+Romans 5:8 For there is one God, and there is one mediator between God and men, the man Christ Jesus. 1 Timothy 2:5  He has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself.
+<< Hebrews 9:26
 Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions. Wash me clean of my iniquity and cleanse me from my sin.
 << Psalm 51:1–2
 Purify me with hyssop, and I will be clean; wash me, and I will be whiter than snow.
@@ -256,11 +258,11 @@ Create in me a clean heart, O God, and renew a right spirit within me.
 O Lord, be gracious to me; heal me, for I have sinned against You.
 << Psalm 41:4
 
-He has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself.
-<< Hebrews 9:26
 
 Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit. 
 << Psalm 32:1–2
+
+
 
 ### SCRIPTURAL CANTICLE
 
