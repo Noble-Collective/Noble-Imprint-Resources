@@ -349,15 +349,13 @@ In our sin, we have abandoned God. We have left him in a most hostile way—reje
 ##### LEADER
 
 [FALL]
-But your iniquities have built barriers between you and your God, and your sins have hidden His face from you, so that He does not hear.
-<< Isaiah 59:2
-
-Your iniquities have diverted these from you; your sins have deprived you of My bounty.
-<< Jeremiah 5:25
 
 But they, like Adam, have transgressed the covenant; there they were unfaithful to Me.
 << Hosea 6:7
-
+Your iniquities have built barriers between you and your God, and your sins have hidden His face from you, so that He does not hear.
+<< Isaiah 59:2
+Your iniquities have diverted these from you; your sins have deprived you of My bounty.
+<< Jeremiah 5:25
 You adulteresses! Do you not know that friendship with the world is hostility toward God? Therefore, whoever chooses to be a friend of the world renders himself an enemy of God.
 << James 4:4
 
@@ -365,17 +363,17 @@ You adulteresses! Do you not know that friendship with the world is hostility to
 Surely the arm of the Lord is not too short to save, nor His ear too dull to hear.
 << Isaiah 59:1
 
-“I, the Lord, have called you for a righteous purpose, and I will take hold of your hand. I will keep you and appoint you to be a covenant for the people and a light to the nations,
+I, the Lord, have called you for a righteous purpose, and I will take hold of your hand. I will keep you and appoint you to be a covenant for the people and a light to the nations,
 << Isaiah 42:6
 
 Who is a God like You, who pardons iniquity and passes over the transgression of the remnant of His inheritance—who does not retain His anger forever, because He delights in loving devotion? He will again have compassion on us; He will vanquish our iniquities. You will cast out all our sins into the depths of the sea. You will show faithfulness to Jacob and loving devotion to Abraham, as You swore to our fathers from the days of old.
 << Micah 7:18–20
 
 [CHRIST]
-Because of this oath, Jesus has become the guarantee of a better covenant.
+Jesus has become the guarantee of a better covenant.
 << Hebrews 7:22
 
-Therefore Christ is the mediator of a new covenant, so that those who are called may receive the promised eternal inheritance, now that He has died to redeem them from the transgressions committed under the first covenant.
+Christ is the mediator of a new covenant, so that those who are called may receive the promised eternal inheritance, now that He has died to redeem them from the transgressions committed under the first covenant.
 << Hebrews 9:15
 
 For if, when we were enemies of God, we were reconciled to Him through the death of His Son, how much more, having been reconciled, shall we be saved through His life! Not only that, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received reconciliation.
@@ -384,9 +382,6 @@ For if, when we were enemies of God, we were reconciled to Him through the death
 [RESPONSE]
 Come, let us return to the Lord. For He has torn us to pieces, but He will heal us; He has wounded us, but He will bind up our wounds.
 << Hosea 6:1
-
-“Return, O faithless children, and I will heal your faithlessness.” “Here we are. We come to You, for You are the Lord our God.
-<< Jeremiah 3:22
 
 and when you and your children return to the Lord your God and obey His voice with all your heart and all your soul according to everything I am giving you today, then He will restore you from captivity and have compassion on you and gather you from all the nations to which the Lord your God has scattered you.
 << Deuteronomy 30:2–3
