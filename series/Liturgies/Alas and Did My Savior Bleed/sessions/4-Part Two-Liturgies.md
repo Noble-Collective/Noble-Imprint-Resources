@@ -270,7 +270,7 @@ Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the
 
 << Author, _Book Title_
 
-We have rejected God to our own demise. In our sin, we have become exiles of Eden, estranged from the just and loving God who made us. Intimate fellowship with God is broken, and humans have become God's hostile enemies. We are lost in the world—Jew and Gentile alike are banished as wandering outsiders, strangers, and vagrants. We have wandered far and wide Our exile is lonely, painful, and bleak. We long for reconciliation, but we cannot bridge the deadly canyon that separates us from God. We reconciliation 
+We have rejected God to our own demise. In our sin, we have become exiles of Eden, estranged from the just and loving God who made us. Intimate fellowship with God is broken, and humans have become God's hostile enemies. We are lost in the world—Jew and Gentile alike are banished as wandering outsiders, strangers, and vagrants. We have wandered far and wide off the narrow way. Our exile is lonely, painful, and bleak. We long for reconciliation, but we cannot bridge the deadly canyon that separates us from God. We are in desperate need of recovery and restoration, but we need a faithful guide to bring us back home. , but 
 
 estranged
 alienated
