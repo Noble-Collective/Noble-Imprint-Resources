@@ -51,14 +51,10 @@ When humans rebelled against God, we ruined God's good world. Our pride sent the
 
 ##### LEADER
 
-We are stained with the guilt of sin, unclean before a holy God. We fell with Adam in Eden and are guilty of our own crimes of wickedness. But God provided a means for sin to be forgiven were in Adam when he disobedien
-
-The second memorial stone is a stone of confession and pardon. We acknowledge our guilt and plead with God for his mercy. We behold the Son of God who is our once-for-all sacrifice for sin, satisfying God's wrath and cleansing human guilt.
-
-our pride and humble ourselves before our great God. We behold the Son of God who humbled himself and became a servant obedient to death, even death on a cross
+We are stained with the guilt of sin, unclean before a holy God. We fell with Adam in Eden and are guilty of our own crimes of wickedness. But God provided a means for sin to be forgiven, guilt atoned, shame removed. Jesus Christ, the sinless Lamb of God, came to take away the sins of the world. The second memorial stone is a stone of confession and pardon. We acknowledge our guilt and plead with God for his mercy. We behold the Son of God who is our once-for-all sacrifice for sin, satisfying God's wrath and cleansing human guilt.
 
 ##### ALL
-Here is My Servant, whom I have chosen, My beloved, in whom My soul delights. I will put My Spirit on Him, and He will proclaim justice to the nations. He will not quarrel or cry out; no one will hear His voice in the streets. A bruised reed He will not break, and a smoldering wick He will not extinguish, till He leads justice to victory. In His name the nations will put their hope.
+????
 
 << Matthew 12:18–21
 
@@ -70,6 +66,10 @@ Here is My Servant, whom I have chosen, My beloved, in whom My soul delights. I 
 ##### LEADER
 
 We live in a world of pain and sorrow. Tragedy torments the globe, grief mocks mankind, and sorrow taunts the human heart. We look to Christ’s coming as the end of misery and rebirth of delight. The third candle of Advent reminds us that we wait for Christ as the fullness of joy to every believing heart.
+
+Sin sabotaged , we ruined God's good world. Our pride sent the world plummeting into corruption and despair. Beautiful creation became subjected to futility and humans became captives to sin. In God's grace, he sent his Son to descend into the sinful world to rescue it from eternal destruction. 
+
+The third memorial stone is a stone of repentance and covenant. We turn from our sinful our pride and humble ourselves before our great God. We behold the Son of God who humbled himself and became a servant obedient to death, even death on a cross.
 
 <!-- page 6 -->
 ##### ALL
