@@ -739,9 +739,9 @@ if you harbor bitter jealousy and selfish ambition in your hearts, do not boast 
 
 For where jealousy and selfish ambition exist, there will be disorder and every evil practice. (James 3:14, 16)
 
-For all the others look after their own interests, not those of Jesus Christ. (Philippians 2:21)
+All the others look after their own interests, not those of Jesus Christ. (Philippians 2:21)
 
-The Lord your God has chosen you to be a people for His prized possession out of all peoples on the face of the earth. The Lord did not set His affection on you and choose you because you were more numerous than the other peoples, for you were the fewest of all peoples. But because the Lord loved you and kept the oath He swore to your fathers(Deuteronomy 7:6–8)
+The Lord your God has chosen you to be a people for His prized possession out of all peoples on the face of the earth. The Lord did not set His affection on you and choose you because you were more numerous than the other peoples, for you were the fewest of all peoples. But because the Lord loved you and kept the oath He swore to your fathers (Deuteronomy 7:6–8)
 
 Greater love has no one than this, that he lay down his life for his friends. (John 15:13)
 
@@ -749,9 +749,9 @@ For even the Son of Man did not come to be served, but to serve, and to give His
 
 For Christ’s love compels us, because we are convinced that One died for all, therefore all died. And He died for all, that those who live should no longer live for themselves, but for Him who died for them and was raised again. (2 Corinthians 5:14–15)
 
-who gave Himself for our sins to rescue us from the present evil age, according to the will of our God and Father, (Galatians 1:4)
-
 For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich. (2 Corinthians 8:9)
+
+Philippians 3:7-8
 
 Then Jesus told His disciples, “If anyone wants to come after Me, he must deny himself and take up his cross and follow Me. For whoever wants to save his life will lose it, but whoever loses his life for My sake will find it.” (Matthew 16:24–25)
 
