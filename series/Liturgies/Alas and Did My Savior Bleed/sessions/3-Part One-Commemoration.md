@@ -13,23 +13,30 @@ Christ has died and risen again. God's one and only Son has come to save his peo
 
 ##### ALL
 
-To You, O LORD, I called, and I begged my Lord for mercy: “What gain is there in my bloodshed, in my descent to the Pit? Will the dust praise You? Will it proclaim Your faithfulness? Hear me, O LORD, and have mercy; O LORD, be my helper.” You turned my mourning into dancing; You peeled off my sackcloth and clothed me with joy, that my heart may sing Your praises and not be silent. O LORD my God, I will give thanks forever.
+I will turn your feasts into mourning and all your songs into lamentation. I will cause everyone to wear sackcloth and every head to be shaved. I will make it like a time of mourning for an only son, and its outcome like a bitter day.
 
-<< Psalm 30:8–12
+<< Amos 8:10
 
-self-discipline, fasting, humility, mourning, repentance, sorrow, grief, lament
-**The six weeks tell one story.** We fell by grasping upward, the guilty son comes home, the outsider is let in, the cry from the depths is heard, the lost man is found, and the guest is dressed and seated. It begins with a banquet and ends with a wedding.
-
-**A clothing thread runs through it, and I doubt you planned it.** The freed man sits "clothed and in his right mind" (1). Then come the best robe (2), "You peeled off my sackcloth" (4), the rich man's purple (5), and finally "dressed in His righteousness alone" and the bride's fine linen (6). For a season of sackcloth, that is a gift.
-### ==RITUAL ACT==
+### MEMORIAL STONES
 
 #### Beholding Humbly
 
 ##### LEADER
 
 The sorrow of Lent eventually gives way to the jubilee of Easter. Ash Wednesday
+Memorial stones can help us remember the truth of the gospel. As we set out a stone each week, we walk 
 
-The waiting of Advent eventually gives way to the joy of Christmas. But we cannot experience the true joy of Christ’s coming without encountering the reality of sin—the tragedy of paradise lost. The ruined world writhes under the curse until it is redeemed in Christ. The world is burdened under darkness until it is set free by the eternal Son— the Light of the World. Broken humanity suffers the loss of sin until it is restored by the God–Man, Christ the Lord. The Advent wreath and its candles help us remember these truths. As we set up the candles, we get ourselves ready to celebrate anew the coming of God’s Son. We prepare ourselves to receive him afresh, commemorating his coming as good news to mankind. Because of Jesus, peace triumphs over evil’s tyranny. In Christ, hope overcomes despair. The promised Messiah is joy to the aching human heart. The God-Man is the full expression of God’s love to sinners.
+
+The waiting of Advent eventually gives way to the joy of Christmas. But we cannot experience the true joy of Christ’s coming without encountering the reality of sin—the tragedy of paradise lost. The ruined world writhes under the curse until it is redeemed in Christ. The world is burdened under darkness until it is set free by the eternal Son— the Light of the World. Broken humanity suffers the loss of sin until it is restored by the God–Man, Christ the Lord. 
+
+The Advent wreath and its candles help us remember these truths. As we set up the candles, we get ourselves ready to celebrate anew the coming of God’s Son. We prepare ourselves to receive him afresh, commemorating his coming as good news to mankind. Because of Jesus, peace triumphs over evil’s tyranny. In Christ, hope overcomes despair. The promised Messiah is joy to the aching human heart. The God-Man is the full expression of God’s love to sinners.
+
+
+self-discipline, fasting, humility, mourning, repentance, sorrow, grief, lament
+**The six weeks tell one story.** We fell by grasping upward, the guilty son comes home, the outsider is let in, the cry from the depths is heard, the lost man is found, and the guest is dressed and seated. It begins with a banquet and ends with a wedding.
+
+**A clothing thread runs through it, and I doubt you planned it.** The freed man sits "clothed and in his right mind" (1). Then come the best robe (2), "You peeled off my sackcloth" (4), the rich man's purple (5), and finally "dressed in His righteousness alone" and the bride's fine linen (6). For a season of sackcloth, that is a gift.
+
 
 ##### ALL
 
