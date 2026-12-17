@@ -23,7 +23,7 @@ I will turn your feasts into mourning and all your songs into lamentation. I wil
 
 ##### LEADER
 
-The sorrow of Lent eventually gives way to the jubilee of Easter. But we cannot appreciate the glory of salvation until we understand the depth and disaster of human sin. We sit in a time of mourning to remind us of the measureless  ash heap preceeds Ash Wednesday
+The sorrow of Lent eventually gives way to the jubilee of Easter. But we cannot appreciate the glory of salvation until we understand the depth and disaster of human depravity. We sit in a time of mourning to remind us of the measureless grace of God in rescuing us from sin. This is a time of humility, confession, repentance, lament, self-examination, self-denial, ash heap preceeds Ash Wednesday
 
 Memorial stones can help us remember the truth of the gospel. As we set out a stone each week, we walk 
 
