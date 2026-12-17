@@ -81,9 +81,9 @@ Sin sabotaged the order and harmony of God's world. Relationships are fractured 
 
 ##### LEADER
 
-Sin sabotaged the order and harmony of God's world. Relationships are fractured and communion with God is broken. But God sent Christ—the only mediator between God and men—to restore relationship with God. 
+Sin sabotaged the order and harmony of God's world. Relationships are fractured and communion with God is broken. Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, crucifixion  God sent Christ—the only mediator between God and men—to restore relationship with God. 
 
-The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God who gave his own lament on the cross. He was a sharer in human suffering so that  shed blood became the means of enacting a new covenant, a new promised relationship with God.
+The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God lifted up on the cross where he offers his own lament on the cross. He was a sharer in human suffering so that we could become a sharer in his exalted life.
 
 ##### ALL
 
