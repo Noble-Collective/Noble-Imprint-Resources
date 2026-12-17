@@ -5,7 +5,8 @@
 
 ### LENT PREAMBLE
 
-#### Mourning and Looking
+#### Mourning and Looking BEHOLDING
+stones
 
 self-discipline, fasting, humility, mourning, repentance, sorrow, grief, lament
 
