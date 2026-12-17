@@ -692,7 +692,9 @@ Then Jesus’ mother and brothers came and stood outside. They sent someone in t
 
 ##### ALL
 
-We desire to be Christ's own possession, found as genuine guests at the wedding feast. Dress us in the righteousness of Christ. We yearn to be Jesus' brothers and sisters. Help us to do the will of God. We long for a place at Jesus' table—to be genuine members of his family. Help us to 
+
+
+O the loving kindness of God. He invites us to his feast. Let us not refuse his invitation. He bids us come in from the streets and crossroads. Let us leave field and fortune for the Lord. We desire to be Christ's own possession, found as genuine guests at the wedding feast. Dress us in the righteousness of Christ. We yearn to be Jesus' brothers and sisters. Help us to do the will of God. We long for a place at Jesus' table—to be genuine members of his family. Help us to believe in him and embrace a life of self-denial. We 
 
 wedding banquet
 oxen and fattened cattle killed
