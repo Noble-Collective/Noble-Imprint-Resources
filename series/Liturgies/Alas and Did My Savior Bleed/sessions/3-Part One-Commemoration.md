@@ -7,27 +7,20 @@
 
 #### Following and Beholding
 
-self-discipline, fasting, humility, mourning, repentance, sorrow, grief, lament
-**The six weeks tell one story.** We fell by grasping upward, the guilty son comes home, the outsider is let in, the cry from the depths is heard, the lost man is found, and the guest is dressed and seated. It begins with a banquet and ends with a wedding.
-
-**A clothing thread runs through it, and I doubt you planned it.** The freed man sits "clothed and in his right mind" (1). Then come the best robe (2), "You peeled off my sackcloth" (4), the rich man's purple (5), and finally "dressed in His righteousness alone" and the bride's fine linen (6). For a season of sackcloth, that is a gift.
 ##### LEADER
 
-Christ has died and risen again. God's one and only Son has come to save his people from their sin. Come and behold him. Come and find in the crucified Christ payment for sin, divine wrath satisfied, wickedness disarmed, and reconciliation with God. Come and look at our risen Lord where death is defeated, victory is secure, eternal life is guaranteed, and new creation is launched. Since the fall of Eden, humanity has lived under curse, facing God's righteous judgment for sin. No human scheme could lift sinful mankind out of the deadly pit it had made. Across the ages, people have longed for a deliverer. In the fullness of time, God came through on his promises. God so loved the world, that he sent his only Son to save, to rescue, to heal, to redeem. God's Son took on flesh and entered into world that he had made. He made a great descent into the ruined world to raise it up to new life. For thirty years of life and three years of ministry, people beheld the Son of Man. Come now and behold him for yourself. See again the miracles he has performed and wonder at his grace and power. Listen again to his teachings and recognize his truth and authority. Follow him through his final week up on hill at Calvary and marvel at his mercy and love. Go to visit him in the garden grave and find the stone rolled away and hope reborn. But before we arrive at the finale, take time to behold Christ through ancient eyes. Let figures and signs, offerings and sacrifices, longings and laments, visions and oracles, and feasts and festivals guide you to the cross and the empty tomb. This Lent season, we remember what it was like to anticipate, to feel again the deep longing for salvation and deliverance. During this time, we dress ourselves in sackcloth and sit in ashes to remember our heinous sin so that we can even more glory in the incarnate Son. But we do so in hope. For, in Christ, we have been dressed in his righteousness   We humility self-denial .
-
-
-
-God announced his coming through figures and foretellings, prophets and revelations, oracles and visions. For generations, God’s people waited for his coming. The inspired word of God directed humanity’s gaze to the living Word of God. Their future is our past. Indeed, the Son of God has come—born of a virgin, fulfilling ancient oracles, and bringing hope to mankind. 
-
-This Advent season, we reenter their time of anticipation—a time of waiting, a time of longing, a time of grieving—looking ahead to the appearing of our Lord. For, in truth, we are in our own time of waiting and yearning— eagerly looking ahead for the final appearing—the second coming—of this same Savior.
+Christ has died and risen again. God's one and only Son has come to save his people from their sin. Come and behold him. Come and find in the crucified Christ payment for sin, divine wrath satisfied, wickedness disarmed, and reconciliation with God. Come and look at our risen Lord where death is defeated, victory is secure, eternal life is guaranteed, and new creation is launched. Since the fall of Eden, humanity has lived under curse, facing God's righteous judgment for sin. No human scheme could lift sinful mankind out of the deadly pit it had made. Across the ages, people have longed for a deliverer. In the fullness of time, God came through on his promises. God so loved the world, that he sent his only Son to save, to rescue, to heal, to redeem. God's Son took on flesh and entered into world that he had made. He made a great descent into the ruined world to raise it up to new life. For thirty years of life and three years of ministry, people beheld the Son of Man. Come now and behold him for yourself. See again the miracles he has performed and wonder at his grace and power. Listen again to his teachings and recognize his truth and authority. Follow him through his final week up on hill at Calvary and marvel at his mercy and love. Go to visit him in the garden grave and find the stone rolled away and hope reborn. But before we arrive at the finale, take time to behold Christ through ancient eyes. Let figures and signs, offerings and sacrifices, longings and laments, visions and oracles, and feasts and festivals guide you to the cross and the empty tomb. This Lent season, we remember what it was like to anticipate, to feel again the deep longing for salvation and deliverance. During this time, we dress ourselves in sackcloth and sit in ashes to remember our heinous sin so that we can even more glory in the incarnate Son. But we do so in hope. For, in Christ, we have been dressed in his righteousness and have become sharers with him in his resurrection.
 
 ##### ALL
-
 
 To You, O LORD, I called, and I begged my Lord for mercy: “What gain is there in my bloodshed, in my descent to the Pit? Will the dust praise You? Will it proclaim Your faithfulness? Hear me, O LORD, and have mercy; O LORD, be my helper.” You turned my mourning into dancing; You peeled off my sackcloth and clothed me with joy, that my heart may sing Your praises and not be silent. O LORD my God, I will give thanks forever.
 
 << Psalm 30:8–12
 
+self-discipline, fasting, humility, mourning, repentance, sorrow, grief, lament
+**The six weeks tell one story.** We fell by grasping upward, the guilty son comes home, the outsider is let in, the cry from the depths is heard, the lost man is found, and the guest is dressed and seated. It begins with a banquet and ends with a wedding.
+
+**A clothing thread runs through it, and I doubt you planned it.** The freed man sits "clothed and in his right mind" (1). Then come the best robe (2), "You peeled off my sackcloth" (4), the rich man's purple (5), and finally "dressed in His righteousness alone" and the bride's fine linen (6). For a season of sackcloth, that is a gift.
 ### ==RITUAL ACT==
 
 #### Waiting Patiently
