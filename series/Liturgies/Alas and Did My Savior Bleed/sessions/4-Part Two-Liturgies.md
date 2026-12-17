@@ -532,7 +532,7 @@ Created as the image of God, human beings fell to shameful and woeful ruin. In o
 
 ##### LEADER
 
-Lent is a season of sober self-examination: honest reflection about our present relationship with God and our eternal destiny. We are most mournful beggars. We suffer the sores and pangs of this present life and face the fiery torment of eternal perdition.But God sent his Son to save us from everlasting agony. God is preparing an eternal feast with the saints of all ages; those who reject his Son face unquenchable thirst and inextinguishable flames. There is a great, sad chasm that separates these two destinies. We must not let the good things of this temporary world—earthly delights—distract us from attending to a heavenly splendor lasts forever. Before it is too late, we must heed God's word, letting it be a mirror to our spiritual condition. We must examine our hearts and turn to God in repentance. Let us listen to Jesus' parable that warns about the earthly pleasures and the .
+Lent is a season of sober self-examination: honest reflection about our present relationship with God and our eternal destiny. We are most mournful beggars. We suffer the sores and pangs of this present life and face the fiery torment of eternal perdition. But God sent his Son to save us from everlasting agony. God is preparing an eternal feast with the saints of all ages; those who reject his Son face unquenchable thirst and inextinguishable flames. There is a great, sad chasm that separates these two destinies. We must not let the good things of this temporary world—earthly delights—distract us from attending to a heavenly splendor lasts forever. Before it is too late, we must heed God's word, letting it be a mirror to our spiritual condition. We must examine our hearts and turn to God in repentance. Let us listen to Jesus' parable that warns about the serious consequences of neglecting eternal salvation for temporary earthly pleasures.
 
 ### TEACHINGS AND FULFILLMENTS
 
@@ -554,7 +554,7 @@ Lent is a season of sober self-examination: honest reflection about our present 
 
 ### GOSPEL NARRATIVE
 
-#### 
+#### Today Salvation Has Come to This House
 
 ##### READER
 
@@ -567,6 +567,8 @@ Then Jesus entered Jericho and was passing through. And there was a man named Za
 #### 
 
 ##### ALL
+
+We have become infatuated with our purple and fine linen and have 
 
 ### BIBLICAL MEDLEY
 
