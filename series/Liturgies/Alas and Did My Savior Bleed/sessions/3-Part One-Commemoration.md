@@ -109,9 +109,9 @@ When we abandoned God, we put ourselves in a position of great need. Our defianc
 
 ##### LEADER
 
-When we abandoned God, we put ourselves in a position of great need. Our defiance against the Holy One, made us deserving of judgment. But God sent his beloved Son to rescue us from eternal punishment and unending torment. In Jesus is redemption, reconciliation, justification, atonement, and triumph over evil. 
+Our love for ourselves is most egregious. We have sought first place—even above God's place—and have fallen headlong into a bleak and broken existence. But God sent his Son to redeem for himself a people from every
 
-The sixth memorial stone is a stone of self-denial and community. We put Christ first and ourselves last. We put the needs of others before our own. We behold the Son of God did not cling to his heavenly glory but lowered himself and became a sacrifice for our sin.
+The sixth memorial stone is a stone of self-denial and community. We put Christ first and ourselves last. We put the needs of others before our own. We behold the Son of God did not cling to his heavenly glory but lowered himself and became a selfless sacrifice for our sin.
 
 ##### ALL
 
