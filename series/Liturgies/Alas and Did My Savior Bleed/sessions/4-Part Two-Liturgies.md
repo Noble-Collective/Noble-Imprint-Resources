@@ -729,17 +729,23 @@ We are often burdened by our own selves. We think ourselves better than others. 
 
 ### BIBLICAL MEDLEY
 
-#### 
+#### To the Stubborn and Selfish 
 
 ##### LEADER
 
+
+
+
+
 ### SCRIPTURAL CANTICLE
 
-#### 
+#### By Your Blood You Purchased for God
 
 ##### ALL
 
-Revelation 5:9–10
+And they sang a new song: “Worthy are You to take the scroll and open its seals, because You were slain, and by Your blood You purchased for God those from every tribe and tongue and people and nation. You have made them to be a kingdom and priests to serve our God, and they will reign upon the earth.” Then I looked, and I heard the voices of many angels encircling the throne, and the living creatures and the elders. And their number was myriads of myriads and thousands of thousands. In a loud voice they were saying: “Worthy is the Lamb who was slain, to receive power and riches and wisdom and strength and honor and glory and blessing!” And I heard every creature in heaven and on earth and under the earth and in the sea, and all that is in them, saying: “To Him who sits on the throne and to the Lamb be praise and honor and glory and power forever and ever!”
+
+<< Revelation 5:9–13
 
 ### BLESSING AND BENEDICTION
 
