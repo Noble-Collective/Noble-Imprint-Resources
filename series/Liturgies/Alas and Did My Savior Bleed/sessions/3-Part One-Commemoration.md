@@ -37,9 +37,7 @@ I will remember the works of the Lord; yes, I will remember Your wonders of old.
 
 ##### LEADER
 
-When humans rebelled against God, we ruined God's good world. Our pride sent the world plummeting into corruption and despair. Beautiful creationbecame subjected to futility and humans became captives to sin. The first memorial stone is a stone of humility. 
-
-At Eden’s fall, God’s good and ordered world was ruined by sin. Beauty was marred. Dignity was defaced. Hostility and enmity ravaged the world. Humanity was separated from God. We gaze ahead to the coming of Christ, when all unrest is finally undone. The first memorial stone of Lament of Advent reminds us that we wait for Christ as the restorer of peace on earth.
+When humans rebelled against God, we ruined God's good world. Our pride sent the world plummeting into corruption and despair. Beautiful creation became subjected to futility and humans became captives to sin. In God's grace, he sent his Son to descend into the sinful world to rescue it from eternal destruction. The first memorial stone is a stone of humility and rescue. We renounce our pride and humble ourselves before our great God. We behold the Son of God who humbled himself and became a servant obedient to death, even death on a cross.
 
 ##### ALL
 
