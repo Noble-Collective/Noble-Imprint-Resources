@@ -640,13 +640,13 @@ Blessed be the Lord, for He has heard my cry for mercy. The Lord is my strength 
 
 ### LENT PRELUDE
 
-> Scripture epigraph [no more than 30 words]
+> Get rid of the old leaven, that you may be a new unleavened batch, as you really are. For Christ, our Passover lamb, has been sacrificed. Therefore let us keep the feast, not with the old bread, leavened with malice and wickedness, but with the unleavened bread of sincerity and of truth.
 
-<< Book 0:0–0
+<< 1 Corinthians 5:7–8
 
-> Historic quote [no more than 90 words]
+> The gate, the entrance of religion, is narrow; we must strip ourselves of ourselves before we can enter.
 
-<< Author, _Book Title_
+<< Richard Sibbes, _The Soul’s Conflict within Itself_
 
 Self over God is what ruined the world. Christ's self-denial and selfless sacrifice wins the world back to God. Self-indulgence corrupted humanity and destroyed relationship with others. Jesus' others-oriented compassion brings restoration to sinners and fractured bonds of human companionship. Self-exaltation is an affront to God and a fatal, self-inflicted wound. God is reclaiming the world, redeeming a people for himself, and healing the deathblow of self-love. The self-lowering of the Son of God vindicates God's glory and raises fallen mankind out of the ash heap of his own making. Self-denial and the way of the cross is the path for God to win a people to himself. During Lent, we take up our cross and follow Jesus. This week we travel with Jesus in his earthly ministry, seeing how he is the fulfillment of all of the Old Testament feasts. As Jesus journey's to the cross, we learn how Jesus is building a community of faith. Wedding banquet and Passover feast, Sabbath healing and mountaintop feeding, Living Water and Bread of Life, temple dedication and sacred anointing, selfless Shepherd and sacrificial Lamb, special feasts of the Jews and upper room meal become our teachers as we learn what it means to enjoy the blessed feast Jesus is preparing for his own.
 
