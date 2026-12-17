@@ -95,17 +95,11 @@ When Eden was lost, creation sank into a bitter pit. Our only recourse is the gr
 
 ##### LEADER
 
-When Eden was lost, creation sank into a bitter pit. Our only recourse is the groan and grieve our lowly condition. 
-
-
-God sent his beloved Son to 
-Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, his crucifixion, his broken body, and his shed blood are our healing. 
-
-The fifth memorial stone is a stone of self-examination and salvation. We look into the mirror of the word and let it examine our hearts. We see our sin and brokenness by stepping into the light. We behold the Son of God whose light exposes our darkness and whose death is our redeeming power.
+When we abandoned God, we put ourselves in a position of great need. Our defiance against the Holy One, made us deserving of judgment. But God sent his beloved Son to rescue us from eternal punishment and unending torment. In Jesus is redemption, reconciliation, justification, atonement, and triumph over evil. The fifth memorial stone is a stone of self-examination and salvation. We look into the mirror of the word and let it examine our hearts. We see our sin and brokenness by stepping into the light. We behold the Son of God whose light exposes our darkness and whose death is our redeeming power.
 
 ##### ALL
 
-Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me.”
+??????
 
 << John 14:6
 
