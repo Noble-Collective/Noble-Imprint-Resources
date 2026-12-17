@@ -524,8 +524,8 @@ Blessed is the one You choose and bring near to dwell in Your courts! We are fil
 
 << Hugh of St. Victor, _Explanation of the Rule of St. Augustine_
 
-have become sons of perdition.  God's We face divine judgment and deserve eternal condemnation. 
-
+Created as the image of God, human beings fell to lamentable ruin.  become sons of perdition.  God's We face divine judgment and deserve eternal condemnation. 
+perish death
 But Jesus came to deliver humanity. An act of undeserving grace, the death and resurrection of Christ are salvation for the lost, liberation for the enslaved, redemption for the condemned, and reconciliation for the estranged, 
 
 
