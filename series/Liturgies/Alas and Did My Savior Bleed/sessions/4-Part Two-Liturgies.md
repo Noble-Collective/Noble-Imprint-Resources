@@ -613,7 +613,7 @@ We are wandering in our sin. We face an eternity separated from God. We are lost
 
 ### SCRIPTURAL CANTICLE
 
-####Surely God Is My Salvation
+#### Surely God Is My Salvation
 
 ##### ALL
 
