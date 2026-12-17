@@ -692,9 +692,9 @@ Then Jesus’ mother and brothers came and stood outside. They sent someone in t
 
 ##### ALL
 
-We are often burdened by our own selves. We thin We place demands on Jesus
+We are often burdened by our own selves. We think ourselves better than others. We give ourselves to selfish pursuits and fleshly ambition. We place demands on Jesus, expecting him to come at our bidding. The only rescue from self, is a life of self-denial. The only means of self-denial is the self-sacrificing Lord who has gone before us.
 
-O the unsearchable loving kindness of God. He invites us to his feast. Let us not refuse his invitation. He bids us come in from the streets and crossroads. Let us leave field and fortune to follow our Lord. We desire to be Christ's own possession, found as genuine guests at the wedding feast. Dress us in the righteousness of Christ. We yearn to be Jesus' brothers and sisters. Help us to do the will of God. We long for a place at Jesus' table—to be genuine members of his family. Help us to believe in him and embrace a life of self-denial. We come to the feast as guests but are sent out into the world as messengers. We make our appeal to as many as will listen. We warn people of the outer darkness. We plead with them to pay attention. bid them  an appeal that people 
+O the unsearchable loving kindness of God. In Jesus, God has made everything ready—slaugther He invites us to his feast. Let us not refuse his invitation. He bids us come in from the streets and crossroads. Let us leave field and fortune to follow our Lord. We desire to be Christ's own possession, found as genuine guests at the wedding feast. Dress us in the righteousness of Christ. We yearn to be Jesus' brothers and sisters. Help us to do the will of God. We long for a place at Jesus' table—to be genuine members of his family. Help us to believe in him and embrace a life of self-denial. We come to the feast as guests but are sent out into the world as messengers. We make our appeal to as many as will listen. We warn people of the outer darkness. We plead with them to pay attention. bid them  an appeal that people 
 
 wedding banquet
 oxen and fattened cattle killed
