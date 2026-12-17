@@ -733,13 +733,15 @@ We are often burdened by our own selves. We think ourselves better than others. 
 
 ##### LEADER
 
-But understand this: In the last days terrible times will come. For men will be lovers of themselves, lovers of money, boastful, arrogant, abusive, disobedient to their parents, ungrateful, unholy, unloving, unforgiving, slanderous, without self-control, brutal, without love of good, traitorous, reckless, conceited, lovers of pleasure rather than lovers of God, (2 Timothy 3:1–4)
+But understand this: In the last days terrible times will come. For men will be lovers of themselves (2 Timothy 3:1)
 
-if you harbor bitter jealousy and selfish ambition in your hearts, do not boast in it or deny the truth. Such wisdom does not come from above, but is earthly, unspiritual, demonic. For where jealousy and selfish ambition exist, there will be disorder and every evil practice. (James 3:13–16)
+if you harbor bitter jealousy and selfish ambition in your hearts, do not boast in it or deny the truth. 
+
+For where jealousy and selfish ambition exist, there will be disorder and every evil practice. (James 3:14, 16)
 
 For all the others look after their own interests, not those of Jesus Christ. (Philippians 2:21)
 
-For you are a people holy to the Lord your God. The Lord your God has chosen you to be a people for His prized possession out of all peoples on the face of the earth. The Lord did not set His affection on you and choose you because you were more numerous than the other peoples, for you were the fewest of all peoples. But because the Lord loved you and kept the oath He swore to your fathers, He brought you out with a mighty hand and redeemed you from the house of slavery, from the hand of Pharaoh king of Egypt. (Deuteronomy 7:6–8)
+The Lord your God has chosen you to be a people for His prized possession out of all peoples on the face of the earth. The Lord did not set His affection on you and choose you because you were more numerous than the other peoples, for you were the fewest of all peoples. But because the Lord loved you and kept the oath He swore to your fathers(Deuteronomy 7:6–8)
 
 Greater love has no one than this, that he lay down his life for his friends. (John 15:13)
 
