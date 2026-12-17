@@ -568,7 +568,7 @@ Then Jesus entered Jericho and was passing through. And there was a man named Za
 
 ##### ALL
 
-We are wandering in our sin. We face an eternity separated from God. We are lost and We have become captivated by fleeting charms with charms delights
+We are wandering in our sin. We face an eternity separated from God. We are lost and straying sheep, living all too close to a precipice of everlasting doom. We have become captivated by fleeting charms. The chasm  have flirted with our  charms delights
 
 We cry out that God would be merciful to us.
 
