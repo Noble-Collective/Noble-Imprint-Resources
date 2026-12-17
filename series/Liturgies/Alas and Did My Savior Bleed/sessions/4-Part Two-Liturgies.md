@@ -608,21 +608,28 @@ We are wandering in our sin. We face an eternity separated from God. We are lost
 
 ##### LEADER
 
+
+
+
 ### SCRIPTURAL CANTICLE
 
-#### 
+####Surely God Is My Salvation
 
 ##### ALL
 
-In that day you will say: “O Lord, I will praise You. Although You were angry with me, Your anger has turned away, and You have comforted me. Surely God is my salvation; I will trust and not be afraid. For the Lord God is my strength and my song, and He also has become my salvation.” With joy you will draw water from the springs of salvation, and on that day you will say: “Give praise to the Lord; proclaim His name! Make His works known among the peoples; declare that His name is exalted. Sing to the Lord, for He has done glorious things. Let this be known in all the earth. Cry out and sing, O citizen of Zion, for great among you is the Holy One of Israel.”
+In that day you will say: “O Lord, I will praise You. Although You were angry with me, Your anger has turned away, and You have comforted me. Surely God is my salvation; I will trust and not be afraid. For the Lord God is my strength and my song, and He also has become my salvation.” With joy you will draw water from the springs of salvation, and on that day you will say: “Give praise to the Lord; proclaim His name! Make His works known among the peoples; declare that His name is exalted. Sing to the Lord, for He has done glorious things. Let this be known in all the earth. Cry out and sing, O citizen of Zion, for great among you is the Holy One of Israel.”
 
 << Isaiah 12:1–6
 
 ### BLESSING AND BENEDICTION
 
-#### 
-Psalms 28:6-9
+#### Heart Trusts in Him, and I Am Helped
+
 ##### LEADER
+
+Blessed be the Lord, for He has heard my cry for mercy. The Lord is my strength and my shield; my heart trusts in Him, and I am helped. Therefore my heart rejoices, and I give thanks to Him with my song. The Lord is the strength of His people, a stronghold of salvation for His anointed. Save Your people and bless Your inheritance; shepherd them and carry them forever.
+
+<< Psalm 28:6–9
 
 ## Week Six: Festivals
 
