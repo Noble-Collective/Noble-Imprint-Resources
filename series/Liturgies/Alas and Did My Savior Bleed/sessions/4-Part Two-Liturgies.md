@@ -692,7 +692,8 @@ Then Jesus’ mother and brothers came and stood outside. They sent someone in t
 
 ##### ALL
 
-We yearn to be Jesus' brothers and sisters. 
+We desire to be Christ's own possession, found as genuine guests at the wedding feast. Dress us in the righteousness of Christ. We yearn to be Jesus' brothers and sisters. Help us to do the will of God. We long for a place at Jesus' table—to be genuine members of his family. Help us to 
+
 wedding banquet
 oxen and fattened cattle killed
 field, business, persecution
