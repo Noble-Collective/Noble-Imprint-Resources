@@ -23,7 +23,7 @@ self-discipline, fasting, humility, mourning, repentance, sorrow, grief, lament
 **A clothing thread runs through it, and I doubt you planned it.** The freed man sits "clothed and in his right mind" (1). Then come the best robe (2), "You peeled off my sackcloth" (4), the rich man's purple (5), and finally "dressed in His righteousness alone" and the bride's fine linen (6). For a season of sackcloth, that is a gift.
 ### ==RITUAL ACT==
 
-#### Waiting Patiently
+#### Beholding Humbly
 
 ##### LEADER
 
