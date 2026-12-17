@@ -119,34 +119,93 @@ Our love for ourselves is most egregious. We have sought first place—even abov
 
 
 ### SACRED SONG
+### FIRST STONE
 
-#### Angels From the Realms of Glory
+##### ALL
+
+Submit yourselves, then, to God. Resist the devil, and he will flee from you. Draw near to God, and He will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you double-minded. Grieve, mourn, and weep. Turn your laughter to mourning, and your joy to gloom. Humble yourselves before the Lord, and He will exalt you.
+
+<< James 4:7–10
+
+### SECOND STONE
+
+##### ALL
+
+O, Lord, the great and awesome God, who keeps His covenant of loving devotion to those who love Him and keep His commandments, we have sinned and done wrong. We have acted wickedly and rebelled. We have turned away from Your commandments and ordinances. To the Lord our God belong compassion and forgiveness, even though we have rebelled against Him.
+
+<< Daniel 9:4–5, 9
+
+### THIRD STONE
+
+##### ALL
+
+“Yet even now,” declares the Lord, “return to Me with all your heart, with fasting, weeping, and mourning.” So rend your hearts and not your garments, and return to the Lord your God. For He is gracious and compassionate, slow to anger, abounding in loving devotion. And He relents from sending disaster.
+
+<< Joel 2:12–13
+
+### FOURTH STONE
+
+##### ALL
+
+Joy has left our hearts; our dancing has turned to mourning. The crown has fallen from our head. Woe to us, for we have sinned! Because of this, our hearts are faint; because of these, our eyes grow dim.
+
+<< Lamentations 5:15–17
+
+### FIFTH STONE
+
+##### ALL
+
+Search me, O God, and know my heart; test me and know my concerns. See if there is any offensive way in me; lead me in the way everlasting.
+
+<< Psalm 139:23–24
+
+### SIXTH STONE
+
+##### ALL
+
+If anyone wants to come after Me, he must deny himself and take up his cross daily and follow Me.
+
+<< Luke 9:23
+
+### SACRED SONG
+
+#### O Sacred Head, Now Wounded!
 
 ##### VERSE 1
 
-Angels from the realms of glory,
-Wing your flight o’er all the earth;
-Ye who sang creation’s story
-Now proclaim Messiah’s birth:
-
-##### REFRAIN
-
-Come and worship, come and worship,
-Worship Christ, the newborn king.
+O sacred head, now wounded!  
+With grief and shame weighed down,  
+Now scornfully surrounded  
+With thorns, thine only crown;  
+O sacred head, what glory,  
+What bliss, till now, was thine!  
+Yet tho’ despised and gory,  
+I joy to call thee mine.
 
 ##### VERSE 2
 
-Shepherds, in the field abiding,
-Watching o’er your flocks by night,
-God with us is now residing;
-Yonder shines the infant light.
+What thou, my Lord! hast suffered  
+Was all for sinners’ gain;  
+Mine, mine was the transgression,  
+But thine the deadly pain;  
+Lo! here I fall, my Savior!  
+’Tis I deserve thy place;  
+Look on me with thy favor;  
+Vouchsafe to me thy grace.
 
 ##### VERSE 3
 
-Sages, leave your contemplations,
-Brighter visions beam afar;
-Seek the great Desire of nations;
-Ye have seen his natal star.
+The joy can ne’er be spoken,  
+Above all joys beside,  
+When in thy body broken,  
+I thus with safety hide;  
+My Lord of life! desiring  
+Thy glory now to see,  
+Beside thy cross expiring,  
+I’d breathe my soul to thee.
+
+<< Paul Gerhardt, “O Sacred Head, Now Wounded!”
+
 
 ### BLESSING AND BENEDICTION
 
