@@ -733,34 +733,9 @@ We are often burdened by our own selves. We think ourselves better than others. 
 
 ##### LEADER
 
-But understand this: In the last days terrible times will come. For men will be lovers of themselves (2 Timothy 3:1)
+But understand this: In the last days terrible times will come. For men will be lovers of themselves. If you harbor bitter jealousy and selfish ambition in your hearts, do not boast in it or deny the truth. For where jealousy and selfish ambition exist, there will be disorder and every evil practice. The Lord your God has chosen you to be a people for His prized possession out of all peoples on the face of the earth. The Lord did not set His affection on you and choose you because you were more numerous than the other peoples, for you were the fewest of all peoples. But because the Lord loved you and kept the oath He swore to your fathers, He brought you out with a mighty hand and redeemed you from the house of slavery. Greater love has no one than this, that he lay down his life for his friends. For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many. For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich. For Christ’s love compels us, because we are convinced that One died for all, therefore all died. And He died for all, that those who live should no longer live for themselves, but for Him who died for them and was raised again. But whatever was gain to me I count as loss for the sake of Christ. More than that, I count all things as loss compared to the surpassing excellence of knowing Christ Jesus my Lord, for whom I have lost all things. I consider them rubbish, that I may gain Christ and be found in Him, not having my own righteousness from the law, but that which is through faith in Christ, the righteousness from God on the basis of faith. Those who belong to Christ Jesus have crucified the flesh with its passions and desires. I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave Himself up for me. On this mountain the Lord of Hosts will prepare a lavish banquet for all the peoples, a feast of aged wine, of choice meat, of finely aged wine. On this mountain He will swallow up the shroud that enfolds all peoples, the sheet that covers all nations; He will swallow up death forever. The Lord God will wipe away the tears from every face and remove the disgrace of His people from the whole earth. For the Lord has spoken.
 
-if you harbor bitter jealousy and selfish ambition in your hearts, do not boast in it or deny the truth. 
-
-For where jealousy and selfish ambition exist, there will be disorder and every evil practice. (James 3:14, 16)
-
-
-The Lord your God has chosen you to be a people for His prized possession out of all peoples on the face of the earth. The Lord did not set His affection on you and choose you because you were more numerous than the other peoples, for you were the fewest of all peoples. But because the Lord loved you and kept the oath He swore to your fathers (Deuteronomy 7:6–8)
-
-Greater love has no one than this, that he lay down his life for his friends. (John 15:13)
-
-For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many. (Mark 10:45)
-
-For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich. (2 Corinthians 8:9)
-
-For Christ’s love compels us, because we are convinced that One died for all, therefore all died. And He died for all, that those who live should no longer live for themselves, but for Him who died for them and was raised again. (2 Corinthians 5:14–15)
-
-
-
-Philippians 3:7-9
-
-Galatians 5:24
-
-I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave Himself up for me. (Galatians 2:20)
-
-On this mountain the Lord of Hosts will prepare a lavish banquet for all the peoples, a feast of aged wine, of choice meat, of finely aged wine. On this mountain He will swallow up the shroud that enfolds all peoples, the sheet that covers all nations; He will swallow up death forever. The Lord God will wipe away the tears from every face and remove the disgrace of His people from the whole earth. For the Lord has spoken. (Isaiah 25:6–8)
-
-
+<< 2 Timothy 3:1–2; James 3:14, 16; Deuteronomy 7:6–8; John 15:13; Mark 10:45; 2 Corinthians 8:9; 2 Corinthians 5:14–15; Philippians 3:7–9; Galatians 5:24; Galatians 2:20; Isaiah 25:6–8
 
 ### SCRIPTURAL CANTICLE
 
