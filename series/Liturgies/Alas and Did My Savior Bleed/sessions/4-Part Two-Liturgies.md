@@ -656,6 +656,7 @@ Self over God is what ruined the world. Christ's self-denial and selfless sacrif
 
 ##### LEADER
 
+Lent is a season of self-denial: taking up our cross to follow Jesus. We are preoccupied with 
 
 wedding banquet
 oxen and fattened cattle killed
@@ -668,7 +669,10 @@ refused to come
 crossroads, streets
 
 good and evil
+speechless without wedding clothes
+outer darkness
 
+called chosen
 
 Lent is a season of lowliness and humility: only the meek can enjoy God's promised rescue. Unworthy and desperate, we writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God's Son left heavenly heights to rescue people in the world's highways and hedges. God is preparing a feast for the undeserving—a banquet for the outcast and the undignified. The proud and preoccupied disinvite themselves; the meek and lowly find ample room at God's table. Let us listen to Jesus' parable about this great banquet that teaches humility as a hallmark of his kingdom.
 
