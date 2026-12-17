@@ -1,6 +1,5 @@
 # Part One: Commemoration
 
-<!-- page 3 -->
 ## Commemoration Liturgy
 
 ### LENT PREAMBLE
@@ -41,9 +40,9 @@ When humans rebelled against God, we ruined God's good world. Our pride sent the
 
 ##### ALL
 
-?????
+Our God is a God of deliverance; the Lord God is our rescuer from death.
 
-<< Psalm 46:8–11
+<< Psalm 68:20
 
 ### SECOND STONE
 
@@ -54,7 +53,8 @@ When humans rebelled against God, we ruined God's good world. Our pride sent the
 We are stained with the guilt of sin, unclean before a holy God. We fell with Adam in Eden and are guilty of our own crimes of wickedness. But God provided a means for sin to be forgiven, guilt atoned, shame removed. Jesus Christ, the sinless Lamb of God, came to take away the sins of the world. The second memorial stone is a stone of confession and pardon. We acknowledge our guilt and plead with God for his mercy. We behold the Son of God who is our once-for-all sacrifice for sin, satisfying God's wrath and cleansing human guilt.
 
 ##### ALL
-????
+
+And I will cleanse them from all the iniquity they have committed against Me, and will forgive all their sins of rebellion against Me.
 
 << Matthew 12:18–21
 
