@@ -65,11 +65,10 @@ We are stained with the guilt of sin, unclean before a holy God. We fell with Ad
 
 ##### LEADER
 
-We live in a world of pain and sorrow. Tragedy torments the globe, grief mocks mankind, and sorrow taunts the human heart. We look to Christ’s coming as the end of misery and rebirth of delight. The third candle of Advent reminds us that we wait for Christ as the fullness of joy to every believing heart.
 
-Sin sabotaged , we ruined God's good world. Our pride sent the world plummeting into corruption and despair. Beautiful creation became subjected to futility and humans became captives to sin. In God's grace, he sent his Son to descend into the sinful world to rescue it from eternal destruction. 
+Sin sabotaged the order and harmony of God's world. Relationships are fractured and communion with God is broken. But God sent Christ as the God-Man—the only mediator betwee, we ruined God's good world. Our pride sent the world plummeting into corruption and despair. Beautiful creation became subjected to futility and humans became captives to sin. In God's grace, he sent his Son to descend into the sinful world to rescue it from eternal destruction. 
 
-The third memorial stone is a stone of repentance and covenant. We turn from our sinful our pride and humble ourselves before our great God. We behold the Son of God who humbled himself and became a servant obedient to death, even death on a cross.
+The third memorial stone is a stone of repentance and covenant. We turn from our sinful ways and turn to God in faith and trust. We rest in what he has accomplished for us. We behold the Son of God whose shed blood became the means of enacting a new covenant, a new promised relationship with God.
 
 <!-- page 6 -->
 ##### ALL
