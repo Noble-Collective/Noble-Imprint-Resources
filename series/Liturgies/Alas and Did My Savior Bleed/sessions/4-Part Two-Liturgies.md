@@ -524,14 +524,16 @@ Blessed is the one You choose and bring near to dwell in Your courts! We are fil
 
 << Hugh of St. Victor, _Explanation of the Rule of St. Augustine_
 
-We face divine judgment and deserve eternal condemnation. 
+In the beginning of God's We face divine judgment and deserve eternal condemnation. 
 
-But Jesus came to deliver humanity. An act of undeserving grace, the death and resurrection of Christ are salvation for the lost, redemption for the enslaved, reconciliation for the, help  death and resurrection 
+But Jesus came to deliver humanity. An act of undeserving grace, the death and resurrection of Christ are salvation for the lost, liberation for the enslaved, redemption for the condemned, and reconciliation for the estranged, help  death and resurrection 
 deliver
 salvation
 redemption
-reconcliation
+reconciliation
 help reclaim
+save
+liberation
 
 During Lent, we take an honest look within. As we find ourselves deficient and depraved, we announce Jesus' death and resurrection as sufficient and complete. This week we survey key New Testament teachings on the death of Christ, exploring the salvation it is wrought—saving blood and imperishable hope, eternal covenant and once-for-all sacrifice, justification and reconciliation, disarmed foes and peace with God.
 
