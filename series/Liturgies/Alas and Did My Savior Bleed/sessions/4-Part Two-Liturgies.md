@@ -524,7 +524,7 @@ Blessed is the one You choose and bring near to dwell in Your courts! We are fil
 
 << Dwight L. Moody, "Christ Seeking Sinners"
 
-Created as the image of God, human beings fell to shameful and woeful ruin. In our sin, we have forsaken God's promised bliss. We are lost in the world—condemned sinners who deserve death, punishment, and condemnation. Our sin is an affront to God and self-sabotage. We face divine judgment and deserve eternal destruction. We have brought about our own demise. Without a savior, we will certainly perish forever. But Jesus came to deliver humanity. An act of undeserving grace, the death and resurrection of Christ are salvation for the lost, liberation for the enslaved, redemption for the condemned, and reconciliation with God. During Lent, we take an honest look within. As we find ourselves deficient and depraved, we announce Jesus' death and resurrection as sufficient and complete—the only remedy to our horrific plight. This week we survey key New Testament teachings on the death of Christ, exploring the manifold salvation it is wrought—saving blood and imperishable hope, eternal covenant and once-for-all sacrifice, justification and reconciliation, disarmed foes and peace with God.
+Created as the image of God, human beings fell to shameful and woeful ruin. In our sin, we have forsaken God's promised bliss. We are lost in the world—condemned sinners who deserve death and punishment. Our sin is an affront to God and self-sabotage. We face divine judgment and deserve eternal destruction. We have brought about our own demise. Without a savior, we will certainly perish forever. But Jesus came to deliver humanity. An act of undeserving grace, the death and resurrection of Christ are salvation for the lost, liberation for the enslaved, redemption for the condemned, and reconciliation with God. During Lent, we take an honest look within. As we find ourselves deficient and depraved, we announce Jesus' death and resurrection as sufficient and complete—the only remedy to our horrific plight. This week we survey key New Testament teachings on the death of Christ, exploring the manifold salvation it is wrought—saving blood and imperishable hope, eternal covenant and once-for-all sacrifice, justification and reconciliation, disarmed foes and peace with God.
 
 ### LENT PREAMBLE
 
@@ -652,7 +652,9 @@ Blessed be the Lord, for He has heard my cry for mercy. The Lord is my strength 
 
 The world is broken. Humanity has fallen. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse. Our pride, a lofty grasp at what alone belongs to God, sent us into a desperate and deadly descent. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Even before the foundations of the world were laid, God had orchestrated a promised plan to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. To bring about this rescue, God sent his Son to condescend to the pit of human weakness in order to raise us out of our prideful collapse. Only the humble share in God's salvation. 
 
-During Lent, lament the loss of Eden. This week we journey with Jesus in his earthly ministry, seeing how he is the fulfillment of all of the Old Testament feafigures that foreshadow our ultimate rescue fulfilled in Jesus Christ. Passover lamb and substitute ram, heavenly bread and miraculous meat, prophetic suffering and extraordinary healing, warrior-patriarch and kinsman-redeemer, and freed captive and royal priest will be our faithful guides on this journey toward Christlike humility.
+During Lent, lament the loss of Eden. This week we journey with Jesus in his earthly ministry, seeing how he is the fulfillment of all of the Old Testament feasts. 
+
+
 
 ### LENT PREAMBLE
 
