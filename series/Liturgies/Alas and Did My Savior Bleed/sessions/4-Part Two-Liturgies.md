@@ -532,7 +532,7 @@ Created as the image of God, human beings fell to shameful and woeful ruin. In o
 
 ##### LEADER
 
-Lent is a season of sober self-examination: honest reflection about our present relationship with God and our eternal destiny. We are most mournful beggars. We suffer the sores and pangs of this present life and face the fiery torment of eternal perdition. There is a great, sad chasm betweenBut God sent his Son to save us from everlasting agony. God is preparing an eternal feast with the saints of all ages. We must not let the good things of this temporary world distract us from what lasts forever. We must examine our hearts and turn to God in repentance. and fine  things of this temporary life distract us from what lasts forever.  
+Lent is a season of sober self-examination: honest reflection about our present relationship with God and our eternal destiny. We are most mournful beggars. We suffer the sores and pangs of this present life and face the fiery torment of eternal perdition.But God sent his Son to save us from everlasting agony. God is preparing an eternal feast with the saints of all ages; those who reject his Son face unquenchable thirst and inextinguishable flames. We must not let the good things of this temporary world distract us from attending to what lasts forever. We must examine our hearts and turn to God in repentance. and fine  things of this temporary life distract us from what lasts forever.  
 
 Let us listen to Jesus' parable about the bliss of  this great banquet that teaches humility as a hallmark of his kingdom.
 
