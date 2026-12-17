@@ -77,13 +77,11 @@ Sin sabotaged the order and harmony of God's world. Relationships are fractured 
 
 ### FOURTH STONE
 
-#### Loving Salvation
+#### Powerful Healing
 
 ##### LEADER
 
-Sin sabotaged the order and harmony of God's world. Relationships are fractured and communion with God is broken. Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, crucifixion  God sent Christ—the only mediator between God and men—to restore relationship with God. 
-
-The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God lifted up on the cross where he offers his own lament on the cross. He was a sharer in human suffering so that we could become a sharer in his exalted life.
+When Eden was lost, creation sank into a bitter pit. Our only recourse is the groan and grieve our lowly condition. But Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, crucifixion, his broken body, and his shed blood are our healing. The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God lifted up on the cross where he offers his own lament on the cross. He was a sharer in human suffering so that we could become a sharer in his exalted life.
 
 ##### ALL
 
