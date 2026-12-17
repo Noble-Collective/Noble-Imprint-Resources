@@ -753,7 +753,7 @@ For you know the grace of our Lord Jesus Christ, that though He was rich, yet fo
 
 Philippians 3:7-8
 
-Then Jesus told His disciples, “If anyone wants to come after Me, he must deny himself and take up his cross and follow Me. For whoever wants to save his life will lose it, but whoever loses his life for My sake will find it.” (Matthew 16:24–25)
+Galatians 5:24
 
 I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave Himself up for me. (Galatians 2:20)
 
