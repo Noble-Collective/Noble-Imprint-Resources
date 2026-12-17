@@ -739,9 +739,11 @@ We are often burdened by our own selves. We think ourselves better than others. 
 
 ##### ALL
 
+Revelation 5:9–10
+
 ### BLESSING AND BENEDICTION
 
-#### The Marriage of the Lamb Has Come
+#### His Bride Has Made Herself Ready
 
 ##### LEADER
 
