@@ -25,20 +25,13 @@ I will turn your feasts into mourning and all your songs into lamentation. I wil
 
 The sorrow of Lent eventually gives way to the jubilee of Easter. But we cannot appreciate the glory of salvation until we understand the depth and disaster of human depravity. We sit in a time of mourning to remind us of the measureless grace of God in rescuing us from sin. This is a time of humility, confession, repentance, lament, self-examination, and self-denial. We sit in this dark season so we can celebrate what it means to live in the light of God's salvation. But this season of darkness is not without hope. We live in the light of Christ's resurrection. Memorial stones can help us remember the beautiful truths of the gospel as we also recall the grievous burden of sin. As we set out a stone each week, we remind ourselves of what God has accomplished in Christ: rescue, forgiveness, satisfaction, redemption, and the promise of unending bliss.
 
-
-self-discipline, fasting, humility, mourning, repentance, sorrow, grief, lament
-**The six weeks tell one story.** We fell by grasping upward, the guilty son comes home, the outsider is let in, the cry from the depths is heard, the lost man is found, and the guest is dressed and seated. It begins with a banquet and ends with a wedding.
-
-**A clothing thread runs through it, and I doubt you planned it.** The freed man sits "clothed and in his right mind" (1). Then come the best robe (2), "You peeled off my sackcloth" (4), the rich man's purple (5), and finally "dressed in His righteousness alone" and the bride's fine linen (6). For a season of sackcloth, that is a gift.
-
-
 ##### ALL
 
-I waited patiently for the Lord; He inclined to me and heard my cry. He lifted me up from the pit of despair, out of the miry clay; He set my feet upon a rock, and made my footsteps firm. He put a new song in my mouth, a hymn of praise to our God. Many will see and fear and put their trust in the Lord.
+I will remember the works of the Lord; yes, I will remember Your wonders of old. I will reflect on all You have done and ponder Your mighty deeds.
 
-<< Psalm 40:1–3
+<< Psalm 77:11–12
 
-### FIRST ACT
+### FIRST STONE
 
 #### Peace Restored
 
