@@ -651,8 +651,8 @@ Blessed be the Lord, for He has heard my cry for mercy. The Lord is my strength 
 
 
 The world is broken. Humanity has fallen. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse. Our pride, a lofty grasp at what alone belongs to God, sent us into a desperate and deadly descent. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Even before the foundations of the world were laid, God had orchestrated a promised plan to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. To bring about this rescue, God sent his Son to condescend to the pit of human weakness in order to raise us out of our prideful collapse. Only the humble share in God's salvation. 
-
-During Lent, we take up our cross and follow Jesus. This week we travel with Jesus in his earthly ministry, seeing how he is the fulfillment of all of the Old Testament feasts. As Jesus journey's to the cross, we learn how Jesus is building a community of faith—wedding banquet and Passover feast, Sabbath healing and mountaintop feeding, Living Water and Bread of Life, temple dedication and sacred anointing, selfless Shepherd and sacrificial Lamb, special feasts of the Jews and upper room meal with Jesus.
+God sent his Son to prepare a feast for his people. He is 
+During Lent, we take up our cross and follow Jesus. This week we travel with Jesus in his earthly ministry, seeing how he is the fulfillment of all of the Old Testament feasts. As Jesus journey's to the cross, we learn how Jesus is building a community of faith. Wedding banquet and Passover feast, Sabbath healing and mountaintop feeding, Living Water and Bread of Life, temple dedication and sacred anointing, selfless Shepherd and sacrificial Lamb, special feasts of the Jews and upper room meal become our teachers as we learn what it means to enjoy the blessed feast Jesus is preparing for his own.
 
 
 
