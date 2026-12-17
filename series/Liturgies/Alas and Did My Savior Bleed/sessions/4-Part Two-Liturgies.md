@@ -608,7 +608,36 @@ We are wandering in our sin. We face an eternity separated from God. We are lost
 
 ##### LEADER
 
+FALL
 
+- And you were dead in your trespasses and sins. (Ephesians 2:1)
+- For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord. (Romans 6:23)
+- For of this you can be sure: No immoral, impure, or greedy person (that is, an idolater) has any inheritance in the kingdom of Christ and of God. Let no one deceive you with empty words, for because of such things the wrath of God is coming on the sons of disobedience. (Ephesians 5:5–6)
+
+GOD’S WAYS
+
+- Consider also that our Lord’s patience brings salvation. (2 Peter 3:15)
+- For God has not appointed us to suffer wrath, but to obtain salvation through our Lord Jesus Christ. (1 Thessalonians 5:9)
+- For the grace of God has appeared, bringing salvation to everyone. (Titus 2:11)
+
+CHRIST
+
+- And we have seen and testify that the Father has sent His Son to be the Savior of the world. (1 John 4:14)
+- For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life. For God did not send His Son into the world to condemn the world, but to save the world through Him. (John 3:16–17)
+- This is how God’s love was revealed among us: God sent His one and only Son into the world, so that we might live through Him. And love consists in this: not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins. (1 John 4:9–10)
+
+RESPONSE
+
+- The hour has come for you to wake up from your slumber, for our salvation is nearer now than when we first believed. (Romans 13:11)
+- Examine yourselves to see whether you are in the faith; test yourselves. Do you not realize that Jesus Christ is in you—unless you fail the test? (2 Corinthians 13:5)
+- Godly sorrow brings repentance that leads to salvation without regret, but worldly sorrow brings death. (2 Corinthians 7:10)
+- Behold, now is the time of favor; now is the day of salvation! (2 Corinthians 6:2)
+- I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, then to the Greek. (Romans 1:16)
+
+
+RESTORATION
+
+- Now to Him who is able to keep you from stumbling and to present you unblemished in His glorious presence, with great joy—to the only God our Savior be glory, majesty, dominion, and authority through Jesus Christ our Lord before all time, and now, and for all eternity. Amen. (Jude 24–25)
 
 
 ### SCRIPTURAL CANTICLE
