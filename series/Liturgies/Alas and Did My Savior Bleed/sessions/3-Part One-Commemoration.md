@@ -150,15 +150,15 @@ Ye have seen his natal star.
 
 ### BLESSING AND BENEDICTION
 
-#### His Appearing
+#### His Beauty and Brokenness
 
 ##### LEADER
 
-While we behold the beauty of salvation As the ransomed of God, our refrain is: Behold, the Lamb of God who takes away the sins of the world.
+While we behold the beauty of salvation in Christ's first coming, we also wait for his triumphant return. Let us kneel before crucified Christ and risen Lord who has become for the very salvation from God. As the ransomed of God, our refrain this season is: Behold, the Lamb of God who takes away the sins of the world.
 
 ##### ALL
 
-For the grace of God has appeared, bringing salvation to everyone. It instructs us to renounce ungodliness and worldly passions, and to live sensible, upright, and godly lives in the present age, as we await the blessed hope and glorious appearance of our great God and Savior Jesus Christ.
+?????
 
 << Titus 2:11–13
 
