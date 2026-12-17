@@ -516,9 +516,9 @@ Blessed is the one You choose and bring near to dwell in Your courts! We are fil
 
 ### LENT PRELUDE
 
-> Scripture epigraph [no more than 30 words]
+> This Jesus is "the stone you builders rejected, which has become the cornerstone." Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved.
 
-<< Book 0:0–0
+<< Acts 4:11–12
 
 > The only charge they could bring against Christ down here was that He was receiving bad men. They are the very kind He is willing to receive. All you have got to do is to prove that you are a sinner, and I will prove that you have got a Savior. And the greater the sinner, the greater need you have of a Savior. There is no sin so big, or so black, or so corrupt and vile, but the blood of Christ can cover it.
 
