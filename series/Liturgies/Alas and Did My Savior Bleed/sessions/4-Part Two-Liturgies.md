@@ -656,25 +656,7 @@ Self over God is what ruined the world. Christ's self-denial and selfless sacrif
 
 ##### LEADER
 
-Lent is a season of self-denial: taking up our cross to follow Jesus. We are frequently tempted with selfish pursuits. We are preoccupied with field and business, paying no attention to God's welcoming voice. If we are not careful, our love for self can cause a disdain for God. We must be careful not to only pretend to have a place among God's people. Let us be no imposter. In his grace, God is preparing a wedding feast. God has sent his Son to deny himself, take up a cross, and die for human sin. His selfless sacrifice is our entrance into the feast. In fact, He is our feast. God sends his messengers to the crossroads. All have been invited, but some refuse. Many have been called, but few are chosen. Good and evil are invited. Imposters will be exposed. Judgment will be given. The Let us listen to Jesus' parable of the wedding banquet that we may find ourselves as genuine members of his kingdom community.
-
-wedding banquet
-oxen and fattened cattle killed
-field, business, persecution
-
-invitation
-
-refused to come
-
-crossroads, streets
-
-good and evil
-speechless without wedding clothes
-outer darkness
-
-called chosen
-
-Lent is a season of lowliness and humility: only the meek can enjoy God's promised rescue. Unworthy and desperate, we writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God's Son left heavenly heights to rescue people in the world's highways and hedges. God is preparing a feast for the undeserving—a banquet for the outcast and the undignified. The proud and preoccupied disinvite themselves; the meek and lowly find ample room at God's table. Let us listen to Jesus' parable about this great banquet that teaches humility as a hallmark of his kingdom.
+Lent is a season of self-denial: taking up our cross to follow Jesus. We are frequently tempted with selfish pursuits. We are preoccupied with field and business, paying no attention to God's welcoming voice. If we are not careful, our love for self can cause a disdain for God. We must be careful not to only pretend to have a place among God's people. Let us be no imposter. In his grace, God is preparing a wedding feast for those who accept his loving invitation. God has sent his Son to deny himself, take up a cross, and die for human sin. His selfless and compassionate sacrifice is our entrance into the feast. In fact, He is our feast. God sends his messengers to the crossroads. All have been invited, but some refuse. Many have been called, but few are chosen. Good and evil are invited. Imposters will be exposed. Judgment will be given. Let us listen to Jesus' parable of the wedding banquet that we may truly find ourselves as genuine members of his kingdom community.
 
 ### FESTIVALS AND FULFILLMENTS
 
@@ -709,6 +691,25 @@ Then Jesus’ mother and brothers came and stood outside. They sent someone in t
 #### 
 
 ##### ALL
+
+We yearn to be Jesus' brothers and sisters. 
+wedding banquet
+oxen and fattened cattle killed
+field, business, persecution
+
+invitation
+
+refused to come
+
+crossroads, streets
+
+good and evil
+speechless without wedding clothes
+outer darkness
+
+called chosen
+
+We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. Our noble crown of dignity has cracked upon our own heads. We are desperate for divine help without which we face eternal judgment, estrangement from God, and everlasting despair. Thanks be to God! The Son of God has stooped down to our earthly realm—to take on human flesh, to endure evil's roughest blows, to undergo shameful crucifixion—so that he could restore all that has fallen. He has visited our tombs and turned them into a festal garden. In Jesus, gentle and lowly, a glorious feast is prepared! The grace of God invites us to come! We have given many excuses not to come to your feast. We ask the Lord to forgive us. We heed his gracious call. We lower ourselves in humility, eager to receive what we do not deserve. We humble ourselves in faith and repentance, casting ourselves on the incarnate Son of God. We embrace a life of descent, knowing God exalts those of humbled estate. We come to the feast only to go out into the world and call the lowly—the humble and meek, the outcast and sinner, the broken and bruised—to heed the words of our gracious Lord.
 
 ### BIBLICAL MEDLEY
 
