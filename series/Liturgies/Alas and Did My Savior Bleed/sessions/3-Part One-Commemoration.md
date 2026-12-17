@@ -109,16 +109,13 @@ When we abandoned God, we put ourselves in a position of great need. Our defianc
 
 ##### LEADER
 
-Our love for ourselves is most egregious. We have sought first place—even above God's place—and have fallen headlong into a bleak and broken existence. But God sent his Son to redeem for himself a people from every
-
-The sixth memorial stone is a stone of self-denial and community. We put Christ first and ourselves last. We put the needs of others before our own. We behold the Son of God did not cling to his heavenly glory but lowered himself and became a selfless sacrifice for our sin.
+Our love for ourselves is most egregious. We have sought first place—even above God's place—and have fallen headlong into a bleak and broken existence. But God sent his Son to redeem for himself a people from every tribe and every language. The sixth memorial stone is a stone of self-denial and community. We put Christ first and ourselves last. We put the needs of others before our own. We behold the Son of God did not cling to his heavenly glory but lowered himself and became a selfless sacrifice for our sin.
 
 ##### ALL
 
 ??????
 
 << John 14:6
-
 
 
 ### SACRED SONG
@@ -157,7 +154,7 @@ Ye have seen his natal star.
 
 ##### LEADER
 
-
+While we behold the beauty of salvation As the ransomed of God, our refrain is: Behold, the Lamb of God who takes away the sins of the world.
 
 ##### ALL
 
