@@ -33,7 +33,7 @@ I will remember the works of the Lord; yes, I will remember Your wonders of old.
 
 ### FIRST STONE
 
-#### Peace Restored
+#### Gracious Rescue
 
 ##### LEADER
 
@@ -45,9 +45,9 @@ Come, see the works of the Lord, who brings devastation upon the earth. He makes
 
 << Psalm 46:8–11
 
-### SECOND ACT
+### SECOND STONE
 
-#### Hope Fulfilled
+#### Divine Pardon
 
 ##### LEADER
 
@@ -59,9 +59,9 @@ Here is My Servant, whom I have chosen, My beloved, in whom My soul delights. I 
 << Matthew 12:18–21
 
 
-### THIRD ACT
+### THIRD STONE
 
-#### Joy Abundant
+#### New Covenant 
 
 ##### LEADER
 
@@ -74,9 +74,9 @@ Sing to the Lord, for He has done glorious things. Let this be known in all the 
 
 << Isaiah 12:6
 
-### FOURTH ACT
+### FOURTH STONE
 
-#### Love Consummated
+#### Fulfill
 
 ##### LEADER
 
@@ -88,7 +88,7 @@ For God so loved the world that He gave His one and only Son, that everyone who 
 
 << John 3:16
 
-### FIFTH ACT
+### FIFTH STONE
 
 #### Truth Victorious
 
@@ -101,6 +101,10 @@ Sin blinds the eyes, deafens the ears, dulls the spirit, and hardens the heart. 
 Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me.”
 
 << John 14:6
+
+### SIXTH STONE
+
+####
 
 ### SACRED SONG
 
