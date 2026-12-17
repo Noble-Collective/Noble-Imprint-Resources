@@ -604,7 +604,7 @@ We are wandering in our sin. We face an eternity separated from God. We are lost
 
 ### BIBLICAL MEDLEY
 
-#### To ???
+#### To the Condemned and Doomed
 
 ##### LEADER
 
