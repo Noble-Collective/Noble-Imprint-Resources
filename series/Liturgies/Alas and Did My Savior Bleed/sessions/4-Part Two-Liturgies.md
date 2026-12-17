@@ -520,13 +520,9 @@ Blessed is the one You choose and bring near to dwell in Your courts! We are fil
 
 << Book 0:0–0
 
-> Another young man told me one night that he was too great a sinner to be saved. Why, they are the very men Christ came after.
-"This Man receiveth sinners
-and eateth with them. The only charge they could bring against Christ down here was that He was receiving bad men. They are the very kind He is willing to receive.
-All you have got to do is to prove that you are a sinner, and I will prove that you have got a Savior. And the greater the sinner, the greater need you have of a Sav-jor.
-You say your heart is hard; well, then, of course, you want Christ to soften it. You cannot do it your-self. The harder your heart, the more need you have of Christ; the blacker you are, the more need you have of a Savior. If your sins rise up before you like a dark mountain, bear in mind that the blood of Jesus Christ cleanses from all sin. There is no sin so big, or so black, or so corrupt and vile, but the blood of Christ can cover it. So I preach the old gospel again,i The Son of Man is come to seek and to save that which was lost.
+> The only charge they could bring against Christ down here was that He was receiving bad men. They are the very kind He is willing to receive. All you have got to do is to prove that you are a sinner, and I will prove that you have got a Savior. And the greater the sinner, the greater need you have of a Savior. There is no sin so big, or so black, or so corrupt and vile, but the blood of Christ can cover it.
 
-<< Hugh of St. Victor, _Explanation of the Rule of St. Augustine_
+<< Dwight L. Moody, "Christ Seeking Sinners"
 
 Created as the image of God, human beings fell to shameful and woeful ruin. In our sin, we have forsaken God's promised bliss. We are lost in the world—condemned sinners who deserve death, punishment, and condemnation. Our sin is an affront to God and self-sabotage. We face divine judgment and deserve eternal destruction. We have brought about our own demise. Without a savior, we will certainly perish forever. But Jesus came to deliver humanity. An act of undeserving grace, the death and resurrection of Christ are salvation for the lost, liberation for the enslaved, redemption for the condemned, and reconciliation with God. During Lent, we take an honest look within. As we find ourselves deficient and depraved, we announce Jesus' death and resurrection as sufficient and complete—the only remedy to our horrific plight. This week we survey key New Testament teachings on the death of Christ, exploring the manifold salvation it is wrought—saving blood and imperishable hope, eternal covenant and once-for-all sacrifice, justification and reconciliation, disarmed foes and peace with God.
 
