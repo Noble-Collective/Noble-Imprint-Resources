@@ -96,9 +96,9 @@ When we abandoned God, we put ourselves in a position of great need. Our defianc
 
 ##### ALL
 
-??????
+But Israel will be saved by the Lord with an everlasting salvation; you will not be put to shame or humiliated, to ages everlasting.
 
-<< John 14:6
+<< Isaiah 45:17
 
 ### SIXTH STONE
 
@@ -110,10 +110,9 @@ Our love for ourselves is most egregious. We have sought first place—even abov
 
 ##### ALL
 
-??????
+For you are a people holy to the Lord your God. The Lord has chosen you to be a people for His prized possession out of all the peoples on the face of the earth
 
-<< John 14:6
-
+<< Deuteronomy 14:2
 
 ### SACRED SONG
 ### FIRST STONE
