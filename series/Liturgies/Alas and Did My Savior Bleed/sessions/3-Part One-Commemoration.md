@@ -56,8 +56,7 @@ We are stained with the guilt of sin, unclean before a holy God. We fell with Ad
 
 And I will cleanse them from all the iniquity they have committed against Me, and will forgive all their sins of rebellion against Me.
 
-<< Matthew 12:18–21
-
+<< Jeremiah 33:8
 
 ### THIRD STONE
 
@@ -65,15 +64,13 @@ And I will cleanse them from all the iniquity they have committed against Me, an
 
 ##### LEADER
 
-
 Sin sabotaged the order and harmony of God's world. Relationships are fractured and communion with God is broken. But God sent Christ—the only mediator between God and men—to restore relationship with God. The third memorial stone is a stone of repentance and covenant. We turn from our sinful ways and turn to God in faith and trust. We rest in what he has accomplished for us. We behold the Son of God whose shed blood became the means of enacting a new covenant, a new promised relationship with God.
 
-<!-- page 6 -->
 ##### ALL
 
-?????
+And I will make a covenant of peace with them; it will be an everlasting covenant. I will establish them and multiply them, and I will set My sanctuary among them forever. My dwelling place will be with them; I will be their God, and they will be My people
 
-<< Isaiah 12:6
+<< Ezekiel 37:26–27
 
 ### FOURTH STONE
 
