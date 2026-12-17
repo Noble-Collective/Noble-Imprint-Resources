@@ -520,7 +520,11 @@ Blessed is the one You choose and bring near to dwell in Your courts! We are fil
 
 << Book 0:0–0
 
-> Between us and God we had caused a breach by our sins—and God was the first to apply the remedy. He sends to us His ambassadors to call us, the offenders, back to peace. Let us blush, then, for our pride, and let it cause us shame to think we are unwilling to make amends to our neighbour, seeing that God Himself, whom we offended, has come forward in the person of His messengers to ask us to be reconciled to Him.
+> Another young man told me one night that he was too great a sinner to be saved. Why, they are the very men Christ came after.
+"This Man receiveth sinners
+and eateth with them. The only charge they could bring against Christ down here was that He was receiving bad men. They are the very kind He is willing to receive.
+All you have got to do is to prove that you are a sinner, and I will prove that you have got a Savior. And the greater the sinner, the greater need you have of a Sav-jor.
+You say your heart is hard; well, then, of course, you want Christ to soften it. You cannot do it your-self. The harder your heart, the more need you have of Christ; the blacker you are, the more need you have of a Savior. If your sins rise up before you like a dark mountain, bear in mind that the blood of Jesus Christ cleanses from all sin. There is no sin so big, or so black, or so corrupt and vile, but the blood of Christ can cover it. So I preach the old gospel again,i The Son of Man is come to seek and to save that which was lost.
 
 << Hugh of St. Victor, _Explanation of the Rule of St. Augustine_
 
