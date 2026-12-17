@@ -532,6 +532,8 @@ Created as the image of God, human beings fell to shameful and woeful ruin. In o
 
 ##### LEADER
 
+Lent is a season of self-examination: honest reflection about our present relationship with God and our eternal fate. 
+
 Let us listen to Jesus' parable about the bliss of  this great banquet that teaches humility as a hallmark of his kingdom.
 
 Lent is a season of lowliness and humility: only the meek can enjoy God's promised rescue. Unworthy and desperate, we writhe under the weight of sin, enslavement of evil, and the looming penalty of divine judgment. But God's Son left heavenly heights to rescue people in the world's highways and hedges. God is preparing a feast for the undeserving—a banquet for the outcast and the undignified. The proud and preoccupied disinvite themselves; the meek and lowly find ample room at God's table. Let us listen to Jesus' parable about this great banquet that teaches humility as a hallmark of his kingdom.
