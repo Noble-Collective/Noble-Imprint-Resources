@@ -66,14 +66,12 @@ We are stained with the guilt of sin, unclean before a holy God. We fell with Ad
 ##### LEADER
 
 
-Sin sabotaged the order and harmony of God's world. Relationships are fractured and communion with God is broken. But God sent Christ as the God-Man—the only mediator betwee, we ruined God's good world. Our pride sent the world plummeting into corruption and despair. Beautiful creation became subjected to futility and humans became captives to sin. In God's grace, he sent his Son to descend into the sinful world to rescue it from eternal destruction. 
-
-The third memorial stone is a stone of repentance and covenant. We turn from our sinful ways and turn to God in faith and trust. We rest in what he has accomplished for us. We behold the Son of God whose shed blood became the means of enacting a new covenant, a new promised relationship with God.
+Sin sabotaged the order and harmony of God's world. Relationships are fractured and communion with God is broken. But God sent Christ—the only mediator between God and men—to restore relationship with God. The third memorial stone is a stone of repentance and covenant. We turn from our sinful ways and turn to God in faith and trust. We rest in what he has accomplished for us. We behold the Son of God whose shed blood became the means of enacting a new covenant, a new promised relationship with God.
 
 <!-- page 6 -->
 ##### ALL
 
-Sing to the Lord, for He has done glorious things. Let this be known in all the earth. Cry out and sing, O citizen of Zion, for great among you is the Holy One of Israel.
+?????
 
 << Isaiah 12:6
 
@@ -83,7 +81,9 @@ Sing to the Lord, for He has done glorious things. Let this be known in all the 
 
 ##### LEADER
 
-God’s cosmos is rife with hatred and hostility. Wars abound. Relationships are in disarray. Humanity is estranged from its Creator. Creation itself is ravaged by sin and under divine judgment. The history of earth is a tragic story of violence, animosity, and ill will. We wait for the coming of Christ, when God’s mercy will be fully put on display in the God-Man. The fourth candle of Advent reminds us that we wait for Christ as the fullness of God’s love poured out on undeserving humanity, redeeming sinful mankind and the ruined cosmos from curse and condemnation.
+Sin sabotaged the order and harmony of God's world. Relationships are fractured and communion with God is broken. But God sent Christ—the only mediator between God and men—to restore relationship with God. 
+
+The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God who gave his own lament on the cross. He was a sharer in human suffering so that  shed blood became the means of enacting a new covenant, a new promised relationship with God.
 
 ##### ALL
 
