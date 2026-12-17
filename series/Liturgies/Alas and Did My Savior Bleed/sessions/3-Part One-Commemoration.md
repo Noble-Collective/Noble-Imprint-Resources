@@ -41,7 +41,7 @@ When humans rebelled against God, we ruined God's good world. Our pride sent the
 
 ##### ALL
 
-Come, see the works of the Lord, who brings devastation upon the earth. He makes wars to cease throughout the earth; He breaks the bow and shatters the spear; He burns the shields in the fire. “Be still and know that I am God; I will be exalted among the nations, I will be exalted over the earth.” The Lord of Hosts is with us; the God of Jacob is our fortress.
+?????
 
 << Psalm 46:8–11
 
@@ -51,7 +51,9 @@ Come, see the works of the Lord, who brings devastation upon the earth. He makes
 
 ##### LEADER
 
-Long has humanity suffered under the threat of death, judgment, and despair. Mankind wanders the globe in fear, desperation, and hopelessness. We anticipate the coming of Christ, when all God’s promises will come to fruition. The second candle of Advent reminds us that we wait for Christ as the fulfillment of all human longing and hope.
+stained with sin, unclean shame
+
+The second memorial stone is a stone of confession and pardon. We acknowledge our guilt and plead with God for his mercy. We behold the Son of God who is our once-for-all sacrifice for sin our pride and humble ourselves before our great God. We behold the Son of God who humbled himself and became a servant obedient to death, even death on a cross
 
 ##### ALL
 Here is My Servant, whom I have chosen, My beloved, in whom My soul delights. I will put My Spirit on Him, and He will proclaim justice to the nations. He will not quarrel or cry out; no one will hear His voice in the streets. A bruised reed He will not break, and a smoldering wick He will not extinguish, till He leads justice to victory. In His name the nations will put their hope.
