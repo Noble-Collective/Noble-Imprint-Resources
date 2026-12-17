@@ -688,31 +688,11 @@ Then Jesus’ mother and brothers came and stood outside. They sent someone in t
 
 ### COMMUNITY DECLARATION
 
-#### 
+#### Let Us Not Refuse His Invitation
 
 ##### ALL
 
-We are often burdened by our own selves. We think ourselves better than others. We give ourselves to selfish pursuits and fleshly ambition. We place demands on Jesus, expecting him to come at our bidding. The only rescue from self, is a life of self-denial. The only means of self-denial is the self-sacrificing Lord who has gone before us.
-
-O the unsearchable loving kindness of God. In Jesus, God has made everything ready—slaugther He invites us to his feast. Let us not refuse his invitation. He bids us come in from the streets and crossroads. Let us leave field and fortune to follow our Lord. We desire to be Christ's own possession, found as genuine guests at the wedding feast. Dress us in the righteousness of Christ. We yearn to be Jesus' brothers and sisters. Help us to do the will of God. We long for a place at Jesus' table—to be genuine members of his family. Help us to believe in him and embrace a life of self-denial. We come to the feast as guests but are sent out into the world as messengers. We make our appeal to as many as will listen. We warn people of the outer darkness. We plead with them to pay attention. bid them  an appeal that people 
-
-wedding banquet
-oxen and fattened cattle killed
-field, business, persecution
-
-invitation
-
-refused to come
-
-crossroads, streets
-
-good and evil
-speechless without wedding clothes
-outer darkness
-
-called chosen
-
-We are weak and worn, flawed creatures suffering in our own pride and conceit. We are outcasts of heaven and strangers on earth. Our noble crown of dignity has cracked upon our own heads. We are desperate for divine help without which we face eternal judgment, estrangement from God, and everlasting despair. Thanks be to God! The Son of God has stooped down to our earthly realm—to take on human flesh, to endure evil's roughest blows, to undergo shameful crucifixion—so that he could restore all that has fallen. He has visited our tombs and turned them into a festal garden. In Jesus, gentle and lowly, a glorious feast is prepared! The grace of God invites us to come! We have given many excuses not to come to your feast. We ask the Lord to forgive us. We heed his gracious call. We lower ourselves in humility, eager to receive what we do not deserve. We humble ourselves in faith and repentance, casting ourselves on the incarnate Son of God. We embrace a life of descent, knowing God exalts those of humbled estate. We come to the feast only to go out into the world and call the lowly—the humble and meek, the outcast and sinner, the broken and bruised—to heed the words of our gracious Lord.
+We are often burdened by our own selves. We think ourselves better than others. We give ourselves to selfish pursuits and fleshly ambition. We place demands on Jesus, expecting him to come at our bidding. The only rescue from self, is a life of self-denial. The only means of self-denial is the self-sacrificing Lord who has gone before us. O the unsearchable loving kindness of God. In Jesus, God has made everything ready—slaughtered animal and dinner prepared. God invites us to his feast. Let us not refuse his invitation. He bids us come in from the streets and crossroads. Let us leave field and fortune to follow our Lord. We desire to be Christ's own possession, found as genuine guests at the wedding feast. Dress us in the righteousness of Christ. We yearn to be Jesus' brothers and sisters. Help us to do the will of God. We long for a place at Jesus' table—to be genuine members of his family. Help us to believe in him and embrace a life of self-denial. We come to the feast as guests but are sent out into the world as messengers. We make our appeal to as many as will listen. We warn people of the outer darkness. We plead with them to pay attention. We urge them to not be found outside, but inside of Jesus' covenant  
 
 ### BIBLICAL MEDLEY
 
