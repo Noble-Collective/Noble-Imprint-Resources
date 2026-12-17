@@ -37,6 +37,8 @@ I will remember the works of the Lord; yes, I will remember Your wonders of old.
 
 ##### LEADER
 
+When humans rebelled against God, we brought
+
 At Eden’s fall, God’s good and ordered world was ruined by sin. Beauty was marred. Dignity was defaced. Hostility and enmity ravaged the world. Humanity was separated from God. We gaze ahead to the coming of Christ, when all unrest is finally undone. The first memorial stone of Lament of Advent reminds us that we wait for Christ as the restorer of peace on earth.
 
 ##### ALL
@@ -104,7 +106,7 @@ Jesus answered, “I am the way and the truth and the life. No one comes to the 
 
 ### SIXTH STONE
 
-#### 
+#### Redeemed Community
 
 ### SACRED SONG
 
