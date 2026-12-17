@@ -564,11 +564,11 @@ Then Jesus entered Jericho and was passing through. And there was a man named Za
 
 ### COMMUNITY DECLARATION
 
-#### 
+#### We Cannot Cross It on Our Own
 
 ##### ALL
 
-We are wandering in our sin. We face an eternity separated from God. We are lost and straying sheep, living all too close to a precipice of unending doom. We have become captivated by fleeting charms. We play games with what is of eternal consequence, forgetting that the great chasm between everlasting life and everlasting death can only be crossed in this life. And we cannot cross it on our own. We cry out that God would be merciful to us. We look to the Lord who seeks and saves the lost! God has announced his salvation in Moses and the Prophets. We listen to their voice. He has sent messengers to warn of hell and offer heaven. We heed their word. God himself has visited his people in his Son, the crucified Christ and resurrected Lord. We come to him. Now, Jesus has invited himself to be our guest—to make his home with us here so that we can enjoy our eternal home with him in the future world. We invite Jesus to our table in faith so that he welcomes us to his heavenly feast. Today, let there be room in our hearts to receive God's salvation. Now, let us respond to Christ without delay. We repent of our sin. We place our trust in Christ. We shed the comforts of fine and purple linens that we may be dressed with gracious salvation. 
+We are wandering in our sin. We face an eternity separated from God. We are lost and straying sheep, living all too close to a precipice of unending doom. We have become captivated by fleeting charms. We play games with what is of eternal consequence, forgetting that the great chasm between everlasting life and everlasting death can only be crossed in this life. And we cannot cross it on our own. We cry out that God would be merciful to us. We look to the Lord who seeks and saves the lost! God has announced his salvation in Moses and the Prophets. We listen to their voice and examine our hearts. He has sent messengers to warn of hell and offer heaven. We heed their word. God himself has visited his people in his Son, the crucified Christ and resurrected Lord. We come to him. Now, our Savior, Jesus, has invited himself to be our guest—to make his home with us here so that we can enjoy our eternal home with him in the future world. We invite Jesus to our table in faith so that he welcomes us to his heavenly feast. Today, let there be room in our hearts and homes to receive God's salvation. Now, let us respond to Christ without delay. We repent of our sin. We place our trust in Christ. We shed the comforts of fine and purple linens that we may be dressed with gracious salvation. 
 
 ### BIBLICAL MEDLEY
 
