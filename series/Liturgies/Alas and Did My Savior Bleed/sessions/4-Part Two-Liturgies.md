@@ -656,7 +656,7 @@ Self over God is what ruined the world. Christ's self-denial and selfless sacrif
 
 ##### LEADER
 
-Lent is a season of self-denial: taking up our cross to follow Jesus. We are frequently tempted with selfish pursuits. We are preoccupied with field and business, paying no attention to God's welcoming voice. If we are not careful, our love for self can cause a disdain for God. In his grace, God is preparing a wedding feast. He sends his messengers to the crossroads. All have been invited, but some refuse. Many have been called, but few are chosen. Numerous people   Let us listen to Jesus' parable of the wedding banquet that we may find ourselves as genuine members of his kingdom community.
+Lent is a season of self-denial: taking up our cross to follow Jesus. We are frequently tempted with selfish pursuits. We are preoccupied with field and business, paying no attention to God's welcoming voice. If we are not careful, our love for self can cause a disdain for God. We must be careful not to pre can pretend we have a place among God's people.  In his grace, God is preparing a wedding feast. He sends his messengers to the crossroads. All have been invited, but some refuse. Many have been called, but few are chosen. Good and evil are invited, but imposters will be exposed. Let us listen to Jesus' parable of the wedding banquet that we may find ourselves as genuine members of his kingdom community.
 
 wedding banquet
 oxen and fattened cattle killed
