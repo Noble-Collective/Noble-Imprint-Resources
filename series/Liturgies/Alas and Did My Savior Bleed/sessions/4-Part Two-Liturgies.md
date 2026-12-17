@@ -524,7 +524,7 @@ Blessed is the one You choose and bring near to dwell in Your courts! We are fil
 
 << Hugh of St. Victor, _Explanation of the Rule of St. Augustine_
 
-Created as the image of God, human beings fell to shameful and woeful ruin. In our sin, we have forsaken God's promised bliss. We are lost in the world—condemned sinners who deserve death, punishment, and heading toward  and We face divine judgment and deserve eternal condemnation. without a savior, we will certainly perish.
+Created as the image of God, human beings fell to shameful and woeful ruin. In our sin, we have forsaken God's promised bliss. We are lost in the world—condemned sinners who deserve death, punishment, and condemnation. Our sin is an affront to God and self-sabotage. We face divine judgment and deserve eternal destruction. We without a savior, we will certainly perish.
 perish death
 But Jesus came to deliver humanity. An act of undeserving grace, the death and resurrection of Christ are salvation for the lost, liberation for the enslaved, redemption for the condemned, and reconciliation for the estranged, 
 
