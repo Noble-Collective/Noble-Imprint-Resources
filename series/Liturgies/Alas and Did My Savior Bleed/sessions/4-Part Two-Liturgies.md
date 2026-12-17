@@ -524,7 +524,7 @@ Blessed is the one You choose and bring near to dwell in Your courts! We are fil
 
 << Hugh of St. Victor, _Explanation of the Rule of St. Augustine_
 
-saving blood and imperishable hope, eternal covenant and once-for-all sacrifice, justification and reconciliation, disarmed foes and peace with God.
+During Lent, we take an honest look within. We find ourselves deficient and depraved and the death and resurrection of Christ sufficient and complete. This week we survey key New Testament teachings on the death of Christ and saving blood and imperishable hope, eternal covenant and once-for-all sacrifice, justification and reconciliation, disarmed foes and peace with God.
 
 The world is broken. Humanity has fallen. In the perfect paradise of Eden, the first humans rebelled against God bringing the world under curse. Our pride, a lofty grasp at what alone belongs to God, sent us into a desperate and deadly descent. Humanity is both victim and villain in this tragedy of paradise lost. But all hope has not vanished. Even before the foundations of the world were laid, God had orchestrated a promised plan to redeem his creation, to restore fallen humanity, to depose the devil’s tyranny, and to rid the world of sin. To bring about this rescue, God sent his Son to condescend to the pit of human weakness in order to raise us out of our prideful collapse. Only the humble share in God's salvation. 
 
