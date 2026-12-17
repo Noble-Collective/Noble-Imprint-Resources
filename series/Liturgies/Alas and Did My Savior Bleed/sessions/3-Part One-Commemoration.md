@@ -81,21 +81,27 @@ Sin sabotaged the order and harmony of God's world. Relationships are fractured 
 
 ##### LEADER
 
-When Eden was lost, creation sank into a bitter pit. Our only recourse is the groan and grieve our lowly condition. But Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, crucifixion, his broken body, and his shed blood are our healing. The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God lifted up on the cross where he offers his own lament on the cross. He was a sharer in human suffering so that we could become a sharer in his exalted life.
+When Eden was lost, creation sank into a bitter pit. Our only recourse is the groan and grieve our lowly condition. But Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, his crucifixion, his broken body, and his shed blood are our healing. The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God lifted up on the cross where he offers his own lament on the cross. He was a sharer in human suffering so that we could become a sharer in his exalted life.
 
 ##### ALL
 
-For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life.
+?????
 
 << John 3:16
 
 ### FIFTH STONE
 
-#### Truth Victorious
+#### Salvation Accomplished
 
 ##### LEADER
 
-Sin blinds the eyes, deafens the ears, dulls the spirit, and hardens the heart. The world is lost in its evil ways, prone to rebellion, idolatry, immorality, and injustice. The human heart is perpetually deceitful and incurably wicked. Fueling the world’s disrepair is a rejection of God and his word. We have embraced lies to our own demise. We anticipate the coming of Christ as the light of God’s truth breaking into a deceived world. The final candle of Advent <!-- page 7 -->reminds us that we wait for Christ as the Word of God—the complete revelation of God to mankind.
+When Eden was lost, creation sank into a bitter pit. Our only recourse is the groan and grieve our lowly condition. 
+
+
+God sent his beloved Son to 
+Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, his crucifixion, his broken body, and his shed blood are our healing. 
+
+The fifth memorial stone is a stone of self-examination and salvation. We look into the mirror of the word and let it examine our hearts. We see our sin and brokenness by stepping into the light. We behold the Son of God whose light exposes our darkness and whose death is our redeeming power.
 
 ##### ALL
 
