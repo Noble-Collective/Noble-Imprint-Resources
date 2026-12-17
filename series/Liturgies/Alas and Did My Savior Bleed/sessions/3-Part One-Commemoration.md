@@ -23,9 +23,7 @@ I will turn your feasts into mourning and all your songs into lamentation. I wil
 
 ##### LEADER
 
-The sorrow of Lent eventually gives way to the jubilee of Easter. But we cannot appreciate the glory of salvation until we understand the depth and disaster of human depravity. We sit in a time of mourning to remind us of the measureless grace of God in rescuing us from sin. This is a time of humility, confession, repentance, lament, self-examination, self-denial, ash heap preceeds Ash Wednesday
-
-Memorial stones can help us remember the truth of the gospel. As we set out a stone each week, we walk 
+The sorrow of Lent eventually gives way to the jubilee of Easter. But we cannot appreciate the glory of salvation until we understand the depth and disaster of human depravity. We sit in a time of mourning to remind us of the measureless grace of God in rescuing us from sin. This is a time of humility, confession, repentance, lament, self-examination, and self-denial. We sit in this dark season so we can celebrate what it means to live in the light of God's salvation. But this season of darkness is not without hope. We live in the light of Christ's resurrection. Memorial stones can help us remember the beautiful truths of the gospel as we also recall the grievous burden of sin. As we set out a stone each week, we remind ourselves of what God has accomplished in Christ. Jesus is the 
 
 
 The waiting of Advent eventually gives way to the joy of Christmas. But we cannot experience the true joy of Christ’s coming without encountering the reality of sin—the tragedy of paradise lost. The ruined world writhes under the curse until it is redeemed in Christ. The world is burdened under darkness until it is set free by the eternal Son— the Light of the World. Broken humanity suffers the loss of sin until it is restored by the God–Man, Christ the Lord. 
