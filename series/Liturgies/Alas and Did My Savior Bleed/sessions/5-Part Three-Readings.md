@@ -72,11 +72,6 @@ But we must wait below, and upward gaze,
 Pursue their course, soon in that awful haze
   To vanish, till the appointed deed be done.
 
-So when the Lord for some parental heart
-  Prepares a martyr’s crown, He calls on high
-Father and child, in His still shrine apart
-  To learn His lore of healing agony.
-
 We may but stay without, and wondering pray;
   Unknown to us that deep of love and woe,
 The knife in Abraham’s hand upraised to slay,
