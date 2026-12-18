@@ -10,9 +10,7 @@ Some time later God tested Abraham and said to him, “Abraham!” “Here I am,
 
 When they arrived at the place God had designated, Abraham built the altar there and arranged the wood. He bound his son Isaac and placed him on the altar, atop the wood. Then Abraham reached out his hand and took the knife to slaughter his son. Just then the angel of the Lord called out to him from heaven, “Abraham, Abraham!” “Here I am,” he replied. “Do not lay a hand on the boy or do anything to him,” said the angel, “for now I know that you fear God, since you have not withheld your only son from me.” Then Abraham looked up and saw behind him a ram in a thicket, caught by its horns. So he went and took the ram and offered it as a burnt offering in place of his son. And Abraham called that place The Lord Will Provide. So to this day it is said, “On the mountain of the Lord it will be provided.” 
 
-And the angel of the Lord called to Abraham from heaven a second time, saying, “By Myself I have sworn, declares the Lord, that because you have done this and have not with- held your only son, I will surely bless you, and I will multiply your descendants like the stars in the sky and the sand on the seashore. Your descendants will possess the gates of their enemies. And through your offspring all nations of the earth will be blessed, because you have obeyed My voice.” Abraham went back to his servants, and they got up and set out together for Beersheba. And Abraham settled in Beersheba.
-
-<< Genesis 22:1–19
+<< Genesis 22:1–14
 
 ### DEVOTIONAL HYMN
 
