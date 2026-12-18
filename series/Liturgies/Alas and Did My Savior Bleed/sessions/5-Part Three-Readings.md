@@ -287,11 +287,7 @@ Mee much to live up to thy praise anew.
 
 #### The Bread of Life Which Came Down from Heaven
 
-we beleve that he died and roſe againe to deliver us from everlasting death, and to procure us alſo everlasting life; but alſo by that he
-
-dwelleth in us, and is joyned with us as the head with his
-
-members, to the end to make us partakers by the force of this joyning together.We receive Christ with the fruition of his benefits, by the preaching of the Gospel, as Saint Paul witnesses, in that our Lord Jesus promises us, that we are bone of his bones, and flesh of his flesh: and again, that he is the bread of life, which came down from heaven to nourish our soul: and in another place, that we are one with him.
+We believe that he died and rose again to deliver us from everlasting death, and to procure us also everlasting life; but also by that he dwells in us, and is joined with us as the head with his members, to the end to make us partakers by the force of this joined together. We receive Christ with the fruition of his benefits, by the preaching of the Gospel, as Saint Paul witnesses, in that our Lord Jesus promises us, that we are bone of his bones, and flesh of his flesh: and again, that he is the bread of life, which came down from heaven to nourish our soul: and in another place, that we are one with him.
 
 << Calvin’s Catechism
 
