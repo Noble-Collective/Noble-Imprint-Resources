@@ -65,11 +65,6 @@ Dread was the mystery on Moriah’s hill:
 From each dark fold, along each gliding rill,
   Strange whispers from the mountain met our way.
 
-But we must wait below, and upward gaze,
-  While toward the mount the father and the son
-Pursue their course, soon in that awful haze
-  To vanish, till the appointed deed be done.
-
 We may but stay without, and wondering pray;
   Unknown to us that deep of love and woe,
 The knife in Abraham’s hand upraised to slay,
