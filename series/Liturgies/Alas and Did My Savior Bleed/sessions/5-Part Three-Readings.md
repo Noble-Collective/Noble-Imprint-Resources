@@ -145,6 +145,11 @@ Confession of faith, of hope, of love. Deliver us, O Lord, even as our fathers i
 
 << Ephrem
 
+O yes! the only power of the Saviour’s resurrection which we desire to know is that which comes to us through the energy of an all-seeing, all-conquering, all-believing faith. O give me this, rather than to have witnessed with these eyes the celestial attendants clustering around the tomb—the rolling away of the stone that was upon the sepulchre—the breaking of the seal—and the emerging form of the Son of God, bearing in his hands the emblems and the tokens of his victory.  
+Blessed Jesus! in faith would I then follow thee each step of thy journey through this vale of tears—in faith would I visit the manger, the cross, and the tomb,—for thou hast pronounced him blessed above all, who, though he sees not, yet believes in thee. Lord, I believe, help thou mine unbelief.”Is there one who is to me such a friend, such a brother, such a counsellor, as Jesus? No, not one! Then, why should not my thoughts be more with him? Why should not my heart cling closer to him? Why this vagrancy of mind, this truancy of affection, this wandering of desire; why this forgetfulness, coldness, and cleaving to earth, when my Lord is risen, and I am professedly risen with him? O to feel more sensibly, more deeply, more constantly, the power of his resurrection! Lord! I detect my heart settling down on creature things—objects of sense and sin. My business is a snare—my domestic blessings are a snare—my friendships are a snare—my position is a snare—the too fond opinion which others entertain of me, is a snare—my grace, my gifts, my usefulness, through the corruption of my heart, are snares. Lord, place beneath my soul the mighty lever of thy resurrection, and lift me towards thyself! O let me feel the earth-severing, the heaven-attracting p. 249| power of thy resurrection-life! Having been buried with thee by baptism into death, fain would I now rise with thee, like as thou wast raised up from the dead by the glory of the Father, that I might walk with thee in newness of life, until I reach thee in the realms of glory.
+
+<< Octavius Winslow, _The Inner Life_
+
 ## Second Day of Lent
 
 ### SCRIPTURE READING
