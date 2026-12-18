@@ -203,63 +203,63 @@ All food is for the production and sustaining of life. The tree of life indicate
 
 ### POETICAL VERSE
 
-#### Manna Must Be My Meate
+#### Manna Must Be My Meat
 
-Count me not liquorish if my Soule do pine
-  And long for Angells bread of Heavens wheate
-Ground in thy Quorns, Searcde in the Laws Lawn fine
-  And bakt in Heavens backhouse for our meate.
-  Ist die of Famine, Lord, My Stomach’s weak.
-  And if I live, Manna must be my meate.
+Count me not lickerish if my soul do pine
+  And long for angels’ bread of heaven’s wheat,
+Ground in thy querns, searced in the law’s lawn fine,
+  And baked in heaven’s bakehouse for our meat.
+  Is’t die of famine, Lord? My stomach’s weak.
+  And if I live, manna must be my meat.
 
 I’m sick; my sickness is mortality
-  And Sin both Complicate (the worst of all).
-No cure is found under the Chrystall Sky
-  Save Manna, that from heaven down doth fall.
-  My Queasy Stomach this alone doth Crave.
-  Nought but a bit of manna can mee save.
+  And sin, both complicate (the worst of all).
+No cure is found under the crystal sky
+  Save manna, that from heaven down doth fall.
+  My queasy stomach this alone doth crave.
+  Nought but a bit of manna can me save.
 
-This Bread came down from heaven in a Dew
-  In which it bedded was, untill the Sun
-Remoov’d its Cover lid: and did it shew
-  Disht dayly food, while fourty years do run.
-  For Isra’ls Camp to feast upon their fill
-  Thy Emblem, Lord, in print by perfect Skill.
+This bread came down from heaven in a dew
+  In which it bedded was, until the sun
+Removed its cover lid: and did it shew
+  Dished daily food, while forty years do run.
+  For Israel’s camp to feast upon their fill
+  Thy emblem, Lord, in print by perfect skill.
 
-Thou in thy word as in a bed of Dewes
-  Like Manna on thy Camp dost fall and light
-Hid Manna, till the Sun Shine bright remooves
-  The Rug, and doth display its beauty bright
-  Like pearly Bdellium White and Cleare to set
-  The Sight, and Appetite the same to get.
+Thou in thy word as in a bed of dews
+  Like manna on thy camp dost fall and light
+Hid manna, till the sunshine bright removes
+  The rug, and doth display its beauty bright
+  Like pearly bdellium white and clear to set
+  The sight, and appetite the same to get.
 
-This is a Shining Glass, wherein thy face
+This is a shining glass, wherein thy face,
   My Lord, as Bread of Life, is clearly seen.
-The Bread of Life, and Life of lively Grace
-  Of such as live upon’t do flowrish Green.
+The Bread of Life, and life of lively grace,
+  Of such as live upon’t do flourish green.
   That makes their lives that on it live ascend
-  In heav’nly rayes to heaven that have none end.
+  In heavenly rays to heaven that have none end.
 
-Refresh my Sight, Lord, with thy Manna’s eye.
-  Delight my tast with this sweet Honied Cake.
-Enrich my Stomach with this Cake bread high.
-  And with this Angells bread me recreate.
-  Lord, make my Soule thy Manna’s Golden Pot
-  Within thine Arke: and never more forgot.
+Refresh my sight, Lord, with thy manna’s eye.
+  Delight my taste with this sweet honeyed cake.
+Enrich my stomach with this cake bread high.
+  And with this angels’ bread me recreate.
+  Lord, make my soul thy manna’s golden pot
+  Within thine ark: and never more forgot.
 
-Here’s food for ery day, and th’Seventh too:
-  (Though’t never fell upon the Seventh day
-But on the first, and ery week day new)
-  And now is on the Camp shour’d ery way.
-  Yet where it is not rightly usd it turns
-  To nauseous sent, and doth occasion worms.
+Here’s food for ev’ry day, and th’ seventh too:
+  (Though’t never fell upon the seventh day
+But on the first, and ev’ry weekday new)
+  And now is on the camp shower’d ev’ry way.
+  Yet where it is not rightly used it turns
+  To nauseous scent, and doth occasion worms.
 
-It’s first daye’s Mess Disht up in Heavenly Dew.
-  Lord feede mee all wayes with’t: it will enable
-Mee much to live up to thy praise anew.
-  Angells delight, attending on this table.
-  If on this Angell fare I’m fed, I shall
-  Sing forth thy glory with bright Angells all.
+Its first day’s mess dished up in heavenly dew.
+  Lord, feed me always with’t: it will enable
+Me much to live up to thy praise anew.
+  Angels’ delight, attending on this table.
+  If on this angel fare I’m fed, I shall
+  Sing forth thy glory with bright angels all.
 
 << Edward Taylor, “Living Bread, That Came Down From Heaven”
 
