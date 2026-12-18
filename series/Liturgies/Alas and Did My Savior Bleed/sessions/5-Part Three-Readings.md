@@ -123,15 +123,11 @@ Calls from His height of woe;—His bleeding brows
 
 ### CONFESSIONAL INSTRUCTION
 
-#### Abraham Received Him From the Dead in a Figure
+#### Whose Sepulchers Did Open
 
-He is called Isaac from _laughing_, because he was a son of joy and exultation to his parents. But Christ is the joy of the whole world, and at his birth the angels proclaimed to the shepherds good tidings of great joy, which shall be to all people. Isaac was the _son of the promise_, being descended in a miraculous manner from Abraham, who was old, and from Sarah, who was barren and past bearing, by the alone efficacy of the word of God ... So Christ, not according to the order of nature, nor by virtue of the general blessing, _increase and multiply_, but by the efficacy of a gracious promise, was born of a virgin mother, by a strange and surprising miracle. Isaac was the _only_ son of Abraham ... so Christ is the only begotten Son of the Father ... though he also has brethren, but of a far more inferior order and condition ... Isaac was the head of Abraham's family, and, in his measure, that is, typically, the origin of the blessing. Christ is the head of God's family.
+We undoubtedly believe that, insomuch as it was impossible that the dolors of death should retain in bondage the Author of life, that our Lord Jesus, crucified, dead, and buried, who descended into hell, did rise again for our justification, and, destroying of him who was the author of death, brought life again to us that were subject to death, and to the bondage of the same. We know that his resurrection was confirmed by the testimony of his very enemies, by the resurrection of the dead, whose sepulchers did open, and they did arise, and appeared to many, within the city of Jerusalem. It was also confirmed by the testimony of his angels, and by the senses and judgments of his apostles and others, who had conversation, and did eat and drink with him after his resurrection.
 
-Abraham could not possibly have given a more illustrious instance of his love to God, than by offering to the death his son, his only son Isaac, whom he loved, in whom all his hopes were placed. Nor was it possible for God to give a more illustrious display of his love to men, than by delivering up for them his beloved and only begotten Son to the most dreadful tortures of many deaths in one. It was an extraordinary instance of Isaac's obedience, to submit to his father in such a dreadful case, without a repining murmur. And who can, as it justly deserves, relate, with what cheerfulness Christ obeyed his Father unto the death, even the death of the cross? As Isaac went out of his father's house to the place, which God had appointed; so Christ went out of Jerusalem, in order to suffer without the gate...Isaac carried the wood: and Christ carried his cross. Isaac's hands were tied: in like manner were Christ's. Isaac was laid on the wood: and Christ was nailed to the cross. Isaac was offered on mount Moriah, which was either the same with, or at least near to Calvary, where our Lord was crucified.
-
-Isaac was already dead in his father's opinion, and Abraham received him from the dead in a figure. So Christ, being truly dead was restored to life. Isaac was dead in his father's intention, from the moment he received the command to offer him up, until the third day, on which he was forbid to lay hands on the lad. On the third day also Christ arose. When Isaac was restored to Abraham, he dwelt with his father, and became the parent of a numerous seed. So when Christ rose from the dead, he entered into his Father's house, and saw his seed.
-
-<< Herman Witsius, _The Economy of the Covenants_
+<< Confession of Scotland
 
 ### REFLECTIVE PRAYER
 
