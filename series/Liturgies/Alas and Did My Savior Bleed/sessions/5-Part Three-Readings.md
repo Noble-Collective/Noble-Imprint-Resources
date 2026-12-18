@@ -135,7 +135,7 @@ Isaac was already dead in his father's opinion, and Abraham received him from th
 
 ### REFLECTIVE PRAYER
 
-#### Let Isaac Praise the Son
+#### The Power of His Resurrection
 
 O yes! The only power of the Savior’s resurrection which we desire to know is that which comes to us through the energy of an all-seeing, all-conquering, all-believing faith. O give me this, rather than to have witnessed with these eyes the celestial attendants clustering around the tomb—the rolling away of the stone that was upon the sepulcher—the breaking of the seal—and the emerging form of the Son of God, bearing in his hands the emblems and the tokens of his victory. Blessed Jesus, in faith would I then follow You each step of Your journey through this vale of tears—in faith would I visit the manger, the cross, and the tomb,—for You have pronounced him blessed above all, who, though he sees not, yet believes in You. Lord, I believe, help my unbelief.
 
