@@ -135,7 +135,7 @@ On the fifteenth day of the second month after they had left the land of Egypt, 
 
 So Moses and Aaron said to all the Israelites, “This evening you will know that it was the Lord who brought you out of the land of Egypt, and in the morning you will see the Lord’s glory, because He has heard your grumbling against Him. For who are we that you should grumble against us?” And Moses added, “The Lord will give you meat to eat this evening and bread to fill you in the morning, for He has heard your grumbling against Him. Who are we? Your grumblings are not against us but against the Lord.” Then Moses said to Aaron, “Tell the whole congregation of Israel, ‘Come before the Lord, for He has heard your grumbling.’” And as Aaron was speaking to the whole congregation of Israel, they looked toward the desert, and there in a cloud the glory of the Lord appeared. 
 
-Then the Lord said to Moses, “I have heard the grumbling of the Israelites. Tell them, ‘At twilight you will eat meat, and in the morning you will be filled with bread. Then you will know that I am the Lord your God.’” That evening quail came and covered the camp, and in the morning there was a layer of dew around the camp. When the layer of dew had evaporated, there were thin flakes on the desert floor, as fine as frost on the ground. When the Israelites saw it, they asked one another, “What is it?” For they did not know what it was. So Moses told them, “It is the bread that the Lord has given you to eat. 
+Then the Lord said to Moses, “I have heard the grumbling of the Israelites. Tell them, ‘At twilight you will eat meat, and in the morning you will be filled with bread. Then you will know that I am the Lord your God.’” That evening quail came and covered the camp, and in the morning there was a layer of dew around the camp. When the layer of dew had evaporated, there were thin flakes on the desert floor, as fine as frost on the ground. When the Israelites saw it, they asked one another, “What is it?” For they did not know what it was. So Moses told them, “It is the bread that the Lord has given you to eat."
 
 << Exodus 16:1–15
 
@@ -159,7 +159,7 @@ And rivers flow with love.
 
 ##### VERSE 3
 
-The Jews the fathers dy’d at last,
+The Jews the fathers died at last,
 Who ate that heavenly bread;
 But these provisions which we taste
 Can raise us from the dead.
@@ -191,7 +191,7 @@ Our bodies from the tomb.
 
 #### To the World Is Offered This Better Bread
 
-All food is for the production and sustaining of life. The tree of life indicated this. We are to eat that we may live. Immortality is maintained by the provision which God has made for its upholding. This immortality corresponds to the food which produces and nourishes it. Ours is a divine immortality. Christ’s flesh is life to us. It quickens us. We eat it, and live for ever. It is the bread without leaven; without anything in it that can weaken or corrupt; but everything fitted to produce immortality, and incorruptibility. That manna could not keep them from dying; but this hidden manna can. To eat of that tree of Paradise was fatal. Death must follow. To eat of this better tree, this heavenly bread, is not fatal; is not mortal; nay, it is life-giving. To eat it is not to die, but to live. Nay, there is no life, save in eating it. In the day you eat thereof, you shalt not die, but live. Eat and live, is our message to a dead world. Israel only had the manna; to the world is offered this better bread. God places this bread in the world, and bids all eat of it. Empty, starving world, come and partake! There is enough for all and each. It is free to every one. There is no restriction, no exclusion, Any one! Ah surely, O man, that takes you in; as you are,—a poor prodigal, starving on husks. Oh, eat and live.
+All food is for the production and sustaining of life. The tree of life indicated this. We are to eat that we may live. Immortality is maintained by the provision which God has made for its upholding. This immortality corresponds to the food which produces and nourishes it. Ours is a divine immortality. Christ’s flesh is life to us. It quickens us. We eat it, and live for ever. It is the bread without leaven; without anything in it that can weaken or corrupt; but everything fitted to produce immortality, and incorruptibility. That manna could not keep them from dying; but this hidden manna can. To eat of that tree of Paradise was fatal. Death must follow. To eat of this better tree, this heavenly bread, is not fatal; is not mortal; nay, it is life-giving. To eat it is not to die, but to live. Nay, there is no life, save in eating it. In the day you eat thereof, you shall not die, but live. Eat and live, is our message to a dead world. Israel only had the manna; to the world is offered this better bread. God places this bread in the world, and bids all eat of it. Empty, starving world, come and partake! There is enough for all and each. It is free to every one. There is no restriction, no exclusion, Any one! Ah surely, O man, that takes you in; as you are,—a poor prodigal, starving on husks. Oh, eat and live.
 
 << Horatius Bonar, _Light and Truth_
 
@@ -261,7 +261,7 @@ Me much to live up to thy praise anew.
 
 #### The Bread of Life Which Came Down from Heaven
 
-We believe that he died and rose again to deliver us from everlasting death, and to procure us also everlasting life; but also by that he dwells in us, and is joined with us as the head with his members, to the end to make us partakers by the force of this joined together. We receive Christ with the fruition of his benefits, by the preaching of the Gospel, as Saint Paul witnesses, in that our Lord Jesus promises us, that we are bone of his bones, and flesh of his flesh: and again, that he is the bread of life, which came down from heaven to nourish our soul: we are one with him.
+We believe that he died and rose again to deliver us from everlasting death, and to procure us also everlasting life, but also by that he dwells in us, and is joined with us as the head with his members, to the end to make us partakers by the force of this joined together. We receive Christ with the fruition of his benefits, by the preaching of the Gospel, as Saint Paul witnesses, in that our Lord Jesus promises us, that we are bone of his bones, and flesh of his flesh: and again, that he is the bread of life, which came down from heaven to nourish our soul: we are one with him.
 
 << Calvin’s Catechism
 
