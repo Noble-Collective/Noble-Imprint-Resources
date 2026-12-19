@@ -267,20 +267,11 @@ We believe that he died and rose again to deliver us from everlasting death, and
 
 ### REFLECTIVE PRAYER
 
-#### May We Feed Upon This Manna
-
-A Prayer to Be Said at the Altar, Just Before Receiving
+#### That Living Bread That Gives Life to the World
 
 Be therefore to me, O Lord, that living Bread that gives life to the world, and supports weary pilgrims, and fills the hungry with good things. O let the receiving of Your body and blood be so healthful to my soul, and so efficacious, that it may be refreshed with Your love by this heavenly bread, and may be confirmed in all grace and goodness. O Jesus, sweetest Manna, replenish my soul! O Bread that comes down from heaven! O You who give life to the world, give me life, who have deserved death! I am surrounded with dangers, darkness and affliction; O Lord, deliver me. Visit my house as You did Zacchaeus, who received You with great joy. Visit me, O Lord, with new blessings; O visit me with Your salvation, that I may live united to You, who have promised You will be all in all to those who love You. Remain always with me, O sweet Jesus, who are my hope and strength, and my eternal salvation. Amen.
 
-A Prayer After Receiving the Holy Communion
-
-O Lord Jesus Christ, my God, my Redeemer, and my Savior! All the host of angels minister to You with fear and trembling; accept this sacrifice of praises and thanksgivings I now offer up to You, for that You have Yourself this day been pleased to visit me, the greatest and vilest of sinners, and to nourish and strengthen me with Your body and blood. Blessed, O Lord, is Your coming in the flesh; blessed be the sacrifice You made on the cross for us sinners; blessed be Your incredible love towards us, in instituting and leaving to us this holy sacrament; that our souls may be nourished and refreshed with the very bread of angels in this vale of tears, and in the country of our banishment. O may You truly and indeed after this sweet manner continue with us till the end of the world. Bless, O Lord, Your servant; remove from him what may offend You; grant me a fervent love, that I may chastely embrace, and ever follow You, O lovely Bridegroom of my soul. Give me the spirit of obedience, reverence and confidence in You, that in all dangers I may run to You as a son to a loving father. Make me always enamored with the service of Your sanctuary; extinguish in me all evil thoughts and impure desires, and all occasions of sin, and all temptations that may hinder my living according to Your holy will; for You are my peace, joy and consolation. O remain in me, and let me never be separated from You, but spiritually transform me into You, who are the Way, Truth and Life, and in whom is our resurrection and salvation. O may the cherubim and seraphim, all holy saints and angels, sing to the honor and glory of Your holy name, for ever and ever. Amen. Hallelujah.
-
-Jeremias Drexel, The Devout Christian’s Hourly Companion (London: A. Bettesworth, 1728), 115–18.
-
-
-<< Charles Spurgeon, _Prayers From Metropolitan Pulpit_
+<< Jeremias Drexel, _The Devout Christian’s Hourly Companion_
 
 ## - Third Day of Lent
 
