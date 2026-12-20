@@ -390,9 +390,7 @@ And in order to send them out of the land quickly, the Egyptians urged the peopl
 
 The Israelites journeyed from Rameses to Succoth a with about 600,000 men on foot, besides women and children. And a mixed multitude also went up with them, along with great droves of livestock, both flocks and herds. Since their dough had no leaven, the people baked what they had brought out of Egypt into unleavened loaves. For when they had been driven out of Egypt, they could not delay and had not prepared any provisions for themselves. Now the duration of the Israelites’ stay in Egypt was 430 years. At the end of the 430 years, to the very day, all the Lord’s divisions went out of the land of Egypt. Because the Lord kept a vigil that night to bring them out of the land of Egypt, this same night is to be a vigil to the Lord, to be observed by all the Israelites for the generations to come. 
 
-And the Lord said to Moses and Aaron, “This is the statute of the Passover: No foreigner is to eat of it. But any slave who has been purchased may eat of it, after you have circumcised him. A temporary resident or hired hand shall not eat the Passover. It must be eaten inside one house. You are not to take any of the meat outside the house, and you may not break any of the bones. The whole congregation of Israel must celebrate it. If a foreigner resides with you and wants to celebrate the Lord’s Passover, all the males in the household must be circumcised; then he may come near to celebrate it, and he shall be like a native of the land. But no uncircumcised man may eat of it. The same law shall apply to both the native and the foreigner who resides among you.” Then all the Israelites did this—they did just as the Lord had commanded Moses and Aaron. And on that very day the Lord brought the Israelites out of the land of Egypt by their divisions.
-
-<< Exodus 12:29–51
+<< Exodus 12:29–5
 
 ### DEVOTIONAL HYMN
 
