@@ -273,7 +273,7 @@ Be to me, O Lord, that living Bread that gives life to the world, and supports w
 
 << Jeremias Drexel, _The Devout Christian’s Hourly Companion_
 
-## - Third Day of Lent
+## Third Day of Lent
 
 ### SCRIPTURE READING
 
@@ -348,9 +348,9 @@ We must have sight of thorn-pricks on Thy brow,
 The heavens frighten us; they are too calm;
   In all the universe we have no place.
 Our wounds are hurting us; where is the balm?
-  Lord Jesus, by Thy Sears, we claim Thy grace.
+  Lord Jesus, by Thy Scars, we claim Thy grace.
 
-If when the doors are shut. Thou drawest near,
+If, when the doors are shut, Thou drawest near,
   Only reveal those hands, that side of Thine;
 We know to-day what wounds are, have no fear.
   Show us Thy Scars, we know the countersign.
@@ -360,7 +360,7 @@ The other gods were strong; but Thou wast weak;
 But to our wounds only God’s wounds can speak,
   And not a god has wounds, but Thou alone.
 
-<< Edward Shillito, “Jesus of the Scarrs”
+<< Edward Shillito, “Jesus of the Scars”
 
 ### CONFESSIONAL INSTRUCTION
 
@@ -374,7 +374,7 @@ Following, therefore, the holy fathers, we all teach with one accord one and the
 
 #### O Jesus, Poor and Abject
 
-O Saviour of the world, God of gods, light of light, You that are the brightness of Your Father’s glory, the express image of his person; You that have destroyed the power of the devil, that has overcome death. O Jesus, poor and abject, unknown and despised, have mercy upon me, and let me not be ashamed to follow You. O Jesus, hated, calumniated, and persecuted, have mercy upon me, and let me not be ashamed to come after You. O Jesus, betrayed and sold at a vile price, have mercy upon me, and make me content to be as my Master. O Jesus, blasphemed, accused, and wrongfully condemned, have mercy upon me, and teach me to endure the contradiction of sinners. O Jesus, clothed with a habit of reproach and shame, have mercy upon me, and let me not seek my own glory. O Jesus, insulted, mocked, and spit upon, have mercy upon me, and let me run with patience the race set before me. O Jesus, dragged to the pillar, scourged and bathed in blood, have mercy upon me, and let me not faint in the fiery trial. O Jesus, crowned with thorns, and hailed in derision; O Jesus, burdened with our sins, and the curses of the people; O Jesus, affronted, outraged, buffeted, overwhelmed with injuries, griefs and humiliations; O Jesus, hanging on the accursed tree, bowing the head, giving up the ghost, have mercy upon me, and conform my whole soul to thy holy, humble, suffering Spirit. O You who for the love of me has undergone such an infinity of sufferings and humiliations, let me be wholly emptied of myself, that I may rejoice to take up my cross daily and follow You. Enable me, too, to endure the pain and despise the shame; and, if it be Your will, to resist even unto blood!
+O Saviour of the world, God of gods, light of light, You that are the brightness of Your Father’s glory, the express image of his person; You that have destroyed the power of the devil, that has overcome death. O Jesus, poor and abject, unknown and despised, have mercy upon me, and let me not be ashamed to follow You. O Jesus, hated, calumniated, and persecuted, have mercy upon me, and let me not be ashamed to come after You. O Jesus, betrayed and sold at a vile price, have mercy upon me, and make me content to be as my Master. O Jesus, blasphemed, accused, and wrongfully condemned, have mercy upon me, and teach me to endure the contradiction of sinners. O Jesus, clothed with a habit of reproach and shame, have mercy upon me, and let me not seek my own glory. O Jesus, insulted, mocked, and spit upon, have mercy upon me, and let me run with patience the race set before me. O Jesus, dragged to the pillar, scourged and bathed in blood, have mercy upon me, and let me not faint in the fiery trial. O Jesus, crowned with thorns, and hailed in derision; O Jesus, burdened with our sins, and the curses of the people; O Jesus, affronted, outraged, buffeted, overwhelmed with injuries, griefs and humiliations; O Jesus, hanging on the accursed tree, bowing the head, giving up the ghost, have mercy upon me, and conform my whole soul to Your holy, humble, suffering Spirit. O You who for the love of me has undergone such an infinity of sufferings and humiliations, let me be wholly emptied of myself, that I may rejoice to take up my cross daily and follow You. Enable me, too, to endure the pain and despise the shame; and, if it be Your will, to resist even unto blood!
 
 << John Wesley, “Forms of Prayer”
 
