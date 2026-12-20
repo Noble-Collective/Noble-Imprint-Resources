@@ -390,7 +390,7 @@ And in order to send them out of the land quickly, the Egyptians urged the peopl
 
 The Israelites journeyed from Rameses to Succoth a with about 600,000 men on foot, besides women and children. And a mixed multitude also went up with them, along with great droves of livestock, both flocks and herds. Since their dough had no leaven, the people baked what they had brought out of Egypt into unleavened loaves. For when they had been driven out of Egypt, they could not delay and had not prepared any provisions for themselves. Now the duration of the Israelites’ stay in Egypt was 430 years. At the end of the 430 years, to the very day, all the Lord’s divisions went out of the land of Egypt. Because the Lord kept a vigil that night to bring them out of the land of Egypt, this same night is to be a vigil to the Lord, to be observed by all the Israelites for the generations to come. 
 
-<< Exodus 12:29–5
+<< Exodus 12:29–42
 
 ### DEVOTIONAL HYMN
 
