@@ -378,11 +378,11 @@ O Savior of the world, God of gods, light of light, You that are the brightness 
 
 << John Wesley, “Forms of Prayer”
 
-## - Fourth Day of Lent
+## Fourth Day of Lent
 
 ### SCRIPTURE READING
 
-#### It Is the Lord’s Passover
+#### All the Lord’s Divisions Went Out
 
 Now at midnight the Lord struck down every firstborn male in the land of Egypt, from the firstborn of Pharaoh, who sat on his throne, to the firstborn of the prisoner in the dungeon, as well as all the firstborn among the livestock. During the night Pharaoh got up—he and all his officials and all the Egyptians—and there was loud wailing in Egypt; for there was no house without someone dead. Then Pharaoh summoned Moses and Aaron by night and said, “Get up, leave my people, both you and the Israelites! Go, worship the Lord as you have requested. Take your flocks and herds as well, just as you have said, and depart! And bless me also.” 
 
