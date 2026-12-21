@@ -486,7 +486,7 @@ Bow down before Thy minister of old.
 Then Marah’s bitterness grew passing sweet,
     Touched by the mystic tree; so by the grace
     Of Thine own Tree, O Christ, our sinful race
-Regains its lost hopes at Thy piercèd feet.
+Regains its lost hopes at Thy pierced feet.
 
 How great the love of God’s own Son, that shed
     Such wondrous bounty on His chosen race!
