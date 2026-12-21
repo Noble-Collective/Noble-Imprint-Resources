@@ -2476,15 +2476,6 @@ But more than this, to die, not suddenly,
   But slowly, and with torments to be slain,
 O depth, without a depth, far better seen, than sain!
 
-And yet the Son is humbled for the Slave,
-And yet the Slave is proud before the Son:
-Yet the Creator for His creature gave
-Himselfe, and yet the creature hastes to run
-From his Creator, and self-good doth shun:
-  And yet the Prince, and God Himself doth cry
-  To Man, His traitor, pardon not to fly,
-Yet Man his God, and, traitor, doth his Prince defy.
-
 A Tree was first the instrument of strife,
 Where Eve to sin her soul did prostitute,
 A Tree is now the instrument of life,
