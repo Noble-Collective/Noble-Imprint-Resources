@@ -1504,8 +1504,7 @@ We present ourselves before You, O Lord our God, to pay our tribute of prayer an
 
 << John Wesley, _Prayers_
 
-
-## - Thirteenth Day of Lent
+## Thirteenth Day of Lent
 
 ### SCRIPTURE READING
 
