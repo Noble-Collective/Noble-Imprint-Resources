@@ -3290,7 +3290,7 @@ By the love of Your cross, O Jesus, I live; in that I will only glory, that abov
 
 << Thomas Ken, _An Exposition on the Church Catechism_
 
-## - Twenty-Seventh Day of Lent
+## Twenty-Seventh Day of Lent
 
 ### SCRIPTURE READING
 
@@ -3382,7 +3382,7 @@ Then He will place me at Thy side,
 Bedecked and jeweled as a bride,
 With angel hosts attending.
 
-<< Paul Gerhardt, “A Lamb Goes Forth Our Griefs to Share” (tr. Herman Brueckner)
+<< Paul Gerhardt, “A Lamb Goes Forth Our Griefs to Share”
 
 
 ### HISTORIC WITNESS
