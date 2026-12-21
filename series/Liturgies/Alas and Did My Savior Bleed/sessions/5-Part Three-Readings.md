@@ -3125,15 +3125,6 @@ Night settles on the middle day,
 And earthquake from his caverned bed
 Is waking with a thrill of dread!
 
-The dead are waking underneath!
-    Their prison door is rent away!
-And, ghastly with the seal of death,
-    They wander in the eye of day!
-The temple of the Cherubim,
-The house of God is cold and dim;
-A curse is on its trembling walls,
-Its mighty veil asunder falls!
-
 Well may the cavern-depths of earth
     Be shaken, and her mountains nod;
 Well may the sheeted dead come forth
