@@ -2700,6 +2700,8 @@ Receive Christ, receive sight, receive thy light. Let us admit the light, and be
 
 #### He Triumphed O’er Decay
 
+<Poem>
+
 The Lord of life is risen!
 Sing, Easter heralds, sing!
 He burst His rocky prison:
@@ -2747,6 +2749,8 @@ Let Easter chorals ring;
 Haste, haste, ye captive legions!
 Come forth from sin’s dark regions;
 In Jesus’ kingdom live.
+
+</Poem>
 
 << Johann Peter Lange, “The Lord of Life Is Risen!” (tr. Henry Harbaugh)
 
