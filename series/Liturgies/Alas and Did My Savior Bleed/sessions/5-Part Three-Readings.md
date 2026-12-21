@@ -2000,8 +2000,6 @@ We believe that our most mighty and gracious God (when He saw that man had thus 
 
 Moreover, we confess, that God did then at length fulfil His promise, made unto the Fathers, by the mouth of His holy Prophets, when, in His appointed time, He sent His only and eternal Son into the world; who took upon Him the form of a servant, being made like unto men, and did truly take unto Him the nature of man, with all infirmities belonging thereunto (sin only excepted), when He was conceived in the womb of the blessed Virgin Mary, by the power of the Holy Ghost, without any means of man. The which nature of man He put on Him, not only in respect of the body, but also in respect of the soul; for He had also a true soul, to the intent He might be true and perfect man. For seeing that as well the soul, as the body of man, was subject to condemnation, it was necessary that Christ should take upon Him as well the soul, as the body, that He might save them both together. 
 
-We confess that Christ was partaker of flesh and blood, as the rest His brethren were; that He came from the loins of David, according to the flesh; I say, that He was made of the seed of David, according to the same flesh; and that He was the fruit of a Virgin’s womb, born of a woman, the branch of David, a flower of the root of Jesse, coming of the tribe of Judah, and of the Jews themselves, according to the flesh; and to conclude, the true seed of Abraham and David, the which seed of Abraham He took upon Him, being made in all things like unto His brethren, sin only excepted, as hath been said before; so that He is indeed our true Emmanuel, that is, God with us.
-
 << Belgic Confession, Articles 17–21 and 37
 
 ### REFLECTIVE PRAYER
