@@ -3071,15 +3071,6 @@ They strongly speak for me;
 
 ##### VERSE 4
 
-The Father hears Him pray,
-His dear Anointed One;
-He cannot turn away
-The presence of His Son:
-His Spirit answers to the blood,
-And tells me I am born of God.
-
-##### VERSE 5
-
 My God is reconciled,
 His pardoning voice I hear,
 He owns me for His child,
@@ -3186,7 +3177,6 @@ O Holy Spirit, whose province it is to convince the world of sin, of righteousne
 We have often erred and strayed from Your fold, yet now again we return to You hungry and thirsty, weak and defenseless, diseased and perishing. Oh, may we hear Your voice and follow You—may we be supported by Your grace and enjoy Your favor. Amen.
 
 << Benjamin Kurtz, _Lutheran Prayer Book_
-
 
 ## - Twenty-Sixth Day of Lent
 
