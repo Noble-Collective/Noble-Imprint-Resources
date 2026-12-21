@@ -2341,7 +2341,6 @@ That Thou may’st know me, and I’ll turn my face.
 
 << John Donne, “Good Friday, 1613. Riding Westward”
 
-
 ### CONFESSIONAL INSTRUCTION
 
 #### That He Might Restore Us
