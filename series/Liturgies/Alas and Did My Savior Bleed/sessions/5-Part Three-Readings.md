@@ -2399,15 +2399,6 @@ An evil heart indeed.
 I bring it, Saviour, now to Thee,
 That fixed and faithful it may be.
 
-##### VERSE 3
-
-To thee I bring my care,
-The care I cannot flee;
-Thou wilt not only share,
-But bear it all for me.
-O loving Saviour, now to Thee
-I bring the load that wearies me.
-
 ##### VERSE 4
 
 I bring my grief to Thee,
