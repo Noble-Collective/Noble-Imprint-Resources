@@ -2637,7 +2637,7 @@ Come, dearest Lord, descend and dwell, by faith and love in every breast: then s
 
 << Carl Heinrich von Bogatzky, _A Golden Treasury_
 
-## - Twenty-Second Day of Lent
+## Twenty-Second Day of Lent
 
 ### SCRIPTURE READING
 
