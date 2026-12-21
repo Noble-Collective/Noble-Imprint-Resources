@@ -918,7 +918,7 @@ Souls re-born, dear Lord, in Thee.
 
 ### HISTORIC WITNESS
 
-#### This Is to Us a Feast of Feasts
+#### He Lit a Candle, His Own Flesh, and Swept the House
 
 Today salvation has come unto the world, to that which is visible, and to that which is invisible. Christ is risen from the dead, rise you with Him. Christ returned again to Himself, you too, return. Christ is freed from the tomb, be you freed from the bond of sin. The gates of hell are opened, and death is destroyed, and the old Adam is put aside, and the New is fulfilled; if any man be in Christ he is a new creature; be you renewed.
 
