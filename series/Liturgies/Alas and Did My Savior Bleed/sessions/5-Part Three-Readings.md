@@ -3398,35 +3398,25 @@ Send me deliverance:
 To save me, my strong rock be thou,
 And my house of defense.
 
-3 Because thou art my rock, and thee
+Because thou art my rock, and thee
 I for my fortress take;
 Therefore do thou me lead and guide,
-ev’n for thine own name’s sake.
+Ev’n for thine own name’s sake.
 
-4 And sith thou art my strength, therefore
-pull me out of the net,
+And sith thou art my strength, therefore
+Pull me out of the net,
 Which they in subtilty for me
-so privily have set.
+So privily have set.
 
-5 Into thine hands I do commit
-my sp’rit: for thou art he,
-O thou, JEHOVAH, God of truth,
-that hast redeemed me.
+Into thine hands I do commit
+My spirit: for thou art he,
+O thou, Jehovah, God of truth,
+That hast redeemed me.
 
-6 Those that do lying vanities
-regard, I have abhorr’d:
-But as for me, my confidence
-is fixed on the Lord.
-
-7 I’ll in thy mercy gladly joy:
-for thou my miseries
-Consider’d hast; thou hast my soul
-known in adversities:
-
-8 And thou hast not inclosed me
-within the en’my’s hand;
+And thou hast not inclosed me
+Within the en’my’s hand;
 And by thee have my feet been made
-in a large room to stand.
+In a large room to stand.
 
 9 O Lord, upon me mercy have,
 for trouble is on me:
@@ -3442,21 +3432,11 @@ consumed are my bones.
 and to my friends a fear;
 And specially reproach’d of those
 that were my neighbours near:
-When they me saw they from me fled.
-
-12 Ev’n so I am forgot,
-As men are out of mind when dead:
-I’m like a broken pot.
 
 13 For slanders I of many heard;
 fear compass’d me, while they
 Against me did consult, and plot
 to take my life away.
-
-14 But as for me, O Lord, my trust
-upon thee I did lay;
-And I to thee, Thou art my God,
-did confidently say.
 
 15 My times are wholly in thine hand:
 do thou deliver me
