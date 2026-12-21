@@ -483,11 +483,6 @@ But, mad with baffled rage, the dusky horde
     Athirst the hated Hebrews’ blood to shed
 Pursued, all reckless of the o’er-arching flood.
 
-Swift as the wind the royal squadrons ride,
-    But swifter yet the crystal barriers break,
-    The waves exultantly their bounds forsake
-And roll together in a roaring tide.
-
 ’Mid steeds and chariots and drifting mail
     The drownèd lords of Egypt found a grave
     With all their swart retainers ’neath the wave;
@@ -497,16 +492,6 @@ What tongue, O Christ, Thy glories can unfold?
     Thine was the arm, outstretched in wrath, that made
     The stricken land of Pharaoh, sore afraid,
 Bow down before Thy minister of old.
-
-Thy pathless deep did at the voice restrain
-    Its surging billows, till with Thee for guide
-    Thy host passed scatheless, and the refluent tide
-Swept down the wicked to the engulfing main.
-
-At Thy command the desert, parched and dry,
-    Breaks into laughing rills, and water clear
-    Wells from the smitten rock Thy flock to cheer
-And quench their thirst beneath that brazen sky.
 
 Then Marah’s bitterness grew passing sweet,
     Touched by the mystic tree; so by the grace
@@ -527,21 +512,6 @@ There in His paradise red roses blow,
     With golden daffodils and lilies pale
     And gentle violets, and down the vale
 The murmuring rivulets for ever flow.
-
-Sweet balsams, welling from the slender tree,
-    And precious spices fill the fragrant air,
-    And, hiding by the stream, that blossom rare
-Whose leaves the river hurries to the sea.
-
-There the blest souls with one accord unite
-    To hymn in dulcet song their Savior’s praise,
-    And as the chanting choir their voices raise
-They tread with shining feet the lilies bright.
-
-Yea, e’en the spirits of the lost, that dwell
-    Where the black stream of sullen Acheron flows,
-    Rest on that holy night when Christ arose,
-And for a while ’tis holiday in Hell.
 
 No sun from ocean rising drives away
     Their darkness, with his flaming shafts far-hurled,
