@@ -2774,7 +2774,7 @@ Blessed Lord Jesus Christ, almighty and victorious Prince, who burst the bands o
 
 << Wilhelm Löhe, _Liturgy for Christian Congregations of the Lutheran Faith_
 
-## - Twenty-Third Day of Lent
+## Twenty-Third Day of Lent
 
 ### SCRIPTURE READING
 
@@ -2830,7 +2830,7 @@ Who showered down manna on them all.
 
 #### Personified Goodness and Consummate Wickedness
 
-Can there be a more appalling or deeply affecting scene than this treacherous betrayal of his Master? Where did ever personified goodness and consummate wickedness, heaven and hell, meet in more open and awful contrast? Scarcely can we support the overpowering impressions, which we here receive, of the superabundance of divine love and meekness on the one hand, and the fulness of Satanic wickedness on the other! We are witnesses of a parting scene — one of the most melancholy and mysterious the world has ever beheld — Jesus and his disciple Judas, separated for ever.
+Can there be a more appalling or deeply affecting scene than this treacherous betrayal of his Master? Where did ever personified goodness and consummate wickedness, heaven and hell, meet in more open and awful contrast? Scarcely can we support the overpowering impressions, which we here receive, of the superabundance of divine love and meekness on the one hand, and the fulness of Satanic wickedness on the other! We are witnesses of a parting scene—one of the most melancholy and mysterious the world has ever beheld—Jesus and his disciple Judas, separated for ever.
 
 This act is the most profligate and abominable that ever emanated from the dark region of human sinfulness and degeneracy. It grew on the soil, not of devilish, but of human nature, although not without infernal influence, which was voluntarily imbibed; and hence it may be attributed, in all its infamy, to our own race, as such. As the fully expanded flower, it displays the seed of the serpent, which we all of us bear in the centre of our being, either developed or in embryo. It condemns our whole race, and at the same time places beyond question the entire necessity of an atonement, mediation, and satisfaction, in order that our souls may be saved. The kiss of Judas continues.
 
