@@ -1352,8 +1352,6 @@ But do kings use to die for captive slaves?
 Yet we were such, when Jesus died to save us.
 Yea, when he made himself a sacrifice,
 It was that he might save his enemies.
-And, though he was provoked to retract
-His blest resolves, for such, so good an act,
 By the abusive carriages of those,
 That did both him, his love, and grace oppose:
 Yet he, as unconcerned with such things
