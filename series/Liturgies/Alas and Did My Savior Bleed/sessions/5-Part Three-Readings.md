@@ -2062,8 +2062,6 @@ And yet he is one of infinite condescension. None are so low or inferior, but Ch
 
 Yea, so great is his condescension, that it is not only sufficient to take some gracious notice of such as these, but sufficient for every thing that is an act of condescension. His condescension is great enough to become their friend; to become their companion, to unite their souls to him in spiritual marriage. It is enough to take their nature upon him, to become one of them, that he may be one with them. Yea, it is great enough to abase himself yet lower for them, even to expose himself to shame and spitting; yea, to yield up himself to an ignominious death for them. And what act of condescension can be conceived of greater? Yet such an act as this, has his condescension yielded to for those that are so low and mean, despicable and unworthy!
 
-Such a conjunction of infinite highness and low condescension, in the same person is admirable. We see, by manifold instances, what a tendency an high station has in men, to make them to be of quite a contrary disposition. If one worm be a little exalted above another, by having more dust, or a bigger dunghill, how much does he make of himself! What a distance does he keep from those that are below him! And a little condescension is what he expects should be made much of, and greatly acknowledged. Christ condescends to wash our feet; but how would great men, (or rather the bigger worms,) account themselves debased by acts of far less condescension!
-
 << Jonathan Edwards, “The Excellency of Christ”
 
 ### POETICAL VERSE
