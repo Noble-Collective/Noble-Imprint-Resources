@@ -1962,7 +1962,7 @@ Still prolonged through many years,
 Hold the word of promise fast,
 Till deliverance comes at last.
 
-Every creature-hope and trust,
+Every creature—hope and trust,
   Every earthly prop or stay,
 May be prostrate in the dust,
   May have failed or passed away;
@@ -1998,9 +1998,9 @@ God is Light and God is Love!
 
 We believe that our most mighty and gracious God (when He saw that man had thus thrown himself into the damnation both of spiritual and corporal death, and was made altogether miserable and accursed) by His wonderful wisdom and goodness was induced both to seek him, when through fear he had fled from His presence, and also most lovingly to comfort him, giving unto him the promise of His own Son to be born of a woman, which should break the head of the Serpent, and restore him to felicity and happiness.
 
-Moreover, we confess, that God did then at length fulfil His promise, made unto the Fathers, by the mouth of His holy Prophets, when, in His appointed time, He sent His only and eternal Son into the world; who took upon Him the form of a servant, being made like unto men, and did truly take unto Him the nature of man, with all infirmities belonging thereunto (sin only excepted), when He was conceived in the womb of the blessed Virgin Mary, by the power of the Holy Ghost, without any means of man. The which nature of man He put on Him, not only in respect of the body, but also in respect of the soul; for He had also a true soul, to the intent He might be true and perfect man. For seeing that as well the soul, as the body of man, was subject to condemnation, it was necessary that Christ should take upon Him as well the soul, as the body, that He might save them both together. 
+Moreover, we confess, that God did then at length fulfill His promise, made unto the Fathers, by the mouth of His holy Prophets, when, in His appointed time, He sent His only and eternal Son into the world; who took upon Him the form of a servant, being made like unto men, and did truly take unto Him the nature of man, with all infirmities belonging thereunto (sin only excepted), when He was conceived in the womb of the blessed Virgin Mary, by the power of the Holy Ghost, without any means of man. The which nature of man He put on Him, not only in respect of the body, but also in respect of the soul; for He had also a true soul, to the intent He might be true and perfect man. For seeing that as well the soul, as the body of man, was subject to condemnation, it was necessary that Christ should take upon Him as well the soul, as the body, that He might save them both together. 
 
-<< Belgic Confession, Articles 17–21
+<< Belgic Confession, Articles 17–18
 
 ### REFLECTIVE PRAYER
 
