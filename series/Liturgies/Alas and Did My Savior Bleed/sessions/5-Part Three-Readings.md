@@ -3215,7 +3215,6 @@ Jesus Christ, the Crucified.
 
 << Johann Christoph Schwedler, “Ask Ye What Great Thing I Know”
 
-
 ### HISTORIC WITNESS
 
 #### Satan Was Foiled by His Malice
