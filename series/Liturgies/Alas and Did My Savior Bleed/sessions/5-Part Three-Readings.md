@@ -930,50 +930,54 @@ Will you deem Him little on this account, that He humbled Himself for your sake?
 
 #### O Blessed Lamb That Took’st My Sinne
 
+<Poem>
+
 Most blessed Vine!
-  Whose juice so good
-  I feel as Wine,
-But thy faire branches felt as bloud,
-  How wert thou prest
-  To be my feast!
-  In what deep anguish
-  Didst thou languish,
-What springs of Sweat, and bloud did drown thee!
-  How in one path
-  Did the full wrath
-  Of thy great Father
-  Crowd, and gather,
+    Whose juice so good
+    I feel as wine,
+But thy fair branches felt as blood,
+    How wert thou pressed
+    To be my feast!
+    In what deep anguish
+    Didst thou languish,
+What springs of sweat, and blood did drown thee!
+    How in one path
+    Did the full wrath
+    Of thy great Father
+    Crowd, and gather,
 Doubling thy griefs, when none would own thee!
 
 How did the weight
-  Of all our sinnes,
-  And death unite
-To wrench, and Rack thy blessed limbes!
-  How pale, and bloudie
-  Lookt thy Body!
-  How bruis’d, and broke
-  With every stroke!
+    Of all our sins,
+    And death unite
+To wrench, and rack thy blessed limbs!
+    How pale, and bloody
+    Looked thy body!
+    How bruised, and broke
+    With every stroke!
 How meek, and patient was thy spirit!
-  How didst thou cry,
-  And grone on high
-  _Father forgive_
-  And let them live,
-I dye to make my foes inherit!
+    How didst thou cry,
+    And groan on high
+    _Father forgive_
+    And let them live,
+I die to make my foes inherit!
 
-O blessed Lamb !
-  That took’st my sinne,
-  That took’st my shame
+O blessed Lamb!
+    That took’st my sin,
+    That took’st my shame
 How shall thy dust thy praises sing!
-  I would I were
-  One hearty tear!
-  One constant spring!
-  Then would I bring
+    I would I were
+    One hearty tear!
+    One constant spring!
+    Then would I bring
 Thee two small mites, and be at strife
-  Which should most vie
-  My heart, or eye,
-  Teaching my years
-  In smiles, and tears
-To weep, to sing, thy Death, my Life.
+    Which should most vie
+    My heart, or eye,
+    Teaching my years
+    In smiles, and tears
+To weep, to sing, thy death, my life.
+
+</Poem>
 
 << Henry Vaughan, “The Passion”
 
