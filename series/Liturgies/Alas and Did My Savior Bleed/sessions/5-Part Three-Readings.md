@@ -3024,7 +3024,7 @@ O Lord Jesus Christ, grant unto us whom You have delivered, that fully and perfe
 
 << Myles Coverdale, _Fruitful Lessons_
 
-## - Twenty-Fifth Day of Lent
+## Twenty-Fifth Day of Lent
 
 ### SCRIPTURE READING
 
