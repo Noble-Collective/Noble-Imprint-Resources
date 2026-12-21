@@ -2575,6 +2575,8 @@ God’s covenant is everlasting; once in and never out of it again; and the merc
 
 #### In Our Lives Show Forth Our Creed
 
+<Poem>
+
 Father of Lights! to Thee we pray,
 Guide us and cheer us on our way;
 Lift up Thy countenance divine,
@@ -2610,6 +2612,9 @@ Not by the lures of sin beguiled,
 Not by the stains of sin defiled;
 But walking in the light of love
 To Thy Jerusalem above.
+
+</Poem>
+
 
 << Christopher Wordsworth, “Father of Lights! To Thee We Pray”
 
