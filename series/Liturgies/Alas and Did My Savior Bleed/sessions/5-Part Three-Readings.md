@@ -2908,7 +2908,7 @@ Your favor is the end of all my wishes, the constant subject of my prayer. Oh! Y
 
 << Elizabeth Rowe, _Devout Exercises of the Heart_
 
-## - Twenty-Fourth Day of Lent
+## Twenty-Fourth Day of Lent
 
 ### SCRIPTURE READING
 
