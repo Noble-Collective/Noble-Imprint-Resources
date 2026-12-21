@@ -3107,15 +3107,6 @@ Love prompted the gift, love constrained to the surrender, love sank him low, an
 
 <Poem>
 
-Sunlight upon Judæa’s hills!
-    And on the waves of Galilee,
-On Jordan’s stream, and on the rills
-    That feed the dead and sleeping sea!
-Most freshly from the green wood springs
-The light breeze on its scented wings;
-And gayly quiver in the sun
-The cedar tops of Lebanon!
-
 A few more hours,—a change hath come!
     The sky is dark without a cloud!
 The shouts of wrath and joy are dumb,
