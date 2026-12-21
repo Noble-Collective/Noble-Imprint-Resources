@@ -3413,16 +3413,6 @@ Within the en’my’s hand;
 And by thee have my feet been made
 In a large room to stand.
 
-O Lord, upon me mercy have,
-for trouble is on me:
-Mine eye, my belly, and my soul,
-With grief consumed be.
-
-Because my life with grief is spent,
-My years with sighs and groans:
-My strength doth fail; and for my sin
-Consumed are my bones.
-
 I was a scorn to all my foes,
 And to my friends a fear;
 And specially reproach’d of those
@@ -3439,9 +3429,9 @@ Unto me give salvation,
 For thy great mercies’ sake.
 
 All praise and thanks be to the Lord;
-for he hath magnify’d
+For he hath magnify’d
 His wondrous love to me within
-a city fortify’d.
+A city fortify’d.
 
 << The Scottish Psalter (1650), Psalm 31
 
