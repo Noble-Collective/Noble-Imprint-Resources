@@ -1270,15 +1270,6 @@ Peace thro’ the blood of the cross;
 Take the gift he offers, come without delay,
 Peace thro’ the blood of the cross.
 
-##### REFRAIN
-
-Peace! wonderful peace!
-Peace! wonderful peace!
-Peace thro’ the blood of the cross;
-Peace! wonderful peace!
-Peace! wonderful peace!
-Peace thro’ the blood of the cross.
-
 ##### VERSE 2
 
 Sink the past forever ‘neath the cleansing tide,
