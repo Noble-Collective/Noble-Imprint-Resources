@@ -694,7 +694,11 @@ Since Jesus, thy righteousness, lives.
 
 #### There Too Is Death Put to Death
 
-God’s medicine is for the sick, and his healing is for the diseased. The grace of God through the atonement of our Lord Jesus Christ is for men who are actually and really guilty. We do not preach a sentimental salvation from fancied guilt, but real and true pardon for actual offences. I care nothing for sham sinners: you who never did anything wrong, you who are so good in yourselves that you are all right—I leave you, for I am sent to preach Christ to those who are full of sin, and worthy of eternal wrath. The serpent of brass was a remedy for those who had been bitten .... For men who have been bitten by the fiery serpents of sin Jesus Christ is lifted up: not for you only who are as yet playing with the serpent, not for you only who have warmed it in your bosom, and felt it creeping over your flesh, but for you who are actually bitten, and are mortally wounded. If any man be bitten so that he has become diseased with sin, and feels the deadly venom in his blood, it is for him that Jesus is set forth to-day .... Now, we know that many have perished as the result of sin. We are not in doubt as to what sin will do, for we are told by the infallible word, that “the wages of sin is death,” and, yet again, “Sin, when it is finished, bringeth forth death.” We know, also, that this death is endless misery ... We believe in what the Lord has said in all its solemnity of dread, and, knowing the terrors of the Lord, we persuade men to escape therefrom. But it was for men who had endured the mortal bite, for men upon whose pallid faces death began to set his seal, for men whose veins were burning with the awful poison of the serpent within them .... This particular remedy of a serpent lifted on a pole was exceedingly instructive, though I do not suppose that Israel understood it. We have been taught by our Lord and know the meaning. It was a serpent impaled upon a pole. As you would take a sharp pole and drive it through a serpent’s head to kill it, so this brazen serpent was exhibited as killed, and hung up as dead before all eyes. It was the image of a dead snake. Wonder of wonders that our Lord Jesus should condescend to be symbolised by a dead serpent. The instruction to us after reading John’s gospel is this: our Lord Jesus Christ, in infinite humiliation, deigned to come into the world, and to be made a curse for us. The brazen serpent had no venom of itself, but it took the form of a fiery serpent. Christ is no sinner, and in him is no sin. But the brazen serpent was in the form of a serpent; and so was Jesus sent forth by God “in the likeness of sinful flesh.” He came under the law, and sin was imputed to him, and therefore he came under the wrath and curse of God for our sakes. In Christ Jesus, if you will look at him upon the cross, you will see that sin is slain and hung up as a dead serpent: there too is death put to death, for “he hath abolished death and brought life and immortality to light:” and there also is the curse for ever ended because he has endured it ... Thus are these serpents hung up upon the cross as a spectacle to all beholders, all slain by our dying Lord. Sin, death, and the curse are as dead serpents now. Oh, what a sight! If you can see it what joy it will give you. Had the Hebrews understood it that dead serpent, dangling from a pole, would have prophesied to them the glorious sight which this day our faith gazes upon—Jesus slain, and sin, death, and hell slain in him.
+God’s medicine is for the sick, and his healing is for the diseased. The grace of God through the atonement of our Lord Jesus Christ is for men who are actually and really guilty. We do not preach a sentimental salvation from fancied guilt, but real and true pardon for actual offences. I care nothing for sham sinners: you who never did anything wrong, you who are so good in yourselves that you are all right—I leave you, for I am sent to preach Christ to those who are full of sin, and worthy of eternal wrath. The serpent of brass was a remedy for those who had been bitten. For men who have been bitten by the fiery serpents of sin Jesus Christ is lifted up: not for you only who are as yet playing with the serpent, not for you only who have warmed it in your bosom, and felt it creeping over your flesh, but for you who are actually bitten, and are mortally wounded. If any man be bitten so that he has become diseased with sin, and feels the deadly venom in his blood, it is for him that Jesus is set forth to-day.
+
+Now, we know that many have perished as the result of sin. We are not in doubt as to what sin will do, for we are told by the infallible word, that “the wages of sin is death,” and, yet again, “Sin, when it is finished, brings forth death.” We know, also, that this death is endless misery. We believe in what the Lord has said in all its solemnity of dread, and, knowing the terrors of the Lord, we persuade men to escape therefrom. But it was for men who had endured the mortal bite, for men upon whose pallid faces death began to set his seal, for men whose veins were burning with the awful poison of the serpent within them .... This particular remedy of a serpent lifted on a pole was exceedingly instructive, though I do not suppose that Israel understood it. We have been taught by our Lord and know the meaning. It was a serpent impaled upon a pole. As you would take a sharp pole and drive it through a serpent’s head to kill it, so this brazen serpent was exhibited as killed, and hung up as dead before all eyes. It was the image of a dead snake. 
+
+Wonder of wonders that our Lord Jesus should condescend to be symbolized by a dead serpent. The instruction to us after reading John’s gospel is this: our Lord Jesus Christ, in infinite humiliation, deigned to come into the world, and to be made a curse for us. The brazen serpent had no venom of itself, but it took the form of a fiery serpent. Christ is no sinner, and in him is no sin. But the brazen serpent was in the form of a serpent; and so was Jesus sent forth by God “in the likeness of sinful flesh.” He came under the law, and sin was imputed to him, and therefore he came under the wrath and curse of God for our sakes. In Christ Jesus, if you will look at him upon the cross, you will see that sin is slain and hung up as a dead serpent: there too is death put to death, for “he hath abolished death and brought life and immortality to light:” and there also is the curse for ever ended because he has endured it ... Thus are these serpents hung up upon the cross as a spectacle to all beholders, all slain by our dying Lord. Sin, death, and the curse are as dead serpents now. Oh, what a sight! If you can see it what joy it will give you. Had the Hebrews understood it that dead serpent, dangling from a pole, would have prophesied to them the glorious sight which this day our faith gazes upon—Jesus slain, and sin, death, and hell slain in him.
 
 << Charles Spurgeon, “Lifting up the Brazen Serpent”
 
@@ -702,35 +706,25 @@ God’s medicine is for the sick, and his healing is for the diseased. The grace
 
 #### By Thy Atonement Set Me Free
 
-##### VERSE 1
-
 When Israel’s grieving tribes complain’d,
 With fiery serpents greatly pain’d,
 A serpent straight the prophet made
 Of molten brass, to view display’d.
-
-##### VERSE 2
 
 Around the fainting crowds attend,
 To heaven their mournful sighs ascend;
 They hope, they look, while from the pole,
 Descends a pow’r that makes them whole.
 
-##### VERSE 3
-
 But, O, what healing to the heart,
 Doth our Redeemer’s cross impart!
 What life, by faith, our souls receive!
 What pleasures do his sorrows give!
 
-##### VERSE 4
-
 Still may I view the Saviour’s cross,
 And other objects count but loss:
 Here still be fix’d my feasted eyes,
 Enraptur’d with his sacrifice.
-
-##### VERSE 5
 
 Jesus the Saviour! balmy name!
 Thy worth my tongue would now proclaim;
