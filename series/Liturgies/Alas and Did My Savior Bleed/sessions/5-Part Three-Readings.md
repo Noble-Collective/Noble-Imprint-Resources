@@ -2520,9 +2520,7 @@ Is now by one man caught, beguiled with his own guile.
 
 #### Our Entire and Perfect Washing
 
-We believe, that whatsoever is requisite to our salvation, is offered and communicated unto us now at length, in that one Jesus Christ, as in Him who, being given to save us, is also “made unto us wisdom, righteousness, sanctification, and redemption”; insomuch that whosoever doth swerve from Him, doth renounce the mercy of the Father, that is, our only refuge.
-
-We believe, that God did declare His infinite love and goodness towards us in this, that He hath sent His Son, who should die, and rise again, and fulfil all righteousness, that He might purchase eternal life for us.
+We believe, that whatsoever is requisite to our salvation, is offered and communicated unto us now at length, in that one Jesus Christ, as in Him who, being given to save us, insomuch that whosoever doth swerve from Him, doth renounce the mercy of the Father, that is, our only refuge. We believe, that God did declare His infinite love and goodness towards us in this, that He hath sent His Son, who should die, and rise again, and fulfil all righteousness, that He might purchase eternal life for us.
 
 We believe, that by that only sacrifice, which Jesus Christ offered on the cross, we are reconciled to God, that we may be taken for just before Him; because we cannot be acceptable to Him, nor enjoy the fruit of our adoption, but so far forth as He doth forgive us our sins. Therefore we affirm, that Jesus Christ is our entire and perfect washing; in whose death we obtain full satisfaction; whereby we are delivered from all those sins, whereof we are guilty, and from the which we could not be acquitted by any other remedy.
 
