@@ -2449,8 +2449,7 @@ The Lord Jesus Christ, in great love and compassion, has made a full and complet
 
 ### POETICAL VERSE
 
-
-####
+#### What Better Friendship Than to Cover Shame
 
 When I remember Christ our burden bears,
 I look for glory, but find misery;
