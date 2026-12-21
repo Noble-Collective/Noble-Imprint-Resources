@@ -2224,7 +2224,7 @@ How long?—Thou knowest!—Christ, from Thee!
 
 #### He Is a Cunning Workman
 
-The propitiation for sin as the death and passion of Christ: although the giving of Christ to the death of the cross be attributed in the same words to God and Christ, to Judas, Pilate, and the Jews: yet diversely, and in several respects, they are declared to meet in one and the same action; whereby there appears no less difference between God and Christ’s purpose, and theirs, than between light and darkness.
+The propitiation for sin as the death and passion of Christ: although the giving of Christ to the death of the cross be attributed in the same words to God and Christ, to Judas, Pilate, and the Jews: yet they are declared to meet in one and the same action; whereby there appears no less difference between God and Christ’s purpose, and theirs, than between light and darkness.
 
 God is a cunning workman, which with an ill tool will work cunningly. And as a most excellent apothecary makes a medicine of the mixture of poison in it, which is not yet poisonous, but rather medicinal; so the Lord in guiding and managing the poison of sin, draws treacle from the sins of men, as it were poison, in such sort as they turn to His glory and good of His Church: and cannot be charged with sin, no more than the apothecary with poisoning, in so ordering the poison, as it doth the contrary, by His skill, unto that which by nature it would do. And as in painting, the black colour giveth grace to other beautiful colors, in making them show better: so it is in this work of God, in which the sin and untruth of men (as by a black and dark colour) causeth the truth and righteousness of God (as the white) to be more commended, and to appear better.
 
