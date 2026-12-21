@@ -513,16 +513,6 @@ Then Marah’s bitterness grew passing sweet,
     Of Thine own Tree, O Christ, our sinful race
 Regains its lost hopes at Thy piercèd feet.
 
-Faster than icy hail the manna falls,
-    Like snow down drifting from a wintry sky;
-    The feast is set: they heap the tables high
-With that rich food from Thy celestial halls.
-
-Fresh blow the breezes from the distant shore
-    And bear a fluttering cloud that hides the light,
-    Till the frail pinions, faltering in their flight,
-Sink in the wilderness to rise no more.
-
 How great the love of God’s own Son, that shed
     Such wondrous bounty on His chosen race!
     And still to us He proffers in His grace
@@ -557,21 +547,6 @@ No sun from ocean rising drives away
     Their darkness, with his flaming shafts far-hurled,
     But from the cross of Christ o’er that wan world
 There streams the radiance of a new-born day.
-
-The sulfurous floods with lessened fury glow,
-    The aching limbs find respite from their pain,
-    While, in glad freedom from the galling chain,
-The tortured ghosts a short-lived solace know.
-
-In holy gladness let this night be sped,
-    As here we gather, Lord, to watch and pray;
-    To Thee with one consent our vows we pay
-And on Thy altar set the sacred Bread.
-
-From pendent chains the lamps of crystal blaze;
-    By fragrant oil sustained the clear flame glows
-    With strength undimmed, and through the darkness throws
-High o’er the fretted roof a golden haze,
 
 </Poem>
 
