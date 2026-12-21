@@ -3163,7 +3163,7 @@ Refuse its trembling gratitude!
 
 ### CONFESSIONAL INSTRUCTION
 
-#### As in a Chest Wherein Treasure Is Kept
+#### Only by That One Mediator Between God and Man
 
 Neither has any man, of all things whatsoever, any thing at all whereby he may deliver, set free, or redeem himself from his sins and condemnation, without Christ; by whom alone, they which truly believe, are freed from sin, from the tyranny and prison of the devil, from the wrath of God, and from death and everlasting torments. For this is very certain, that after the fall of Adam, no man was able to set himself at liberty out of the bondage of sin, death, and condemnation, or come to be truly reconciled unto God, but only by that one Mediator between God and man, Christ Jesus (through a lively faith in Him); who alone, by His death and blood-shedding, takes from us the image of sin and death, and puts upon us, by faith, the image of righteousness and life.
 
@@ -3173,13 +3173,7 @@ Neither has any man, of all things whatsoever, any thing at all whereby he may d
 
 #### The All-Sufficient Sacrifice
 
-O Almighty God, who are exalted far above all praises—how great is Your mercy in opening a way for lost sinners to approach You, and to spread their wants before Your footstool!
-
-Great God, we might justly have been left under Your wrath for our rebellion—having no way to escape, had not Your own arm brought salvation! You have sent Your incarnate Son to seek and to save the guilty, and You have revealed Yourself in Him as a just God, and yet the justifier of the believer in Jesus. O Lord, save us, we beseech You; we fall as vile sinners at the footstool of Your sovereign mercy, loathing ourselves in our own sight on account of our iniquities. We renounce all dependence on any merits of our own. We plead Your promises, and offer before You no other sacrifice or righteousness but the all-sufficient sacrifice and spotless righteousness of Your beloved Son, in whom You are ever well pleased.
-
-O Holy Spirit, whose province it is to convince the world of sin, of righteousness, and of judgment, discover to us the pride of our nature, and the alienation of our hearts from God. Take of the things of Christ, and exhibit them before us in all their fullness and sufficiency. Cause us to renounce our own wisdom and righteousness, and to be willing to receive pardon, and the hope of eternal life, as the gift of free, unmerited mercy, through Jesus Christ our Lord. Create in us clean hearts, and renew right spirits within us. Subdue our corrupt desires, and set our affections on heavenly things.
-
-We have often erred and strayed from Your fold, yet now again we return to You hungry and thirsty, weak and defenseless, diseased and perishing. Oh, may we hear Your voice and follow You—may we be supported by Your grace and enjoy Your favor. Amen.
+O Almighty God, who are exalted far above all praises—how great is Your mercy in opening a way for lost sinners to approach You, and to spread their wants before Your footstool! Great God, we might justly have been left under Your wrath for our rebellion—having no way to escape, had not Your own arm brought salvation! You have sent Your incarnate Son to seek and to save the guilty, and You have revealed Yourself in Him as a just God, and yet the justifier of the believer in Jesus. O Lord, save us, we beseech You; we fall as vile sinners at the footstool of Your sovereign mercy, loathing ourselves in our own sight on account of our iniquities. We renounce all dependence on any merits of our own. We plead Your promises, and offer before You no other sacrifice or righteousness but the all-sufficient sacrifice and spotless righteousness of Your beloved Son, in whom You are ever well pleased. We have often erred and strayed from Your fold, yet now again we return to You hungry and thirsty, weak and defenseless, diseased and perishing. Oh, may we hear Your voice and follow You—may we be supported by Your grace and enjoy Your favor. Amen.
 
 << Benjamin Kurtz, _Lutheran Prayer Book_
 
