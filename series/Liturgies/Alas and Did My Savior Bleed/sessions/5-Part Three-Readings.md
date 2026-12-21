@@ -3163,7 +3163,7 @@ O Almighty God, who are exalted far above all praises—how great is Your mercy 
 
 << Benjamin Kurtz, _Lutheran Prayer Book_
 
-## - Twenty-Sixth Day of Lent
+## Twenty-Sixth Day of Lent
 
 ### SCRIPTURE READING
 
