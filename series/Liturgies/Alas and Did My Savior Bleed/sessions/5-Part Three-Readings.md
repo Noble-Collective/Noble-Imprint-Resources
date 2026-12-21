@@ -2488,7 +2488,6 @@ Is now by one man caught, beguiled with his own guile.
 
 </Poem>
 
-
 << Giles Fletcher, “Christ’s Triumph over Death”
 
 ### CONFESSIONAL INSTRUCTION
@@ -2513,7 +2512,9 @@ Help me, gracious God, that my sins may be blotted out, and that a time of refre
 
 #### This Is the Covenant I Will Make
 
-Behold, the days are coming, declares the Lord, when I will make a new covenant with the house of Israel and with the house of Judah. It will not be like the covenant I made with their fathers when I took them by the hand to lead them out of the land of Egypt—a covenant they broke, though I was a husband to them,” declares the Lord. “But this is the covenant I will make with the house of Israel after those days, declares the Lord. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people. No longer will each man teach his neighbor or his brother, saying, ‘Know the Lord,’ because they will all know Me, from the least of them to the greatest, declares the Lord. For I will forgive their iniquities and will remember their sins no more.” Thus says the Lord, who gives the sun for light by day, who sets in order the moon and stars for light by night, who stirs up the sea so that its waves roar—the Lord of Hosts is His name: “Only if this fixed order departed from My presence, declares the Lord, would Israel’s descendants ever cease to be a nation before Me. This is what the Lord says: “Only if the heavens above could be measured and the foundations of the earth below searched out would I reject all of Israel’s descendants because of all they have done,” declares the Lord. “The days are coming,” declares the Lord, “when this city will be rebuilt for Me, from the tower of Hananel to the Corner Gate. The measuring line will once again stretch out straight to the hill of Gareb and then turn toward Goah. The whole valley of the dead bodies and ashes, and all the fields as far as the Kidron Valley, to the corner of the Horse Gate to the east, will be holy to the Lord. It will never again be uprooted or demolished.”
+Behold, the days are coming, declares the Lord, when I will make a new covenant with the house of Israel and with the house of Judah. It will not be like the covenant I made with their fathers when I took them by the hand to lead them out of the land of Egypt—a covenant they broke, though I was a husband to them,” declares the Lord. “But this is the covenant I will make with the house of Israel after those days, declares the Lord. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people. No longer will each man teach his neighbor or his brother, saying, ‘Know the Lord,’ because they will all know Me, from the least of them to the greatest, declares the Lord. For I will forgive their iniquities and will remember their sins no more.” 
+
+Thus says the Lord, who gives the sun for light by day, who sets in order the moon and stars for light by night, who stirs up the sea so that its waves roar—the Lord of Hosts is His name: “Only if this fixed order departed from My presence, declares the Lord, would Israel’s descendants ever cease to be a nation before Me. This is what the Lord says: “Only if the heavens above could be measured and the foundations of the earth below searched out would I reject all of Israel’s descendants because of all they have done,” declares the Lord. “The days are coming,” declares the Lord, “when this city will be rebuilt for Me, from the tower of Hananel to the Corner Gate. The measuring line will once again stretch out straight to the hill of Gareb and then turn toward Goah. The whole valley of the dead bodies and ashes, and all the fields as far as the Kidron Valley, to the corner of the Horse Gate to the east, will be holy to the Lord. It will never again be uprooted or demolished.”
 
 << Jeremiah 31:31–40
 
@@ -2557,7 +2558,6 @@ Which, when my eyelids close in death,
 Shall warm my chilling heart.
 
 << Philip Doddridge, “My God, the Covenant of Thy Love”
-
 
 ### HISTORIC WITNESS
 
@@ -2649,7 +2649,6 @@ Be everlasting honours done
 </Poem>
 
 << Carl Heinrich von Bogatzky, _A Golden Treasury for the Children of God_, with Isaac Watts
-
 
 ## - Twenty-Second Day of Lent
 
