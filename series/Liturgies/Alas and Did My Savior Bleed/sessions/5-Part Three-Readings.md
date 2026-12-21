@@ -2278,15 +2278,6 @@ Shall the true Messiah see.
 
 ##### VERSE 3
 
-When the solemn trump has sounded,
-Heaven and earth shall flee away;
-All who hate Him must, confounded,
-Hear the summons of that day—
-Come to Judgment!
-Come to Judgment, come away!
-
-##### VERSE 4
-
 Now redemption, long expected,
 See in solemn pomp appear!
 All His saints, by men rejected,
@@ -2294,7 +2285,7 @@ Now shall meet Him in the air:
 Hallelujah!
 See the day of God appear!
 
-##### VERSE 5
+##### VERSE 4
 
 Yea, Amen! let all adore Thee,
 High on Thine eternal throne;
@@ -2312,9 +2303,7 @@ Hallelujah! come, Lord, come!
 
 When the Spirit of God really working in the heart, he makes the man look to a pierced Christ. Wherever he goes, this is the prominent object in his eye Christ whom he has pierced. Satan would make a man look anywhere rather than to Christ. There is such a thing as false conversion. Satan sometimes stirs people up to care about their souls. He makes them look to ministers, or books, or meetings, or duties to feelings, enlargement in prayer; he will let them look to anything in the universe except to one object—"the cross of Christ." The only thing he hides is the Gospel, the glorious Gospel of Christ. When it is the Spirit of God, he will not let soul look to anything else but to Christ—a pierced Christ.
 
-What does an awakened soul see there? That he has pierced the Son of God by his sins. This gives him an awful sense of the infinite greatness of sin. A natural man thinks nothing of sin. An oath or a lie is as light as a feather on many of your consciences. You feel it no burden, even if there were a million of them lying upon your soul. You can sleep easily under all your sins. But if your eyes were opened to look at a pierced Christ, you would see that the load is infinite. Ah! see there—God did not spare Christ. Though he had no sin of his own—nothing but imputed sin—yet see what infinite wrath was poured upon him!—see what arrows pierced his holy soul! The nails pierced his spotless hands and feet; but all the arrows of God were drinking up his spirit. Will God spare you, then, if you die under your own sins, when these sins are your own act and deed?
-
-Think again: Christ was God. That pale sufferer is “The mighty God, The everlasting Father, The Prince of Peace;” yet see how he sinks under the load; see, in Gethsemane, how he lies trembling, sweating great drops of blood; see him on Calvary, how his bones are out of joint—how his head is bowed in dying agony. You are but a worm. Can you bear that wrath? “Can thine heart endure, or can thine hands be strong in the day that I shall deal with thee?” Oh! look to Christ, sinners—look to a pierced Christ, and mourn. Nothing will break your heart but a sight of Christ pierced by your sins.
+What does an awakened soul see there? That he has pierced the Son of God by his sins. This gives him an awful sense of the infinite greatness of sin. A natural man thinks nothing of sin. An oath or a lie is as light as a feather on many of your consciences. You feel it no burden, even if there were a million of them lying upon your soul. You can sleep easily under all your sins. But if your eyes were opened to look at a pierced Christ, you would see that the load is infinite. Ah! see there—God did not spare Christ. Though he had no sin of his own—nothing but imputed sin—yet see what infinite wrath was poured upon him!—see what arrows pierced his holy soul! The nails pierced his spotless hands and feet; but all the arrows of God were drinking up his spirit. Will God spare you, then, if you die under your own sins, when these sins are your own act and deed? Oh! look to Christ, sinners—look to a pierced Christ, and mourn. Nothing will break your heart but a sight of Christ pierced by your sins.
 
 The first look to Christ makes the sinner mourn; the second look to Christ makes the sinner rejoice. When the soul looks first to Christ, he sees half the truth—he sees the wrath of God against sin—that God is holy, and must avenge sin—that he can by no means clear the guilty—he sees that God’s wrath is infinite. When he looks to Christ again, he sees the other half of the truth—the love of God to the lost—that God has provided a surety free to all. It is this that fills the soul with joy. Oh, it is strange, that the same object should break the heart and heal it! A look to Christ wounds—a look to Christ heals. Many, I fear, have only a half look at Christ, and this causes only grief. 
 
