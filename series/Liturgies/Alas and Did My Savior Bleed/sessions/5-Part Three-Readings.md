@@ -1375,7 +1375,7 @@ You are my living God, my holy Christ, my merciful Lord, my great King, my good 
 
 << Anselm, _Meditations and Prayers_
 
-## - Twelfth Day of Lent
+## Twelfth Day of Lent
 
 ### SCRIPTURE READING
 
