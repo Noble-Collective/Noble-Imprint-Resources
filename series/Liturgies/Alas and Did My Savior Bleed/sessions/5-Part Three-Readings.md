@@ -3004,13 +3004,13 @@ The shadows of death are gathering round,
 
 ### CONFESSIONAL INSTRUCTION
 
-#### Our Only Succour and Refuge
+#### Our Only Succor and Refuge
 
 We believe, that Jesus Christ, the only Son of the eternal Father (as long before it was determined, before all beginnings), when the fulness of time was come, did take of that blessed and pure Virgin, both flesh, and all the nature of man; that He might declare to the world the secret and hid will of His Father (which will had been laid up from before all ages and generations); and that He might finish in His human body the mystery of our redemption, and might fasten our sins to the cross, and also that hand-writing which was made against us.
 
 We believe, that for our sakes He died, and was buried; descended into hell; the third day, by the power of His Godhead, returned to life, and rose again; and that the fortieth day after His resurrection, whilst His disciples beheld and looked upon Him, He ascended into heaven to fulfil all things, and did place in majesty and glory the self-same body, wherewith He was born, wherein He lived on earth, wherein He was jested at, wherein He had suffered most painful torments, and a cruel kind of death, wherein He rose again, and wherein He ascended to the right hand of the Father, above all rule, above all power, all force, all dominion, and above every name that is named, not only in this world, but also in the world to come: and that there He now sitteth, and shall sit till all things be fully perfected. 
 
-And therefore, that our only succour and refuge is to fly to the mercy of our Father by Jesus Christ, and assuredly to persuade our minds, that He is the obtainer of forgiveness for our sins; and that, by His blood, all our spots of sin be washed clean: that He hath pacified, and set at one, all things by the blood of His cross: that He, by the same one only sacrifice, which He once offered upon the cross, hath brought to effect, and fulfilled all things: and that for that cause He said, when He gave up the Ghost, “It is finished”; as though He would signify, that the price and ransom was now fully paid for the sin of mankind.
+And therefore, that our only succor and refuge is to fly to the mercy of our Father by Jesus Christ, and assuredly to persuade our minds, that He is the obtainer of forgiveness for our sins; and that, by His blood, all our spots of sin be washed clean: that He hath pacified, and set at one, all things by the blood of His cross: that He, by the same one only sacrifice, which He once offered upon the cross, hath brought to effect, and fulfilled all things: and that for that cause He said, when He gave up the Ghost, “It is finished”; as though He would signify, that the price and ransom was now fully paid for the sin of mankind.
 
 << John Jewel, Apology of the Church of England, Articles 2, 18, 19, and 21
 
