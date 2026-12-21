@@ -2292,7 +2292,7 @@ Son of man, and Son of God.
 
 #### VERSE 4
 
- Here we have a firm foundation;
+Here we have a firm foundation;
 Here's the refuge of the lost:
 Christ, the Rock of our salvation:
 His the name of which we boast.
