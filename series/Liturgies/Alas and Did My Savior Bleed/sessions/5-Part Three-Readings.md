@@ -2236,7 +2236,6 @@ How long?—Thou knowest!—Christ, from Thee!
 
 << John S. B. Monsell, “Secret Sin”
 
-
 ### CONFESSIONAL INSTRUCTION
 
 #### He Is a Cunning Workman
