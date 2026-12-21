@@ -3183,13 +3183,21 @@ For dogs surround me; a band of evil men encircles me; they have pierced my hand
 
 ##### VERSE 1
 
+Ask ye what great thing I know
+That delights and stirs me so?
+What the high reward I win?
+Whose the name I glory in?
+Jesus Christ, the Crucified.
+
+##### VERSE 2
+
 What is faith’s foundation strong?
 What awakes my lips to song?
 He who bore my sinful load,
 Purchased for me peace with God,
 Jesus Christ, the Crucified.
 
-##### VERSE 2
+##### VERSE 3
 
 Who defeats my fiercest foes?
 Who consoles my saddest woes?
@@ -3197,7 +3205,7 @@ Who revives my fainting heart,
 Healing all its hidden smart?
 Jesus Christ, the Crucified.
 
-##### VERSE 3
+##### VERSE 4
 
 Who is life in life to me?
 Who the death of death will be?
@@ -3205,7 +3213,7 @@ Who will place me on His right
 With the countless hosts of light?
 Jesus Christ, the Crucified.
 
-##### VERSE 4
+##### VERSE 5
 
 This is that great thing I know;
 This delights and stirs me so;
