@@ -2961,7 +2961,7 @@ Learn of Jesus Christ to die.
 
 We are in the place of repentance: now is the time to call for mercy, while we are in this world. We all are sinners, even the best of us all; therefore it is good to hear the remedy of sin. Christ suffered for you and me, in such a degree as is due to all the sins of the whole world. It was as if you would imagine, that one man had committed all the sins since Adam: you may be sure he should be punished with the same horror of death, in such a sort as all men in the world should have suffered. He suffered for our sins, and not for any sins he himself committed; for we all should have suffered, every man according to his own deserts. This he did of his goodness, partly to purge and cleanse our sins, partly because he would taste and feel our miseries, and partly he suffered to give us an example to behave ourselves as he did. He did not suffer, to discharge us wholly from death, not to taste of it. Nay, nay, you must not take it so. We shall feel it ourselves. Yet our Saviour Christ did suffer, to signify to us, that death may be overcome. We shall indeed overcome it, if we repent, and acknowledge that our Saviour Jesus Christ pacified with his pangs and pains the wrath of the Father.
 
-It is whole Christ. What with his nativity, what with his circumcision, what with his incarnation and the whole process of his life; what with his preaching, what with his ascending, descending, what with his death, it is all Christ that works our salvation. He sits on the right hand of the Father, and all for us. All this is the work of our salvation. How inestimably are we bound to him! What thanks ought we to give him for it! We must have this continually in remembrance: “For your sake we are dying continually.” The life of a Christian man is nothing but a readiness to die, and a remembrance of death. Christian people should have his suffering for them in remembrance. Let your gardens admonish you, your pleasant gardens, what Christ suffered for you in the garden; and what benefit you have by his suffering. Mix your pleasures with the remembrance of his bitter passion. The whole passion is satisfaction for our sins; and not the bare death, considering it so nakedly by itself.
+It is whole Christ. What with his nativity, what with his circumcision, what with his incarnation and the whole process of his life; what with his preaching, what with his ascending, descending, what with his death, it is all Christ that works our salvation. He sits on the right hand of the Father, and all for us. All this is the work of our salvation. How inestimably are we bound to him! What thanks ought we to give him for it! We must have this continually in remembrance: “For your sake we are dying continually.” The life of a Christian man is nothing but a readiness to die, and a remembrance of death. Let your gardens admonish you, your pleasant gardens, what Christ suffered for you in the garden; and what benefit you have by his suffering. Mix your pleasures with the remembrance of his bitter passion. The whole passion is satisfaction for our sins; and not the bare death, considering it so nakedly by itself.
 
 << Hugh Latimer, “The Seventh Sermon Preached before King Edward”
 
@@ -2969,32 +2969,36 @@ It is whole Christ. What with his nativity, what with his circumcision, what wit
 
 #### With His Sorrow Crowned
 
+<Poem>
+
 Behold your King! Though the moonlight steals
-  Through the silvery shade of the olive-tree,
+    Through the silvery shade of the olive-tree,
 No star-gemmed sceptre or crown it reveals
-  In the solemn shades of Gethsemane;
-    Only a form of prostrate grief,
-    Fallen, crushed, like a broken leaf.
-  Oh, think of this sorrow, that we may know
-  The depth of love in the depth of woe!
+    In the solemn shades of Gethsemane;
+        Only a form of prostrate grief,
+        Fallen, crushed, like a broken leaf.
+    Oh, think of this sorrow, that we may know
+    The depth of love in the depth of woe!
 
 Behold your King! Is it nothing to you,
-  That the crimson tokens of agony
+    That the crimson tokens of agony
 From the kingly brow must fall like dew,
-  Through the shuddering shades of Gethsemane?
-    Jesus Himself, the Prince of life,
-    Bows in mysterious mortal strife.
-  Oh, think of this sorrow, that we may know
-  The unknown love in the unknown woe!
+    Through the shuddering shades of Gethsemane?
+        Jesus Himself, the Prince of life,
+        Bows in mysterious mortal strife.
+    Oh, think of this sorrow, that we may know
+    The unknown love in the unknown woe!
 
 Behold your King, with His sorrow crowned!
-  Alone, alone in the valley is He!
+    Alone, alone in the valley is He!
 The shadows of death are gathering round,
-  And the Cross must follow Gethsemane.
-    Darker and darker the gloom must fall.
-    Filled is the cup,—He must drink it all!
-  Oh, think of His sorrow, that we may know
-  His wondrous love in His wondrous woe!
+    And the Cross must follow Gethsemane.
+        Darker and darker the gloom must fall.
+        Filled is the cup,—He must drink it all!
+    Oh, think of His sorrow, that we may know
+    His wondrous love in His wondrous woe!
+
+</Poem>
 
 << Frances Ridley Havergal, “Behold Your King!”
 
