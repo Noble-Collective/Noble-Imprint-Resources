@@ -1144,13 +1144,6 @@ And homes are bare and cold,
 And lambs for whom the Shepherd bled
 Are straying from the fold.
 
-##### VERSE 4
-
-To comfort and to bless,
-To find a balm for woe,
-To tend the lone and fatherless,
-Is angels’ work below.
-
 ##### VERSE 5
 
 The captive to release,
