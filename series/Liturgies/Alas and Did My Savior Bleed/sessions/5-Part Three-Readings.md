@@ -1334,8 +1334,6 @@ Stept from the throne of highest dignity;
 Became poor man, did in a manger lie;
 Though rich, he did, for us, become thus poor,
 That he might make us rich for evermore.
-Nor was this but the least of what he did;
-But the outside of what he suffered.
 God made his blessed Son under the law;
 Under the curse, which, like the lion’s paw,
 Did rend and tear his soul, for mankind’s sin,
