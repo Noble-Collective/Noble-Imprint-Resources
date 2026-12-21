@@ -498,11 +498,6 @@ Through the world’s raging sea He bids us come,
     Till, spent and wearied with the ocean’s wrath,
 He calls His storm-tossed saints to Heaven and home.
 
-No sun from ocean rising drives away
-    Their darkness, with his flaming shafts far-hurled,
-    But from the cross of Christ o’er that wan world
-There streams the radiance of a new-born day.
-
 </Poem>
 
 << Prudentius, Cathemerinon V, translated by R. Martin Pope
