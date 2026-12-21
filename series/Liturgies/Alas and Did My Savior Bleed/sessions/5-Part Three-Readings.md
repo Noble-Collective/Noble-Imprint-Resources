@@ -2953,15 +2953,6 @@ God’s own sacrifice complete:
 “It is finished!”—hear Him cry;
 Learn of Jesus Christ to die.
 
-##### VERSE 4
-
-Early hasten to the tomb,
-Where they laid His breathless clay;
-All is solitude and gloom,
-Who hath taken Him away?
-Christ is risen; He meets our eyes;
-Savior, teach us so to rise.
-
 << James Montgomery, “Go to Dark Gethsemane”
 
 ### HISTORIC WITNESS
