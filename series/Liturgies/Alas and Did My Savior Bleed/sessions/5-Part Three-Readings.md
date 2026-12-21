@@ -3356,19 +3356,6 @@ O gentle Lamb, what shall it be
 That I in turn may offer Thee,
 My grateful spirit showing?
 
-##### VERSE 5
-
-As long as I my breath retain,
-Thy tender love beholding,
-I faithful shall to Thee remain
-And rest in Thine enfolding.
-Thy love within my heart shall shine,
-And I shall prize that light divine
-Till death mine eyelids closeth;
-Thou shalt my very being own,
-And I shall live to Thee alone;
-My all in Thee reposeth.
-
 ##### VERSE 6
 
 When I at last Thy kingdom see,
@@ -3401,15 +3388,15 @@ On the Cross the Son of God enters into the fullest union with man — enters in
 
 #### In Thee, O Lord, I Put My Trust
 
-1 In thee, O Lord, I put my trust,
-sham’d let me never be;
+In thee, O Lord, I put my trust,
+Sham’d let me never be;
 According to thy righteousness
-do thou deliver me.
+Do thou deliver me.
 
-2 Bow down thine ear to me, with speed
-send me deliverance:
+Bow down thine ear to me, with speed
+Send me deliverance:
 To save me, my strong rock be thou,
-and my house of defence.
+And my house of defense.
 
 3 Because thou art my rock, and thee
 I for my fortress take;
@@ -3481,10 +3468,6 @@ upon thy servant make:
 Unto me give salvation,
 for thy great mercies’ sake.
 
-17 Let me not be asham’d, O Lord,
-for on thee call’d I have:
-Let wicked men be sham’d, let them
-be silent in the grave.
 
 18 To silence put the lying lips,
 that grievous things do say,
@@ -3496,30 +3479,10 @@ that fear thee keep’st in store,
 And wrought’st for them that trust in thee
 the sons of men before!
 
-20 In secret of thy presence thou
-shalt hide them from man’s pride:
-From strife of tongues thou closely shalt,
-as in a tent, them hide.
-
 21 All praise and thanks be to the Lord;
 for he hath magnify’d
 His wondrous love to me within
 a city fortify’d.
-
-22 For from thine eyes cut off I am,
-I in my haste had said;
-My voice yet heard’st thou, when to thee
-with cries my moan I made.
-
-23 O love the Lord, all ye his saints;
-because the Lord doth guard
-The faithful, and he plenteously
-proud doers doth reward.
-
-24 Be of good courage, and he strength
-unto your heart shall send,
-All ye whose hope and confidence
-doth on the Lord depend.
 
 << The Scottish Psalter (1650), Psalm 31
 
