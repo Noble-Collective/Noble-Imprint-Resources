@@ -545,6 +545,8 @@ The son of man, the Son of God,
 And lo, we lay us at Thy feet,
 Our sentence from Thy mouth to meet.
 
+##### VERSE 2
+
 Partaker of my flesh below,
 To Thee, O Jesus, I apply;
 Thou wilt Thy poor relations know.
@@ -552,12 +554,16 @@ Thou never canst Thyself deny,
 Exclude me from Thy guardian care.
 Or slight a sinful beggar’s prayer.
 
+##### VERSE 3
+
 Thee, Savior, at my greatest need
 I trust my faithful friend to prove:
 Now o’er Thy meanest servant spread
 The skirt of Thy redeeming love,
 Under Thy wings of mercy take,
 And save me for Thy nature’s sake.
+
+##### VERSE 4
 
 Hast Thou not undertook my cause,
 Lord over all, to worms allied?
@@ -658,7 +664,7 @@ This counsel, proceeding from his eternal love toward the elect, (the gates of h
 
 #### My Soul Hangs Simply on the Boundlessness of Your Love
 
-Receive my Jesus confession, O my only Hope of Salvation, Jesus Christ, my Lord and God. I am lost, and altogether in thought, word, and deed, and in all evils, I am overwhelmed. You Who justify the ungodly and quicken the dead, Lord my God, justify me and revive me. Save me, O Lord, King of eternal glory, Who can save. Grant me to will and to do, and to accomplish, what is pleasing to You, and profitable to myself; give me aid in distress, consolation in persecution, and strength in all temptation, grant me pardon for past evils, amendment of present evils, and be pleased to send me protection against evils to come. Thine it is to give the sinner a stricken heart and a fountain of tears. It is mine, if You will grant it, to weep for my sins; it is Yours to efface them speedily, as a cloud. I beseech You, O Lord, to forget my sins, and to remember Your mercies. O Christ, spare me, pity me, not according to my deserts, but according to Your mercy. Do not despise me a sinner. Do not cast me away, but receive me according to Your word, that I may live, and not be disappointed of my hope. Give me a fountain of tears, O Fountain of life. My hope of salvation is in no works of mine; but my soul hangs simply on the boundlessness of Your love, and confides in the multitude of Your mercies. Amen!
+Receive my confession, O my only Hope of Salvation, Jesus Christ, my Lord and God. I am lost, and altogether in thought, word, and deed, and in all evils, I am overwhelmed. You Who justify the ungodly and quicken the dead, Lord my God, justify me and revive me. Save me, O Lord, King of eternal glory, Who can save. Grant me to will and to do, and to accomplish, what is pleasing to You, and profitable to myself; give me aid in distress, consolation in persecution, and strength in all temptation, grant me pardon for past evils, amendment of present evils, and be pleased to send me protection against evils to come. Thine it is to give the sinner a stricken heart and a fountain of tears. It is mine, if You will grant it, to weep for my sins; it is Yours to efface them speedily, as a cloud. I beseech You, O Lord, to forget my sins, and to remember Your mercies. O Christ, spare me, pity me, not according to my deserts, but according to Your mercy. Do not despise me a sinner. Do not cast me away, but receive me according to Your word, that I may live, and not be disappointed of my hope. Give me a fountain of tears, O Fountain of life. My hope of salvation is in no works of mine; but my soul hangs simply on the boundlessness of Your love, and confides in the multitude of Your mercies. Amen!
 
 << William Bright, _Ancient Collects_
 
