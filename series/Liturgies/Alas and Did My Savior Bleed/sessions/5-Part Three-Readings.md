@@ -1871,7 +1871,7 @@ Meanwhile I come to the cross with all my sins, negligences, and ignorances, and
 
 << William Wilberforce, Journal (1807)
 
-## - Sixteenth Day of Lent
+## Sixteenth Day of Lent
 
 ### SCRIPTURE READING
 
