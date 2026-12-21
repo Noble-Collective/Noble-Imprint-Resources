@@ -932,21 +932,6 @@ Will you deem Him little on this account, that He humbled Himself for your sake?
 
 #### O Blessed Lamb That Took’st My Sinne
 
-O my chief good!
-  My dear, dear God!
-  When thy blest bloud
-Did Issue forth forc’d by the Rod,
-  What pain didst thou
-  Feel in each blow!
-  How didst thou weep,
-  And thy self steep
-In thy own precious, saving teares!
-  What cruell smart
-  Did teare thy heart!
-  How didst thou grone it
-  In the spirit,
-O thou, whom my soul Loves, and feares!
-
 Most blessed Vine!
   Whose juice so good
   I feel as Wine,
