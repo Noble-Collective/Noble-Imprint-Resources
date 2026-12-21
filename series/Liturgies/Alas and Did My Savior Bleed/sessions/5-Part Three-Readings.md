@@ -2240,7 +2240,7 @@ Mortify our pride, and clothe us with humility, mortify our passion, and put upo
 
 << Matthew Henry, _A Method for Prayer_
 
-## - Nineteenth Day of Lent
+## Nineteenth Day of Lent
 
 ### SCRIPTURE READING
 
