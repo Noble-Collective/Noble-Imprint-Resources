@@ -2305,24 +2305,13 @@ When the Spirit of God really working in the heart, he makes the man look to a p
 
 What does an awakened soul see there? That he has pierced the Son of God by his sins. This gives him an awful sense of the infinite greatness of sin. A natural man thinks nothing of sin. An oath or a lie is as light as a feather on many of your consciences. You feel it no burden, even if there were a million of them lying upon your soul. You can sleep easily under all your sins. But if your eyes were opened to look at a pierced Christ, you would see that the load is infinite. Ah! see there—God did not spare Christ. Though he had no sin of his own—nothing but imputed sin—yet see what infinite wrath was poured upon him!—see what arrows pierced his holy soul! The nails pierced his spotless hands and feet; but all the arrows of God were drinking up his spirit. Will God spare you, then, if you die under your own sins, when these sins are your own act and deed? Oh! look to Christ, sinners—look to a pierced Christ, and mourn. Nothing will break your heart but a sight of Christ pierced by your sins.
 
-The first look to Christ makes the sinner mourn; the second look to Christ makes the sinner rejoice. When the soul looks first to Christ, he sees half the truth—he sees the wrath of God against sin—that God is holy, and must avenge sin—that he can by no means clear the guilty—he sees that God’s wrath is infinite. When he looks to Christ again, he sees the other half of the truth—the love of God to the lost—that God has provided a surety free to all. It is this that fills the soul with joy. Oh, it is strange, that the same object should break the heart and heal it! A look to Christ wounds—a look to Christ heals. Many, I fear, have only a half look at Christ, and this causes only grief. 
-
-When the Spirit is teaching, he gives a full look at Christ—a look to him alone for righteousness. What does the sinner see? The wounds of Christ—a fountain for sin and for uncleanness. Oh, trembling sinners, come and get this look at Christ! come and see a fountain for sin and for uncleanness, opened on Calvary eighteen hundred years ago. Are you all sin and uncleanness—nothing but sin—a lump of sin? in your life, in your heart, are you one bundle of lusts? Here is a fountain opened for you; look to a pierced Christ, and weep; look to a pierced Christ, and be glad.
+The first look to Christ makes the sinner mourn; the second look to Christ makes the sinner rejoice. When the soul looks first to Christ, he sees half the truth—he sees the wrath of God against sin—that God is holy, and must avenge sin—that he can by no means clear the guilty—he sees that God’s wrath is infinite. When he looks to Christ again, he sees the other half of the truth—the love of God to the lost—that God has provided a surety free to all. It is this that fills the soul with joy. Oh, it is strange, that the same object should break the heart and heal it! A look to Christ wounds—a look to Christ heals. Many, I fear, have only a half look at Christ, and this causes only grief. Here is a fountain opened for you; look to a pierced Christ, and weep; look to a pierced Christ, and be glad.
 
 << Robert Murray M’Cheyne, “Look to a Pierced Christ”
 
 ### POETICAL VERSE
 
 #### O Savior, as Thou Hang’st Upon the Tree
-
-Let man’s soul be a sphere, and then in this
-The intelligence that moves, devotion is;
-And as the other spheres, by being grown
-Subject to foreign motion, lose their own,
-And being by others hurried every day,
-Scarce in a year their natural form obey,
-Pleasure or business so our souls admit
-For their first mover, and are whirled by it.
 
 Hence is’t that I am carried towards the West
 This day, when my soul’s form bends towards the East,
