@@ -586,32 +586,6 @@ This may encourage us to lay ourselves by faith at the feet of Christ, that he i
 
 #### From Moab, Ruth’s Unbroken Line, Sprang Israel’s Lord
 
-E’en in that instant, master of her charms,
-Did Boaz clasp her in his longing arms.
-Now peal’d the shouts of gratulation loud,
-Now rent the air the plaudits of the crowd.
-How the soul melts before the thrilling roar,
-Which countless tongues in one vast chorus pour:
-Each heart o’erflows, and finds in tears relief,
-And gladness wears the seeming sign of grief.
-
-Silence once more restor’d, Boaz, the bless’d,
-In tones exulting thus the court address’d:
-“Ye men of Israel, elders, grave and wise,
-On this, my future wife, now turn your eyes;
-Be witness, men of Judah, I have done
-All the law asks, the lands have duly won;
-All is fulfill’d, your ancient usage shown,
-The gold is paid, the ’custom’d shoe is thrown.
-Shout, men of Judah, in that shout declare
-That Elimelech’s lands redeemed are;
-Shout, men of Judah, let that shout decide
-That beauteous Ruth is Boaz’ destin’d bride;
-Come to the Temple, marriage rites prepare,
-And ye, the elders, in my triumph share;
-All shall rejoice, nor e’en the meanest poor
-Shall pass unfeasted from my open door.”
-
 The leading Elder then arose, and said,
 “May God’s best blessings on these rites be shed;
 May, from this union, Mahlon’s stock descend,
@@ -654,9 +628,7 @@ Incarnate God, Jehovah, Christ, and Lord.
 
 #### Laid Down His Life, as the Bridegroom for His Bride
 
-For this was the most free counsel, gracious will, and intention of God the Father, that the lively and saving efficacy of the most precious death of his Son should manifest itself in all the elect, for the bestowing upon them only of justifying faith, and bringing them infallibly by it unto eternal life. That is, God willed, that Christ by the blood of his cross (whereby he was to establish a new covenant) should effectually redeem out of every people, tribe, nation, and language, all them, and them only, who from eternity were elected unto salvation, and given to him of the Father, that he should bestow faith on them (which, as also the other saving gifts of the Holy Spirit, he purchased for them by his death), that by his blood he should cleanse them from all sins both original and actual, as well committed after as before they believed, and finally should present them before him in glory without all spot or blemish.
-
-This counsel, proceeding from his eternal love toward the elect, (the gates of hell bootlessly resisting it,) has from the beginning of the world to this present time been mightily fulfilled, and hereafter also shall be fulfilled; so that the elect in their times must be gathered into one, and there must always be some Church of believers founded in the blood of Christ, which should constantly love, steadfastly worship, and here and for ever and ever praise him her Savior, who laid down his life upon the cross for her, as the bridegroom for his bride.
+The counsel of God, proceeding from his eternal love toward the elect, (the gates of hell bootlessly resisting it,) has from the beginning of the world to this present time been mightily fulfilled, and hereafter also shall be fulfilled; so that the elect in their times must be gathered into one, and there must always be some Church of believers founded in the blood of Christ, which should constantly love, steadfastly worship, and here and for ever and ever praise him her Savior, who laid down his life upon the cross for her, as the bridegroom for his bride.
 
 << Canons of Dort, Articles 8–9
 
