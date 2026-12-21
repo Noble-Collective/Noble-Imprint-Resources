@@ -1743,7 +1743,7 @@ The true Mediator, that Mediator between God and man, the Man Christ Jesus, appe
 
 << Augustine, _Confessions_
 
-## - Fifteenth Day of Lent
+## Fifteenth Day of Lent
 
 ### SCRIPTURE READING
 
