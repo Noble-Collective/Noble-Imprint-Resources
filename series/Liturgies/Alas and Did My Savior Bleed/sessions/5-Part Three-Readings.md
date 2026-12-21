@@ -466,110 +466,114 @@ By it we believers are separated and distinguished from unbelievers. This is the
 
 #### ddddd
 
+<Poem>
+
 See! with their forsworn king the savage foe
-Draws nigh: the threatening squadrons nearer ride;
-But ever onward urged the intrepid guide
+    Draws nigh: the threatening squadrons nearer ride;
+    But ever onward urged the intrepid guide
 And through the waves bade Israel fearless go.
 
 Before that steadfast march the billows fall,
-Then raise on either hand their crystal mass,
-While through the sundered deep Thy people pass
+    Then raise on either hand their crystal mass,
+    While through the sundered deep Thy people pass
 And ocean guards them with a liquid wall.
 
 But, mad with baffled rage, the dusky horde
-Of Egypt, by their impious despot led,
-Athirst the hated Hebrews’ blood to shed
+    Of Egypt, by their impious despot led,
+    Athirst the hated Hebrews’ blood to shed
 Pursued, all reckless of the o’er-arching flood.
 
 Swift as the wind the royal squadrons ride,
-But swifter yet the crystal barriers break,
-The waves exultantly their bounds forsake
+    But swifter yet the crystal barriers break,
+    The waves exultantly their bounds forsake
 And roll together in a roaring tide.
 
 ’Mid steeds and chariots and drifting mail
-The drownèd lords of Egypt found a grave
-With all their swart retainers ’neath the wave;
+    The drownèd lords of Egypt found a grave
+    With all their swart retainers ’neath the wave;
 And in their haughty courts the mourners wail.
 
 What tongue, O Christ, Thy glories can unfold?
-Thine was the arm, outstretched in wrath, that made
-The stricken land of Pharaoh, sore afraid,
+    Thine was the arm, outstretched in wrath, that made
+    The stricken land of Pharaoh, sore afraid,
 Bow down before Thy minister of old.
 
 Thy pathless deep did at the voice restrain
-Its surging billows, till with Thee for guide
-Thy host passed scatheless, and the refluent tide
+    Its surging billows, till with Thee for guide
+    Thy host passed scatheless, and the refluent tide
 Swept down the wicked to the engulfing main.
 
 At Thy command the desert, parched and dry,
-Breaks into laughing rills, and water clear
-Wells from the smitten rock Thy flock to cheer
+    Breaks into laughing rills, and water clear
+    Wells from the smitten rock Thy flock to cheer
 And quench their thirst beneath that brazen sky.
 
 Then Marah’s bitterness grew passing sweet,
-Touched by the mystic tree; so by the grace
-Of Thine own Tree, O Christ, our sinful race
+    Touched by the mystic tree; so by the grace
+    Of Thine own Tree, O Christ, our sinful race
 Regains its lost hopes at Thy piercèd feet.
 
 Faster than icy hail the manna falls,
-Like snow down drifting from a wintry sky;
-The feast is set: they heap the tables high
+    Like snow down drifting from a wintry sky;
+    The feast is set: they heap the tables high
 With that rich food from Thy celestial halls.
 
 Fresh blow the breezes from the distant shore
-And bear a fluttering cloud that hides the light,
-Till the frail pinions, faltering in their flight,
+    And bear a fluttering cloud that hides the light,
+    Till the frail pinions, faltering in their flight,
 Sink in the wilderness to rise no more.
 
 How great the love of God’s own Son, that shed
-Such wondrous bounty on His chosen race!
-And still to us He proffers in His grace
+    Such wondrous bounty on His chosen race!
+    And still to us He proffers in His grace
 The mystic Feast, wherewith our souls are fed.
 
 Through the world’s raging sea He bids us come,
-And ’twixt the sundered billows guides our path,
-Till, spent and wearied with the ocean’s wrath,
+    And ’twixt the sundered billows guides our path,
+    Till, spent and wearied with the ocean’s wrath,
 He calls His storm-tossed saints to Heaven and home.
 
 There in His paradise red roses blow,
-With golden daffodils and lilies pale
-And gentle violets, and down the vale
+    With golden daffodils and lilies pale
+    And gentle violets, and down the vale
 The murmuring rivulets for ever flow.
 
 Sweet balsams, welling from the slender tree,
-And precious spices fill the fragrant air,
-And, hiding by the stream, that blossom rare
+    And precious spices fill the fragrant air,
+    And, hiding by the stream, that blossom rare
 Whose leaves the river hurries to the sea.
 
 There the blest souls with one accord unite
-To hymn in dulcet song their Savior’s praise,
-And as the chanting choir their voices raise
+    To hymn in dulcet song their Savior’s praise,
+    And as the chanting choir their voices raise
 They tread with shining feet the lilies bright.
 
 Yea, e’en the spirits of the lost, that dwell
-Where the black stream of sullen Acheron flows,
-Rest on that holy night when Christ arose,
+    Where the black stream of sullen Acheron flows,
+    Rest on that holy night when Christ arose,
 And for a while ’tis holiday in Hell.
 
 No sun from ocean rising drives away
-Their darkness, with his flaming shafts far-hurled,
-But from the cross of Christ o’er that wan world
+    Their darkness, with his flaming shafts far-hurled,
+    But from the cross of Christ o’er that wan world
 There streams the radiance of a new-born day.
 
 The sulfurous floods with lessened fury glow,
-The aching limbs find respite from their pain,
-While, in glad freedom from the galling chain,
+    The aching limbs find respite from their pain,
+    While, in glad freedom from the galling chain,
 The tortured ghosts a short-lived solace know.
 
 In holy gladness let this night be sped,
-As here we gather, Lord, to watch and pray;
-To Thee with one consent our vows we pay
+    As here we gather, Lord, to watch and pray;
+    To Thee with one consent our vows we pay
 And on Thy altar set the sacred Bread.
 
 From pendent chains the lamps of crystal blaze;
-By fragrant oil sustained the clear flame glows
-With strength undimmed, and through the darkness throws
+    By fragrant oil sustained the clear flame glows
+    With strength undimmed, and through the darkness throws
 High o’er the fretted roof a golden haze,
+
+</Poem>
 
 << Prudentius, Cathemerinon V, translated by R. Martin Pope
 
