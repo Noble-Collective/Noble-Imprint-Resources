@@ -1999,7 +1999,7 @@ Eternal God, Thou dost teach me, and ask of me a hearty reliance on Thee in all 
 
 << Martin Luther, “A Simple Way to Pray”
 
-## - Seventeenth Day of Lent
+## Seventeenth Day of Lent
 
 ### SCRIPTURE READING
 
