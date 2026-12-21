@@ -3430,13 +3430,13 @@ In this sacrifice, there are to be seen, justice in the wrath of God against sin
 
 ### REFLECTIVE PRAYER
 
-#### We Know Not When Its Last Breathings Shall Be
+#### We Touch the Dying Lamb
 
 Almighty God, we know thee through Jesus Christ our Lord, our Priest and Saviour. He is the Mediator between God and Man, he is the propitiation for our sins, his blood cleanses from all guilt, he is our joy and our strength, and there is none beside him, our whole salvation, a redemption complete and infinite. We assemble to-day around his Cross, we touch the dying Lamb, we look first at our sin and then at his grace; where sin abounds grace does much more abound, so that the blood of Jesus Christ Your Son is our answer to Your fierce law. We have no other reply, our hearts are silent when thy law accuses, but in Christ Jesus and his cross, and in all the wondrous work he did, we find our answer to the accusations of Your righteousness and all the challenges of thy law. We pray in his name; our intercessions are mighty because they are offered at his cross; they are weak and worthless in themselves, but because of what Jesus is and what Jesus did, all our weakness is turned into strength, and our trembling prayer becomes a prevalent intercession. Deliver us from the torment of fear, save us from the hell of despondency, create in us that happiness, that overflowing joyousness which comes of complete trust in God. Amen.
 
 << Joseph Parker, _These Sayings of Mine_
 
-## - Twenty-Eighth Day of Lent
+## Twenty-Eighth Day of Lent
 
 ### SCRIPTURE READING
 
