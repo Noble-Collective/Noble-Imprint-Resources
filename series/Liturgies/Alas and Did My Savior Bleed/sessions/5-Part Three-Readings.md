@@ -991,12 +991,11 @@ The Christian church in general, and every individual believer, are exhorted to 
 
 << George Smeaton, _The Doctrine of the Atonement_
 
-
 ### REFLECTIVE PRAYER
 
 #### His Mediatorial Sacrifice Is Finished 
 
-O God Of Life, You have filled our hearts with joy unspeakable and full of glory! We thank You, we praise You, we bless You, we magnify You, because You have put the topstone upon the work of redemption, by raising up our Saviour Jesus Christ from the grave. You have declared Him to be the Son of God with power, by the resurrection from the dead. We have been this morning to the empty grave; we have heard the angels say that He is risen; we have beheld the place where He lay. We have met Him in the garden, and heard His message to us and to all His Church. All hail! We thank You that His mediatorial sacrifice is finished, that He lives no more to die, that He has abolished death, and brought life and immortality to light by the Gospel. We thank You that He is the Resurrection and the Life, and that those who believe in Him shall never die. Help us to live as those who have been raised with Christ, and who are seated with Him. Forbid that the grave of self-indulgence or sin should hold us. May our old man be left behind where Jesus left His grave-clothes, and may we put on the new man, in all the beauty of new and heavenly life, so that all may see in us daily evidence of the resurrection of our Lord.
+O God Of Life, You have filled our hearts with joy unspeakable and full of glory! We thank You, we praise You, we bless You, we magnify You, because You have put the topstone upon the work of redemption, by raising up our Saviour Jesus Christ from the grave. You have declared Him to be the Son of God with power, by the resurrection from the dead. We have been this morning to the empty grave; we have heard the angels say that He is risen; we have beheld the place where He lay. We have met Him in the garden, and heard His message to us and to all His Church. All hail! We thank You that His mediatorial sacrifice is finished, that He lives no more to die, that He has abolished death, and brought life and immortality to light by the Gospel. We thank You that He is the Resurrection and the Life, and that those who believe in Him shall never die. Help us to live as those who have been raised with Christ, and who are seated with Him. Forbid that the grave of self-indulgence or sin should hold us. May our old man be left behind where Jesus left His grave-clothes, and may we put on the new man, in all the beauty of new and heavenly life, so that all may see in us daily evidence of the resurrection of our Lord. Amen.
 
 << F. B. Meyer, _Prayers for Heart and Home_
 
