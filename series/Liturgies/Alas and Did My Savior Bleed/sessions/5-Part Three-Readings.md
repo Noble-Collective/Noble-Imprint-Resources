@@ -566,15 +566,6 @@ Demand Thy dearly-ransom’d bride
 And let my soul, betroth’d to Thee,
 Thine wholly, Thine for ever be!
 
-O Jesus, full of richest grace,
-In pity to our fallen race,
-Thou didst at infinite expense
-Redeem our lost inheritance,
-Thine own inheritance forego,
-A poor afflicted man below,
-For us procure with all Thy blood
-The God of heaven, and heaven of God.
-
 << Charles Wesley, “Jesus, We Claim Thee for Our Own”
 
 ### HISTORIC WITNESS
