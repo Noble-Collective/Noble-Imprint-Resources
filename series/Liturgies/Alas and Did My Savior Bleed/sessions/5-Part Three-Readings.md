@@ -1332,8 +1332,6 @@ To his eternal fame in sacred story,
 We find that he did lay aside his glory,
 Stept from the throne of highest dignity;
 Became poor man, did in a manger lie;
-Yea was beholden upon his, for bread;
-Had of his own not where to lay his head:
 Though rich, he did, for us, become thus poor,
 That he might make us rich for evermore.
 Nor was this but the least of what he did;
