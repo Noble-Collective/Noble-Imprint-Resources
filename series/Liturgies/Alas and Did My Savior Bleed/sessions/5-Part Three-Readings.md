@@ -2629,26 +2629,9 @@ It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, His
 
 To know Christ, and God in Christ as love, is true light and life; he that has this, has enough. O the excellency of the knowledge of Christ! O Lord, teach me to know Thee as the Bridegroom of my soul, that the law may not rush into my conscience, now Thy bridechamber, and condemn me any more. I am devoted to none but Thee. Grant therefore that my whole heart and life, all my words and actions, may be governed only by a living faith on Thee, that Thou hast loved and given Thyself for me.
 
-<Poem>
+Come, dearest Lord, descend and dwell, by faith and love in every breast: then shall we know, and taste, and feel the joys that cannot be expressed. Come, fill our hearts with inward strength; make our enlarged souls possess, and learn the height, and breadth, and length, of Thy unmeasurable grace. Now to the God whose power can do more than our thoughts and wishes know, be everlasting honours done by all the church, through Christ His Son.
 
-Come, dearest Lord, descend and dwell,
-    By faith and love in every breast:
-Then shall we know, and taste, and feel
-    The joys that cannot be expressed.
-
-Come, fill our hearts with inward strength;
-    Make our enlarged souls possess,
-And learn the height, and breadth, and length,
-    Of Thy unmeasurable grace.
-
-Now to the God whose power can do
-    More than our thoughts and wishes know,
-Be everlasting honours done
-    By all the church, through Christ His Son.
-
-</Poem>
-
-<< Carl Heinrich von Bogatzky, _A Golden Treasury for the Children of God_, with Isaac Watts
+<< Carl Heinrich von Bogatzky, _A Golden Treasury
 
 ## - Twenty-Second Day of Lent
 
