@@ -464,7 +464,7 @@ By it we believers are separated and distinguished from unbelievers. This is the
 
 ### POETICAL VERSE
 
-#### ddddd
+#### Through the Waves Bade Israel Fearless Go
 
 <Poem>
 
