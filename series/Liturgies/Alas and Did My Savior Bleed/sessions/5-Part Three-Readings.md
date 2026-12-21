@@ -1727,7 +1727,6 @@ Hail Cross of Christ, my God and King!
 
 << A. Cleveland Coxe, “The Atonement”
 
-
 ### CONFESSIONAL INSTRUCTION
 
 #### Atonement Is Christianity in Epitome
