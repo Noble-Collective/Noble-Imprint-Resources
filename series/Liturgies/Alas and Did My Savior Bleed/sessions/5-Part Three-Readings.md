@@ -2183,13 +2183,6 @@ Had seen His deeds, and heard His word,
 Rises, and goes his fearful way
 Out into darkness to betray.
 
-All acts of love, all means of grace,
-  His stubborn soul refuseth,
-Self occupies the Savior’s place,
-  And His best gifts abuseth;
-The wretch, thro’ wretched love of pelf,
-Betrays his Lord, betrays himself.
-
 Long had he harbour’d secret sin,
   And long with truth had trifled;
 Now Satan safely enters in,
@@ -2203,13 +2196,6 @@ Had, day by day, and one by one,
   Been surely drawn around him:
 He would not burst them when he could,
 He could not burst them when he would.
-
-Think not he deem’d Christ’s death would be
-  The end of his pursuing,
-Far rather hoped he thus to see
-  His enemies’ undoing;
-He have his silver, they their fall,
-His Lord triumphant over all!
 
 Alas! how little they can know
   The end of the beginning,
