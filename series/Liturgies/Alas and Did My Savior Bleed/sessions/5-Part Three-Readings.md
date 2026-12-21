@@ -1089,7 +1089,7 @@ That Thou hast given us souls and wills and breath;
 
 #### Christ Himself Was Priest, Sacrifice, and Altar
 
-The Office of Christ, is that which he undertook that he might obtain salvation for men. Those that deny that the proper end propounded by God and Christ in this ministry was the salvation of men, they deprive God and Christ of their honor, and men of their comfort
+The Office of Christ, is that which he undertook that he might obtain salvation for men. Those that deny that the proper end propounded by God and Christ in this ministry was the salvation of men, they deprive God and Christ of their honor, and men of their comfort. All things which Christ either did or suffered, even as touching all circumstances were foredetermined. Luke 22.22. The Sonne of man goeth as it is appointed, Aés 4. 28. The they might doeall things whatsoever thyhand,and thy countell had before determined to be done, 9. Bue this calling was not infticuted in an ordinary mane ner, but confirmed with a folemne oath, to confirme theexcellency and eternity of it. Pfalme 110.4, Hebra5,6.
 
 The priesthood of Christ is that whereby he has purged by sacrifice the sins of men, and obtained the favor of God for them
 
