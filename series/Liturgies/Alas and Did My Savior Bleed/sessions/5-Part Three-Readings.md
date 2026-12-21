@@ -2257,45 +2257,51 @@ Then I will pour out on the house of David and on the people of Jerusalem a spir
 ### DEVOTIONAL HYMN
 
 #### Pierced and Nailed Him to the Tree
+#### VERSE 1
 
-##### VERSE 1
+Stricken, smitten and afflicted,
+See him dying on the tree!
+'Tis the Christ by man rejected!
+Yes, my soul, 'tis he! 'tis he!
+'Tis the long-expected prophet,
+David's son, yet David's Lord;
+Proofs I see sufficient of it:
+'Tis a true and faithful word.
 
-Lo, He comes with clouds descending,
-Once for favored sinners slain;
-Thousand thousand saints attending,
-Swell the triumph of His train;
-Hallelujah!
-Jesus comes, and comes to reign!
+#### VERSE 2
 
-##### VERSE 2
+Tell me, ye who hear him groaning,
+Was there ever grief like his?
+Friends thru' fear His cause disowning,
+Foes insulting his distress:
+Many hands were raised to wound him,
+None would interpose to save;
+But the awful stroke that pierced him
+Was the stroke that justice gave.
 
-Every eye shall now behold Him,
-Robed in dreadful majesty;
-Those who set at naught and sold Him,
-Pierced and nailed Him to the tree,
-Deeply wailing,
-Shall the true Messiah see.
+#### VERSE 3
 
-##### VERSE 3
+Ye who think of sin but lightly,
+Nor suppose the evil great;
+Here may view its nature rightly,
+Here its guilt may estimate.
+Mark the sacrifice appointed!
+See who bears the awful load!
+'Tis the Word, the Lord's anointed,
+Son of man, and Son of God.
 
-Now redemption, long expected,
-See in solemn pomp appear!
-All His saints, by men rejected,
-Now shall meet Him in the air:
-Hallelujah!
-See the day of God appear!
+#### VERSE 4
 
-##### VERSE 4
+ Here we have a firm foundation;
+Here's the refuge of the lost:
+Christ, the Rock of our salvation:
+His the name of which we boast.
+Lamb of God, for sinners wounded!
+Sacrifice to cancel guilt!
+None shall ever be confounded
+Who on him their hope have built.
 
-Yea, Amen! let all adore Thee,
-High on Thine eternal throne;
-Savior, take the power and glory,
-Claim the kingdom for Thine own!
-Oh, come quickly!
-Hallelujah! come, Lord, come!
-
-<< John Cennick and Charles Wesley, “Lo, He Comes with Clouds Descending”
-
+<< Thomas Kelly, "Stricken, Smitten and Afflicted"
 
 ### HISTORIC WITNESS
 
@@ -4056,31 +4062,12 @@ Are all fulfilled, and now withdraw.
 
 #### VERSE 4
 
-1. 
-2. Tell me, ye who hear him groaning,
-Was there ever grief like his?
-Friends thru' fear His cause disowning,
-Foes insulting his distress:
-Many hands were raised to wound him,
-None would interpose to save;
-But the awful stroke that pierced him
-Was the stroke that justice gave.
-3. Ye who think of sin but lightly,
-Nor suppose the evil great;
-Here may view its nature rightly,
-Here its guilt may estimate.
-Mark the sacrifice appointed!
-See who bears the awful load!
-'Tis the Word, the Lord's anointed,
-Son of man, and Son of God.
-4. Here we have a firm foundation;
-Here's the refuge of the lost:
-Christ, the Rock of our salvation:
-His the name of which we boast.
-Lamb of God, for sinners wounded!
-Sacrifice to cancel guilt!
-None shall ever be confounded
-Who on him their hope have built.
+And though awhile He be  
+Hid from the eyes of men,  
+His people look to see  
+Their Great High Priest again:  
+In brightest glory He will come,  
+And take His waiting people home.
 
 << Thomas Kelly, “The Atoning Work Is Done”
 
