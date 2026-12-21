@@ -1413,19 +1413,12 @@ Till spotless all and pure.
 
 ##### VERSE 3
 
-’Tis Jesus calls me on
-To perfect faith and love,
-To perfect hope, and peace, and trust,
-For earth and heaven above.
-
-##### VERSE 4
-
 ’Tis Jesus who confirms
 The blessed work within,
 By adding grace to welcomed grace,
 Where reigned the power of sin.
 
-##### VERSE 5
+##### VERSE 4
 
 And he the witness gives
 To loyal hearts and free,
