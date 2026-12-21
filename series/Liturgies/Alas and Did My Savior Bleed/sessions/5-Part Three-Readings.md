@@ -388,7 +388,7 @@ Now at midnight the Lord struck down every firstborn male in the land of Egypt, 
 
 And in order to send them out of the land quickly, the Egyptians urged the people on. “For otherwise,” they said, “we are all going to die!” So the people took their dough before it was leavened, carrying it on their shoulders in kneading bowls wrapped in clothing. Furthermore, the Israelites acted on Moses’ word and asked the Egyptians for articles of silver and gold, and for clothing. And the Lord gave the people such favor in the sight of the Egyptians that they granted their request. In this way they plundered the Egyptians. 
 
-The Israelites journeyed from Rameses to Succoth a with about 600,000 men on foot, besides women and children. And a mixed multitude also went up with them, along with great droves of livestock, both flocks and herds. Since their dough had no leaven, the people baked what they had brought out of Egypt into unleavened loaves. For when they had been driven out of Egypt, they could not delay and had not prepared any provisions for themselves. Now the duration of the Israelites’ stay in Egypt was 430 years. At the end of the 430 years, to the very day, all the Lord’s divisions went out of the land of Egypt. Because the Lord kept a vigil that night to bring them out of the land of Egypt, this same night is to be a vigil to the Lord, to be observed by all the Israelites for the generations to come. 
+The Israelites journeyed from Rameses to Succoth with about 600,000 men on foot, besides women and children. And a mixed multitude also went up with them, along with great droves of livestock, both flocks and herds. Since their dough had no leaven, the people baked what they had brought out of Egypt into unleavened loaves. For when they had been driven out of Egypt, they could not delay and had not prepared any provisions for themselves. Now the duration of the Israelites’ stay in Egypt was 430 years. At the end of the 430 years, to the very day, all the Lord’s divisions went out of the land of Egypt. Because the Lord kept a vigil that night to bring them out of the land of Egypt, this same night is to be a vigil to the Lord, to be observed by all the Israelites for the generations to come. 
 
 << Exodus 12:29–42
 
@@ -398,7 +398,7 @@ The Israelites journeyed from Rameses to Succoth a with about 600,000 men on foo
 
 ##### VERSE 1
 
-Zion, to thy Saviour singing,
+Zion, to thy Savior singing,
 To thy Prince and Shepherd bringing
 Sweetest hymns of love and praise,
 Thou wilt never reach the measure
@@ -450,7 +450,7 @@ Thou on earth our weakness guiding,
 We in heaven with Thee abiding
 With all saints will Thee adore.
 
-<< Thomas Aquinas, “Zion, to Thy Saviour Singing”
+<< Thomas Aquinas, “Zion, to Thy Savior Singing”
 
 ### HISTORIC WITNESS
 
@@ -458,7 +458,7 @@ With all saints will Thee adore.
 
 Every action, therefore, and performance of miracles by Christ are most great and divine and marvelous: but the most marvelous of all is His precious Cross. For no other thing has subdued death, expiated the sin of the first parent, despoiled Hades, bestowed the resurrection, granted the power to us of contemning the present and even death itself, prepared the return to our former blessedness, opened the gates of Paradise, given our nature a seat at the right hand of God, and made us the children and heirs of God, save the Cross of our Lord Jesus Christ. For by the Cross all things have been made right. 
 
-By it we believers are separated and distinguished from unbelievers. This is the shield and weapon against, and trophy over, the devil. This is the seal that the destroyer may not touch you, as says the Scripture. This is the resurrection of those lying in death, the support of the standing, the staff of the weak, the rod of the flock, the safe conduct of the earnest, the perfection of those that press forwards, the salvation of soul and body, the aversion of all things evil, the patron of all things good, the taking away of sin, the plant of resurrection, the tree of eternal life. For the resurrection comes after the Cross. For if of those things which we love, house and couch and garment, are to be longed after, how much the rather should we long after that which belonged to God, our Saviour, by means of which we are in truth saved.
+By it we believers are separated and distinguished from unbelievers. This is the shield and weapon against, and trophy over, the devil. This is the seal that the destroyer may not touch you, as says the Scripture. This is the resurrection of those lying in death, the support of the standing, the staff of the weak, the rod of the flock, the safe conduct of the earnest, the perfection of those that press forwards, the salvation of soul and body, the aversion of all things evil, the patron of all things good, the taking away of sin, the plant of resurrection, the tree of eternal life. For the resurrection comes after the Cross.
 
 << John of Damascus, “An Exact Exposition of the Orthodox Faith”
 
@@ -502,10 +502,9 @@ He calls His storm-tossed saints to Heaven and home.
 
 << Prudentius, Cathemerinon V, translated by R. Martin Pope
 
-
 ### CONFESSIONAL INSTRUCTION
 
-Christ, in the truth of our nature, was made like unto us in all things, sin only excepted, from which he was clearly void, both in his life and in his nature. He came as a lamb without spot, to take away the sins of the world by the sacrifice of himself once made; and sin was not in him. He fulfilled the law for us perfectly: for our sakes he endured most grievous torments immediately in his soul, and most painful sufferings in his body. He was crucified, and died,to reconcile his Father unto us, and to be a sacrifice, not only for original guilt, but also for all our actual transgressions. He was buried, and descended into hell; and the third day rose from the dead, and took again his body, with flesh, bones, and all things appertaining to the perfection of man’s nature; wherewith he ascended into Heaven, and there sitteth at the right hand of his Father, until he return to judge all men at the last day.
+Christ, in the truth of our nature, was made like unto us in all things, sin only excepted, from which he was clearly void, both in his life and in his nature. He came as a lamb without spot, to take away the sins of the world by the sacrifice of himself once made; and sin was not in him. He fulfilled the law for us perfectly: for our sakes he endured most grievous torments immediately in his soul, and most painful sufferings in his body. He was crucified, and died, to reconcile his Father unto us, and to be a sacrifice, not only for original guilt, but also for all our actual transgressions. He was buried, and descended into hell; and the third day rose from the dead, and took again his body, with flesh, bones, and all things appertaining to the perfection of man’s nature; wherewith he ascended into Heaven, and there sitteth at the right hand of his Father, until he return to judge all men at the last day.
 
 << Articles of the Church of Ireland
 
@@ -549,7 +548,7 @@ Thou never canst Thyself deny,
 Exclude me from Thy guardian care.
 Or slight a sinful beggar’s prayer.
 
-Thee, Saviour, at my greatest need
+Thee, Savior, at my greatest need
 I trust my faithful friend to prove:
 Now o’er Thy meanest servant spread
 The skirt of Thy redeeming love,
