@@ -1356,6 +1356,10 @@ And, though he was provoked to retract
 His blest resolves, for such, so good an act,
 By the abusive carriages of those,
 That did both him, his love, and grace oppose:
+Yet he, as unconcerned with such things
+Goes on, determines to make captives kinds
+Yea, many of his murderers he takes
+Into his favour, and them princes makes.
 
 << John Bunyan, “Of the Love of Christ”
 
