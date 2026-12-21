@@ -2349,7 +2349,7 @@ This Christ, the true Son of God, being true God and true man, was made our brot
 
 The same Christ, as He is to us the full and perfect hope and trust of our immortality, so He placed His flesh, being raised up from death into heaven, at the right hand of His Almighty Father. This Conqueror, having triumphed over death, sin, and all the infernal devils, sitting as our Captain, Head, and chief High Priest, doth defend and plead our cause continually, till He do reform us to that image after which we were created, and bring us to the fruition of life everlasting. And we look for Him to come in the end of the world, a true and upright Judge, and to give sentence upon all flesh (being first raised up to that judgment), and to advance the godly above the sky, and to condemn the wicked, both in soul and body, to eternal destruction.
 
-<< First Helvetic Confession, Articles 10–11, “Of Jesus Christ, and Those Benefits Which We Reap by Him”
+<< First Helvetic Confession, Articles 10–11
 
 ### REFLECTIVE PRAYER
 
