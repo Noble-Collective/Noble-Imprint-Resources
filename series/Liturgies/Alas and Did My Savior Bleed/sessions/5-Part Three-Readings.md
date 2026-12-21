@@ -2615,7 +2615,6 @@ To Thy Jerusalem above.
 
 </Poem>
 
-
 << Christopher Wordsworth, “Father of Lights! To Thee We Pray”
 
 ### CONFESSIONAL INSTRUCTION
@@ -2626,7 +2625,7 @@ The distance between God and the creature is so great, that although reasonable 
 
 It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, His only begotten Son, according to a covenant made between them both, to be the Mediator between God and man; the Prophet, Priest, and King, the Head and Savior of His Church, the Heir of all things, and Judge of the world; unto whom He did from all eternity give a people to be His seed, and to be by Him in time redeemed, called, justified, sanctified, and glorified.
 
-<< Savoy Declaration, Chapter VII, "Of God's Covenant with Man" Chapter VIII, “Of Christ the Mediator”
+<< Savoy Declaration
 
 ### REFLECTIVE PRAYER
 
@@ -2636,7 +2635,7 @@ To know Christ, and God in Christ as love, is true light and life; he that has t
 
 Come, dearest Lord, descend and dwell, by faith and love in every breast: then shall we know, and taste, and feel the joys that cannot be expressed. Come, fill our hearts with inward strength; make our enlarged souls possess, and learn the height, and breadth, and length, of Thy unmeasurable grace. Now to the God whose power can do more than our thoughts and wishes know, be everlasting honours done by all the church, through Christ His Son.
 
-<< Carl Heinrich von Bogatzky, _A Golden Treasury
+<< Carl Heinrich von Bogatzky, _A Golden Treasury_
 
 ## - Twenty-Second Day of Lent
 
