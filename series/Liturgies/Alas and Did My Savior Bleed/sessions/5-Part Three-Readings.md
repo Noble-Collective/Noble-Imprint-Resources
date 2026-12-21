@@ -4056,12 +4056,31 @@ Are all fulfilled, and now withdraw.
 
 #### VERSE 4
 
-And though awhile He be  
-Hid from the eyes of men,  
-His people look to see  
-Their Great High Priest again:  
-In brightest glory He will come,  
-And take His waiting people home.
+1. 
+2. Tell me, ye who hear him groaning,
+Was there ever grief like his?
+Friends thru' fear His cause disowning,
+Foes insulting his distress:
+Many hands were raised to wound him,
+None would interpose to save;
+But the awful stroke that pierced him
+Was the stroke that justice gave.
+3. Ye who think of sin but lightly,
+Nor suppose the evil great;
+Here may view its nature rightly,
+Here its guilt may estimate.
+Mark the sacrifice appointed!
+See who bears the awful load!
+'Tis the Word, the Lord's anointed,
+Son of man, and Son of God.
+4. Here we have a firm foundation;
+Here's the refuge of the lost:
+Christ, the Rock of our salvation:
+His the name of which we boast.
+Lamb of God, for sinners wounded!
+Sacrifice to cancel guilt!
+None shall ever be confounded
+Who on him their hope have built.
 
 << Thomas Kelly, “The Atoning Work Is Done”
 
