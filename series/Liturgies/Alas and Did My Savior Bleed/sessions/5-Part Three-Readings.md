@@ -1616,7 +1616,7 @@ But because I am at all points full of faults, and stained with all kinds of evi
 
 << Thomas à Kempis, _Prayers and Meditations_
 
-## - Fourteenth Day of Lent
+## Fourteenth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -1747,7 +1747,6 @@ But the true Mediator, Whom in Your secret mercy You have showed to the humble, 
 How have You loved us, good Father, who _spared not Your only Son, but delivered Him up for us ungodly!_ How have You loved us, for whom _He that thought it no robbery to be equal with You, was made subject even to the death of the cross,_ He alone, _free among the dead,_ _having power to lay down his life, and power to take it again:_ for us to You both Victor and Victim, and therefore Victor, because the Victim; for us to You Priest and Sacrifice, and therefore Priest because the Sacrifice; making us to You, of servants, sons, by being born of Thee, and serving us. Well then is my hope strong in Him, that Thou _wilt heal all my infirmities,_ by Him Who _sitteth at Thy right hand and maketh intercession for us,_ else should I despair. For many and great are my infirmities, many they are, and great; but Your medicine is mightier. Affrighted with my sins and the burden of my misery, I had cast in my heart, and had purposed to _flee to the wilderness._ But You forbade me, and strengthened me, saying, _Therefore Christ died for all, that they which live may now no longer live unto themselves, but unto Him that died for them._ See, Lord, _I cast my care upon Thee,_ that I may live, and _consider wondrous things out of Thy law._ Thou knowest my unskillfulness, and my infirmities; teach me, and heal me. He Thine only Son, _in Whom are hid all the treasures of wisdom and knowledge,_ hath redeemed me with His blood. _Let not the proud speak evil of me;_ because I meditate on my Ransom, and eat and drink, and communicate it; and _poor,_ desired to be _satisfied_ from Him, amongst those that _eat and are satisfied, and they shall praise the Lord who seek Him._
 
 << Augustine, _Confessions_
-
 
 ## - Fifteenth Day of Lent
 
