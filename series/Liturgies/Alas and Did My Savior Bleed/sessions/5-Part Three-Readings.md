@@ -1749,7 +1749,11 @@ The true Mediator, that Mediator between God and man, the Man Christ Jesus, appe
 
 #### He Was Crushed for Our Iniquities
 
-Who has believed our message? And to whom has the arm of the Lord been revealed? He grew up before Him like a tender shoot, and like a root out of dry ground. He had no stately form or majesty to attract us, no beauty that we should desire Him. He was despised and rejected by men, a man of sorrows, acquainted with grief. Like one from whom men hide their faces, He was despised, and we esteemed Him not. Surely He took on our infirmities and carried our sorrows; a yet we considered Him stricken by God, struck down and afflicted. But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. We all like sheep have gone astray, each one has turned to his own way; and the Lord has laid upon Him the iniquity of us all. He was oppressed and afflicted, yet He did not open His mouth. He was led like a lamb to the slaughter, and as a sheep before her shearers is silent, so He did not open His mouth. By oppression and judgment He was taken away, and who can recount His descendants? For He was cut off from the land of the living; He was stricken for the transgression of My people. He was assigned a grave with the wicked, and with a rich man in His death, although He had done no violence, nor was any deceit in His mouth. Yet it was the Lord’s will to crush Him and to cause Him to suffer; and when His soul is made a guilt offering, He will see His offspring, He will prolong His days, and the good pleasure of the Lord will prosper in His hand. After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities. Therefore I will allot Him a portion with the great, and He will divide the spoils with the strong, because He has poured out His life unto death, and He was numbered with the transgressors. Yet He bore the sin of many and made intercession for the transgressors.
+Who has believed our message? And to whom has the arm of the Lord been revealed? He grew up before Him like a tender shoot, and like a root out of dry ground. He had no stately form or majesty to attract us, no beauty that we should desire Him. He was despised and rejected by men, a man of sorrows, acquainted with grief. Like one from whom men hide their faces, He was despised, and we esteemed Him not. Surely He took on our infirmities and carried our sorrows; a yet we considered Him stricken by God, struck down and afflicted. But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed. We all like sheep have gone astray, each one has turned to his own way; and the Lord has laid upon Him the iniquity of us all. 
+
+He was oppressed and afflicted, yet He did not open His mouth. He was led like a lamb to the slaughter, and as a sheep before her shearers is silent, so He did not open His mouth. By oppression and judgment He was taken away, and who can recount His descendants? For He was cut off from the land of the living; He was stricken for the transgression of My people. He was assigned a grave with the wicked, and with a rich man in His death, although He had done no violence, nor was any deceit in His mouth. 
+
+Yet it was the Lord’s will to crush Him and to cause Him to suffer; and when His soul is made a guilt offering, He will see His offspring, He will prolong His days, and the good pleasure of the Lord will prosper in His hand. After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities. Therefore I will allot Him a portion with the great, and He will divide the spoils with the strong, because He has poured out His life unto death, and He was numbered with the transgressors. Yet He bore the sin of many and made intercession for the transgressors.
 
 << Isaiah 53:1–12
 
@@ -1766,33 +1770,26 @@ His lips with grace o’erflow.
 
 #### VERSE 2
 
-No mortal can with Him compare,  
-Among the sons of men;  
-Fairer is He than all the fair  
-That fill the heavenly train.
-
-#### VERSE 3
-
 He saw me plunged in deep distress,  
 He flew to my relief;  
 For me He bore the shameful cross,  
 And carried all my grief.
 
-#### VERSE 4
+#### VERSE 3
 
 To Him I owe my life and breath,  
 And all the joys I have;  
 He makes me triumph over death,  
 And saves me from the grave.
 
-#### VERSE 5
+#### VERSE 4
 
 To heaven, the place of His abode,  
 He brings my weary feet;  
 Shows me the glories of my God,  
 And makes my joys complete.
 
-#### VERSE 6
+#### VERSE 5
 
 Since from His bounty I receive  
 Such proofs of love Divine,  
