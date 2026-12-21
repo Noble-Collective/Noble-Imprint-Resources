@@ -3408,30 +3408,6 @@ My spirit: for thou art he,
 O thou, Jehovah, God of truth,
 That hast redeemed me.
 
-And thou hast not inclosed me
-Within the en’my’s hand;
-And by thee have my feet been made
-In a large room to stand.
-
-I was a scorn to all my foes,
-And to my friends a fear;
-And specially reproach’d of those
-That were my neighbors near:
-
-For slanders I of many heard;
-Fear compass’d me, while they
-Against me did consult, and plot
-To take my life away.
-
-Thy countenance to shine do thou
-Upon thy servant make:
-Unto me give salvation,
-For thy great mercies’ sake.
-
-All praise and thanks be to the Lord;
-For he hath magnify’d
-His wondrous love to me within
-A city fortify’d.
 
 << The Scottish Psalter (1650), Psalm 31
 
