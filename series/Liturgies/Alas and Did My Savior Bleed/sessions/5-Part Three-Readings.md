@@ -473,16 +473,6 @@ See! with their forsworn king the savage foe
     But ever onward urged the intrepid guide
 And through the waves bade Israel fearless go.
 
-Before that steadfast march the billows fall,
-    Then raise on either hand their crystal mass,
-    While through the sundered deep Thy people pass
-And ocean guards them with a liquid wall.
-
-But, mad with baffled rage, the dusky horde
-    Of Egypt, by their impious despot led,
-    Athirst the hated Hebrews’ blood to shed
-Pursued, all reckless of the o’er-arching flood.
-
 ’Mid steeds and chariots and drifting mail
     The drownèd lords of Egypt found a grave
     With all their swart retainers ’neath the wave;
@@ -507,11 +497,6 @@ Through the world’s raging sea He bids us come,
     And ’twixt the sundered billows guides our path,
     Till, spent and wearied with the ocean’s wrath,
 He calls His storm-tossed saints to Heaven and home.
-
-There in His paradise red roses blow,
-    With golden daffodils and lilies pale
-    And gentle violets, and down the vale
-The murmuring rivulets for ever flow.
 
 No sun from ocean rising drives away
     Their darkness, with his flaming shafts far-hurled,
