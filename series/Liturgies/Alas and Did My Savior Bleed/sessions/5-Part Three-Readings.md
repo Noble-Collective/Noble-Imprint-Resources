@@ -2768,7 +2768,7 @@ We therefore pray Thee, help Thy servants, whom Thou hast redeemed with Thy prec
 
 ### REFLECTIVE PRAYER
 
-#### 
+#### Almighty and Victorious Prince
 
 Blessed Lord Jesus Christ, almighty and victorious Prince, who burst the bands of death, and in great majesty and glory rose from the grave, and became the first fruits of them that slept; on this day of Your exaltation we thank You for Your bitter sufferings, death and resurrection. You are our Samson to carry away and destroy the gates of Hell, that we might have everlasting freedom. With a mighty hand and an outstretched arm You have delivered us from bondage, and robbed the grim monster of his power and prey. You are risen from the dead, and have become the first in the long line of those whom You have redeemed. As members of Your body and sheep of Your pasture, we cannot be holden of death, but are free to serve You in holiness of life here and in everlasting blessedness hereafter. Wherefore we praise and thank You today, and cry with joyful hearts: thanks be to God who giveth us the victory through our Lord Jesus Christ. And we beseech You, comfort us even more with the joys of Your resurrection, and enable us firmly to believe that You have destroyed sin, death and the power of the Devil. And at last permit us to hear Your voice to a glorious and blessed resurrection from the dead, when we shall come forth to praise You with new hearts and lips, O You who live and reign in unity with the Father and the Holy Ghost, God blessed forever. Amen.
 
