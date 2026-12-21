@@ -1877,7 +1877,11 @@ Meanwhile I come to the cross with all my sins, negligences, and ignorances, and
 
 #### A Voice of One Calling
 
-“Comfort, comfort My people,” says your God. “Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the Lord double for all her sins.” A voice of one calling: “Prepare the way for the Lord in the wilderness; a make a straight highway for our God in the desert. Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain. And the glory of the Lord will be revealed, and all humanity together will see it.d For the mouth of the Lord has spoken.” A voice says, “Cry out!” And I asked, “What should I cry out?” “All flesh is like grass, and all its glory like the flowers of the field. The grass withers and the flowers fall when the breath of the Lord blows on them; indeed, the people are grass. The grass withers and the flowers fall, but the word of our God stands forever.” Go up on a high mountain, O Zion, herald of good news. Raise your voice loudly, O Jerusalem, herald of good news. Lift it up,f do not be afraid! Say to the cities of Judah, “Here is your God!” Behold, the Lord God comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him. He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.
+“Comfort, comfort My people,” says your God. “Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the Lord double for all her sins.” A voice of one calling: “Prepare the way for the Lord in the wilderness; a make a straight highway for our God in the desert. Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain. And the glory of the Lord will be revealed, and all humanity together will see it.d For the mouth of the Lord has spoken.” 
+
+A voice says, “Cry out!” And I asked, “What should I cry out?” “All flesh is like grass, and all its glory like the flowers of the field. The grass withers and the flowers fall when the breath of the Lord blows on them; indeed, the people are grass. The grass withers and the flowers fall, but the word of our God stands forever.” 
+
+Go up on a high mountain, O Zion, herald of good news. Raise your voice loudly, O Jerusalem, herald of good news. Lift it up,f do not be afraid! Say to the cities of Judah, “Here is your God!” Behold, the Lord God comes with might, and His arm establishes His rule. His reward is with Him, and His recompense accompanies Him. He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.
 
 << Isaiah 40:1–11
 
@@ -1930,7 +1934,6 @@ And all flesh shall see the token
 That His Word is never broken.
 
 << Johann Olearius, “Comfort, Comfort Ye My People” (tr. Catherine Winkworth)
-
 
 ### HISTORIC WITNESS
 #### Hail the Redeemer
