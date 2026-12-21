@@ -588,6 +588,7 @@ How the soul melts before the thrilling roar,
 Which countless tongues in one vast chorus pour:
 Each heart o’erflows, and finds in tears relief,
 And gladness wears the seeming sign of grief.
+
 Silence once more restor’d, Boaz, the bless’d,
 In tones exulting thus the court address’d:
 “Ye men of Israel, elders, grave and wise,
@@ -604,6 +605,7 @@ Come to the Temple, marriage rites prepare,
 And ye, the elders, in my triumph share;
 All shall rejoice, nor e’en the meanest poor
 Shall pass unfeasted from my open door.”
+
 The leading Elder then arose, and said,
 “May God’s best blessings on these rites be shed;
 May, from this union, Mahlon’s stock descend,
@@ -624,6 +626,7 @@ That mov’d forsaken Naomi to come
 From heathen Moab to her former home.
 That turn’d to faith the widow’d heart of Ruth,
 From idols brought her to the land of truth.”
+
 Thus spake the aged man; no seer was he,
 Nor gifted with the light of prophecy.
 Else had he told with wonder of the grace,
