@@ -3398,14 +3398,9 @@ Send me deliverance:
 To save me, my strong rock be thou,
 And my house of defense.
 
-Because thou art my rock, and thee
-I for my fortress take;
-Therefore do thou me lead and guide,
-Ev’n for thine own name’s sake.
-
 And sith thou art my strength, therefore
 Pull me out of the net,
-Which they in subtilty for me
+Which they in subtlety for me
 So privily have set.
 
 Into thine hands I do commit
@@ -3418,48 +3413,32 @@ Within the en’my’s hand;
 And by thee have my feet been made
 In a large room to stand.
 
-9 O Lord, upon me mercy have,
+O Lord, upon me mercy have,
 for trouble is on me:
 Mine eye, my belly, and my soul,
-with grief consumed be.
+With grief consumed be.
 
-10 Because my life with grief is spent,
-my years with sighs and groans:
+Because my life with grief is spent,
+My years with sighs and groans:
 My strength doth fail; and for my sin
-consumed are my bones.
+Consumed are my bones.
 
-11 I was a scorn to all my foes,
-and to my friends a fear;
+I was a scorn to all my foes,
+And to my friends a fear;
 And specially reproach’d of those
-that were my neighbours near:
+That were my neighbors near:
 
-13 For slanders I of many heard;
-fear compass’d me, while they
+For slanders I of many heard;
+Fear compass’d me, while they
 Against me did consult, and plot
-to take my life away.
+To take my life away.
 
-15 My times are wholly in thine hand:
-do thou deliver me
-From their hands that mine enemies
-and persecutors be.
-
-16 Thy countenance to shine do thou
-upon thy servant make:
+Thy countenance to shine do thou
+Upon thy servant make:
 Unto me give salvation,
-for thy great mercies’ sake.
+For thy great mercies’ sake.
 
-
-18 To silence put the lying lips,
-that grievous things do say,
-And hard reports, in pride and scorn,
-on righteous men do lay.
-
-19 How great’s the goodness thou for them
-that fear thee keep’st in store,
-And wrought’st for them that trust in thee
-the sons of men before!
-
-21 All praise and thanks be to the Lord;
+All praise and thanks be to the Lord;
 for he hath magnify’d
 His wondrous love to me within
 a city fortify’d.
