@@ -1922,17 +1922,6 @@ Now prepare for God a way;
 Let the valleys rise to meet Him,
 And the hills bow down to greet Him.
 
-##### VERSE 4
-
-Make ye straight what long was crooked,
-Make the rougher places plain,
-Let your hearts be true and humble,
-As befits His holy reign;
-For the glory of the Lord
-Now o’er earth is shed abroad,
-And all flesh shall see the token
-That His Word is never broken.
-
 << Johann Olearius, “Comfort, Comfort Ye My People” (tr. Catherine Winkworth)
 
 ### HISTORIC WITNESS
