@@ -575,24 +575,6 @@ A poor afflicted man below,
 For us procure with all Thy blood
 The God of heaven, and heaven of God.
 
-Strangers, and foreigners we were,
-Who now Thy purchased people are,
-Forlorn, abandon’d, and despised,
-Yet by our great Redeemer prized:
-Patron of friendless poverty,
-The widow now betroth’d to Thee,
-Thy church, with heavenly gifts endow’d,
-Is made the glorious spouse of God.
-
-Our dead in sin and buried race
-Thy brethren, Lord, Thou dost confess,
-Nor suffer’st that our name should be
-Cut off to all eternity:
-Thy nature with our nature join’d
-Preserves the half-extinguish’d kind;
-Jesus, Thy name to mortals given,
-Exalts both ours, and us, to heaven.
-
 << Charles Wesley, “Jesus, We Claim Thee for Our Own”
 
 ### HISTORIC WITNESS
