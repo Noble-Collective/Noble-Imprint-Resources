@@ -2417,15 +2417,6 @@ Thou knowest all so well.
 I bring the sorrow laid on me,
 O suffering Saviour, now to Thee.
 
-##### VERSE 5
-
-My joys to Thee I bring,
-The joys Thy love hath given,
-That each may be a wing
-To lift me nearer heaven.
-I bring them, Saviour, all to Thee,
-For Thou hast purchased all for me.
-
 ##### VERSE 6
 
 My life I bring to Thee,
