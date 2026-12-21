@@ -1111,9 +1111,7 @@ O most loving Father, weigh not my sins, but remember the most gentle promises. 
 
 When anyone brings a grain offering to the Lord, his offering must consist of fine flour. He is to pour olive oil on it, put frankincense on it, and bring it to Aaron’s sons the priests. The priest shall take a handful of the flour and oil, together with all the frankincense, and burn this as a memorial portion on the altar, an offering made by fire, a pleasing aroma to the Lord. The remainder of the grain offering shall belong to Aaron and his sons; it is a most holy part of the offerings made by fire to the Lord. 
 
-Now if you bring an offering of grain baked in an oven, it must consist of fine flour, either unleavened cakes mixed with oil or unleavened wafers coated with oil. If your offering is a grain offering prepared on a griddle, it must be unleavened bread made of fine flour mixed with oil. Crumble it and pour oil on it; it is a grain offering. If your offering is a grain offering cooked in a pan, it must consist of fine flour with oil. 
-
-When you bring to the Lord the grain offering made in any of these ways, it is to be presented to the priest, and he shall take it to the altar. The priest is to remove the memorial portion from the grain offering and burn it on the altar as an offering made by fire, a pleasing aroma to the Lord. But the remainder of the grain offering shall belong to Aaron and his sons; it is a most holy part of the offerings made by fire to the Lord. 
+Now if you bring an offering of grain baked in an oven, it must consist of fine flour, either unleavened cakes mixed with oil or unleavened wafers coated with oil. If your offering is a grain offering prepared on a griddle, it must be unleavened bread made of fine flour mixed with oil. Crumble it and pour oil on it; it is a grain offering. If your offering is a grain offering cooked in a pan, it must consist of fine flour with oil. When you bring to the Lord the grain offering made in any of these ways, it is to be presented to the priest, and he shall take it to the altar. The priest is to remove the memorial portion from the grain offering and burn it on the altar as an offering made by fire, a pleasing aroma to the Lord. But the remainder of the grain offering shall belong to Aaron and his sons; it is a most holy part of the offerings made by fire to the Lord. 
 
 No grain offering that you present to the Lord may be made with leaven, for you are not to burn any leaven or honey as an offering made by fire to the Lord. You may bring them to the Lord as an offering of firstfruits, but they are not to be offered on the altar as a pleasing aroma. And you shall season each of your grain offerings with salt. You must not leave the salt of the covenant of your God out of your grain offering; you are to add salt to each of your offerings. If you bring a grain offering of firstfruits to the Lord, you shall offer crushed heads of new grain roasted on the fire. And you are to put oil and frankincense on it; it isa grain offering. The priest shall then burn the memorial portion of the crushed grain and the oil, together with all its frankincense, as an offering made by fire to the Lord.
 
@@ -1144,7 +1142,7 @@ And homes are bare and cold,
 And lambs for whom the Shepherd bled
 Are straying from the fold.
 
-##### VERSE 5
+##### VERSE 4
 
 The captive to release,
 To God the lost to bring,
@@ -1226,30 +1224,6 @@ With so much earnestnesse you do pursue,
 The services of Christians are also frequently mentioned in terms alluding to the meat-offering. Their alms are spoken of as a sacrifice well pleasing to God, an odor of a sweet smell. Their prayers are said to be as the evening sacrifice, that was always accompanied with the meat-offering. The conversion of sinners, and their entire devoting of themselves to God, is represented under this image. And St. Paul (alluding to the flour mixed with oil) speaks of himself as ministering the Gospel to the Gentiles, “that the offering up of the Gentiles might be acceptable, being sanctified by the Holy Ghost.” Nor is it without evident propriety that our services were prefigured by this ordinance. Was the flour to be of the best quality, and impregnated with oil? We must offer unto God, not our body only, but our soul; and that too, anointed with an holy unction. Was neither honey, nor leaven, to be mixed with it? Our services must be free from carnality, or hypocrisy. Was a part of it, together with all the frankincense, to be burnt upon the altar, and the remainder to be eaten as holy food? Thus must our services be inflamed with divine love, and be offered wholly to the glory of God; and, while they ascend up with acceptance before God, they shall surely tend also to the strengthening and refreshing of our own souls. If we believe in Christ, and feed on his body and blood, we shall be monuments of his love and mercy for evermore. Let us devote ourselves to God in the constant exercise of all holy affections—All we have is from the Lord: and all must be dedicated to his service. But let us be sure that, with our outward services, we give him our hearts.
 
 << Charles Simeon, _Horae Homileticae_
-
-#### The Sheaf and Harvest Is but One Accepted Sacrifice
-
-Jesu, we know that Thou hast died,
-  And share the death we show:
-If the first-fruits be sanctified,
-  The lump is holy too.
-
-The sheaf was waved before the Lord,
-  When Jesus bow’d His head,
-And we who thus His death record
-  One with Himself are made.
-
-The sheaf and harvest is but one
-  Accepted sacrifice,
-And we who have Thy sufferings known
-  Shall in Thy life arise.
-
-Still all-involved in God we are,
-  And offer’d with the Lamb,
-Till all in heaven with Christ appear
-  Eternally the same.
-
-<< Charles Wesley, “Jesu, We Know That Thou Hast Died”
 
 ### CONFESSIONAL INSTRUCTION
 
