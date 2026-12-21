@@ -3275,8 +3275,6 @@ We believe and confess constantly, that Christ in the time hereunto appointed, a
 
 We believe, that this Jesus Christ was conceived of the Holy Ghost; born of the pure and undefiled Virgin Mary; that He suffered under Pontius Pilate, was crucified, and died for our sins; and that so, by the one oblation of Himself, He did satisfy God our heavenly Father for us, and reconcile us to Him; and thus by His death did triumph, and overcome the world, death, and hell. Moreover, that according to the flesh He was buried, descended into hell, and the third day rose again from the dead. These things being sufficiently approved, that He in His soul and body ascended into heaven, and sitteth there at the right hand, that is, in the glory of God the Father Almighty; and from thence shall come to judge the quick and the dead. Moreover, that He sent to His disciples, according to His promise, the Holy Ghost, in whom we believe, even as we do believe in the Father, and in the Son.
 
-We believe, that the last Judgment shall be, wherein our flesh shall rise again, and every man, according as he hath done in this life, shall receive of Christ the Judge: to wit, eternal life, if he hath shewed forth the fruits of faith, which are the works of righteousness, out of a true faith, and unfeigned love; and eternal fire, if he hath committed good or evil, without faith and love.
-
 << Confession of Basel, Articles 4 and 9
 
 
