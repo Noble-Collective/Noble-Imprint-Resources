@@ -3169,7 +3169,11 @@ O Almighty God, who are exalted far above all praises—how great is Your mercy 
 
 #### My God, My God, Why Have You Forsaken Me
 
-My God, my God, why have You forsaken me? Why are You so far from saving me, so far from my words of groaning? I cry out by day, O my God, but You do not answer, and by night, but I have no rest. Yet You are holy, enthroned on the praises of Israel. In You our fathers trusted; they trusted and You delivered them. They cried out to You and were set free; they trusted in You and were not disappointed. But I am a worm and not a man, scorned by men and despised by the people. All who see me mock me; they sneer and shake their heads: “He trusts in the Lord, let the Lord deliver him; let the Lord rescue him, since He delights in him.” Yet You brought me forth from the womb; You made me secure at my mother’s breast. From birth I was cast upon You; from my mother’s womb You have been my God. Be not far from me, for trouble is near and there is no one to help. Many bulls surround me; strong bulls of Bashan encircle me. They open their jaws against me like lions that roar and maul. I am poured out like water, and all my bones are disjointed. My heart is like wax; it melts away within me. My strength a is dried up like a potsherd, and my tongue sticks to the roof of my mouth. You lay me in the dust of death. For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet. I can count all my bones; they stare and gloat over me. They divide my garments among them and cast lots for my clothing. But You, O Lord, be not far off; O my Strength, come quickly to help me. Deliver my soul from the sword, my precious life from the power of wild dogs. Save me from the mouth of the lion; at the horns of the wild oxen You have answered me! 
+My God, my God, why have You forsaken me? Why are You so far from saving me, so far from my words of groaning? I cry out by day, O my God, but You do not answer, and by night, but I have no rest. Yet You are holy, enthroned on the praises of Israel. In You our fathers trusted; they trusted and You delivered them. They cried out to You and were set free; they trusted in You and were not disappointed. But I am a worm and not a man, scorned by men and despised by the people. All who see me mock me; they sneer and shake their heads: “He trusts in the Lord, let the Lord deliver him; let the Lord rescue him, since He delights in him.” 
+
+Yet You brought me forth from the womb; You made me secure at my mother’s breast. From birth I was cast upon You; from my mother’s womb You have been my God. Be not far from me, for trouble is near and there is no one to help. Many bulls surround me; strong bulls of Bashan encircle me. They open their jaws against me like lions that roar and maul. I am poured out like water, and all my bones are disjointed. My heart is like wax; it melts away within me. My strength a is dried up like a potsherd, and my tongue sticks to the roof of my mouth. You lay me in the dust of death. 
+
+For dogs surround me; a band of evil men encircles me; they have pierced my hands and feet. I can count all my bones; they stare and gloat over me. They divide my garments among them and cast lots for my clothing. But You, O Lord, be not far off; O my Strength, come quickly to help me. Deliver my soul from the sword, my precious life from the power of wild dogs. Save me from the mouth of the lion; at the horns of the wild oxen You have answered me! 
 
 << Psalm 22:1–21
 
@@ -3179,21 +3183,13 @@ My God, my God, why have You forsaken me? Why are You so far from saving me, so 
 
 ##### VERSE 1
 
-Ask ye what great thing I know
-That delights and stirs me so?
-What the high reward I win?
-Whose the name I glory in?
-Jesus Christ, the Crucified.
-
-##### VERSE 2
-
 What is faith’s foundation strong?
 What awakes my lips to song?
 He who bore my sinful load,
 Purchased for me peace with God,
 Jesus Christ, the Crucified.
 
-##### VERSE 3
+##### VERSE 2
 
 Who defeats my fiercest foes?
 Who consoles my saddest woes?
@@ -3201,7 +3197,7 @@ Who revives my fainting heart,
 Healing all its hidden smart?
 Jesus Christ, the Crucified.
 
-##### VERSE 4
+##### VERSE 3
 
 Who is life in life to me?
 Who the death of death will be?
@@ -3209,7 +3205,7 @@ Who will place me on His right
 With the countless hosts of light?
 Jesus Christ, the Crucified.
 
-##### VERSE 5
+##### VERSE 4
 
 This is that great thing I know;
 This delights and stirs me so;
@@ -3217,7 +3213,7 @@ Faith in Him who died to save,
 Him who triumphed o’er the grave,
 Jesus Christ, the Crucified.
 
-<< Johann Christoph Schwedler, “Ask Ye What Great Thing I Know” (tr. Benjamin Hall Kennedy)
+<< Johann Christoph Schwedler, “Ask Ye What Great Thing I Know”
 
 
 ### HISTORIC WITNESS
