@@ -630,7 +630,7 @@ Incarnate God, Jehovah, Christ, and Lord.
 
 The counsel of God, proceeding from his eternal love toward the elect, (the gates of hell bootlessly resisting it,) has from the beginning of the world to this present time been mightily fulfilled, and hereafter also shall be fulfilled; so that the elect in their times must be gathered into one, and there must always be some Church of believers founded in the blood of Christ, which should constantly love, steadfastly worship, and here and for ever and ever praise him her Savior, who laid down his life upon the cross for her, as the bridegroom for his bride.
 
-<< Canons of Dort, Articles 8–9
+<< Canons of Dort, Articles 9
 
 ### REFLECTIVE PRAYER
 
