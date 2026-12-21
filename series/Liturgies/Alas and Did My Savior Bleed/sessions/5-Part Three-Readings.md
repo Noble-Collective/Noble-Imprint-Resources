@@ -1630,7 +1630,7 @@ Aaron shall then slaughter the goat for the sin offering for the people and brin
 
 When Aaron has finished purifying the Most Holy Place, the Tent of Meeting, and the altar, he is to bring forward the live goat. Then he is to lay both hands on the head of the live goat and confess over it all the iniquities and rebellious acts of the Israelites in regard to all their sins. He is to put them on the goat’s head and send it away into the wilderness by the hand of a man appointed for the task. The goat will carry on itself all their iniquities into a solitary place, and the man will release it into the wilderness. 
 
-<< Leviticus 16:1–22
+<< Leviticus 16:3–22
 
 ### DEVOTIONAL HYMN
 
