@@ -1369,17 +1369,13 @@ Into his favour, and them princes makes.
 
 Christ caused man (human nature) to cleave to and to become one with God. For unless man had overcome the enemy of man, the enemy would not have been legitimately vanquished. And again: unless it had been God who had freely given salvation, we could never have possessed it securely. And unless man had been joined to God, he could never have become a partaker of incorruptibility. For it was incumbent upon the Mediator between God and men, by His relationship to both, to bring both to friendship and concord, and present man to God, while He revealed God to man. For, in what way could we be partakers of the adoption of sons, unless we had received from Him through the Son that fellowship which refers to Himself, unless His Word, having been made flesh, had entered into communion with us? Wherefore also He passed through every stage of life, restoring to all communion with God.
 
-For as by the disobedience of the one man who was originally moulded from virgin soil, the many were made sinners, and forfeited life; so was it necessary that, by the obedience of one man, who was originally born from a virgin, many should be justified and receive salvation. God recapitulated in Himself the ancient formation of man, that He might kill sin, deprive death of its power, and vivify man; and therefore His works are true.
-
 << Irenaeus, _Against Heresies_
 
 ### REFLECTIVE PRAYER
 
 #### My Peace-Making Reconciliation
 
-You are my living God, my holy Christ, my merciful Lord, my great King, my good Shepherd, my Teacher of truth, my seasonable help, my Beloved beautiful beyond all men, my living Bread, my Priest for ever, my Guide and Leader to my fatherland, my true light, my heavenly sweetness, my straight way, my wisdom full of illumination, my stainless simplicity, my peace-making reconciliation, my safe protection, my good portion, my everlasting salvation, my great compassion, my all-enduring patience, my immaculate Victim, my holy redemption, my unfailing hope, my perfect charity, my holy resurrection, my eternal life, my exultation, and my most blessed life, Who shalt endure for evermore. 
-
-I beseech you, implore, and beg, that You would complete the work Your mercy has begun in me. I am indeed a little, frail, and worthless son of man, having in me nothing that can be of service, and therefore, despairing altogether on account of my own littleness and incapacity, I only find relief and breathe again in Your mercy, in that and nothing else.
+You are my living God, my holy Christ, my merciful Lord, my great King, my good Shepherd, my Teacher of truth, my seasonable help, my Beloved beautiful beyond all men, my living Bread, my Priest for ever, my Guide and Leader to my fatherland, my true light, my heavenly sweetness, my straight way, my wisdom full of illumination, my stainless simplicity, my peace-making reconciliation, my safe protection, my good portion, my everlasting salvation, my great compassion, my all-enduring patience, my immaculate Victim, my holy redemption, my unfailing hope, my perfect charity, my holy resurrection, my eternal life, my exultation, and my most blessed life, Who shalt endure for evermore. I beseech you, implore, and beg, that You would complete the work Your mercy has begun in me. I am indeed a little, frail, and worthless son of man, having in me nothing that can be of service, and therefore, despairing altogether on account of my own littleness and incapacity, I only find relief and breathe again in Your mercy, in that and nothing else.
 
 << Anselm, _Meditations and Prayers_
 
