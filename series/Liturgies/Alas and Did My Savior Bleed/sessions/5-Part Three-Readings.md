@@ -2419,7 +2419,6 @@ To Thee, my Saviour and my King!
 
 << Frances Ridley Havergal, “I Bring My Sins to Thee”
 
-
 ### HISTORIC WITNESS
 #### He Has Opened a Fountain of Living Waters
 
@@ -2431,13 +2430,15 @@ Today’s sorrow will not wipe off the score of yesterday’s sins. It is not an
 
 #### What Better Friendship Than to Cover Shame
 
+<Poem>
+
 When I remember Christ our burden bears,
 I look for glory, but find misery;
 I look for joy, but find a sea of tears;
 I look that we should live, and find Him die;
 I look for angels’ songs, and hear Him cry:
-  Thus what I look, I cannot find so well,
-  Or rather, what I find, I cannot tell,
+    Thus what I look, I cannot find so well,
+    Or rather, what I find, I cannot tell,
 These banks so narrow are, those streams so highly swell.
 
 Christ suffers, and in this, His tears begin,
@@ -2445,8 +2446,8 @@ Suffers for us, and our joy springs in this,
 Suffers to death, here is His Manhood seen,
 Suffers to rise, and here His Godhead is.
 For Man, that could not by himself have ris,
-  Out of the grave doth by the Godhead rise,
-  And God, that could not die, in Manhood dies,
+    Out of the grave doth by the Godhead rise,
+    And God, that could not die, in Manhood dies,
 That we in both might live, by that sweet sacrifice.
 
 What better friendship, than to cover shame?
@@ -2454,8 +2455,8 @@ What greater love, than for a friend to die?
 Yet this is better to asself the blame,
 And this is greater, for an enemy:
 But more than this, to die, not suddenly,
-  Not with some common death, or easy pain,
-  But slowly, and with torments to be slain,
+    Not with some common death, or easy pain,
+    But slowly, and with torments to be slain,
 O depth, without a depth, far better seen, than sain!
 
 A Tree was first the instrument of strife,
@@ -2463,8 +2464,8 @@ Where Eve to sin her soul did prostitute,
 A Tree is now the instrument of life,
 Though ill that trunk, and this fair body suit:
 Ah, cursed tree, and yet O blessed fruit!
-  That death to Him, this life to us doth give:
-  Strange is the cure, when things past cure revive,
+    That death to Him, this life to us doth give:
+    Strange is the cure, when things past cure revive,
 And the Physician dies, to make His patient live.
 
 Sweet Eden was the arbour of delight,
@@ -2472,20 +2473,19 @@ Yet in his honey flowers our poison blew;
 Sad Gethsemane the bower of baleful night,
 Where Christ a health of poison for us drew,
 Yet all our honey in that poison grew:
-  So we from sweetst flowers, could suck our bane,
-  And Christ from bitter venom, could again
+    So we from sweetest flowers, could suck our bane,
+    And Christ from bitter venom, could again
 Extract life out of death, and pleasure out of pain.
 
 A Man was first the author of our fall,
 A Man is now the author of our rise,
 A Garden was the place we perished all,
 A Garden is the place He pays our price,
-And the old Serpent with a new devise,
-  Hath found a way himself for to beguile,
-  So he, that all men tangled in his wile,
-Is now by one man caught, beguiled with his own guile.
+And the old Serpent with a new device,
+    Hath found a way himself for to beguile,
 
-<< Giles Fletcher, “Christ’s Triumph over Death”
+</Poem>
+
 
 ### CONFESSIONAL INSTRUCTION
 
@@ -2503,7 +2503,7 @@ Help me, gracious God, that my sins may be blotted out, and that a time of refre
 
 << Benjamin Jenks, _Prayers and Offices of Devotion_
 
-## - Twenty-First Day of Lent
+## Twenty-First Day of Lent
 
 ### SCRIPTURE READING
 
