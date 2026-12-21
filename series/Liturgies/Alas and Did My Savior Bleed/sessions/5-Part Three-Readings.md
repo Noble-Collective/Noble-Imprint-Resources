@@ -3105,59 +3105,63 @@ Love prompted the gift, love constrained to the surrender, love sank him low, an
 
 #### That Sacrifice—the Death of Him
 
+<Poem>
+
 Sunlight upon Judæa’s hills!
-  And on the waves of Galilee,
+    And on the waves of Galilee,
 On Jordan’s stream, and on the rills
-  That feed the dead and sleeping sea!
+    That feed the dead and sleeping sea!
 Most freshly from the green wood springs
 The light breeze on its scented wings;
 And gayly quiver in the sun
 The cedar tops of Lebanon!
 
 A few more hours,—a change hath come!
-  The sky is dark without a cloud!
+    The sky is dark without a cloud!
 The shouts of wrath and joy are dumb,
-  And proud knees unto earth are bowed.
+    And proud knees unto earth are bowed.
 A change is on the hill of Death,
 The helmed watchers pant for breath,
 And turn with wild and maniac eyes
 From the dark scene of sacrifice!
 
 That Sacrifice!—the death of Him,—
-  The High and ever Holy One!
+    The High and ever Holy One!
 Well may the conscious heaven grow dim,
-  And blacken the beholding sun.
+    And blacken the beholding sun.
 The wonted light hath fled away,
 Night settles on the middle day,
 And earthquake from his caverned bed
 Is waking with a thrill of dread!
 
 The dead are waking underneath!
-  Their prison door is rent away!
+    Their prison door is rent away!
 And, ghastly with the seal of death,
-  They wander in the eye of day!
+    They wander in the eye of day!
 The temple of the Cherubim,
 The house of God is cold and dim;
 A curse is on its trembling walls,
 Its mighty veil asunder falls!
 
 Well may the cavern-depths of earth
-  Be shaken, and her mountains nod;
+    Be shaken, and her mountains nod;
 Well may the sheeted dead come forth
-  To gaze upon a suffering God!
+    To gaze upon a suffering God!
 Well may the temple-shrine grow dim,
 And shadows veil the Cherubim,
 When He, the chosen One of Heaven,
 A sacrifice for guilt is given!
 
 And shall the sinful heart, alone,
-  Behold unmoved the atoning hour,
+    Behold unmoved the atoning hour,
 When Nature trembles on her throne,
-  And Death resigns his iron power?
+    And Death resigns his iron power?
 Oh, shall the heart, whose sinfulness
 Gave keenness to His sore distress,
 And added to His tears of blood,
 Refuse its trembling gratitude!
+
+</Poem>
 
 << John Greenleaf Whittier, “The Crucifixion”
 
