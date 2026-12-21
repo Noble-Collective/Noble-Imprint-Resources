@@ -2483,9 +2483,13 @@ A Garden was the place we perished all,
 A Garden is the place He pays our price,
 And the old Serpent with a new device,
     Hath found a way himself for to beguile,
+    So he, that all men tangled in his wile,
+Is now by one man caught, beguiled with his own guile.
 
 </Poem>
 
+
+<< Giles Fletcher, “Christ’s Triumph over Death”
 
 ### CONFESSIONAL INSTRUCTION
 
