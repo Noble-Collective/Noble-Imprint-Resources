@@ -1622,7 +1622,7 @@ But because I am at all points full of faults, and stained with all kinds of evi
 
 #### The Goat Will Carry on Itself All Their Iniquities
 
-This is how Aaron is to enter the Holy Place: with a young bull for a sin offering and a ram for a burnt offering. He is to wear the sacred linen tunic, with linen undergarments. He must tie a linen sash around him and put on the linen turban. These are holy garments, and he must bathe himself with water before he wears them. And he shall take from the congregation of Israel two male goats for a sin offering and one ram for a burnt offering. Aaron is to present the bull for his sin offering and make atonement for himself and his household. Then he shall take the two goats and present them before the Lord at the entrance to the Tent of Meeting. After Aaron casts lots for the two goats, one for the Lord and the other for the scapegoat, he shall present the goat chosen by lot for the Lord and sacrifice it as a sin offering. But the goat chosen by lot as the scapegoat shall be presented alive before the Lord to make atonement by sending it into the wilderness as the scapegoat. 
+Aaron is to present the bull for his sin offering and make atonement for himself and his household. Then he shall take the two goats and present them before the Lord at the entrance to the Tent of Meeting. After Aaron casts lots for the two goats, one for the Lord and the other for the scapegoat, he shall present the goat chosen by lot for the Lord and sacrifice it as a sin offering. But the goat chosen by lot as the scapegoat shall be presented alive before the Lord to make atonement by sending it into the wilderness as the scapegoat. 
 
 When Aaron presents the bull for his sin offering and makes atonement for himself and his household, he is to slaughter the bull for his own sin offering. Then he must take a censer full of burning coals from the altar before the Lord, and two handfuls of finely ground fragrant incense, and take them inside the veil. He is to put the incense on the fire before the Lord, and the cloud of incense will cover the mercy seat above the Testimony, so that he will not die. And he is to take some of the bull’s blood and sprinkle it with his finger on the east side of the mercy seat; then he shall sprinkle some of it with his finger seven times before the mercy seat. 
 
@@ -1630,7 +1630,7 @@ Aaron shall then slaughter the goat for the sin offering for the people and brin
 
 When Aaron has finished purifying the Most Holy Place, the Tent of Meeting, and the altar, he is to bring forward the live goat. Then he is to lay both hands on the head of the live goat and confess over it all the iniquities and rebellious acts of the Israelites in regard to all their sins. He is to put them on the goat’s head and send it away into the wilderness by the hand of a man appointed for the task. The goat will carry on itself all their iniquities into a solitary place, and the man will release it into the wilderness. 
 
-<< Leviticus 16:3–22
+<< Leviticus 16:6–22
 
 ### DEVOTIONAL HYMN
 
