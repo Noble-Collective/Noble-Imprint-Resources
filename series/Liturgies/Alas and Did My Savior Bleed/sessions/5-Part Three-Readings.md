@@ -4468,7 +4468,7 @@ When the Jewish Passover was near, Jesus went up to Jerusalem. In the temple cou
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### For His Marriage-Feast Prepare
 
 ##### VERSE 1
 
@@ -4479,7 +4479,8 @@ Midnight hears the welcome voices,
 And at the thrilling cry rejoices:  
 Come forth, ye virgins, night is past!  
 The Bridegroom comes; awake,  
-Your lamps with gladness take; Alleluia!  
+Your lamps with gladness take; 
+Alleluia!  
 And for His marriage-feast prepare,  
 For ye must go to meet Him there.
 
@@ -4492,7 +4493,8 @@ For her Lord comes down all glorious,
 The Strong in grace, in truth Victorious,  
 Her Star is risen, her Light is come.  
 Ah, come, Thou blessèd Lord,  
-O Jesus, Son of God; Alleluia!  
+O Jesus, Son of God; 
+Alleluia!  
 We follow till the halls we see  
 Where Thou hast bid us sup with Thee.
 
@@ -4505,7 +4507,8 @@ Of one pearl each shining portal,
 Where we are with the choir immortal  
 Of angels round Thy dazzling throne;  
 Nor eye hath seen, nor ear  
-Hath yet attained to hear, what there is ours;  
+Hath yet attained to hear
+What there is ours;  
 But we rejoice and sing to Thee  
 Our hymn of joy eternally.
 
@@ -4567,7 +4570,7 @@ Our lot with Thine, to trust Thy word,
 
 #### Even So the Son Quickens Whom He Will
 
-These were his words unto the Jews, Destroy this temple, and in three days I will raise it up; and this is the explication of the apostle, but he spake of the temple of his body, which he might very properly call a temple, because the fulness of the Godhead dwelt in him bodily. And when he was risen from the dead, his disciples remembered that he had said this unto them, and they believed the Scripture, and the word which Jesus had said. To raise a body which is dead, is, in the language of the Scriptures, to give life unto it, or to quicken a mortal body. For as the Father raiseth up the dead and quickeneth them, even so the Son quickens whom he will. He then which quickeneth the dead bodies of others when he raises them, he also quickened his own body, when he raised that. 
+These were his words unto the Jews, Destroy this temple, and in three days I will raise it up. He spake of the temple of his body, which he might very properly call a temple, because the fulness of the Godhead dwelt in him bodily. And when he was risen from the dead, his disciples remembered that he had said this unto them, and they believed the Scripture, and the word which Jesus had said. To raise a body which is dead, is, in the language of the Scriptures, to give life unto it, or to quicken a mortal body. For as the Father raiseth up the dead and quickeneth them, even so the Son quickens whom he will. He then which quickeneth the dead bodies of others when he raises them, he also quickened his own body, when he raised that. 
 
 Again, it is most certainly false that our Saviour had power only to lift up his body when it was revived, but had no power of himself to reunite his soul unto his body, and thereby to revive it. For Christ speaks expressly of himself, I lay down my life (or soul) that I might take it again. No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again. The laying down of Christ's life was to die, and the taking of it again was to revive; and by this taking of his life again, he shewed himself to be the resurrection and the life. And so it is a certain truth, not only that God the Father raised the Son, but also that God the Son raised himself.
 
