@@ -4782,7 +4782,7 @@ The Lamb’s great bridal feast of bliss and love.
 
 Jesus Christ is all, and in all; and where he is wanting there can be no good. Hunger cannot truly be satisfied without manna, the bread of life, which is Jesus Christ. Thirst cannot be quenched without that water or living spring, which is Jesus Christ. A captive, as we are all, cannot be delivered without redemption, which is Jesus Christ. All building without him is on the sand, which will surely fall. All working without him is in the fire, where it will be consumed. All riches without him have wings, and will away. A dungeon with Christ, is a throne; and a throne without Christ, a hell. Nothing so ill, but Christ will compensate. All mercies without Christ are bitter; and every cup is sweet that is seasoned but with a drop of his blood.
 
-He is the Way; men without him are Cains, wanderers, vagabonds:—he is the Truth; men without him are liars, like the devil, who was so of old:—he is the Life; without him men are dead, dead in trespasses and sins:—he is the Light; without him men are in darkness, and go they know not whither:—he is the Vine; those that are not grafted in him are withered branches, prepared for the fire:—he is the Rock; men not built on him are carried away with a flood:—he is Alpha and Omega, the first and the last, the author and the ender, the founder and the finisher of our salvation. He that hath not him, hath neither beginning of good, nor shall have end of misery. O blessed Jesus! how much better were it not to be, than to be without thee!—never to be born, than not to die in thee! A thousand hells come short of this, eternally to want Jesus Christ, as men do that want the gospel.
+He is the Way; men without him are Cains, wanderers, vagabonds:—he is the Truth; men without him are liars, like the devil, who was so of old:—he is the Life; without him men are dead, dead in trespasses and sins:—he is the Light; without him men are in darkness, and go they know not whither:—he is the Vine; those that are not grafted in him are withered branches, prepared for the fire:—he is the Rock; men not built on him are carried away with a flood:—he is Alpha and Omega, the first and the last, the author and the ender, the founder and the finisher of our salvation. O blessed Jesus! how much better were it not to be, than to be without You!—never to be born, than not to die in You! A thousand hells come short of this, eternally to want Jesus Christ, as men do that want the gospel.
 
 << John Owen, "A Vision of Unchangeable"
 
@@ -4792,33 +4792,12 @@ He is the Way; men without him are Cains, wanderers, vagabonds:—he is the Trut
 
 <Poem>
 
-O come away,
-Make no delay,
-    Come while my heart is clean & steddy!
-While Faith and Grace
-Adorn the place,
-    Making dust and ashes ready.
-
-No bliss here lent
-Is permanent,
-    Such triumphs poor flesh cannot merit;
-Short sips and sights
-Endear delights,
-    Who seeks for more, he would inherit.
-
 Come then true bread,
 Quickning the dead,
     Whose eater shall not, cannot dye,
 Come, antedate
 On me that state
     Which brings poor dust the victory.
-
-I victory
-Which from thine eye
-    Breaks as the day doth from the east,
-When the spilt dew,
-Like tears doth shew
-    The sad world wept to be releast.
 
 Spring up, O wine,
 And springing shine
@@ -4840,20 +4819,6 @@ Which strikes death dead,
 Under veyls here
 Thou art my chear,
     Present and sure without my seeing.
-
-How dost thou flye
-And search and pry
-    Through all my parts, and like a quick
-And knowing lamp
-Hunt out each damp,
-    Whose shadow makes me sad or sick?
-
-O what high joys
-The Turtles voice
-    And songs I hear! O quickning showers
-Of my Lords blood
-You make rocks bud
-    And crown dry hils with wells & flowers!
 
 For this true ease
 This healing peace,
