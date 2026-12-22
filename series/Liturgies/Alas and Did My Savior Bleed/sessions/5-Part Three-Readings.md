@@ -4718,10 +4718,9 @@ Who although he be God and Man: yet he is not two, but one Christ; one, not by c
 
 << The Athanasian Creed
 
-
 ### REFLECTIVE PRAYER
 
-#### Title From the Prayer
+#### We Are Wounds and Bruises
 
 Almighty God, for every gentle promise of thine our hearts would bless thee. We need thy tenderest word, for the wounds in our life are vital, and there is no recovery for the soul of man but by the healing which thou dost supply. We are wounds and bruises and putrefying sores, and there is no health in us: we have destroyed ourselves, but in thee is our help. This we say to ourselves when we are most sober-minded, and see most clearly into our real condition in the sight of heaven. Sometimes we delude ourselves, and by many a pretence do we seek to mislead divine judgment: we wash our hands with soap and nitre, and we think that therefore our heart must be clean: we robe ourselves in white linen as if we clothed the spirit with the snow of absolute holiness, but now and again we see into our own corruption and it frightens us with a great terror, for in us there is no health—we are charnel houses, we are dead souls, we are corrupt and pestilent in thy sight, and we annoy heaven by our very breathing.
 
