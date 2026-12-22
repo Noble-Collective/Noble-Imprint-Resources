@@ -4870,7 +4870,7 @@ Oh the precious juice of the fruit of the vine, wherewith You refresh my soul! I
 
 << Joseph Hall, _The Devout Soul_
 
-## - Thirty-Ninth Day of Lent
+## Thirty-Ninth Day of Lent
 
 ### SCRIPTURE READING
 
