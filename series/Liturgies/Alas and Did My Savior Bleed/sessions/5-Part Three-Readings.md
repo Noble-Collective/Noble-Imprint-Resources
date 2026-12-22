@@ -3536,7 +3536,6 @@ That God might dwell on earth again.
 
 << Isaac Watts, “Lord, When Thou Didst Ascend on High”
 
-
 ### CONFESSIONAL INSTRUCTION
 
 #### You Are God Alone
