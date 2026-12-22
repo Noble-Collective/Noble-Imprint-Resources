@@ -4144,11 +4144,6 @@ Thy inward shall wax strong.
 Thy body vile it shall be changed,
 And glorious made erelong.
 
-With angel's wings thy soul shall mount
-To bliss unseen by eye,
-And drink at unexhausted fount
-Of joy unto eternity.
-
 Thy tears shall all be dried up,
 Thy sorrows all shall fly,
 Thy sins shall ne'er be summoned up
@@ -4175,7 +4170,7 @@ O let me count each hour a day
 
 ### CONFESSIONAL INSTRUCTION
 
-#### Title From the Text
+#### The Guilt of the Sin Was Imputed
 
 Although God created man upright and perfect, and gave him a righteous law, which had been unto life had he kept it, and threatened death upon the breach thereof, yet he did not long abide in this honor; Satan using the subtlety of the serpent to subdue Eve, then by her seducing Adam, who, without any compulsion, did willfully transgress the law of their creation, and the command given unto them, in eating the forbidden fruit, which God was pleased, according to his wise and holy counsel to permit, having purposed to order it to his own glory.
 
