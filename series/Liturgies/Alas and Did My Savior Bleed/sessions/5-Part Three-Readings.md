@@ -3683,7 +3683,7 @@ By common confession, the mystery of godliness is great: He appeared a in the fl
 
 ### REFLECTIVE PRAYER
 
-#### 
+#### In the Resurrection of Your Beloved Son
 
 O God, strengthen our weak faith in the resurrection of Your beloved Son; that by it our consciences being examined may well answer: illuminate our minds, and expel out of us all darkness, through the light and brightness of the glorious resurrection. O strengthen our weakness through the power of Your Spirit. Raise us from the death of sin, in the same Spirit and power wherein You have raised up Your Son from the dead. Comfort and strengthen us in adversity, and make us constant therein; that we may press through the same in steadfast hope to the joyful and blessed resurrection. Kindle in us the fire of Your godly love, that with earnest and fervent desire we may seek and find You through Christ. 
 
@@ -3691,7 +3691,7 @@ Withdraw our hearts from all earthly love of creatures, and from filthiness, up 
 
 << Myles Coverdale, _Fruitful Lessons_
 
-## - Thirtieth Day of Lent
+## Thirtieth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -3741,7 +3741,6 @@ Superior pow'r and guardian grace.
 << Isaac Watts, "Jesus, my great High Priest" 
 
 ### HISTORIC WITNESS
-
 
 #### O Sweet Exchange
 
