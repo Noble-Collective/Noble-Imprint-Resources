@@ -4057,6 +4057,8 @@ Those whom God effectually calls he also freely justifies; not by infusing right
 
 Faith, thus receiving and resting on Christ and his righteousness, is the alone instrument of justification; yet is it not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but works by love. Christ, by his obedience and death, did fully discharge the debt of all those that are thus justified, and did make a proper, real, and full satisfaction to his Father’s justice in their behalf. Yet, in as much as he was given by the Father for them, and his obedience and satisfaction accepted in their stead, and both freely, not for any thing in them, their justification is only of free grace; that both the exact justice and rich grace of God might be glorified in the justification of sinners.
 
+God doth continue to forgive the sins of those that are justified: and although they can never fall from the state of justification, yet they may by their sins fall under God’s fatherly displeasure, and not have the light of his countenance restored unto them, until they humble themselves, confess their sins, beg pardon, and renew their faith and repentance.
+
 << Westminster Confession
 
 ### REFLECTIVE PRAYER
