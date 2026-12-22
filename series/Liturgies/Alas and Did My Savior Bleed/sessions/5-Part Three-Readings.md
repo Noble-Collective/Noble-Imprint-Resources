@@ -4744,51 +4744,37 @@ The next day, the crowd that had remained on the other side of the sea realized 
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### This Is the Hour of Banquet and of Song
 
 ##### VERSE 1
-
-Here, O my Lord, I see Thee face to face;  
-Here would I touch and handle things unseen,  
-Here grasp with firmer hand the eternal grace,  
-And all my weariness upon Thee lean.
-
-##### VERSE 2
 
 Here would I feed upon the bread of God,  
 Here drink with Thee the royal wine of heaven;  
 Here would I lay aside each earthly load,  
 Here taste afresh the calm of sin forgiven.
 
-##### VERSE 3
+##### VERSE 2
 
 This is the hour of banquet and of song;  
 This is the heavenly table spread for me:  
 Here let me feast, and, feasting, still prolong  
 The brief, bright hour of fellowship with Thee.
 
-##### VERSE 4
-
-I have no help but Thine, nor do I need  
-Another arm save Thine to lean upon:  
-It is enough, my Lord, enough indeed;  
-My strength is in Thy might, Thy might alone.
-
-##### VERSE 5
+##### VERSE 3
 
 Mine is the sin, but Thine the righteousness;  
 Mine is the guilt, but Thine the cleansing blood;  
 Here is my robe, my refuge, and my peace,  
 Thy blood, Thy righteousness, O Lord my God.
 
-##### VERSE 6
+##### VERSE 4
 
 Feast after feast thus comes, and passes by;  
 Yet, passing, points to the glad feast above,  
 Giving sweet foretaste of the festal joy,  
 The Lamb’s great bridal feast of bliss and love.
 
-<< Horatius Bonar, “Here, O My Lord, I See Thee Face to Face”
+<< Horatius Bonar, “Here Would I Feed Upon the Bread of God”
 
 ### HISTORIC WITNESS
 
