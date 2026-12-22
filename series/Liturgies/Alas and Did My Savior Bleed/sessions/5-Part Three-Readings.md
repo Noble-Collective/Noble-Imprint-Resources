@@ -3953,9 +3953,8 @@ What then? Are we any better? Not at all. For we have already made the charge th
 
 But now, apart from the law, the righteousness of God has been revealed, as attested by the Law and the Prophets. And this righteousness from God comes through faith in Jesus Christ to all who believe. There is no distinction, for all have sinned and fall short of the glory of God, and are justified freely by His grace through the redemption that is in Christ Jesus. God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand. He did this to demonstrate His righteousness at the present time, so as to be just and to justify the one who has faith in Jesus. 
 
-Where, then, is boasting? It is excluded. On what principle? On that of works? No, but on that of faith. For we maintain that a man is justified by faith apart from works of the law. Is God the God of Jews only? Is He not the God of Gentiles too? Yes, of Gentiles too, since there is only one God, who will justify the circumcised by faith and the uncircumcised through that same faith. Do we, then, nullify the law by this faith? Certainly not! Instead, we uphold the law.
-
-<< Romans 3:9–31
+Where, then, is boasting? It is excluded. On what principle? On that of works? No, but on that of faith. For we maintain that a man is justified by faith apart from works of the law. 
+<< Romans 3:9–28
 
 ### DEVOTIONAL HYMN
 
