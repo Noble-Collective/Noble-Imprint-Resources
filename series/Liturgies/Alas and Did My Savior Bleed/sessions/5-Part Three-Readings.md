@@ -4314,7 +4314,7 @@ Lord, I am Yours much more than my own; receive Your own, take care of Your own.
 
 << Richard Baxter, _The Last Work of a Believer_
 
-## - Thirty-Fifth Day of Lent
+## Thirty-Fifth Day of Lent
 
 ### SCRIPTURE READING
 
