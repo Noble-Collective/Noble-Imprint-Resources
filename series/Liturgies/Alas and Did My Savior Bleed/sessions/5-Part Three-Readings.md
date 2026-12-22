@@ -4588,7 +4588,7 @@ Almighty God, Father of all mercies, we Your unworthy servants do give You most 
 
 ### SCRIPTURE READING
 
-#### Title From the Passage
+#### See, You Have Been Made Well
 
 Some time later there was a feast of the Jews, and Jesus went up to Jerusalem. Now there is in Jerusalem near the Sheep Gate a pool with five covered colonnades, which in Hebrew is called Bethesda. On these walkways lay a great number of the sick, the blind, the lame, and the paralyzed. One man there had been an invalid for thirty-eight years. When Jesus saw him lying there and realized that he had spent a long time in this condition, He asked him, “Do you want to get well?” “Sir,” the invalid replied, “I have no one to help me into the pool when the water is stirred. While I am on my way, someone else goes in before me.” Then Jesus told him, “Get up, pick up your mat, and walk.” Immediately the man was made well, and he picked up his mat and began to walk. 
 
@@ -4598,7 +4598,7 @@ Now this happened on the Sabbath day, so the Jews said to the man who had been h
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### O Would the Lord Appear My Malady to Heal
 
 ##### VERSE 1
 
