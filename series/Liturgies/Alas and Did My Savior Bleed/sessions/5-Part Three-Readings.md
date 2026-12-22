@@ -4537,11 +4537,6 @@ The heart of childhood is all mirth:
 As free and blithe, as if on earth
     Were no such thing as woe.
 
-But if indeed with reckless faith
-    We trust the flattering voice,
-Which whispers, “Take thy fill ere death,
-    Indulge thee and rejoice;”
-
 Too surely, every setting day,
     Some lost delight we mourn,
 The flowers all die along our way,
@@ -4551,11 +4546,6 @@ Such is the world’s gay garish feast,
     In her first charming bowl
 Infusing all that fires the breast,
     And cheats the unstable soul.
-
-And still, as loud the revel swells,
-    The fevered pulse beats higher,
-Till the seared taste from foulest wells
-    Is fain to slake its fire.
 
 Unlike the feast of heavenly Love
     Spread at the Saviour’s word
@@ -4577,11 +4567,6 @@ The world would kill her soon: but Faith
 Speeding her gaze o’er time and death
     To realms where nought can perish.
 
-Or is it Love, the dear delight
-    Of hearts that know no guile,
-That all around see all things bright
-    With their own magic smile?
-
 The silent joy, that sinks so deep,
     Of confidence and rest,
 Lulled in a Father’s arms to sleep,
@@ -4601,16 +4586,6 @@ We may look home, and seek in vain
     A fond fraternal heart,
 But Christ hath given His promise plain
     To do a Brother’s part.
-
-Nor shall dull age, as worldlings say,
-    The heavenward flame annoy.
-The Saviour cannot pass away,
-    And with Him lives our joy.
-
-Ever the richest tenderest glow
-    Sets round the autumnal sun—
-But there sight fails: no heart may know
-    The bliss when life is done.
 
 Such is Thy banquet, dearest Lord;
     O give us grace to cast
