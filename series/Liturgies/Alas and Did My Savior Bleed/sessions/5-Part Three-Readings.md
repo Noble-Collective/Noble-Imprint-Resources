@@ -4732,7 +4732,7 @@ To whom shall we come but unto the living one for life, and to the eternal for t
 
 ### SCRIPTURE READING
 
-#### Title From the Passage
+#### the living bread that came down from heaven
 
 After this, Jesus crossed to the other side of the Sea of Galilee (that is, the Sea of Tiberias). A large crowd followed Him because they saw the signs He was performing on the sick. Then Jesus went up on the mountain and sat down with His disciples. Now the Jewish Feast of the Passover was near. When Jesus looked up and saw a large crowd coming toward Him, He said to Philip, “Where can we buy bread for these people to eat?” But He was asking this to test him, for He knew what He was about to do. Philip answered, “Two hundred denarii would not buy enough bread for each of them to have a small piece.” One of His disciples, Andrew, Simon Peter’s brother, said to Him, “Here is a boy with five barley loaves and two small fish. But what difference will these make among so many?” “Have the people sit down,” Jesus said. Now there was plenty of grass in that place, so the men sat down, about five thousand of them. Then Jesus took the loaves and the fish, gave thanks, and distributed to those who were seated as much as they wanted. And when everyone was full, He said to His disciples, “Gather the pieces that are left over, so that nothing will be wasted.” So they collected them and filled twelve baskets with the pieces of the five barley loaves left over by those who had eaten. When the people saw the sign that Jesus had performed, they began to say, “Truly this is the Prophet who is to come into the world.” 
 
@@ -4851,7 +4851,6 @@ Why thou didst bleed,
 </Poem>
 
 << Henry Vaughan, “The Feast”
-
 
 ### CONFESSIONAL INSTRUCTION
 
