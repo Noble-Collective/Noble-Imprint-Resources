@@ -4738,7 +4738,7 @@ Jesus replied, “Truly, truly, I tell you, it is not because you saw these sign
 
 Jesus answered, “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst. But as I stated, you have seen Me and still you do not believe. Everyone the Father gives Me will come to Me, and the one who comes to Me I will never drive away. For I have come down from heaven, not to do My own will, but to do the will of Him who sent Me. And this is the will of Him who sent Me, that I shall lose none of those He has given Me, but raise them up at the last day. For it is My Father’s will that everyone who looks to the Son and believes in Him shall have eternal life, and I will raise him up at the last day.”
 
-<< John 6:1–35
+<< John 6:26–40
 
 ### DEVOTIONAL HYMN
 
