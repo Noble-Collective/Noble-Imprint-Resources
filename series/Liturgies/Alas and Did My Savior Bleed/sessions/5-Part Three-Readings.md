@@ -4258,15 +4258,6 @@ Another principal part of our reconciliation with God was, that man, who had los
 
 <Poem>
 
-Line
-Line
-    Indented line
-
-Line
-Line
-
-</Poem>
-
 Sing, my tongue, the glorious battle;  
 Sing the ending of the fray.  
 Now above the cross, the trophy,  
@@ -4301,6 +4292,9 @@ To the eternal Spirit honor
 Now and evermore be done;  
 Praise and glory in the highest,  
 While the timeless ages run.
+
+</Poem>
+
 
 << Venatius Fortunatus, “Sing, My Tongue, the Glorious Battle”
 
