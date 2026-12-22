@@ -3556,7 +3556,7 @@ Christ is our glorious head; we are the members of His body; rejoice thou and sh
 
 << Johann Gerhard, _Sacred Meditations_
 
-## - Twenty-Ninth Day of Lent
+## Twenty-Ninth Day of Lent
 
 ### SCRIPTURE READING
 
