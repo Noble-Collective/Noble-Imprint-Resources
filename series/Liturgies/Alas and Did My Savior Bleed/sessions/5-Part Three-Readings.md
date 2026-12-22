@@ -5159,7 +5159,7 @@ The Shepherd has been smitten; the Divine honour has been upholden. Mercy and Tr
 
 ### REFLECTIVE PRAYER
 
-#### Title From the Prayer
+#### Kind and Watchful Shepherd
 
 Let us remember our sins, and confess them to our Father in heaven. Lord, we are Your people, and the sheep of Your pasture; bought with the precious blood of Your dear Son; bound to You in an everlasting covenant. But we have not behaved as the children of Your family; we have not walked as becomes the sheep of Your flock; we have not followed where our Good Shepherd went before, but have turned aside after our own desires and pleasures, and have forgotten You. Other lords have had dominion over us. Your service has appeared to us dull and uninviting; Your word has lost its interest for us.
 
