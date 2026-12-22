@@ -4069,7 +4069,7 @@ Hear, O God of heaven, and record it in the book of Your remembrance, that hence
 
 << Philip Doddridge, _The Rise and Progress of Religion in the Soul_
 
-## - Thirty-Third Day of Lent
+## Thirty-Third Day of Lent
 
 ### SCRIPTURE READING
 
