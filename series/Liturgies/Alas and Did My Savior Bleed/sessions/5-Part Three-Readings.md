@@ -4876,15 +4876,13 @@ Oh the precious juice of the fruit of the vine, wherewith You refresh my soul! I
 
 #### Streams of Living Water Will Flow
 
-About halfway through the feast, Jesus went up to the temple courts and began to teach. The Jews were amazed and asked, “How did this man attain such learning without having studied?” “My teaching is not My own,” Jesus replied. “It comes from Him who sent Me. If anyone desires to do His will, he will know whether My teaching is from God or whether I speak on My own. He who speaks on his own authority seeks his own glory, but He who seeks the glory of the One who sent Him is a man of truth; in Him there is no falsehood. Has not Moses given you the law? Yet not one of you keeps it. Why are you trying to kill Me?” “You have a demon,” the crowd replied. “Who is trying to kill You?” Jesus answered them, “I did one miracle, and you are all amazed. But because Moses gave you circumcision, you circumcise a boy on the Sabbath (not that it is from Moses, but from the patriarchs.) If a boy can be circumcised on the Sabbath so that the law of Moses will not be broken, why are you angry with Me for making the whole man well on the Sabbath? Stop judging by outward appearances, and start judging justly.” 
-
 Then some of the people of Jerusalem began to say, “Isn’t this the man they are trying to kill? Yet here He is, speaking publicly, and they are not saying anything to Him. Have the rulers truly recognized that this is the Christ? But we know where this man is from. When the Christ comes, no one will know where He is from.” Then Jesus, still teaching in the temple courts, cried out, “You know Me, and you know where I am from. I have not come of My own accord, but He who sent Me is true. You do not know Him, but I know Him, because I am from Him and He sent Me.” So they tried to seize Him, but no one laid a hand on Him, because His hour had not yet come. Many in the crowd, however, believed in Him and said, “When the Christ comes, will He perform more signs than this man?” 
 
 When the Pharisees heard the crowd whispering these things about Jesus, they and the chief priests sent officers to arrest Him. So Jesus said, “I am with you only a little while longer, and then I am going to the One who sent Me. You will look for Me, but you will not find Me; and where I am, you cannot come.” At this, the Jews said to one another, “Where does He intend to go that we will not find Him? Will He go where the Jews are dispersed among the Greeks, and teach the Greeks? What does He mean by saying, ‘You will look for Me, but you will not find Me,’ and, ‘Where I am, you cannot come’?” 
 
 On the last and greatest day of the feast, Jesus stood up and called out in a loud voice, “If anyone is thirsty, let him come to Me and drink. Whoever believes in Me, as the Scripture has said: ‘Streams of living water will flow from within him.’” He was speaking about the Spirit, whom those who believed in Him were later to receive. For the Spirit had not yet been given, because Jesus had not yet been glorified.
 
-<< John 7:1–39
+<< John 7:25–39
 
 ### DEVOTIONAL HYMN
 
