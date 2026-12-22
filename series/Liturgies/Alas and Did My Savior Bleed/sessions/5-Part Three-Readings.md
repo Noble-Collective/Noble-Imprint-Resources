@@ -5288,7 +5288,7 @@ Blessed Jesus, Your poor creature comes to You upon these encouragements. I come
 
 << John Flavel, _A Token for Mourners_
 
-## - Forty-Second Day of Lent
+## Forty-Second Day of Lent
 
 ### SCRIPTURE READING
 
