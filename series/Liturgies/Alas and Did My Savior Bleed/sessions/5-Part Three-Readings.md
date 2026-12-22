@@ -5173,7 +5173,11 @@ O Lamb of God, You who take away the sin of the world, we bless Your holy name f
 
 #### Title From the Passage
 
-Therefore many of the Jews who had come to Mary, and had seen what Jesus did, believed in Him. But some of them went to the Pharisees and told them what Jesus had done. Then the chief priests and Pharisees convened the Sanhedrin and said, “What are we to do? This man is performing many signs. If we let Him go on like this, everyone will believe in Him, and then the Romans will come and take away both our place and our nation.” But one of them, named Caiaphas, who was high priest that year, said to them, “You know nothing at all! You do not realize that it is better for you that one man die for the people than that the whole nation perish.” Caiaphas did not say this on his own. Instead, as high priest that year, he was prophesying that Jesus would die for the nation, and not only for the nation, but also for the scattered children of God, to gather them together into one. So from that day on they plotted to kill Him. As a result, Jesus no longer went about publicly among the Jews, but He withdrew to a town called Ephraim in an area near the wilderness. And He stayed there with the disciples. Now the Jewish Passover was near, and many people went up from the country to Jerusalem to purify themselves before the Passover. They kept looking for Jesus and asking one another as they stood in the temple courts, “What do you think? Will He come to the feast at all?” But the chief priests and Pharisees had given orders that anyone who knew where He was must report it, so that they could arrest Him. Six days before the Passover, Jesus came to Bethany, the hometown of Lazarus, whom He had raised from the dead. So they hosted a dinner for Jesus there. Martha served, and Lazarus was among those reclining at the table with Him. Then Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus’ feet and wiped them with her hair. And the house was filled with the fragrance of the perfume. But one of His disciples, Judas Iscariot, who was going to betray Him, asked, “Why wasn’t this perfume sold for three hundred denarii and the money given to the poor?” Judas did not say this because he cared about the poor, but because he was a thief. As keeper of the money bag, he used to take from what was put into it. “Leave her alone,” Jesus replied. “She has kept this perfume in preparation for the day of My burial. The poor you will always have with you, but you will not always have Me.”
+Therefore many of the Jews who had come to Mary, and had seen what Jesus did, believed in Him. But some of them went to the Pharisees and told them what Jesus had done. Then the chief priests and Pharisees convened the Sanhedrin and said, “What are we to do? This man is performing many signs. If we let Him go on like this, everyone will believe in Him, and then the Romans will come and take away both our place and our nation.” But one of them, named Caiaphas, who was high priest that year, said to them, “You know nothing at all! You do not realize that it is better for you that one man die for the people than that the whole nation perish.” Caiaphas did not say this on his own. Instead, as high priest that year, he was prophesying that Jesus would die for the nation, and not only for the nation, but also for the scattered children of God, to gather them together into one. So from that day on they plotted to kill Him. 
+
+As a result, Jesus no longer went about publicly among the Jews, but He withdrew to a town called Ephraim in an area near the wilderness. And He stayed there with the disciples. Now the Jewish Passover was near, and many people went up from the country to Jerusalem to purify themselves before the Passover. They kept looking for Jesus and asking one another as they stood in the temple courts, “What do you think? Will He come to the feast at all?” But the chief priests and Pharisees had given orders that anyone who knew where He was must report it, so that they could arrest Him. 
+
+Six days before the Passover, Jesus came to Bethany, the hometown of Lazarus, whom He had raised from the dead. So they hosted a dinner for Jesus there. Martha served, and Lazarus was among those reclining at the table with Him. Then Mary took about a pint of expensive perfume, made of pure nard, and she anointed Jesus’ feet and wiped them with her hair. And the house was filled with the fragrance of the perfume. But one of His disciples, Judas Iscariot, who was going to betray Him, asked, “Why wasn’t this perfume sold for three hundred denarii and the money given to the poor?” Judas did not say this because he cared about the poor, but because he was a thief. As keeper of the money bag, he used to take from what was put into it. “Leave her alone,” Jesus replied. “She has kept this perfume in preparation for the day of My burial. The poor you will always have with you, but you will not always have Me.”
 
 << John 11:45–12:8
 
@@ -5190,38 +5194,24 @@ He makes His servants share.
 
 ##### VERSE 2
 
-How sweetly rest Thy saints above  
-Which in Thy bosom lie;  
-The Church below doth rest in hope  
-Of that felicity.
-
-##### VERSE 3
-
 Thou, Lord, who daily feed’st Thy sheep,  
 Mak’st them a weekly feast;  
 Thy flocks meet in their several folds  
 Upon this day of rest.
 
-##### VERSE 4
+##### VERSE 3
 
 Welcome and dear unto my soul  
 Are these sweet feasts of love;  
 But what a Sabbath shall I keep  
 When I shall rest above!
 
-##### VERSE 5
+##### VERSE 4
 
 I bless Thy wise and wondrous love,  
 Which binds us to be free;  
 Which makes us leave our earthly snares,  
 That we may come to Thee.
-
-##### VERSE 6
-
-I come, I wait, I hear, I pray,  
-Thy footsteps, Lord, I trace;  
-I sing to think this is the way  
-Unto my Saviour’s face.
 
 << John Mason, “My Lord, My Love, Was Crucified”
 
