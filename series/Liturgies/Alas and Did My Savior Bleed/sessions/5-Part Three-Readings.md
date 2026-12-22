@@ -4144,6 +4144,11 @@ Thy inward shall wax strong.
 Thy body vile it shall be changed,
 And glorious made erelong.
 
+With angel's wings thy soul shall mount
+To bliss unseen by eye,
+And drink at unexhausted fount
+Of joy unto eternity.
+
 Thy tears shall all be dried up,
 Thy sorrows all shall fly,
 Thy sins shall ne'er be summoned up
