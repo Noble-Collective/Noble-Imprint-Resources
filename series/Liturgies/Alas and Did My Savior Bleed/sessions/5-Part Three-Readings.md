@@ -4479,8 +4479,7 @@ Midnight hears the welcome voices,
 And at the thrilling cry rejoices:  
 Come forth, ye virgins, night is past!  
 The Bridegroom comes; awake,  
-Your lamps with gladness take;  
-Alleluia!  
+Your lamps with gladness take; Alleluia!  
 And for His marriage-feast prepare,  
 For ye must go to meet Him there.
 
@@ -4493,8 +4492,7 @@ For her Lord comes down all glorious,
 The Strong in grace, in truth Victorious,  
 Her Star is risen, her Light is come.  
 Ah, come, Thou blessèd Lord,  
-O Jesus, Son of God;  
-Alleluia!  
+O Jesus, Son of God; Alleluia!  
 We follow till the halls we see  
 Where Thou hast bid us sup with Thee.
 
@@ -4507,8 +4505,7 @@ Of one pearl each shining portal,
 Where we are with the choir immortal  
 Of angels round Thy dazzling throne;  
 Nor eye hath seen, nor ear  
-Hath yet attained to hear  
-What there is ours;  
+Hath yet attained to hear, what there is ours;  
 But we rejoice and sing to Thee  
 Our hymn of joy eternally.
 
