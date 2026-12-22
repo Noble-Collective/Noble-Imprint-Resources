@@ -4097,29 +4097,17 @@ From one to all the curse descends,
 And over all God's wrath impends.
 ##### VERSE 2
 
-Through all our pow'rs corruption creeps
-And us in dreadful bondage keeps;
-In guilt we draw our infant breath
-And reap its fruits of woe and death.
-##### VERSE 3
-
-From hearts depraved, to evil prone,
-Flow thoughts and deeds of sin alone;
-God's image lost, the darkened soul
-Nor seeks nor finds its heav'nly goal.
-##### VERSE 4
-
 But Christ, the second Adam, came
 To bear our sin and woe and shame,
 To be our life, our light, our way,
 Our only hope, our only stay.
-##### VERSE 5
+##### VERSE 3
 
 As by one man all mankind fell
 And, born in sin, was doomed to hell,
 So by one Man, who took our place,
 We all were justified by grace.
-##### VERSE 6
+##### VERSE 4
 
 We thank you, Christ; new life is ours,
 New light, new hope, new strength, new pow'rs.
