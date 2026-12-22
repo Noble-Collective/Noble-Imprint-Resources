@@ -177,7 +177,7 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 2. What are the dangers of be unwatchful? If we are not careful, how could we fall into similar traps of the chief priests, scribes, and Judas?
 3. How does Jesus' willing surrender to the plans of man show the sovereign plan of God? How does this betrayal serve as a means for my own reconciliation with God?
 
-## Fifth Day of Holy Week (Thursday), I: The Meal
+## Fifth Day of Holy Week, Part I
 
 **One Who Is Eating with Me**
 
@@ -221,7 +221,7 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 2. What warnings did Jesus give against Judas, Peter, and the disciples? How are these warnings to us as well?
 3. What responses should follow a heavy spiritual text like this one? What does it mean to feast on Christ as the remedy for our sinful condition?
 
-## Fifth Day of Holy Week (Thursday), II: Gethsemane and the Arrest
+## Fifth Day of Holy Week, Part II
 
 **That You Will Not Enter Temptation**
 
@@ -263,7 +263,7 @@ Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to
 2. Why is prayer such an important part of the believer's life? How does prayer make us vigilant and watchful?
 3. How did Jesus respond to his enemies? Why is this good news? What does this teach us about Jesus purpose in the world?
 
-## Fifth Day of Holy Week (Thursday), III: The Night Council and Peter’s Denial
+## Fifth Day of Holy Week, Part III
 
 **In the Courtroom and in the Courtyard**
 
@@ -307,7 +307,7 @@ Righteous King, your Son stood before the court of men, wrongly accused and hast
 2. How did this courtroom scene reveal the good news of the gospel?
 3. What did Jesus accomplish for us by enduring the suffering of his trial?
 
-## Sixth Day of Holy Week (Friday), I: The Trials
+## Sixth Day of Holy Week, Part I
 
 **Sitting on the Judgment Seat**
 
@@ -350,7 +350,7 @@ Gracious God, we entrust ourselves to you. In your Son, you have provided releas
 3. Where does guilt and innocence lie in this scene? What do we learn about the true nature of human guilt and becoming right with God?
 
 
-## Sixth Day of Holy Week (Friday), II: The Flogging and the Mocked King
+## Sixth Day of Holy Week, Part II
 
 **Here Is Your King**
 
@@ -395,7 +395,7 @@ Glorious God, I live under the weighty cloud of disgrace and shame. I daily face
 3. What is the nature of Christ's kingdom? How does it contend against the kingdoms of the world?
 
 
-## Sixth Day of Holy Week (Friday), III: The Crucifixion and Death
+## Sixth Day of Holy Week, Part III
 
 **He Breathed His Last**
 
@@ -439,10 +439,9 @@ Gracious God, thank you for the cross. My guilt makes me deserving of condemnati
 2. What did people say of Jesus as he hung on the cross? What false things were said? What true things were said? 
 3. How did Jesus' crucifixion fulfill God's word? What promises were being fulfilled on the cross?
 
-## Seventh Day of Holy Week (Saturday)
+## Seventh Day of Holy Week
 
 **High Sabbath**
-
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
 > There remains, then, a Sabbath rest for the people of God. For whoever enters God’s rest also rests from his own work, just as God did from His.
