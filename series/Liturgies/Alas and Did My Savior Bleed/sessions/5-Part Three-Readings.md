@@ -4557,16 +4557,6 @@ Who, but a Christian, through all life
 Who, through the world’s sad day of strife,
     Still chant his morning song?
 
-Fathers may hate us or forsake,
-    God’s foundlings then are we:
-Mother on child no pity take,
-    But we shall still have Thee.
-
-We may look home, and seek in vain
-    A fond fraternal heart,
-But Christ hath given His promise plain
-    To do a Brother’s part.
-
 Such is Thy banquet, dearest Lord;
     O give us grace to cast
 Our lot with Thine, to trust Thy word,
