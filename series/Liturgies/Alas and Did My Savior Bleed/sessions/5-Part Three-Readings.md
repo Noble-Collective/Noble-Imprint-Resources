@@ -5156,16 +5156,11 @@ Not for my sake then, but thine own, be pleased
 
 << Christopher Harvey, “The Passion, or Good Friday”
 
-
 ### CONFESSIONAL INSTRUCTION
 
 #### The Shepherd Has Been Smitten
 
-The Shepherd _has_ been smitten;—the Divine honour has been upholden. Mercy and Truth have been betrothed before the altar of Calvary; God has joined them together for the salvation of the human race, and that marriage-covenant never can be disannulled. Justice is now equally interested with Love in the rescue of the fallen. God is the _just_ God, and yet the Saviour. 
-
-If the Father’s _Love_ had not been infinite, Justice would ere now have been bidden sheathe her sword,—the bands would have been loosed from the head of the Divine Victim,—the Sinless One would have gone free, and guilty myriads been left to perish. But Love triumphs. 
-
-Seek often, devoutly and reverentially, to contemplate this sacrificial work and atonement of your Great Shepherd. Beware of the theology that is nowadays creeping stealthily in under subtle disguises and ingenious fallacies, which would rob us of that great central truth of Bible teaching, without which all others would be vain—the vicarious sufferings of our blessed Lord; Christ our Substitute—wounded for our transgressions; and though personally sinless, yet, as our Surety-Redeemer, said to be “made sin for us.” We do not undervalue the precious truth of Christ our Example—Christ, as we shall immediately come to consider Him, as our guiding Shepherd, “going before His sheep,” “leading them out” and marking out for them their pasture. But we would place, in peerless importance, in the foreground of these Shepherd-picturings, the _Altar of Sacrifice_, the crown of thorns, and the bitter cross; white-robed Justice with her unsheathed weapon—Heaven and Earth listening in hushed suspense—in mysterious silence, to the terrific summons—“Awake, O sword, against my Shepherd, and against the Man that is my fellow; smite the Shepherd!”
+The Shepherd _has_ been smitten;—the Divine honour has been upholden. Mercy and Truth have been betrothed before the altar of Calvary; God has joined them together for the salvation of the human race, and that marriage-covenant never can be disannulled. Justice is now equally interested with Love in the rescue of the fallen. God is the _just_ God, and yet the Saviour.  If the Father’s _Love_ had not been infinite, Justice would ere now have been bidden sheathe her sword,—the bands would have been loosed from the head of the Divine Victim,—the Sinless One would have gone free, and guilty myriads been left to perish. But Love triumphs. Seek often, devoutly and reverentially, to contemplate this sacrificial work and atonement of your Great Shepherd—the vicarious sufferings of our blessed Lord; Christ our Substitute—wounded for our transgressions; and though personally sinless, yet, as our Surety-Redeemer. We do not undervalue the precious truth of Christ our Example—Christ, as we shall immediately come to consider Him, as our guiding Shepherd,  but we would place, in peerless importance, in the foreground of these Shepherd-picturings, the _Altar of Sacrifice_, the crown of thorns, and the bitter cross; white-robed Justice with her unsheathed weapon—Heaven and Earth listening in hushed suspense—in mysterious silence, to the terrific summons—“Awake, O sword, against my Shepherd, and against the Man that is my fellow; smite the Shepherd!”
 
 << John Ross Macduff, _The Shepherd and His Flock_
 
