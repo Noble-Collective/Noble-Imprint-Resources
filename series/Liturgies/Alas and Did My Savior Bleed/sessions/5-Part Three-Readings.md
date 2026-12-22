@@ -5171,7 +5171,7 @@ O Lamb of God, You who take away the sin of the world, we bless Your holy name f
 
 ### SCRIPTURE READING
 
-#### Title From the Passage
+#### Preparation for the Day of My Burial
 
 Therefore many of the Jews who had come to Mary, and had seen what Jesus did, believed in Him. But some of them went to the Pharisees and told them what Jesus had done. Then the chief priests and Pharisees convened the Sanhedrin and said, “What are we to do? This man is performing many signs. If we let Him go on like this, everyone will believe in Him, and then the Romans will come and take away both our place and our nation.” But one of them, named Caiaphas, who was high priest that year, said to them, “You know nothing at all! You do not realize that it is better for you that one man die for the people than that the whole nation perish.” Caiaphas did not say this on his own. Instead, as high priest that year, he was prophesying that Jesus would die for the nation, and not only for the nation, but also for the scattered children of God, to gather them together into one. So from that day on they plotted to kill Him. 
 
@@ -5183,7 +5183,7 @@ Six days before the Passover, Jesus came to Bethany, the hometown of Lazarus, wh
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### These Sweet Feasts of Love
 
 ##### VERSE 1
 
