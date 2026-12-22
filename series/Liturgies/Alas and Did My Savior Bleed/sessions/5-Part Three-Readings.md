@@ -5407,7 +5407,7 @@ And for our past denials weep.
 
 ### CONFESSIONAL INSTRUCTION
 
-#### As Our Redeemer
+#### A Sacrifice to Satisfy Divine Justice
 
 Christ, as our Redeemer, executes the offices of a prophet, of a priest, and of a king, both in his state of humiliation and exaltation. Christ executes the office of a prophet, in revealing to us, by his word and Spirit, the will of God for our salvation. Christ executes the office of a priest, in his once offering up of himself a sacrifice to satisfy divine justice, and to reconcile us to God, and in making continual intercession for us. Christ executes the office of a king, in subduing us to himself, in ruling and defending us, and in restraining and conquering all his and our enemies.
 
@@ -5417,8 +5417,8 @@ Christ’s humiliation consisted in his being born, and that in a low condition,
 
 ### REFLECTIVE PRAYER
 
-#### Title From the Prayer
+#### Make Me Truly Sensible of That Love
 
-Give me leave, O God, to mention before Thee the death of Thy Son, and the infinite blessings I have received thereby: add this to all Thy favours, I beseech Thee, that I may never forget these mercies; never forget to be thankful for them; but that I may preserve the remembrance of them in the manner which He hath ordained. I thank Thee, O God, for that word, in which Thou hast caused these Thy mercies, and His example, to be recorded. Make me truly sensible of that love which brought Him down from Heaven; and how sad our condition was, which required such a sacrifice. May I learn by His patience, humility, self-denial, and resignation, what virtues are most acceptable to Thy Divine Majesty! And may I take Him for my Lord and Master, and Teacher, and Example; and dedicate myself to Thee, and to Thy service, for His sake! Amen.
+Give me leave, O God, to mention before You the death of Your Son, and the infinite blessings I have received thereby: add this to all Your favours, I beseech You, that I may never forget these mercies; never forget to be thankful for them; but that I may preserve the remembrance of them in the manner which He has ordained. I thank You, O God, for that word, in which You have caused these Your mercies, and His example, to be recorded. Make me truly sensible of that love which brought Him down from Heaven; and how sad our condition was, which required such a sacrifice. May I learn by His patience, humility, self-denial, and resignation, what virtues are most acceptable to Your Divine Majesty! And may I take Him for my Lord and Master, and Teacher, and Example; and dedicate myself to You, and to Your service, for His sake! Amen.
 
 << Thomas Wilson, _A Short and Plain Instruction_
