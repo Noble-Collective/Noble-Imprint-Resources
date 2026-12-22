@@ -5167,7 +5167,7 @@ O Lamb of God, You who take away the sin of the world, we bless Your holy name f
 
 << Henry Alford, _The Year of Prayer_
 
-## - Forty-First Day of Lent
+## Forty-First Day of Lent
 
 ### SCRIPTURE READING
 
@@ -5228,8 +5228,6 @@ Unto my Saviour’s face.
 ### HISTORIC WITNESS
 
 #### Stop a Little and Look Upon Me
-
-A POEM ON THE PASSION OF THE LORD.
 
 formerly ascribed to lactantius.
 
@@ -5304,10 +5302,6 @@ Next after that, also, the death of Christ doth teach us patience and the mortif
 
 << Heinrich Bullinger, _The Decades_
 
-
-### REFLECTIVE PRAYER
-
-#### Title From the Prayer
 ### REFLECTIVE PRAYER
 
 #### Title From the Prayer
@@ -5321,7 +5315,6 @@ Blessed Jesus, thy poor creature cometh to thee upon these encouragements. I com
 I take thee this day to be my Lord, and submit heartily to all thy disposals: do what thou wilt with me, or with mine; let me be rich or poor, any thing or nothing, in this world. I am willing to be as thou wouldst have me. And I do likewise give myself to thee this day, to be thine: all I am, all I have, shall be thine; thine to serve thee, and thine to be disposed at thy pleasure. Thou shalt henceforth be my highest Lord, my chiefest good, my last end.
 
 << John Flavel, _A Token for Mourners_
-
 
 ## - Forty-Second Day of Lent
 
