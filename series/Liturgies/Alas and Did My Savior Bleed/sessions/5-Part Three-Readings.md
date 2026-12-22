@@ -4886,7 +4886,7 @@ On the last and greatest day of the feast, Jesus stood up and called out in a lo
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### Behold, I Freely Give the Living Water
 
 ##### VERSE 1
 
@@ -5029,7 +5029,7 @@ Happy is that people whose God is the Lord.—But ah, what can I say! No sin lik
 
 << Isaac Ambrose, _Looking unto Jesus_
 
-## - Fortieth Day of Lent
+## Fortieth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -5041,7 +5041,7 @@ Happy is that people whose God is the Lord.—But ah, what can I say! No sin lik
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### Ever Be Thou Our Guide
 
 ##### VERSE 1
 
