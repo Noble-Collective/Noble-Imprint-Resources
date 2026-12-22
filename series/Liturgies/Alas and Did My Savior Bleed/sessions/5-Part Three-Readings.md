@@ -4006,8 +4006,6 @@ Show forth our Redeemer's praise.
 
 Learn Christ and Him crucified. Praise and laud His name, and despairing of self, say to Him, “You, Lord Jesus, are my righteousness, but I am Your sin. You have taken what is mine, and given me what is Yours. You have assumed that which You were not, and given me what I had not.” Beware at aiming at a purity which rebels against being classed with sinners. For Christ only dwells among sinners. For this He came from heaven, where He dwelt among saints, so that He might also sojourn with the sinful. Strive after such love, and thou wilt experience His sweetest consolation. For if by our own efforts we are to attain peace of conscience, why then did Christ die? Therefore you will only find peace in Him when you despair of self and your own works. He Himself will teach you how in receiving you He makes your sins His, and His righteousness yours. When you believe this firmly (for he is damned who does not believe) then bear patiently with erring brothers, making their sins thine. If there be any good in you, then receive one another, even as Christ received us, to the glory of God. 
 
-“Let this mind be in you, which was also in Christ Jesus: who being in the form of God, thought it not robbery to be equal with God.” Be you the same. If you esteem yourself better than others, do not pride yourself on that, but be as one of them, bearing their burdens. For he is a pitiable saint who will not bear patiently with those worse than himself, and longs only for solitude, when he, through patience, prayer, and example, might be exercising a salutary influence over others. This is burying his Lord’s talent, and not giving his fellow-servants their due. Therefore, be you a lily or rose of Christ, knowing that you walk must be among thorns.
-
 << Martin Luther, _Letters_
 
 ### POETICAL VERSE
@@ -4081,7 +4079,6 @@ My soul, oh keep it by Thy Word."
 
 </Poem>
 
-
 << Christina Rossetti, “The Three Enemies”
 
 ### CONFESSIONAL INSTRUCTION
@@ -4090,9 +4087,7 @@ My soul, oh keep it by Thy Word."
 
 Those whom God effectually calls he also freely justifies; not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous: not for any thing wrought in them, or done by them, but for Christ’s sake alone: not by imputing faith itself, the act of believing, or any other evangelical obedience, to them as their righteousness; but by imputing the obedience and satisfaction of Christ unto them, they receiving and resting on him and his righteousness by faith: which faith they have not of themselves; it is the gift of God.
 
-Faith, thus receiving and resting on Christ and his righteousness, is the alone instrument of justification; yet is it not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but worketh by love.
-
-Christ, by his obedience and death, did fully discharge the debt of all those that are thus justified, and did make a proper, real, and full satisfaction to his Father’s justice in their behalf. Yet, in as much as he was given by the Father for them, and his obedience and satisfaction accepted in their stead,h and both freely, not for any thing in them, their justification is only of free grace; that both the exact justice and rich grace of God might be glorified in the justification of sinners.k
+Faith, thus receiving and resting on Christ and his righteousness, is the alone instrument of justification; yet is it not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but works by love. Christ, by his obedience and death, did fully discharge the debt of all those that are thus justified, and did make a proper, real, and full satisfaction to his Father’s justice in their behalf. Yet, in as much as he was given by the Father for them, and his obedience and satisfaction accepted in their stead, and both freely, not for any thing in them, their justification is only of free grace; that both the exact justice and rich grace of God might be glorified in the justification of sinners.
 
 God did, from all eternity, decree to justify all the elect; and Christ did, in the fulness of time, die for their sins, and rise again for their justification: nevertheless they are not justified, until the Holy Spirit doth in due time actually apply Christ unto them.
 
