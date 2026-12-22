@@ -4130,7 +4130,7 @@ Our justification does come freely by the mere mercy of God, and of so great and
 
 ### POETICAL VERSE
 
-#### Drink at Unexhausted Fount of Joy Unto Eternity
+#### Thy Sins Shall Ne'er Be Summoned Up
 
 <Poem>
 
@@ -4143,11 +4143,6 @@ What though thy outward man decay,
 Thy inward shall wax strong.
 Thy body vile it shall be changed,
 And glorious made erelong.
-
-With angel's wings thy soul shall mount
-To bliss unseen by eye,
-And drink at unexhausted fount
-Of joy unto eternity.
 
 Thy tears shall all be dried up,
 Thy sorrows all shall fly,
