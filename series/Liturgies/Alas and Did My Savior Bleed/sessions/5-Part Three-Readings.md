@@ -4726,9 +4726,7 @@ Almighty God, we need Your tenderest word, for the wounds in our life are vital,
 
 To whom shall we come but unto the living one for life, and to the eternal for the extension of our duration? We hasten to the cross, we flee with feet of lightning to Your side, You wounded One, Emmanuel, the God-Man. You never cast out the contrite seeker, You never said “No” to the broken heart; when streaming eyes have been turned to You, You have poured upon them the light of Your smile, and made even the tears of sorrow beautiful. We all come to You with great piercing cries of want, sharp and ringing utterances of agony, principally saying, “God be merciful to me a sinner”; and we wait with one grand expectation for Your infinite answer of pardon and peace through the blood of the Lamb. Amen.
 
-
 << Joseph Parker, _The People’s Bible_
-
 
 ## - Thirty-Eighth Day of Lent
 
