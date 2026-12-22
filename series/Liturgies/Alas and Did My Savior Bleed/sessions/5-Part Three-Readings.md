@@ -5292,7 +5292,7 @@ Blessed Jesus, Your poor creature comes to You upon these encouragements. I come
 
 ### SCRIPTURE READING
 
-#### Title From the Passage
+#### I Have Set You an Example
 
 It was now just before the Passover Feast, and Jesus knew that His hour had come to leave this world and return to the Father. Having loved His own who were in the world, He loved them to the very end. The evening meal was underway, and the devil had already put into the heart of Judas, the son of Simon Iscariot, to betray Jesus. Jesus knew that the Father had delivered all things into His hands, and that He had come from God and was returning to God. So He got up from the supper, laid aside His outer garments, and wrapped a towel around His waist. After that, He poured water into a basin and began to wash the disciples’ feet and dry them with the towel that was around Him. He came to Simon Peter, who asked Him, “Lord, are You going to wash my feet?” Jesus replied, “You do not realize now what I am doing, but later you will understand.” “Never shall You wash my feet!” Peter told Him. Jesus answered, “Unless I wash you, you have no part with Me.” “Then, Lord,” Simon Peter replied, “not only my feet, but my hands and my head as well!” Jesus told him, “Whoever has already bathed needs only to wash his feet, and he will be completely clean. And you are clean, though not all of you.” For He knew who would betray Him. That is why He said, “Not all of you are clean.” 
 
@@ -5302,7 +5302,7 @@ When Jesus had washed their feet and put on His outer garments, He reclined with
 
 ### DEVOTIONAL HYMN
 
-#### Title From the Hymn
+#### In Love My Soul Would Bow
 
 ##### VERSE 1
 
@@ -5358,7 +5358,7 @@ As Christ is infinitely glorious and exalted in himself, so is he admirably humb
 
 Our Lord’s humility yet further shines, in that not only does he stoop to do meanest services to his people, but will be at all the pains himself to do them good. Christ’s abasing of himself and condescending to his people ought not to obscure his majesty nor make them forget it. The admirableness of Christ’s condescendence will appear, if we consider, either how glorious he is who stoops, even the Lord, or how low he does stoop, even to wash feet; or to whom he stoops, even to them who are unworthy of what he does.
 
-<< George Hutcheson, _An Exposition of the Gospel of Jesus Christ According to John_
+<< George Hutcheson, _An Exposition of the Gospel_
 
 ### POETICAL VERSE
 
