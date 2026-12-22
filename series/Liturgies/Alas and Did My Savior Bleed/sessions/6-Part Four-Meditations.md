@@ -1,6 +1,6 @@
 # Part Three: Meditations
 
-## First Day of Holy Week (Sunday)
+## First Day of Holy Week
 
 **Behold, Your King!**
 
@@ -42,7 +42,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 2. What is most surprising or unexpected about Jesus' triumphal entry? How does this stir you to wonder and worship?
 3. How did people respond to Jesus in this scene? How do you think you would have responded if you were there?
 
-## Second Day of Holy Week (Monday)
+## Second Day of Holy Week
 
 **Have Faith in God**
 
@@ -84,7 +84,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 2. What are the stern warnings that this passage gives? What hope does this passage offer?
 3. What would it look like for Jesus to stand guard in your heart as he did in the temple courts? What would it look like to bear fruit in your life as evidence of genuine faith? 
 
-## Third Day of Holy Week (Tuesday)
+## Third Day of Holy Week
 
 **Whose Son Is He?**
 
@@ -133,7 +133,7 @@ Righteous Lord, rescue us from being outside of Christ. Cleanse us from pride an
 3. Why is it important that Jesus became the questioner at the end of this scene? How does this inform the way we should examine our own lives?
 
 
-## Fourth Day of Holy Week (Wednesday)
+## Fourth Day of Holy Week
 
 **Watch Yourselves**
 
@@ -482,10 +482,9 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 3. How did Joseph and Nicodemus serve Jesus? What was important about the tomb in which they laid Jesus?
 
 
-## First Day of Resurrection Week (Resurrection)
+## First Day of Easter Week
 
 **He Has Risen**
-
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
 > I want to know Christ and the power of His resurrection and the fellowship of His sufferings, being conformed to Him in His death, and so, somehow, to attain to the resurrection from the dead.
@@ -524,7 +523,7 @@ Resurrected Christ, we cling to you as our only hope. We worship you as the exal
 2. Why is it important that the bodily resurrection of Christ was an actual historical event?
 3. Why do people discount the resurrection? How are the events of the resurrection evidence of its own credibility and historical reliability? 
 
-## Second Day of Resurrection Week (At the Tomb)
+## Second Day of Easter Week
 
 **Inside and Outside the Tomb**
 
@@ -566,7 +565,7 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 2. How is the resurrection the lens by which believers see the world and live their faith?
 3. How did Jesus appear to Mary in the garden? Why is this such a meaningful Christ encounter?
 
-## Third Day of Resurrection Week (Emmaus)
+## Third Day of Easter Week
 
 **Then Their Eyes Were Opened**
 
@@ -610,7 +609,7 @@ All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us fro
 2. Why was it difficult for the two disciples to see Jesus for who he really was? How is this a warning to us?
 3. What caused them to finally recognized Christ? How does this teach us about the nature of true faith?
 
-## Fourth Day of Resurrection Week (In the House)
+## Fourth Day of Easter Week
 
 **Why Are You Troubled?**
 
@@ -652,7 +651,7 @@ Mighty God, speak Christ's peace into my troubled heart. Let me experience the g
 2. How did Jesus confirm his the reality of his resurrection and the truth of the gospel to his disciples?
 3. What mission did Jesus give his disciples? How is this mission the cause of all Christians in all generations?
 
-## Fifth Day of Resurrection Week (Peace, and Thomas)
+## Fifth Day of Easter Week
 
 **My Lord and My God**
 
@@ -694,7 +693,7 @@ All-Powerful God, help me to see by the light of Jesus' resurrection. Give you p
 2. What kept Thomas from believing in Jesus? What is the nature of doubt and skepticism when it comes to the faith?
 3. How are reason and faith rightly related to one another? How does this narrative help us understand the nature of true belief?
 
-## Sixth Day of Resurrection Week (Breakfast by the Sea)
+## Sixth Day of Easter Week
 
 **Come, Have Breakfast**
 
@@ -738,7 +737,7 @@ Loving Lord, show me your true glory fully revealed in the incarnate Son. Help m
 2. What did Jesus provide for his disciples at sea and on the shoreline? How are both of these provisions signs of Jesus' grace and restoration?
 3. What is significant about the breakfast meal Jesus shares with his disciples? What is Jesus trying to communicated to his disciples and to us?
 
-## Seventh Day of Resurrection Week (Follow Me)
+## Seventh Day of Easter Week
 
 **Feed My Sheep**
 
