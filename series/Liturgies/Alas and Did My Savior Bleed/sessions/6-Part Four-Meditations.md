@@ -1,7 +1,8 @@
 # Part Three: Meditations
 
+## First Day of Holy Week · Palm Sunday
+
 **Behold, Your King!**
-## First Day of Holy Week
 
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
