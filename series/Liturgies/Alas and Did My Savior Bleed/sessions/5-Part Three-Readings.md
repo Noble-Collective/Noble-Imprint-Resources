@@ -4662,20 +4662,6 @@ Therefore, dear Christian! let not your religion be confined to bare externals, 
 Oh Thou! the Merciful and Gracious One!
 Forgive the foul transgressions I have done.
 
-        With Adam I have vied,
-        Yea, pass’d him, in my fall;
-    And I am naked now, by pride
-        And lust made bare of all;
-Of Thee, O God, and that Celestial Band,
-And all the glory of the Promised Land.
-
-        No earthly Eve beguil’d
-        My body into sin:
-    A spiritual temptress smiled,
-        Concupiscence within:
-Unbridled passion grasp’d the unhallow’d sweet:
-Most bitter—ever bitter—was the meat.
-
         If Adam’s righteous doom,
         Because he dared transgress
     Thy one decree, lost Eden’s bloom
