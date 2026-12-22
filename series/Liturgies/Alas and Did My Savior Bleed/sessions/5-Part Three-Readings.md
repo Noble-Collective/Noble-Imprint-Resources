@@ -4788,7 +4788,7 @@ He is the Way; men without him are Cains, wanderers, vagabonds:—he is the Trut
 
 ### POETICAL VERSE
 
-#### Title From the Poem
+#### Come Then True Bread
 
 <Poem>
 
