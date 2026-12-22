@@ -4683,13 +4683,6 @@ Most bitter—ever bitter—was the meat.
 What recompence, O Lord, must I expect,
 Who all my life Thy quickening laws neglect?
 
-        By mine own act, like Cain,
-        A murderer was I made:
-    By mine own act my soul was slain,
-        When Thou wast disobeyed:
-And lusts each day are quickened, warring still
-Against Thy grace with many a deed of ill.
-
         Thou formed’st me of clay,
         O Heav’nly Potter! Thou
     In fleshly vesture didst array,
@@ -4728,10 +4721,6 @@ To find remission of iniquity!
 </Poem>
 
 << Andrew of Crete, “The Great Canon” (tr. John Mason Neale)
-
-### CONFESSIONAL INSTRUCTION
-
-#### Title From the Text
 
 ### CONFESSIONAL INSTRUCTION
 
