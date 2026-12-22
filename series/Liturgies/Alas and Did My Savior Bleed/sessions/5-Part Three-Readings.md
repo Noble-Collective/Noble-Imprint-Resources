@@ -4363,17 +4363,6 @@ There Thou dost our place prepare;
 Ever for us interceding,  
 Till in glory we appear.
 
-##### VERSE 4
-
-Worship, honor, power, and blessing  
-Thou art worthy to receive:  
-Loudest praises without ceasing,  
-Meet it is for us to give.  
-Help, ye bright angelic spirits,  
-Bring your sweetest, noblest lays;  
-Help to sing our Saviour’s merits,  
-Help to chant Emmanuel’s praise.
-
 <<  John Bakewell, "Hail, Thou Once Despised Jesus"
 
 ### HISTORIC WITNESS
