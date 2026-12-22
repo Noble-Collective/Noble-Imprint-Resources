@@ -4728,7 +4728,7 @@ To whom shall we come but unto the living one for life, and to the eternal for t
 
 << Joseph Parker, _The People’s Bible_
 
-## - Thirty-Eighth Day of Lent
+## Thirty-Eighth Day of Lent
 
 ### SCRIPTURE READING
 
