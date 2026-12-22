@@ -5089,7 +5089,7 @@ To Christ our King.
 
 ### HISTORIC WITNESS
 
-#### This Is He Who Was Put to Death
+#### This Is the Lamb That Was Slain
 
 He came to us. Though He was incorporeal, He formed for Himself a body after our fashion—appearing as a sheep, yet still remaining the Shepherd; being esteemed a servant, yet not renouncing the Sonship; being carried in the womb of Mary, yet arrayed in the nature of His Father; treading upon the earth, yet filling heaven; appearing as an infant, yet not discarding the eternity of His nature; being invested with a body, yet not circumscribing the unmixed simplicity of His Godhead; being esteemed poor, yet not divested of His riches; needing sustenance inasmuch as He was man, yet not ceasing to feed the entire world inasmuch as He is God; putting on the likeness of a servant, yet not impairing the likeness of His Father. He was standing before Pilate, and at the same time was sitting with His Father; He was nailed upon the tree, and yet was the Lord of all things.
 
@@ -5137,20 +5137,6 @@ That being dead he was alive; and I
     Thorough the gates of death must go
 To live with him: yea, to live by him here
     Is a part in his death to bear.
-
-Die then, dull soul, and if thou canst not die,
-    Dissolve thyself into a Sea
-Of living tears, whose streams may ne’er go dry,
-    Nor turned be another way,
-Till they have drown’d all joys, but those alone,
-    Which sorrow claimeth for its own.
-
-For sorrow hath its joys: and I am glad
-    That I would grieve, if I do not:
-But, if I neither could, nor would, be sad
-    And sorrowful, this day, my lot
-Would be to grieve for ever, with a grief
-    Uncapable of all relief.
 
 No grief was like that, which he grieved for me,
     A greater grief than can be told:
