@@ -4552,25 +4552,10 @@ Unlike the feast of heavenly Love
 For souls that hear His call, and prove
     Meet for His bridal board.
 
-Why should we fear, youth’s draught of joy,
-    If pure, would sparkle less?
-Why should the cup the sooner cloy,
-    Which God hath deigned to bless?
-
 For is it Hope, that thrills so keen
     Along each bounding vein,
 Still whispering glorious things unseen?—
     Faith makes the vision plain.
-
-The world would kill her soon: but Faith
-    Her daring dreams will cherish,
-Speeding her gaze o’er time and death
-    To realms where nought can perish.
-
-The silent joy, that sinks so deep,
-    Of confidence and rest,
-Lulled in a Father’s arms to sleep,
-    Clasped to a Mother’s breast?
 
 Who, but a Christian, through all life
     That blessing may prolong?
@@ -4600,9 +4585,7 @@ Our lot with Thine, to trust Thy word,
 
 #### Even So the Son Quickens Whom He Will
 
-And therefore in the Scriptures the raising of Christ is attributed to God the Father (according to those words of the apostle, Paul an apostle, not of men, neither by man, but by Jesus Christ, and God the Father who raised him from the dead;) but is not attributed to the Father alone. For to whomsoever that infinite power doth belong, by which Christ was raised, that person must be acknowledged to have raised him. And because we have already proved that the eternal Son of God is of the same essence, and consequently of the same power with the Father, and shall hereafter shew the same true also of the Holy Ghost; therefore we must likewise acknowledge that the Father, Son, and Holy Ghost raised Christ from the dead.
-
-These were his words unto the Jews, Destroy this temple, and in three days I will raise it up; and this is the explication of the apostle, but he spake of the temple of his body, which he might very properly call a temple, because the fulness of the Godhead dwelt in him bodily. And when he was risen from the dead, his disciples remembered that he had said this unto them, and they believed the Scripture, and the word which Jesus had said. To raise a body which is dead, is, in the language of the Scriptures, to give life unto it, or to quicken a mortal body. For as the Father raiseth up the dead and quickeneth them, even so the Son quickens whom he will. He then which quickeneth the dead bodies of others when he raises them, he also quickened his own body, when he raised that. 
+Because we have already proved that the eternal Son of God is of the same essence, and consequently of the same power with the Father, and shall hereafter shew the same true also of the Holy Ghost; therefore we must likewise acknowledge that the Father, Son, and Holy Ghost raised Christ from the dead. These were his words unto the Jews, Destroy this temple, and in three days I will raise it up; and this is the explication of the apostle, but he spake of the temple of his body, which he might very properly call a temple, because the fulness of the Godhead dwelt in him bodily. And when he was risen from the dead, his disciples remembered that he had said this unto them, and they believed the Scripture, and the word which Jesus had said. To raise a body which is dead, is, in the language of the Scriptures, to give life unto it, or to quicken a mortal body. For as the Father raiseth up the dead and quickeneth them, even so the Son quickens whom he will. He then which quickeneth the dead bodies of others when he raises them, he also quickened his own body, when he raised that. 
 
 Again, it is most certainly false that our Saviour had power only to lift up his body when it was revived, but had no power of himself to reunite his soul unto his body, and thereby to revive it. For Christ speaks expressly of himself, I lay down my life (or soul) that I might take it again. No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again. The laying down of Christ's life was to die, and the taking of it again was to revive; and by this taking of his life again, he shewed himself to be the resurrection and the life. And so it is a certain truth, not only that God the Father raised the Son, but also that God the Son raised himself.
 
