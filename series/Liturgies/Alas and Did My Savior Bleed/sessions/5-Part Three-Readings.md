@@ -5103,13 +5103,6 @@ This is the Lamb that was slain; this is the Lamb that opened not His mouth. Thi
 
 <Poem>
 
-This day my Saviour died: and do I live?
-    What, hath not sorrow slain me yet?
-Did the immortal God vouchsafe to give
-    His life for mine, and do I set
-More by my wretched life, than he by his,
-    So full of glory, and of bliss?
-
 Did his free mercy, and mere love to me,
     Make him forsake his glorious throne,
 And mount a cross, the stage of infamy,
