@@ -4190,7 +4190,7 @@ O Christ! You are my sin, in being made sin for me, and You are my curse, in bei
 
 << Thomas Brooks, _A Cabinet of Jewels_
 
-## - Thirty-Fourth Day of Lent
+## Thirty-Fourth Day of Lent
 
 ### SCRIPTURE READING
 
