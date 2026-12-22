@@ -5233,16 +5233,6 @@ Survey my compressed and sightless eyes, and my afflicted cheeks; see my parched
 
 <Poem>
 
-How would your little hearts be pained,
-    What grief would fill your eye,
-If father loved, or mother kind,
-    Or brother dear, should die!
-
-And, when their spirits passed away,
-    If cruel pains they bore,
-And died in lingering agony,
-    Would you not weep them more?
-
 To-day died One, who loved you more
     Than even the fondest breast
 That ever soothed your infant cares,
@@ -5286,11 +5276,7 @@ Still have we hope in penitence,
 
 #### Was It Most Bitter or Sharp to Be Suffered
 
-In the third point of this article we do expressly declare the manner of his death; for we add: “He was crucified,” and died on the cross. But the death of the cross, as it was most reproachful, so also was it most bitter or sharp to be suffered; yet took he that kind of death upon him, that he might make satisfaction for the world, and fulfil that which from the beginning was prefigured, that he should be hanged on the tree. Isaac was laid on the pile of wood to be offered up in sacrifice. Moses also stuck the serpent on the stake of wood, and lift it up to be beheld. And the Lord himself said: “I, when I shall be lift up from the earth, will draw all men unto me.” Finally, he died on the cross, giving up his ghost to God. For he died verily and indeed, as you shall straightway perceive: where I have briefly to declare unto you what the fruit of Christ his death is.
-
-First, we were accursed because of sin: he therefore took our curse upon himself, being lift up upon the cross, to the end he might take our curse away, and that we might be blessed in him. Then also, the heritage bequeathed to us by will could not come unto us, unless he which bequeathed it did die. But God bequeathed it: who, that he might die, became man, and died according to his human nature, to the end that we might receive the heritage of life. In another place again Paul saith: “Him that knew not sin did God make sin for us, that we by him might be made the righteousness of God.” Our Lord therefore became man, by the sacrifice of himself to make satisfaction for us; on whom, as it were upon a goat for sin-offering, when all the sins of the whole world were gathered together and laid, he by his death took away and purged them all: so that now the only sacrifice of Christ hath satisfied for the sins of the whole world. And this verily is the greatest commodity of Christ his death taught everywhere by the apostles of Christ.
-
-Next after that, also, the death of Christ doth teach us patience and the mortification of our flesh: yea, Christ, by the participation of himself, doth by his Spirit work in us, that sin may not reign in us. Touching which thing the apostle Paul teacheth many things in the sixth chapter to the Romans. The Lord in the gospel saith: “If any man will follow me, let him deny himself, and take up his cross, and follow me.” These, and a few more, are the fruits of the Lord his passion, or the death of Christ.
+The death of the cross, as it was most reproachful, so also was it most bitter or sharp to be suffered; yet took he that kind of death upon him, that he might make satisfaction for the world, and fulfil that which from the beginning was prefigured, that he should be hanged on the tree. We were accursed because of sin: he therefore took our curse upon himself, being lift up upon the cross, to the end he might take our curse away, and that we might be blessed in him. The heritage bequeathed to us by will could not come unto us, unless he which bequeathed it did die. But God bequeathed it: who, that he might die, became man, and died according to his human nature, to the end that we might receive the heritage of life. Our Lord therefore became man, by the sacrifice of himself to make satisfaction for us; on whom, as it were upon a goat for sin-offering, when all the sins of the whole world were gathered together and laid, he by his death took away and purged them all: so that now the only sacrifice of Christ hath satisfied for the sins of the whole world. And this verily is the greatest commodity of Christ his death taught everywhere by the apostles of Christ.
 
 << Heinrich Bullinger, _The Decades_
 
