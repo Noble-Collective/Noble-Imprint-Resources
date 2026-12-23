@@ -656,7 +656,7 @@ Receive my confession, O my only Hope of Salvation, Jesus Christ, my Lord and Go
 
 << William Bright, _Ancient Collects_
 
-## - Sixth Day of Lent
+## Sixth Day of Lent
 
 ### SCRIPTURE READING
 
@@ -2837,7 +2837,7 @@ Blessed Lord Jesus Christ, almighty and victorious Prince, who burst the bands o
 
 ### SCRIPTURE READING
 
-#### Even My Close Friend Has Lifted Up His Heel Against Me
+#### Even My Close Friend
 
 Blessed is the one who cares for the poor; the Lord will deliver him in the day of trouble. The Lord will protect and preserve him; He will bless him in the land and refuse to surrender him to the will of his foes. The Lord will sustain him on his bed of illness and restore him from his bed of sickness. I said, “O Lord, be gracious to me; heal me, for I have sinned against You.” My enemies say with malice: “When will he die and be forgotten?” My visitor speaks falsehood; he gathers slander in his heart; he goes out and spreads it abroad. All who hate me whisper against me; they imagine the worst for me: “A vile disease has been poured into him; he will never get up from where he lies!” Even my close friend whom I trusted, the one who shared my bread, has lifted up his heel against me. But You, O Lord, be gracious to me and raise me up, that I may repay them. By this I know that You delight in me, for my enemy does not triumph over me. In my integrity You uphold me and set me in Your presence forever. Blessed be the Lord, the God of Israel, from everlasting to everlasting. Amen and Amen.
 
@@ -3225,7 +3225,7 @@ O Almighty God, who are exalted far above all praises—how great is Your mercy 
 
 ### SCRIPTURE READING
 
-#### My God, My God, Why Have You Forsaken Me
+#### Why Have You Forsaken Me?
 
 My God, my God, why have You forsaken me? Why are You so far from saving me, so far from my words of groaning? I cry out by day, O my God, but You do not answer, and by night, but I have no rest. Yet You are holy, enthroned on the praises of Israel. In You our fathers trusted; they trusted and You delivered them. They cried out to You and were set free; they trusted in You and were not disappointed. But I am a worm and not a man, scorned by men and despised by the people. All who see me mock me; they sneer and shake their heads: “He trusts in the Lord, let the Lord deliver him; let the Lord rescue him, since He delights in him.” 
 
@@ -4022,7 +4022,7 @@ Forgive us our sins, forgive us our iniquities, cleanse us from our filthiness, 
 
 ### SCRIPTURE READING
 
-#### God Presented Him as the Atoning Sacrifice
+#### God Presented Him as an Atoning Sacrifice
 
 What then? Are we any better? Not at all. For we have already made the charge that Jews and Greeks alike are all under sin. As it is written: “There is no one righteous, not even one. There is no one who understands, no one who seeks God. All have turned away, they have together become worthless; there is no one who does good, not even one.” “Their throats are open graves; their tongues practice deceit.” “The venom of vipers is on their lips.” “Their mouths are full of cursing and bitterness.” “Their feet are swift to shed blood; ruin and misery lie in their wake, and the way of peace they have not known.” “There is no fear of God before their eyes.” Now we know that whatever the law says, it says to those who are under the law, so that every mouth may be silenced and the whole world held accountable to God. Therefore no one will be justified in His sight by works of the law. For the law merely brings awareness of sin. 
 
