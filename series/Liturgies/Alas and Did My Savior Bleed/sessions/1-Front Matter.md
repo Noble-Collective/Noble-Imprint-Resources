@@ -71,7 +71,14 @@ The Word disguised Himself by appearing in a body, that He might, as Man, transf
 
 << Athanasius, On the Incarnation of the Word
 
-Blessed be that Child, Who gladdened Bethlehem to-day! Blessed be the Babe Who made manhood young again to-day! Blessed be the Fruit, Who lowered Himself to our famished state! Blessed be the Good One, Who suddenly enriched our necessity and supplied our needs! Blessed He Whose tender mercies made Him condescend to visit our infirmities!
+Let us praise Him, Who prevailed and quickened us by His stripes! Praise we Him, Who took away the curse by His thorns! Praise we Him Who put death to death by His dying! Praise we Him, Who held His peace and justified us! Praise we Him Who watched and put to sleep him that led us captive. Praise we Him Who went to sleep, and chased our deep sleep away. Glory be to God Who cured weak manhood! Glory be to Him Who was baptized, and drowned our iniquity in the deep, and choked him that choked us! Let us glorify with all our mouths the Lord of all creatures!
+Blessed be the Physician Who came down and amputated without pain, and healed wounds with a medicine that was not harsh. His Son became a Medicine, that showed sinners mercy. Blessed be He Who dwelt in the womb, and wrought therein a perfect Temple, that He might dwell in it, a Throne that He might be in it, a Garment that He might be arrayed in it, and a Weapon that He might conquer in it.
+Blessed be He Whom our mouth cannot adequately praise, because His Gift is too great for skill of orators [to tell]; neither can the faculties adequately praise His goodness. For praise Him as we may, it is too little.
+And since it is useless to be silent and to constrain ourselves, may our feebleness excuse such praise as we can sing.
+How gracious He, Who demands not more than our strength can give! How would Thy servant be condemned in capital and interest, did he not give such as he could, and did he refuse that which He owed! Ocean of glory Who needest not to have Thy glory sung, take in Thy goodness this drop of praise; since by Thy Gift Thou hast supplied my tongue a sense for glorifying Thee.
+
+
+Ephrem the Syrian, “Nineteen Hymns on the Nativity of Christ in the Flesh,” in Gregory the Great (Part II), Ephraim Syrus, Aphrahat, ed. Philip Schaff and Henry Wace, trans. J. B. Morris and A. Edward Johnston, vol. 13, A Select Library of the Nicene and Post-Nicene Fathers of the Christian Church, Second Series (New York: Christian Literature Company, 1898), 228–29.
 
 << Ephrem the Syrian, Hymns on the Nativity
 
