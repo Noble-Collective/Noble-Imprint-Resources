@@ -4087,30 +4087,40 @@ So then, just as one trespass brought condemnation for all men, so also one act 
 
 ##### VERSE 1
 
-All mankind fell in Adam's fall;
-One common sin infects us all.
-From one to all the curse descends,
-And over all God's wrath impends.
+Our nature fell in Adam’s fall,
+One common sin infects us all,
+From sire to son the bane descends,
+And over all the curse impends.
+
 ##### VERSE 2
+
+Corruption creeps through all our powers,
+And withers all life’s heavenly flowers;
+In guilt we draw our earliest breath,
+And reap its fruits of woe and death.
+
+##### VERSE 3
+
+From hearts depraved, to evil prone,
+Flow thoughts and deeds of sin alone;
+God’s image lost, the darkened soul
+Nor seeks nor finds its heavenly goal.
+
+##### VERSE 4
 
 But Christ, the second Adam, came
 To bear our sin and woe and shame,
-To be our life, our light, our way,
-Our only hope, our only stay.
-##### VERSE 3
+To be our life, and by His grace
+To new-create our fallen race.
 
-As by one man all mankind fell
-And, born in sin, was doomed to hell,
-So by one Man, who took our place,
-We all were justified by grace.
-##### VERSE 4
+##### VERSE 5
 
-We thank you, Christ; new life is ours,
-New light, new hope, new strength, new pow'rs.
-This grace our ev'ry way attend
-Until we reach our journey's end.
+Thanks, Savior! that new life is ours,
+That grace has changed our broken powers;
+O, still that saving grace extend,
+To make us steadfast to the end.
 
-<< Lazarus Spengler, "All Mankind Fell in Adam's Fall"
+<< Lazarus Spengler, “Our Nature Fell in Adam’s Fall”
 
 ### HISTORIC WITNESS
 
