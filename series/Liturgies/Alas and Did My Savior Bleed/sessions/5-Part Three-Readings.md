@@ -504,9 +504,11 @@ He calls His storm-tossed saints to Heaven and home.
 
 ### CONFESSIONAL INSTRUCTION
 
-Christ, in the truth of our nature, was made like unto us in all things, sin only excepted, from which he was clearly void, both in his life and in his nature. He came as a lamb without spot, to take away the sins of the world by the sacrifice of himself once made; and sin was not in him. He fulfilled the law for us perfectly: for our sakes he endured most grievous torments immediately in his soul, and most painful sufferings in his body. He was crucified, and died, to reconcile his Father unto us, and to be a sacrifice, not only for original guilt, but also for all our actual transgressions. He was buried, and descended into hell; and the third day rose from the dead, and took again his body, with flesh, bones, and all things appertaining to the perfection of man’s nature; wherewith he ascended into Heaven, and there sitteth at the right hand of his Father, until he return to judge all men at the last day.
+#### The Liberty Which Christ Has Purchased
 
-<< Articles of the Church of Ireland
+The liberty which Christ has purchased for believers under the Gospel, consists in their freedom from the guilt of sin, the condemning wrath of God, the curse of the moral law, and in their being delivered from this present evil world, bondage to Satan, and dominion of sin; from the evil of afflictions, the sting of death, the victory of the grave, and everlasting damnation: as also in their free access to God, and their yielding obedience unto him, not out of slavish fear, but a childlike love and willing mind. All which were common also to believers under the law. But under the New Testament the liberty of Christians is further enlarged in their freedom from the yoke of the ceremonial law, to which the Jewish Church was subjected; and in greater boldness of access to the throne of grace, and in fuller communications of the free Spirit of God, than believers under the law did ordinarily partake of.
+
+<< Westminster Confession, Chapter 20
 
 ### REFLECTIVE PRAYER
 
