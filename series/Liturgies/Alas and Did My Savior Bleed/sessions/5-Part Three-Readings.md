@@ -2697,11 +2697,7 @@ Church, Frederic Edwin. _Jerusalem from the Mount of Olives_. 1870. Oil on canva
 
 << Anselm, _Proslogium_
 
-This week, we reflect on longings: intense desires and deep yearnings from the Psalms which point us to satisfaction in Jesus. The rich language of the psalmists direct our hearts to find Jesus as our greatest joy. Jesus endured human suffering, faced divine judgment, and triumphed victoriously in order to accomplish our salvation and heal the broken cisterns of our hearts. 
-
-Read about Sheol emptied and the Lord ascending on high. Journey through the pain of a friend's betrayal, persecuting foes, bodily sacrifice, shameful crucifixion, and physical death. Come through these Psalms 
-
-Read again about the suffering Servant and victorious Lord. Take in the prophecies about God's promised comfort, Jesus' humble coronation, and Judas' brutal betrayal. See the vision of a Shepherd pierced and struck while the sheep scatter. Come to the cleansing fountain and find your joy in the New Covenant. Remember what it was to wait with eager anticipation for the coming of redemption, and bask in the riches of salvation accomplished for you.
+This week, we reflect on longings: intense desires and deep yearnings from the Psalms which point us to satisfaction in Jesus. The rich language of the psalmists direct our hearts to find Jesus as our greatest joy. Jesus endured human suffering, faced divine judgment, and triumphed victoriously in order to accomplish our salvation and heal the broken cisterns of our hearts. Read about Sheol emptied and the Lord ascending on high. Journey through the pain of a friend's betrayal, persecuting foes, bodily sacrifice, shameful crucifixion, and physical death. Seek for Jesus and come away loving him more deeply, treasuring him as that which your heart most wants and needs.
 
 ## Twenty-Second Day of Lent
 
@@ -3636,7 +3632,7 @@ Leighton, Frederic. _Oh, That I Had Wings Like a Dove_. 1865. Oil on fabric, 96.
 
 << John Flavel, _The Fountain of Life_
 
-Your introduction (up to 190 words)
+This week, we reflect on teachings: New Testament instruction about how Jesus accomplished salvation for unworthy sinners. We learn from the Apostle Pabout desires and deep yearnings from the Psalms which point us to satisfaction in Jesus. The rich language of the psalmists direct our hearts to find Jesus as our greatest joy. Jesus endured human suffering, faced divine judgment, and triumphed victoriously in order to accomplish our salvation and heal the broken cisterns of our hearts. Read about Sheol emptied and the Lord ascending on high. Journey through the pain of a friend's betrayal, persecuting foes, bodily sacrifice, shameful crucifixion, and physical death. Seek for Jesus and come away loving him more deeply, treasuring him as that which your heart most wants and needs.
 
 ## Twenty-Ninth Day of Lent
 
