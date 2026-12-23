@@ -12,7 +12,7 @@
 
 << Author, _Book Title_
 
-Your introduction (up to 190 words)
+We have come to the end the year's climax, the most holy days of they year. What makes Advent and Christmas joyful is Christ's work in his suffering, death, and resurr
 
 ## Glossary
 
