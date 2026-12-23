@@ -1788,7 +1788,7 @@ Hunt, William Holman. _The Scapegoat_. 1854. Oil on canvas, 86 x 136 cm. Lady Le
 
 << John Newton, _Letters_
 
-This week, we consider foretellings: Old Testament prophecies that predicted Christ. These provided a temporary relief from sin, a partial covering a shame, and a provisional appeasement of divine wrath. These are but precursors to the once-for-all sacrifice of Christ. Recall the death of the firstborn and the parting of the Red Sea. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial goat—and the release from sin. With deeper love, allow these bloody offerings to cause you to cherish the blood of Christ offered for the forgiveness of your sin.
+This week, we consider foretellings: Old Testament prophecies that predicted redemption in Christ. These inspired oracles promised the coming of the Messiah and stirred God's people to a hope of deliverance. While the prophetic word whet the spiritual appetite of God's people, Jesus became  but precursors to the once-for-all sacrifice of Christ. Recall the death of the firstborn and the parting of the Red Sea. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial goat—and the release from sin. With deeper love, allow these bloody offerings to cause you to cherish the blood of Christ offered for the forgiveness of your sin.
 
 ## Fifteenth Day of Lent
 
