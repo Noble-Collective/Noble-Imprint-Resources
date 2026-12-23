@@ -339,7 +339,7 @@ The Scriptures help us confess our sin to God.
 
 Now, pause in silence to offer your own confession of sin to God.
 
-#### “There Is a Fountain”: A Confession Song
+#### There Is a Fountain: A Confession Song
 
 ##### PEOPLE
 
