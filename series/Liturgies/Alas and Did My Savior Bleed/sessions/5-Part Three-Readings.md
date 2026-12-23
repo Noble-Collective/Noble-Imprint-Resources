@@ -1,5 +1,19 @@
 # Part Three: Readings
 
+## Week One: Foreshadowings
+
+### LENT PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
+
 ## First Day of Lent
 
 ### SCRIPTURE READING
@@ -862,6 +876,19 @@ O Eternal God, Father of our Lord Jesus Christ, who when Your Son had drank of t
 
 << The Psalter of David
 
+## Week Two: Offerings
+
+### LENT PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
 ## Eighth Day of Lent
 
 ### SCRIPTURE READING
@@ -1739,6 +1766,20 @@ The Atonement is Christianity in epitome. It is the heart of Christianity as a s
 The true Mediator, that Mediator between God and man, the Man Christ Jesus, appeared betwixt mortal sinners and the immortal Just One; mortal with men, just with God. He was showed forth to holy men of old; that so they, through faith in His Passion to come, as we through faith of it passed, might be saved. For as Man, He was a Mediator; but as the Word, not in the middle between God and man, because equal to God, and God with God, and together one God. How have You loved us, good Father, who spared not Your only Son, but delivered Him up for us ungodly! How have You loved us, for whom He that thought it no robbery to be equal with You, was made subject even to the death of the cross, He alone, free among the dead, having power to lay down his life, and power to take it again: for us to You both Victor and Victim, and therefore Victor, because the Victim; for us to You Priest and Sacrifice, and therefore Priest because the Sacrifice. Well then is my hope strong in Him, that You will heal all my infirmities. For many and great are my infirmities, many they are, and great; but Your medicine is mightier.
 
 << Augustine, _Confessions_
+
+## Week Three: Foretellings
+
+### LENT PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
 
 ## Fifteenth Day of Lent
 
@@ -2631,6 +2672,20 @@ To know Christ, and God in Christ as love, is true light and life; he that has t
 Come, dearest Lord, descend and dwell, by faith and love in every breast: then shall we know, and taste, and feel the joys that cannot be expressed. Come, fill our hearts with inward strength; make our enlarged souls possess, and learn the height, and breadth, and length, of Thy unmeasurable grace. Now to the God whose power can do more than our thoughts and wishes know, be everlasting honours done by all the church, through Christ His Son.
 
 << Carl Heinrich von Bogatzky, _A Golden Treasury_
+
+## Week Four: Longings
+
+### LENT PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
 
 ## Twenty-Second Day of Lent
 
@@ -3550,6 +3605,20 @@ Christ is our glorious head; we are the members of His body; rejoice thou and sh
 
 << Johann Gerhard, _Sacred Meditations_
 
+## Week Five: Teachings
+
+### LENT PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
+
 ## Twenty-Ninth Day of Lent
 
 ### SCRIPTURE READING
@@ -4455,6 +4524,20 @@ O Lord I am clothed with filthy garments, and Satan stands at my right hand to r
 O dear Jesus, who has bought me with the precious price of Your own blood, let not the malice of Hell pluck me out of Your hand. O blessed High Priest, who are able to save them to the utmost, who come unto God by You: save me I beseech You, who have no hope but in Your merits and intercession. O God, I confess I have defaced that image of Yours You did imprint upon my soul; yet, O thou faithful Creator, have pity on Your creature.
 
 << Richard Allestree, _The Whole Duty of Man_
+
+## Week Six: Festivals
+
+### LENT PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
 
 ## Thirty-Sixth Day of Lent
 
