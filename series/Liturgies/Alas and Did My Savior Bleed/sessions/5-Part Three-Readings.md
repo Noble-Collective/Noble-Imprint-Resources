@@ -2688,9 +2688,9 @@ Church, Frederic Edwin. _Jerusalem from the Mount of Olives_. 1870. Oil on canva
 
 ### LENT PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> He who descended is the very One who ascended above all the heavens, in order to fill all things
 
-<< Book 0:0
+<< Ephesians 4:10
 
 > Historic quote (up to 90 words)
 
@@ -3623,9 +3623,9 @@ Leighton, Frederic. _Oh, That I Had Wings Like a Dove_. 1865. Oil on fabric, 96.
 
 ### LENT PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,
 
-<< Book 0:0
+<< 1 Corinthians 5:3–4
 
 > Historic quote (up to 90 words)
 
