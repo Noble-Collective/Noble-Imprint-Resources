@@ -12,7 +12,7 @@
 
 << F. B. Meyer, _Joshua_
 
-We are t
+We are the redeemed people of God. In Christ, our sin is forgiven, our guilt is removed, our shame is covered, and our future is secure. As we journey through life's difficult paths, we can easily forget the amazing achievement of gracious salvation on behalf of undeserving sinners. This commemoration is a way to initiate the Lent, Good Friday, and Easter season. With church and family, read through this liturgy together with a heart of 
 
 ## Commemoration Liturgy
 ### COMMEMORATION PREAMBLE
