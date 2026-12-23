@@ -124,7 +124,7 @@ Rembrandt van Rijn. _Judas Repentant, Returning the Pieces of Silver_. 1629. Oil
 ![Painting](18 E- Hendrix - 1869 - Holy women on their way to Golgotha)
 Hendrix, Louis. _Holy Women on Their Way to Golgotha_. 1869. Oil on panel, 50 x 71 cm. Royal Museum of Fine Arts Antwerp.
 
-![Painting](19 E- Schjerfbeck - 1900 - Churchgoers (Easter morning))
+![Painting](19 E- Schjerfbeck - 1900 - Churchgoers, Easter morning)
 Schjerfbeck, Helene. _Churchgoers (Easter Morning)_. 1900. Oil on canvas, 70 x 95 cm. Ateneum.
 
 ![Painting](20 E- Pissarro - 1872 - Orchard in bloom, Louveciennes)
