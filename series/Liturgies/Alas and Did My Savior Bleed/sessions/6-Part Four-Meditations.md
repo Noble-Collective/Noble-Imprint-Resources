@@ -500,11 +500,11 @@ van der Ouderaa, Pieter. _The Holy Women Returning from Christ’s Grave_. 1893.
 
 ### EASTER WEEK PRELUDE
 
-> I want to know Christ and the power of His resurrection and the fellowship of His sufferings, being conformed to Him in His death, and so, somehow, to attain to the resurrection from the dead.
+> By His power God raised the Lord from the dead, and He will raise us also.
 
-<< Philippians 3:10–11
+<< 1 Corinthians 6:14
 
-> Every day as a resurrection from death, as a new enjoyment of life; meet every rising sun with such sentiments of God's goodness, as if you had seen it, and all things, new created upon your account: and under the sense of so great a blessing, let your joyful heart praise and magnify so good and glorious a Creator.
+> Receive every day as a resurrection from death, as a new enjoyment of life; meet every rising sun with such sentiments of God's goodness, as if you had seen it, and all things, new created upon your account: and under the sense of so great a blessing, let your joyful heart praise and magnify so good and glorious a Creator.
 
 << William Law, _A Serious Call_
 

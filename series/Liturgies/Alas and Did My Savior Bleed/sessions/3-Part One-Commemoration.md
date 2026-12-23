@@ -8,7 +8,7 @@
 
 << Deuteronomy 4:9
 
-> It is well that forgetful hearts like ours should be stirred up by way of remembrance. We are so apt to grow unmindful of the Rock that begat us, and to forget the God that gave us birth. Even the Lord, whose love effected a redemption which runs parallel with our lives, as a river beside a carnage road, needed to set up a memorial of his most precious death on our behalf. 
+> It is well that forgetful hearts like ours should be stirred up by way of remembrance. We are so apt to grow unmindful of the Rock that begat us, and to forget the God that gave us birth. Even the Lord, whose love effected a redemption which runs parallel with our lives, as a river beside a carriage road, needed to set up a memorial of his most precious death on our behalf. 
 
 << F. B. Meyer, _Joshua_
 
