@@ -2253,6 +2253,8 @@ Then I will pour out on the house of David and on the people of Jerusalem a spir
 
 #### Lamb of God, for Sinners Wounded
 
+#### VERSE 1
+
 Stricken, smitten, and afflicted,
 See him dying on the tree!
 'Tis the Christ by man rejected!
