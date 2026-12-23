@@ -12,7 +12,7 @@
 
 << Jonathan Edwards, _Miscellanies_
 
-This is a week of foreshadowings:  words)
+This week, we meditate on foreshadowings: figures and shadows in the Old Testament that point to Christ. He is the substance of all things.  words)
 
 1. **Name the week:** what these seven days gather, such as the foreshadowings in Week One.
 2. **Show a glimpse:** two or three images from that week's readings. Week One has the ram on Moriah, the manna and the bronze serpent.
