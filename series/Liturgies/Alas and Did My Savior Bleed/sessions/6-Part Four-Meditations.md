@@ -504,11 +504,12 @@ van der Ouderaa, Pieter. _The Holy Women Returning from Christ’s Grave_. 1893.
 
 << Philippians 3:10–11
 
-> Historic quote (up to 90 words)
+> Every day as a resurrection from death, as a new enjoyment of life; meet every rising sun with such sentiments of God's goodness, as if you had seen it, and all things, new created upon your account: and under the sense of so great a blessing, let your joyful heart praise and magnify so good and glorious a Creator.
 
-<< Author, _Book Title_
+<< William Law, _A Serious Call_
 
-Your introduction (up to 190 words)
+Christ is risen! The tomb is empty! The stone is rolled away! As we live because of his sacrificial death, but 
+
 ## First Day of Easter Week: Easter Sunday
 
 **He Has Risen**
