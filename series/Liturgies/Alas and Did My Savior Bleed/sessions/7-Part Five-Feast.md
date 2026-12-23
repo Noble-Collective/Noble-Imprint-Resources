@@ -788,7 +788,7 @@ Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. O
 
 << Romans 8:11
 
-> Historic quote (up to 90 words)
+> What was it that within a few days transformed a band of mourners into the spiritual conquerors of the world? It was not the memory of Jesus’ life; it was not the inspiration which came from past contact with Him. But it was the message, ‘He is risen.’ That message alone gave to the disciples a living Saviour; and it alone can give to us a living Saviour today.”
 
 << Author, _Book Title_
 
