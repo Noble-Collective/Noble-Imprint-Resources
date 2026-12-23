@@ -4,9 +4,9 @@
 
 ### GOOD FRIDAY FEAST PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> Then He began to teach them that the Son of Man must suffer many things and be rejected by the elders, chief priests, and scribes, and that He must be killed and after three days rise again
 
-<< Book 0:0
+<< Mark 8:31
 
 > Historic quote (up to 90 words)
 
@@ -784,9 +784,9 @@ Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. O
 
 ### EASTER PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> And if the Spirit of Him who raised Jesus from the dead is living in you, He who raised Christ Jesus from the dead will also give life to your mortal bodies through His Spirit, who lives in you.
 
-<< Book 0:0
+<< Romans 8:11
 
 > Historic quote (up to 90 words)
 
