@@ -63,28 +63,15 @@ Scripture quotations are from the BSB (The Holy Bible, Berean Standard Bible), a
 <!-- page vii -->
 ### Introductory Quotes
 
-Jesus Christ, the Son of God, was born of the Virgin Mary, and became a man. Is he not rightly called Wonderful? Infinite, and an infant—eternal, and yet born of a woman—Almighty, and yet hanging on a woman’s breast—supporting the universe, and yet needing to be carried in a mother’s arms—king of angels, and yet the reputed son of Joseph—heir of all things, and yet the carpenter’s despised son. Wonderful art thou, O Jesus, and that shall be thy name for ever.
 
-<< Charles Spurgeon, “His Name—Wonderful”
-
-The Word disguised Himself by appearing in a body, that He might, as Man, transfer men to Himself, and centre their senses on Himself, and, men seeing Him thenceforth as Man, persuade them by the works He did that He is not Man only, but also God, and the Word and Wisdom of the true God.
-
-<< Athanasius, On the Incarnation of the Word
 
 Let us praise Him, Who prevailed and quickened us by His stripes! Praise we Him, Who took away the curse by His thorns! Praise we Him Who put death to death by His dying! Praise we Him, Who held His peace and justified us! Praise we Him Who watched and put to sleep him that led us captive. Praise we Him Who went to sleep, and chased our deep sleep away. Glory be to God Who cured weak manhood! Glory be to Him Who was baptized, and drowned our iniquity in the deep, and choked him that choked us! Let us glorify with all our mouths the Lord of all creatures!
 
 << Ephrem the Syrian, Hymns on the Nativity
 
-Light of those whose dreary dwelling
-Borders on the shades of death,
-Come, and by Thy love’s revealing
-Dissipate the clouds beneath:
-The new heaven and earth’s Creator,
-In our deepest darkness rise,
-Scattering all the night of nature,
-Pouring eyesight on our eyes.
+It is certain that Christ fought and overcame all his enemies: he gave them the last blow upon the cross, he seized on the spoil at his resurrection, and led them in triumph at his ascension into heaven, and by his peaceable possession of his throne his subjects enjoy the benefit of all.
 
-<< Charles Wesley, Poetical Works
+<< Thomas Boston, "Of Christ's Exaltation"
 
 <!-- page viii -->
 ### Poem
