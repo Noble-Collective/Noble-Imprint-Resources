@@ -538,7 +538,7 @@ Worthy also is the Lamb that was slain to receive blessing, and honor, and glory
 
 ### SCRIPTURE READING
 
-#### God Has Not Left You Without a Kinsman-Redeemer
+#### A Kinsman-Redeemer
 
 Meanwhile, Boaz went to the gate and sat down there. Soon the kinsman-redeemer of whom he had spoken came along, and Boaz said, “Come over here, my friend, and sit down.” So he went over and sat down. Then Boaz took ten of the elders of the city and said, “Sit here,” and they did so. And he said to the kinsman-redeemer, “Naomi, who has returned from the land of Moab, is selling the piece of land that belonged to our brother Elimelech. I thought I should inform you that you may buy it back in the presence of those seated here and in the presence of the elders of my people. If you want to redeem it, do so. But if you will not redeem it, tell me so I may know, because there is no one but you to redeem it, and I am next after you.” “I will redeem it,” he replied. Then Boaz said, “On the day you buy the land from Naomi and also from Ruth the Moabitess, you must also acquire the widow of the deceased in order to raise up the name of the deceased on his inheritance.” The kinsman-redeemer replied, “I cannot redeem it myself, or I would jeopardize my own inheritance. Take my right of redemption, because I cannot redeem it.” 
 
@@ -762,7 +762,7 @@ O Lord, pardon me, me, all those sins which Your Son Christ Jesus suffered for, 
 
 ### SCRIPTURE READING
 
-#### God Most High Delivered Your Enemies Into Your Hand
+#### Your Enemies Into Your Hand
 
 In those days Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of Goiim went to war against Bera king of Sodom, Birsha king of Gomorrah, Shinab king of Admah, Shemeber king of Zeboiim, and the king of Bela (that is, Zoar). The latter five came as allies to the Valley of Siddim (that is, the Salt Sead ). For twelve years they had been subject to Chedorlaomer, but in the thirteenth year they rebelled. In the fourteenth year, Chedorlaomer and the kings allied with him went out and defeated the Rephaites in Ashteroth-karnaim, the Zuzites in Ham, the Emites in Shaveh- kiriathaim, and the Horites in the area of Mount Seir, as far as El-paran, which is near the desert. Then they turned back to invade En-mishpat (that is, Kadesh), and they conquered the whole territory of the Amalekites, as well as the Amorites who lived in Hazazon-tamar. 
 
@@ -1535,7 +1535,7 @@ We present ourselves before You, O Lord our God, to pay our tribute of prayer an
 
 ### SCRIPTURE READING
 
-#### And He Will Be Forgiven for Anything He May Have Done
+#### And He Will Be Forgiven
 
 Then the Lord said to Moses, “If someone acts unfaithfully and sins unintentionally against any of the Lord’s holy things, he must bring his guilt offering to the Lord: an unblemished ram from the flock, of proper value b in silver shekels according to the sanctuary shekel; it is a guilt offering. Regarding any holy thing he has harmed, he must make restitution by adding a fifth of its value to it and giving it to the priest, who will make atonement on his behalf with the ram as a guilt offering, and he will be forgiven. If someone sins and violates any of the Lord’s commandments even though he was unaware, he is guilty and shall bear his punishment. He is to bring to the priest an unblemished ram of proper value from the flock as a guilt offering. Then the priest will make atonement on his behalf for the wrong he has committed in ignorance, and he will be forgiven. It is a guilt offering; he was certainly guilty d before the Lord.” And the Lord said to Moses, “If someone sins and acts unfaithfully against the Lord by deceiving his neighbor in regard to a deposit or security entrusted to him or stolen, or if he extorts his neighbor or finds lost property and lies about it and swears falsely, or if he commits any such sin that a man might commit—once he has sinned and becomes guilty, he must return what he has stolen or taken by extortion, or the deposit entrusted to him, or the lost property he found, or anything else about which he has sworn falsely. He must make restitution in full, add a fifth of the value, and pay it to the owner on the day he acknowledges his guilt. Then he must bring to the priest his guilt offering to the Lord: an unblemished ram of proper value from the flock. In this way the priest will make atonement for him before the Lord, and he will be forgiven for anything he may have done to incur guilt.”
 
