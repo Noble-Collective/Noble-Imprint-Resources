@@ -893,7 +893,7 @@ Cranach, Lucas. _The Sacrifice of Isaac_. 1530. Oil on panel, 83.5 x 116.7 cm. B
 
 << C. H. Spurgeon, “It Is Finished!”
 
-This week, we meditate on offerings: Old Testament sacrifices that prefigure Christ. These provided a temporary relief from sin, a partial covering a shame, and a provisional appeasement of divine wrath. These are but precursors to the once-for-all sacrifice of Christ. Recall the death of the firstborn and the parting of the Red Sea. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial goat—and the release from sin. With deeper love, allow these bloody offerings to cause you to cherish the blood of Christ offered for the forgiveness of your sin.
+This week, we meditate on offerings: Old Testament sacrifices that prefigure Christ. These provided a temporary relief from sin, a partial covering a shame, and a provisional appeasement of divine wrath. These are but precursors to the once-for-all sacrifice of Christ. Recall the death of the firstborn and blood on the lintels. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial goat—and the release from sin. With deeper love, allow these bloody offerings to cause you to cherish the blood of Christ offered for the forgiveness of your sin.
 
 ## Eighth Day of Lent
 
@@ -3626,7 +3626,7 @@ Leighton, Frederic. _Oh, That I Had Wings Like a Dove_. 1865. Oil on fabric, 96.
 
 > For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures,
 
-<< 1 Corinthians 5:3–4
+<< 1 Corinthians 15:3–4
 
 > The knowledge of Christ is profound and large; all other sciences are but shadows; this is a boundless, bottomless ocean; no creature has a line long enough to fathom the depth of it; there is height, length, depth and breadth. Ah, the best of us are yet but upon the borders of this vast continent!
 
