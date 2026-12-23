@@ -3665,7 +3665,7 @@ Our hearts are sure that somewhere hides
 
 </Poem>
 
-<< "Lenten Hope"
+<< Arthur Wentworth Hamilton Eaton, “Lenten Hope”
 
 ### CONFESSIONAL INSTRUCTION
 
