@@ -12,7 +12,7 @@
 
 << Stephen Charnock, _The Acceptableness of Christ's Death_
 
-The way to heaven is opened by the suffering of Christ on Calvary. During Holy Week, we retrace the events that led up to Jesus' death on the cross, when he accomplished ultimate salvation for sinful humanity. We see his humble entry on Palm Sunday,
+The way to heaven is opened by the suffering of Christ on Calvary. During Holy Week, we retrace the events that led up to Jesus' death on the cross, when he accomplished ultimate salvation for sinful humanity. We see his humble entry on Palm Sunday. On Monday, we hear Jesus curse the fig tree and see him We ascend Calvary's mount as he is crucified on Good Friday. We sit in silence during the Sabbath rest of the Holy Saturday.
 
 ## First Day of Holy Week: Palm Sunday
 
