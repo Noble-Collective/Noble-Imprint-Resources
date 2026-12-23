@@ -2251,10 +2251,9 @@ Then I will pour out on the house of David and on the people of Jerusalem a spir
 
 ### DEVOTIONAL HYMN
 
-#### Pierced and Nailed Him to the Tree
-#### VERSE 1
+#### Lamb of God, for Sinners Wounded
 
-Stricken, smitten and afflicted,
+Stricken, smitten, and afflicted,
 See him dying on the tree!
 'Tis the Christ by man rejected!
 Yes, my soul, 'tis he! 'tis he!
@@ -2267,11 +2266,11 @@ Proofs I see sufficient of it:
 
 Tell me, ye who hear him groaning,
 Was there ever grief like his?
-Friends thru' fear His cause disowning,
+Friends thro' fear his cause disowning,
 Foes insulting his distress:
 Many hands were raised to wound him,
 None would interpose to save;
-But the awful stroke that pierced him
+But the awful stroke that found him,
 Was the stroke that justice gave.
 
 #### VERSE 3
@@ -2289,7 +2288,7 @@ Son of man, and Son of God.
 
 Here we have a firm foundation;
 Here's the refuge of the lost:
-Christ, the Rock of our salvation:
+Christ's the Rock of our salvation;
 His the name of which we boast.
 Lamb of God, for sinners wounded!
 Sacrifice to cancel guilt!
