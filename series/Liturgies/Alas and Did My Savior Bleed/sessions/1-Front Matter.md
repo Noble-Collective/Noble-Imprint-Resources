@@ -147,6 +147,6 @@ sojourners and exiles
 <br>
 <br>
 <!-- page x -->
-![Painting](01-A-Bruegel-1566-The-census-at-Bethlehem)
 
-Bruegel, Pieter. The Census at Bethlehem. 1566. Oil on oak panel, 115.5 x 163.5 cm. Oldmasters Museum.
+![Painting](01 E- Church - 1860 - Twilight in the wilderness)
+Church, Frederic Edwin. _Twilight in the Wilderness_. 1860. Oil on canvas, 101.6 x 162.6 cm. Cleveland Museum of Art.
