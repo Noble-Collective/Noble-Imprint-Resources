@@ -89,7 +89,7 @@ Pouring eyesight on our eyes.
 <!-- page viii -->
 ### Poem
 
-#### To the Place Where All Men Are at Home
+#### For Now to Sorrow Must I Tune My Song
 
 <Poem>
 
@@ -117,14 +117,6 @@ My sorrows are too dark for day to know:
     The leaves should all be black wheron I write,
 And letters where my tears have washt a wannish white.
 
-See see the Chariot, and those rushing wheels,
-That whirl’d the Prophet up at _Chebar_ flood,
-My spirit som transporting _Cherub_ feels,
-To bear me where the Towers of _Salem_ stood,
-Once glorious Towers, now sunk in guiltles blood;
-    There doth my soul in holy vision sit
-In pensive trance, and anguish, and ecstatick fit.
-
 Mine eye hath found that sad Sepulchral rock
 That was the Casket of Heav’ns richest store,
 And here though grief my feeble hands up-lock,
@@ -133,20 +125,10 @@ My plaining vers as lively as before;
     For sure so well instructed are my tears,
 That they would fitly fall in order’d Characters.
 
-Or should I thence hurried on viewles wing,
-Take up a weeping on the Mountains wilde,
-The gentle neighbourhood of grove and spring
-Would soon unboosom all their Echoes milde,
-And I (for grief is easily beguild)
-    Might think th’infection of my sorrows loud,
-Had got a race of mourners on som pregnant cloud.
-
 </Poem>
 
 << John Milton, “The Passion”
 
-
-<< G. K. Chesterton, “The House of Christmas”
 <br>
 <br>
 <br>
