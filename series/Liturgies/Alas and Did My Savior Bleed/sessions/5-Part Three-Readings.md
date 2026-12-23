@@ -2119,37 +2119,46 @@ And the Lord said to me: “Take up once more the equipment of a foolish shepher
 
 ### DEVOTIONAL HYMN
 
-#### By Thine Own Rejected
+
+#### For Silver, See the Lord Is Sold
 
 ##### VERSE 1
 
-Ah, holy Jesu, how hast thou offended,
-That man to judge thee hath in hate pretended?
-By foes derided, by thine own rejected,
-O most afflicted.
+The wily Judas watches near
+The Master’s path to-day,
+That he may into wicked hands
+The Eternal Lord betray,
+Who in the desert lone and dread
+Supplied the multitudes with bread.
 
 ##### VERSE 2
 
-Who was the guilty? Who brought this upon thee?
-Alas, my treason, Jesu, hath undone thee.
-’Twas I, Lord Jesu, I it was denied thee:
-I crucified thee.
+To-day the wicked one denies
+His Teacher and his Friend—
+Once a disciple, he betrays
+His Master in the end.
+For silver, see the Lord is sold,
+Who manna gave in days of old.
 
 ##### VERSE 3
 
-Lo, the good Shepherd for the sheep is offered;
-The slave hath sinnèd, and the Son hath suffered;
-For man’s atonement, while he nothing heedeth,
-God intercedeth.
+To-day the Jews on Calvary
+A cruel Cross have raised,
+And nailed upon that Cross, their Lord
+Have wickedly abased,
+Who made a pathway through the sea
+And led them from captivity.
 
 ##### VERSE 4
 
-For me, kind Jesu, was thy incarnation,
-Thy mortal sorrow, and thy life’s oblation;
-Thy death of anguish and thy bitter passion,
-For my salvation.
+To-day the spear is lifted high
+And thrust into His side,
+Who for His people raised His hand
+And wounded Egypt’s pride;
+They give Him vinegar and gall,
+Who showered down manna on them all.
 
-<< Johann Heermann, “Ah, Holy Jesu, How Hast Thou Offended”
+<< Anonymous, “The Wily Judas Watches Near” (tr. John Brownlie)
 
 ### HISTORIC WITNESS
 #### There Is Something, O My Soul, in You
@@ -2782,45 +2791,6 @@ Blessed is the one who cares for the poor; the Lord will deliver him in the day 
 
 ### DEVOTIONAL HYMN
 
-#### For Silver, See the Lord Is Sold
-
-##### VERSE 1
-
-The wily Judas watches near
-The Master’s path to-day,
-That he may into wicked hands
-The Eternal Lord betray,
-Who in the desert lone and dread
-Supplied the multitudes with bread.
-
-##### VERSE 2
-
-To-day the wicked one denies
-His Teacher and his Friend—
-Once a disciple, he betrays
-His Master in the end.
-For silver, see the Lord is sold,
-Who manna gave in days of old.
-
-##### VERSE 3
-
-To-day the Jews on Calvary
-A cruel Cross have raised,
-And nailed upon that Cross, their Lord
-Have wickedly abased,
-Who made a pathway through the sea
-And led them from captivity.
-
-##### VERSE 4
-
-To-day the spear is lifted high
-And thrust into His side,
-Who for His people raised His hand
-And wounded Egypt’s pride;
-They give Him vinegar and gall,
-Who showered down manna on them all.
-
-<< Anonymous, “The Wily Judas Watches Near” (tr. John Brownlie)
 
 ### HISTORIC WITNESS
 
