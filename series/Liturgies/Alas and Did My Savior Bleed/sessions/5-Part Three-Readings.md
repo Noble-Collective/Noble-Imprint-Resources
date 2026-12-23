@@ -12,7 +12,12 @@
 
 << Jonathan Edwards, _Miscellanies_
 
-Your introduction (up to 190 words)
+This is a week of foreshadowings:  words)
+
+1. **Name the week:** what these seven days gather, such as the foreshadowings in Week One.
+2. **Show a glimpse:** two or three images from that week's readings. Week One has the ram on Moriah, the manna and the bronze serpent.
+3. **Point to Christ:** how they lead to his cross.
+4. **Invite the reader:** a closing line on how to read or pray through the week. Drop this one when three sentences are enough.
 
 ## First Day of Lent
 
