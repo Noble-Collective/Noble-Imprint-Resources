@@ -536,7 +536,7 @@ Lent is a season of sober self-examination: honest reflection about our present 
 
 << Luke 16:19–31
 
-#### SACRED SONG
+### SACRED SONG
 
 #### When I Survey the Wondrous Cross
 
