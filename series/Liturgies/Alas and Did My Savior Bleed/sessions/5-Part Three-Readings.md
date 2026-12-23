@@ -1779,9 +1779,9 @@ Hunt, William Holman. _The Scapegoat_. 1854. Oil on canvas, 86 x 136 cm. Lady Le
 
 ### LENT PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> Concerning this salvation, the prophets who foretold the grace to come to you searched and investigated carefully, trying to determine the time and setting to which the Spirit of Christ in them was pointing when He predicted the sufferings of Christ and the glories to follow.
 
-<< Book 0:0
+<< 1 Peter 1:10–11
 
 > Historic quote (up to 90 words)
 
