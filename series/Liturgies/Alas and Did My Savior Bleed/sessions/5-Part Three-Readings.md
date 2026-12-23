@@ -8,9 +8,9 @@
 
 << Romans 15:4
 
-> ddddd
+> Almost everything that was said or done, that we have recorded in Scripture from Adam to Christ, was typical of Gospel things. And this is God’s manner to make inferior things shadows of the Superior, and most excellent; outward things shadows of spiritual; and all other things, shadows of those things that are the End of all things, and the Crown of all things.
 
-<< John Flavel, _The Fountain of Life_
+<< Jonathan Edwards, _Miscellanies_
 
 Your introduction (up to 190 words)
 
@@ -3630,8 +3630,6 @@ Leighton, Frederic. _Oh, That I Had Wings Like a Dove_. 1865. Oil on fabric, 96.
 > The knowledge of Christ is profound and large; all other sciences are but shadows; this is a boundless, bottomless ocean; no creature has a line long enough to fathom the depth of it; there is height, length, depth and breadth. Ah, the best of us are yet but upon the borders of this vast continent!
 
 << John Flavel, _The Fountain of Life_
-
-<< Author, _Book Title_
 
 Your introduction (up to 190 words)
 
