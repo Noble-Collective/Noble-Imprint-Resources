@@ -543,7 +543,7 @@ On this night we remember that Jesus bore the curse by being hung on a tree…
 
 …so that on every other night we who believe in him can live with the promise and hope of eternal life as an anchor for our souls.
 
-##### WASHING OF HANDS
+#### Washing of Hands
 
 *Hold up the water.*
 
@@ -683,7 +683,7 @@ Put down the cup on the table. Leave it full and do not drink from it.
 
 *Leave the full cup on the table without drinking from it.*
 
-##### GRAPES AND THE FUTURE PROMISE
+#### Grapes and the Future Promise
 
 *Hold up a vine of grapes.*
 
@@ -739,7 +739,8 @@ Amazing grace how sweet the sound
 That saved a wretch like me
 I once was lost but now am found
 Was blind but now I see
-Verse 2
+
+##### VERSE 2
 
 ’Twas grace that taught my heart to fear
 And grace my fears relieved
