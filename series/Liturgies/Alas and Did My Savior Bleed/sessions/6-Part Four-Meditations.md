@@ -495,7 +495,7 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 
 ## Easter Week
 
-### Easter Week PRELUDE
+### EASTER WEEK PRELUDE
 
 > Scripture epigraph (up to 30 words)
 
