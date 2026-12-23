@@ -8,7 +8,7 @@
 
 << Galatians 6:14
 
-> This sweet Savior exhaled from his voluntariness; he was not dragged to his sufferings, but suffered more willingly than we had greedily sinned against God. We had conscience checking us in sinning, but Christ had no conscience checking him in suffering; it was his meat and drink to do his Father’s will.
+> This sweet savor exhaled from his voluntariness; he was not dragged to his sufferings, but suffered more willingly than we had greedily sinned against God. We had conscience checking us in sinning, but Christ had no conscience checking him in suffering; it was his meat and drink to do his Father’s will.
 
 << Stephen Charnock, _The Acceptableness of Christ's Death_
 
