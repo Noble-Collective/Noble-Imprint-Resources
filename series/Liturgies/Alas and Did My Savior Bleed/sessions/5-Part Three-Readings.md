@@ -340,7 +340,7 @@ Whosoever then you are that has your thoughts on Christ, and desires to receive 
 
 #### Thou Didst Stumble to a Throne
 
-If we have never sought, we seek Thee now;
+If we never sought, we seek Thee now;
   Thine eyes burn through the dark, our only stars;
 We must have sight of thorn-pricks on Thy brow,
   We must have Thee, O Jesus of the Scars.
@@ -357,7 +357,7 @@ We know to-day what wounds are, have no fear.
 
 The other gods were strong; but Thou wast weak;
   They rode, but Thou didst stumble to a throne;
-But to our wounds only God’s wounds can speak,
+But to our wounds God’s wounds alone can speak,
   And not a god has wounds, but Thou alone.
 
 << Edward Shillito, “Jesus of the Scars”
@@ -712,24 +712,19 @@ A serpent straight the prophet made
 Of molten brass, to view display’d.
 
 Around the fainting crowds attend,
-To heaven their mournful sighs ascend;
-They hope, they look, while from the pole,
+To heav’n their mournful sighs ascend;
+They hope, they look, while from the pole
 Descends a pow’r that makes them whole.
 
 But, O, what healing to the heart,
 Doth our Redeemer’s cross impart!
-What life, by faith, our souls receive!
+What life, by faith our souls receive!
 What pleasures do his sorrows give!
 
 Still may I view the Saviour’s cross,
 And other objects count but loss:
 Here still be fix’d my feasted eyes,
 Enraptur’d with his sacrifice.
-
-Jesus the Saviour! balmy name!
-Thy worth my tongue would now proclaim;
-By thy atonement set me free,
-My life, my hope, is all from thee.
 
 << Anonymous, “When Israel’s Grieving Tribes Complain’d”
 
