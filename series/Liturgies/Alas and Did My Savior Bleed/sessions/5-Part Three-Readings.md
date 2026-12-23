@@ -8,9 +8,9 @@
 
 << Romans 15:4
 
-> Historic quote (up to 90 words)
+> ddddd
 
-<< Author, _Book Title_
+<< John Flavel, _The Fountain of Life_
 
 Your introduction (up to 190 words)
 
@@ -1785,7 +1785,7 @@ Hunt, William Holman. _The Scapegoat_. 1854. Oil on canvas, 86 x 136 cm. Lady Le
 
 > The whole Scripture, as it consists of histories, prophecies, doctrines, precepts, promises, exhortations, admonitions, encouragements, and reproofs, is the proper subject of the Gospel-ministry; in every compartment we exhibit, Jesus should be the capital figure; in whom the prophecies are fulfilled, the promises established.
 
-<< John Newton, Letters
+<< John Newton, _Letters_
 
 Your introduction (up to 190 words)
 
@@ -3627,7 +3627,9 @@ Leighton, Frederic. _Oh, That I Had Wings Like a Dove_. 1865. Oil on fabric, 96.
 
 << 1 Corinthians 5:3–4
 
-> Historic quote (up to 90 words)
+> The knowledge of Christ is profound and large; all other sciences are but shadows; this is a boundless, bottomless ocean; no creature has a line long enough to fathom the depth of it; there is height, length, depth and breadth. Ah, the best of us are yet but upon the borders of this vast continent!
+
+<< John Flavel, _The Fountain of Life_
 
 << Author, _Book Title_
 
