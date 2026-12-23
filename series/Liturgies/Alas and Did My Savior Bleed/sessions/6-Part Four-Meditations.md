@@ -508,7 +508,7 @@ van der Ouderaa, Pieter. _The Holy Women Returning from Christ’s Grave_. 1893.
 
 << William Law, _A Serious Call_
 
-Christ is risen! He has conquered death, sin, and Satan! As we live because of his sacrificial death, we live in the power of his resurrection. This Easter Week, we witness the empty tomb and rolled away stone. We see Jesus calm fears and comfort the weeping as he visits his disciples. See visit Mary near the tomb and journey the two disciples on the road to Emmaus. Enter the room where he appears to his 
+Christ is risen! He has conquered death, sin, and Satan! As we live because of his sacrificial death, we live in the power of his resurrection. This Easter Week, we witness the empty tomb and rolled away stone. We see Jesus calm fears and comfort the weeping as he visits his disciples. See visit Mary near the tomb and journey the two disciples on the road to Emmaus. Enter in the locked room where he appears to his followers. Join him on the seaside as he makes breakfast for his wandering disciples. Here the commissioning words to serve his purposes in the world. 
 
 ## First Day of Easter Week: Easter Sunday
 
