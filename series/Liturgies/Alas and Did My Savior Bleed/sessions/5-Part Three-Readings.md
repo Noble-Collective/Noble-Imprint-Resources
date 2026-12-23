@@ -4547,9 +4547,9 @@ Vermehren, Frederik. _A Sower_. 1859. Oil on canvas, 76 x 89 cm. National Galler
 
 ### LENT PRELUDE
 
-> Get rid of the old leaven, that you may be a new unleavened batch, as you really are. For Christ, our Passover lamb, has been sacrificed. Therefore let us keep the feast, not with the old bread, leavened with malice and wickedness, but with the unleavened bread of sincerity and of truth.
+> They feast on the abundance of Your house, and You give them drink from Your river of delights. For with You is the fountain of life; in Your light we see light.
 
-<< 1 Corinthians 5:7–8
+<< Psalm 36:8–9
 
 > Be not contented to have right notions of the love of Christ in your minds, unless you can attain a gracious taste of it in your hearts; no more than you would be to see a feast or banquet richly prepared, and partake of nothing of it unto your refreshment. We may taste that the Lord is gracious; and if we find not a relish of it in our hearts, we shall not long retain the notion of it in our minds. Christ is the meat, the bread, the food of our souls. Nothing is in him of a higher spiritual nourishment than his love, which we should always desire.
 
