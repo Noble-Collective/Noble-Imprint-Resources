@@ -1783,9 +1783,9 @@ Hunt, William Holman. _The Scapegoat_. 1854. Oil on canvas, 86 x 136 cm. Lady Le
 
 << 1 Peter 1:10–11
 
-> Historic quote (up to 90 words)
+> The whole Scripture, as it consists of histories, prophecies, doctrines, precepts, promises, exhortations, admonitions, encouragements, and reproofs, is the proper subject of the Gospel-ministry; in every compartment we exhibit, Jesus should be the capital figure; in whom the prophecies are fulfilled, the promises established.
 
-<< Author, _Book Title_
+<< John Newton, Cardiphonia
 
 Your introduction (up to 190 words)
 
