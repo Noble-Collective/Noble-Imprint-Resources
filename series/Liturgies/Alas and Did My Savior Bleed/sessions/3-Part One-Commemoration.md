@@ -2,9 +2,7 @@
 
 ## Commemoration
 
-
-
-### LENT PRELUDE
+### COMMEMORATION PRELUDE
 
 > Scripture epigraph (up to 30 words)
 
@@ -17,7 +15,7 @@
 Your introduction (up to 190 words)
 
 ## Commemoration Liturgy
-### LENT PREAMBLE
+### COMMEMORATION PREAMBLE
 
 #### Following and Beholding
 

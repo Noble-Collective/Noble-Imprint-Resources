@@ -2,8 +2,6 @@
 
 ## Week One: Foreshadowings
 
-<!-- Theme: Victory and rescue (Saturday: Genesis 14) · Response (Mon–Thu): Humility · Parable: Luke 14:15–24 · Gospel narrative: Mark 5:1–20 -->
-[[No Text in Clipboard]]
 ### LENT PRELUDE
 
 > For thus says the One who is high and lifted up, who inhabits eternity, whose name is Holy: "I dwell in a high and holy place, and with the oppressed and humble in spirit, to restore the spirit of the lowly and revive the heart of the contrite."
@@ -124,8 +122,6 @@ I will bless the Lord at all times; His praise will always be on my lips. My sou
 Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are those who mourn, for they will be comforted. Blessed are the meek, for they will inherit the earth. Blessed are those who hunger and thirst for righteousness, for they will be filled. Matthew 5:3–6
 
 ## Week Two: Offerings
-
-<!-- Theme: Pardon (Saturday: Leviticus 16) · Response (Mon–Thu): Confession · Parable: Luke 15:11–32 · Gospel narrative: Mark 2:1–12 -->
 
 ### LENT PRELUDE
 
@@ -255,9 +251,8 @@ Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the
 Blessed are they whose lawless acts are forgiven, whose sins are covered. Blessed is the man whose sin the Lord will never count against him.
 
 << Romans 4:7–8
-## Week Three: Foretellings
 
-<!-- Theme: Relationship and covenant (Saturday: Jeremiah 31:31–40) · Response (Mon–Thu): Repentance · Parable: Luke 13:22–30 · Gospel narrative: Mark 7:24–30 -->
+## Week Three: Foretellings
 
 ### LENT PRELUDE
 
@@ -373,8 +368,6 @@ Blessed are you, O Israel! Who is like you, a people saved by the Lord? He is th
 << Deuteronomy 33:29
 
 ## Week Four: Longings
-
-<!-- Theme: Honor and exaltation (Saturday: Psalm 68) · Response (Mon–Thu): Lament · Parable: Luke 14:7–14 · Gospel narrative: Mark 10:35–45 -->
 
 ### LENT PRELUDE
 
@@ -512,8 +505,6 @@ Blessed is the one You choose and bring near to dwell in Your courts! We are fil
 
 ## Week Five: Teachings
 
-<!-- Theme: Salvation (Saturday: Ephesians 2) · Response (Mon–Thu): Self-examination · Parable: Luke 16:19–31 · Gospel narrative: Luke 19:1–10 -->
-
 ### LENT PRELUDE
 
 > This Jesus is "the stone you builders rejected, which has become the cornerstone." Salvation exists in no one else, for there is no other name under heaven given to men by which we must be saved.
@@ -635,8 +626,6 @@ Blessed be the Lord, for He has heard my cry for mercy. The Lord is my strength 
 << Psalm 28:6–9
 
 ## Week Six: Festivals
-
-<!-- Theme: Love and belonging (Saturday: John 13:1–35) · Response (Mon–Thu): Self-denial · Parable: Matthew 22:1–14 · Gospel narrative: Mark 3:31–35 -->
 
 ### LENT PRELUDE
 
