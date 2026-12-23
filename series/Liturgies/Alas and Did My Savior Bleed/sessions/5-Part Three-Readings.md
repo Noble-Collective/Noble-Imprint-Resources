@@ -2790,7 +2790,7 @@ Blessed is the one who cares for the poor; the Lord will deliver him in the day 
 
 ### DEVOTIONAL HYMN
 
-#### 
+#### How Couldst Thou Betray
 
 ##### VERSE 1
 
