@@ -788,12 +788,11 @@ Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. O
 
 << Romans 8:11
 
-> What was it that within a few days transformed a band of mourners into the spiritual conquerors of the world? It was not the memory of Jesus’ life; it was not the inspiration which came from past contact with Him. But it was the message, ‘He is risen.’ That message alone gave to the disciples a living Saviour; and it alone can give to us a living Saviour today.”
+> What was it that within a few days transformed a band of mourners into the spiritual conquerors of the world? It was not the memory of Jesus’ life; it was not the inspiration which came from past contact with Him. But it was the message, "He is risen." That message alone gave to the disciples a living Saviour; and it alone can give to us a living Saviour today.”
 
-<< Author, _Book Title_
+<< J. Gresham Machen, _Christianity and Liberalism_
 
-Your introduction (up to 190 words)
-
+Death and sin are defeated. The victory of the cross gives way to the triumph of the empty tomb. We cannot find Good Friday to be good unless we know the empty tomb three days later. In this final corporate liturgy, raise your voices and lift your hearts with elevated joy at the God who promises you forgiven life in his death and unending life in his resurrection.
 
 <!-- More crucifixion centric section in middle -->
 
