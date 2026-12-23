@@ -8,11 +8,11 @@
 
 << Book 0:0
 
-> Historic quote (up to 90 words)
+> “Arise, arise; And with His burial-linen dry thine eyes: Christ left His grave-clothes, that we might, when grief Draws tears, or blood, not want an handkerchief.” quote (up to 90 words)
 
 << Author, _Book Title_
 
-We have come to the end the year's climax, the most holy days of they year. What makes Advent and Christmas joyful is Christ's work in his suffering, death, and resurr
+We have come to the end the year's climax, the most holy days of they year. What makes Advent and Christmas joyful is Christ's work in his suffering, death, and resurrection. These past historic events must not remain in our distant memory but on the forefronts of our spiritual minds. In Jesus, we have been liberated from sin and promised a glorious future. During the rest of the year, we daily live in the way of the cross and the power of the his resurrection.
 
 ## Glossary
 
