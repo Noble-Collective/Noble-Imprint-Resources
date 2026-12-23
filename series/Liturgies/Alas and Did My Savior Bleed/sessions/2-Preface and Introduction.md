@@ -45,7 +45,7 @@ The first section of each book is a community liturgy that commences the festal 
 
 #### Lift Up Your Voice: Reenacting the Gospel Story
 
-The second part of this book offers readings, songs, confessions, and blessings that help God's people consider the redemptive themes of the holy season. By its very nature, liturgy is a basic way to do community spiritual formation. By reading together, singing in unison, offering collective confessions, and pronouncing benedictions, we grow individually as we are formed together. The Christian life is meant to take place within spiritual community of church and family. Toward this end, we offer these liturgies as maps
+The second part of this book offers readings, songs, confessions, and blessings that help God's people consider the redemptive themes of the holy season. By its very nature, liturgy is a basic way to do community spiritual formation. By reading together, singing in unison, offering collective confessions, and pronouncing benedictions, we grow individually as we are formed together. The Christian life is meant to take place within spiritual community of church and family. Toward this end, we offer these liturgies as maps to guide Christian communities as a way to participate in the gospel narrative, retelling and reenacting in our present day what unrepeatably took place when our incarnate Lord walked the earth.
 
 #### Across the Ages: A Rationale for Collected Readings
 
