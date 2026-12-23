@@ -508,7 +508,7 @@ van der Ouderaa, Pieter. _The Holy Women Returning from Christ’s Grave_. 1893.
 
 << William Law, _A Serious Call_
 
-Christ is risen! The tomb is empty! The stone is rolled away! As we live because of his sacrificial death, but 
+Christ is risen! He has conquered death, sin, and Satan! As we live because of his sacrificial death, we live in the power of his resurrection. This Easter Week, we witness the empty tomb and rolled away stone. We see Jesus calm fears and comfort the weeping as he visits his disciples. See visit Mary near the tomb and journey the two disciples on the road to Emmaus. Enter the room where he appears to his 
 
 ## First Day of Easter Week: Easter Sunday
 
