@@ -885,9 +885,9 @@ Cranach, Lucas. _The Sacrifice of Isaac_. 1530. Oil on panel, 83.5 x 116.7 cm. B
 
 ### LENT PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand. 
 
-<< Book 0:0
+<< Romans 3:25
 
 > Historic quote (up to 90 words)
 
