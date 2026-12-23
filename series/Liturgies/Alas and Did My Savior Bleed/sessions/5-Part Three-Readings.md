@@ -893,11 +893,8 @@ Cranach, Lucas. _The Sacrifice of Isaac_. 1530. Oil on panel, 83.5 x 116.7 cm. B
 
 << C. H. Spurgeon, “It Is Finished!”
 
-This week, we meditate on offerings: Old Testament sacrifices that prefigure Christ. These provided a temporary relief from sin, a partial covering a shame, and a provisional appeasement of divine wrath. These are but precursors to the once-for-all sacrifice of Christ. Recall the death of the firstborn and the parting of the Red Sea. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial :  Isaac on Moriah, the bread from heaven, the suffering Jeremiah, and the Passover lamb. Meditate again on Boaz redeeming Ruth, the healing bronze serpent, the warrior Abram, and the priest-king Melchizedek. With eyes of faith, these true and sacred stories can help you journey to Calvary and the empty tomb. Prayerfully journey in this sacred story.
+This week, we meditate on offerings: Old Testament sacrifices that prefigure Christ. These provided a temporary relief from sin, a partial covering a shame, and a provisional appeasement of divine wrath. These are but precursors to the once-for-all sacrifice of Christ. Recall the death of the firstborn and the parting of the Red Sea. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial goat—and the release from sin. With deeper love, allow these bloody offerings to cause you to cherish the blood of Christ offered for the forgiveness of your sin.
 
-Red Sea, levitical sacrifices, and atonement 
-burnt grain peace sin guilt
-sa
 ## Eighth Day of Lent
 
 ### SCRIPTURE READING
@@ -1791,7 +1788,7 @@ Hunt, William Holman. _The Scapegoat_. 1854. Oil on canvas, 86 x 136 cm. Lady Le
 
 << John Newton, _Letters_
 
-Your introduction (up to 190 words)
+This week, we consider foretellings: Old Testament prophecies that predicted Christ. These provided a temporary relief from sin, a partial covering a shame, and a provisional appeasement of divine wrath. These are but precursors to the once-for-all sacrifice of Christ. Recall the death of the firstborn and the parting of the Red Sea. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial goat—and the release from sin. With deeper love, allow these bloody offerings to cause you to cherish the blood of Christ offered for the forgiveness of your sin.
 
 ## Fifteenth Day of Lent
 
