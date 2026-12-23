@@ -2790,6 +2790,44 @@ Blessed is the one who cares for the poor; the Lord will deliver him in the day 
 
 ### DEVOTIONAL HYMN
 
+#### 
+
+##### VERSE 1
+
+Oh Judas! how couldst thou betray
+The Lord who gave thee life and breath;
+And see the Saviour fall a prey
+To suffering, shame, reproach and death!
+
+##### VERSE 2
+
+The solemn vows are now forgot,
+And sacred friendship all abused;
+But Christ foreknew the treacherous plot,
+Nor the deceitful kiss refused.
+
+##### VERSE 3
+
+How could the wretch unmoved survey,
+A face so lovely and divine;
+How such a friend of friends betray,
+Whose acts to him were all benign!
+
+##### VERSE 4
+
+Haunted with grief and deadly fear,
+He mourns the vile transaction done;
+But all is vain, when black despair
+O’erwhelms his soul, and heaven is gone.
+
+##### VERSE 5
+
+Lord, while I tremble at his fall,
+Oh let me not his course pursue;
+Be thou my love, my all in all,
+To thee may I be ever true!
+
+<< Benjamin Beddome, “The Traitor”
 
 ### HISTORIC WITNESS
 
