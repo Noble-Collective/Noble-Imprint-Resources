@@ -63,7 +63,20 @@ Scripture quotations are from the BSB (The Holy Bible, Berean Standard Bible), a
 <!-- page vii -->
 ### Introductory Quotes
 
+<Poem>
 
+No kind of pain 
+Did he disdain 
+For to sustain, 
+	To do man pleasure: 
+His own heart blood 
+To shed on the rood, 
+It did him good, 
+	To make man all pure.
+
+</Poem>
+
+<< Thomas Becon, _The Jewel of Joy_
 
 Let us praise Him, Who prevailed and quickened us by His stripes! Praise we Him, Who took away the curse by His thorns! Praise we Him Who put death to death by His dying! Praise we Him, Who held His peace and justified us! Praise we Him Who watched and put to sleep him that led us captive. Praise we Him Who went to sleep, and chased our deep sleep away. Glory be to God Who cured weak manhood! Glory be to Him Who was baptized, and drowned our iniquity in the deep, and choked him that choked us! Let us glorify with all our mouths the Lord of all creatures!
 
