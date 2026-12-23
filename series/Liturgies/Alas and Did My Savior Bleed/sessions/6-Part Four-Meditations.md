@@ -493,6 +493,9 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 2. Why is it significant that these events took place during the day of Preparation and the High Sabbath? How is Jesus's work on the cross rest-giving to believers?
 3. How did Joseph and Nicodemus serve Jesus? What was important about the tomb in which they laid Jesus?
 
+![Painting](10 E- van der Ouderaa - 1893 - The holy women returning from Christ’s grave)
+van der Ouderaa, Pieter. _The Holy Women Returning from Christ’s Grave_. 1893. Oil on canvas, 177 x 272 cm. Royal Museum of Fine Arts Antwerp.
+
 ## Easter Week
 
 ### EASTER WEEK PRELUDE
@@ -802,3 +805,6 @@ Good Shepherd, deepen my love for you. Let it be wholehearted and sincere. Empow
 1. What did Jesus and Peter discuss after breakfast? What is significant about the threefold nature of this conversation?
 2. How did Jesus describe a disciple's life and Christian ministry? How do we know when we are trusting him and following his commands? 
 3. How does John end his gospel? How is this a fitting word for living a life of faith in Jesus' resurrection power?
+
+![Painting](11 E- van Eyck - 1425 - The three Marys at the tomb)
+van Eyck, Hubert and Jan (attributed). _The Three Marys at the Tomb_. 1425–1435. Oil on panel, 71.5 x 89 cm. Museum Boijmans Van Beuningen.

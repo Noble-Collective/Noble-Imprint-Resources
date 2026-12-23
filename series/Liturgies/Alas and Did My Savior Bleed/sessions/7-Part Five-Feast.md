@@ -776,6 +776,9 @@ As the feast concludes, greet one another with the following blessing:
 
 “The grace of our Lord Jesus Christ be with you.” (Romans 16:20)
 
+![Painting](12 E- Ancher - 1899 - Communion in Skagen Church)
+Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. Oil on canvas, 62 x 81 cm. Private collection.
+
 ## Easter Postlude
 
 ### EASTER PRELUDE
@@ -792,3 +795,6 @@ Your introduction (up to 190 words)
 
 
 <!-- More crucifixion centric section in middle -->
+
+![Painting](13 E- van Gogh - 1890 - Almond blossom)
+van Gogh, Vincent. _Almond Blossom_. 1890. Oil on canvas, 73.5 x 92.4 cm. Van Gogh Museum.

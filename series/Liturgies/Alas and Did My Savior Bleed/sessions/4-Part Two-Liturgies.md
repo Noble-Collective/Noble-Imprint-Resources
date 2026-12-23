@@ -745,3 +745,6 @@ And they sang a new song: “Worthy are You to take the scroll and open its seal
 “Let us rejoice and be glad and give Him the glory. For the marriage of the Lamb has come, and His bride has made herself ready. She was given clothing of fine linen, bright and pure.” For the fine linen she wears is the righteous acts of the saints. Then the angel told me to write, “Blessed are those who are invited to the marriage supper of the Lamb.” And he said to me, “These are the true words of God.”
 
 << Revelation 19:7–9
+
+![Painting](03 E- Tidemand and Gude - 1848 - Bridal procession on the Hardangerfjord)
+Tidemand, Adolph, and Hans Gude. _Bridal Procession on the Hardangerfjord_. 1848. Oil on canvas, 93.5 x 130.1 cm. National Museum, Oslo.

@@ -179,3 +179,6 @@ While we behold the beauty of salvation in Christ's first coming, we also wait f
 Now may the God of peace, who through the blood of the eternal covenant brought back from the dead our Lord Jesus, that great Shepherd of the sheep, equip you with every good thing to do His will. And may He accomplish in us what is pleasing in His sight through Jesus Christ, to whom be glory forever and ever. Amen. 
 
 << Hebrews 13:20–21
+
+![Painting](02 E- Millet - 1860 - Shepherd tending his flock)
+Millet, Jean-François. _Shepherd Tending His Flock_. 1860–1863. Oil on canvas, 81.8 x 100.5 cm. Brooklyn Museum.

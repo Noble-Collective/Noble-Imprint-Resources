@@ -107,6 +107,29 @@
 (^1) A. Cleveland Coxe, “The Atonement,” in A. Cleveland Coxe, The Paschal: Poems for Passion-Tide and Easter, 2nd ed. (New York: James Pott & Company, 1892), 116–117.
 
 
+## Artwork
+
+![Painting](14 E- Brendekilde - 1884 - The morning after the carnival)
+Brendekilde, Hans Andersen. _The Morning after the Carnival_. 1884. Oil on canvas, 95 x 125.5 cm. Kunsten Museum of Modern Art Aalborg.
+
+![Painting](15 E- Monet - 1863 - Still life with bottle, carafe, bread and wine)
+Monet, Claude. _Still Life with Bottle, Carafe, Bread, and Wine_. 1862–1863. Oil on canvas, 39.7 x 59.9 cm. National Gallery of Art.
+
+![Painting](16 E- van Gogh - 1889 - The olive orchard)
+van Gogh, Vincent. _The Olive Orchard_. 1889. Oil on canvas, 73 x 92 cm. National Gallery of Art.
+
+![Painting](17 E- Rembrandt - 1629 - Judas repentant, returning the pieces of silver)
+Rembrandt van Rijn. _Judas Repentant, Returning the Pieces of Silver_. 1629. Oil on oak panel, 79 x 102.3 cm. Private collection.
+
+![Painting](18 E- Hendrix - 1869 - Holy women on their way to Golgotha)
+Hendrix, Louis. _Holy Women on Their Way to Golgotha_. 1869. Oil on panel, 50 x 71 cm. Royal Museum of Fine Arts Antwerp.
+
+![Painting](19 E- Schjerfbeck - 1900 - Churchgoers (Easter morning))
+Schjerfbeck, Helene. _Churchgoers (Easter Morning)_. 1900. Oil on canvas, 70 x 95 cm. Ateneum.
+
+![Painting](20 E- Pissarro - 1872 - Orchard in bloom, Louveciennes)
+Pissarro, Camille. _Orchard in Bloom, Louveciennes_. 1872. Oil on canvas, 45.1 x 54.9 cm. National Gallery of Art.
+
 ## Hymns, Songs, and Carols
 
 ![Hymn-O Sacred Head, Now Wounded!](Hymn-O Sacred Head Now Wounded)

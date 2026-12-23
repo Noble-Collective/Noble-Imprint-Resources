@@ -876,6 +876,9 @@ O Eternal God, Father of our Lord Jesus Christ, who when Your Son had drank of t
 
 << The Psalter of David
 
+![Painting](04 E- Cranach - 1530 - The sacrifice of Isaac)
+Cranach, Lucas. _The Sacrifice of Isaac_. 1530. Oil on panel, 83.5 x 116.7 cm. Bavarian State Painting Collections.
+
 ## Week Two: Offerings
 
 ### LENT PRELUDE
@@ -1766,6 +1769,9 @@ The Atonement is Christianity in epitome. It is the heart of Christianity as a s
 The true Mediator, that Mediator between God and man, the Man Christ Jesus, appeared betwixt mortal sinners and the immortal Just One; mortal with men, just with God. He was showed forth to holy men of old; that so they, through faith in His Passion to come, as we through faith of it passed, might be saved. For as Man, He was a Mediator; but as the Word, not in the middle between God and man, because equal to God, and God with God, and together one God. How have You loved us, good Father, who spared not Your only Son, but delivered Him up for us ungodly! How have You loved us, for whom He that thought it no robbery to be equal with You, was made subject even to the death of the cross, He alone, free among the dead, having power to lay down his life, and power to take it again: for us to You both Victor and Victim, and therefore Victor, because the Victim; for us to You Priest and Sacrifice, and therefore Priest because the Sacrifice. Well then is my hope strong in Him, that You will heal all my infirmities. For many and great are my infirmities, many they are, and great; but Your medicine is mightier.
 
 << Augustine, _Confessions_
+
+![Painting](05 E- Hunt - 1854 - The scapegoat)
+Hunt, William Holman. _The Scapegoat_. 1854. Oil on canvas, 86 x 136 cm. Lady Lever Art Gallery.
 
 ## Week Three: Foretellings
 
@@ -2672,6 +2678,9 @@ To know Christ, and God in Christ as love, is true light and life; he that has t
 Come, dearest Lord, descend and dwell, by faith and love in every breast: then shall we know, and taste, and feel the joys that cannot be expressed. Come, fill our hearts with inward strength; make our enlarged souls possess, and learn the height, and breadth, and length, of Thy unmeasurable grace. Now to the God whose power can do more than our thoughts and wishes know, be everlasting honours done by all the church, through Christ His Son.
 
 << Carl Heinrich von Bogatzky, _A Golden Treasury_
+
+![Painting](06 E- Church - 1870 - Jerusalem from the Mount of Olives)
+Church, Frederic Edwin. _Jerusalem from the Mount of Olives_. 1870. Oil on canvas, 137.8 x 214.3 cm. Nelson-Atkins Museum of Art.
 
 ## Week Four: Longings
 
@@ -3605,6 +3614,9 @@ Christ is our glorious head; we are the members of His body; rejoice thou and sh
 
 << Johann Gerhard, _Sacred Meditations_
 
+![Painting](07 E- Leighton - 1865 - Oh, that I had wings like a dove)
+Leighton, Frederic. _Oh, That I Had Wings Like a Dove_. 1865. Oil on fabric, 96.5 x 122.5 cm. Cleveland Museum of Art.
+
 ## Week Five: Teachings
 
 ### LENT PRELUDE
@@ -4524,6 +4536,9 @@ O Lord I am clothed with filthy garments, and Satan stands at my right hand to r
 O dear Jesus, who has bought me with the precious price of Your own blood, let not the malice of Hell pluck me out of Your hand. O blessed High Priest, who are able to save them to the utmost, who come unto God by You: save me I beseech You, who have no hope but in Your merits and intercession. O God, I confess I have defaced that image of Yours You did imprint upon my soul; yet, O thou faithful Creator, have pity on Your creature.
 
 << Richard Allestree, _The Whole Duty of Man_
+
+![Painting](08 E- Vermehren - 1859 - A sower)
+Vermehren, Frederik. _A Sower_. 1859. Oil on canvas, 76 x 89 cm. National Gallery of Denmark.
 
 ## Week Six: Festivals
 
@@ -5509,3 +5524,6 @@ Christ’s humiliation consisted in his being born, and that in a low condition,
 Give me leave, O God, to mention before You the death of Your Son, and the infinite blessings I have received thereby: add this to all Your favours, I beseech You, that I may never forget these mercies; never forget to be thankful for them; but that I may preserve the remembrance of them in the manner which He has ordained. I thank You, O God, for that word, in which You have caused these Your mercies, and His example, to be recorded. Make me truly sensible of that love which brought Him down from Heaven; and how sad our condition was, which required such a sacrifice. May I learn by His patience, humility, self-denial, and resignation, what virtues are most acceptable to Your Divine Majesty! And may I take Him for my Lord and Master, and Teacher, and Example; and dedicate myself to You, and to Your service, for His sake! Amen.
 
 << Thomas Wilson, _A Short and Plain Instruction_
+
+![Painting](09 E- van Gogh - 1888 - The red vineyard)
+van Gogh, Vincent. _The Red Vineyard_. 1888. Oil on canvas, 73 x 91 cm. Pushkin Museum of Fine Arts.
