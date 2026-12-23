@@ -4,15 +4,15 @@
 
 ### COMMEMORATION PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> Only be on your guard and diligently watch yourselves, so that you do not forget the things your eyes have seen, and so that they do not slip from your heart as long as you live. Teach them to your children and grandchildren.
 
-<< Book 0:0
+<< Deuteronomy 4:9
 
 > It is well that forgetful hearts like ours should be stirred up by way of remembrance. We are so apt to grow unmindful of the Rock that begat us, and to forget the God that gave us birth. Even the Lord, whose love effected a redemption which runs parallel with our lives, as a river beside a carnage road, needed to set up a memorial of his most precious death on our behalf. 
 
 << F. B. Meyer, _Joshua_
 
-Your introduction (up to 190 words)
+We are t
 
 ## Commemoration Liturgy
 ### COMMEMORATION PREAMBLE
