@@ -4,7 +4,7 @@
 
 ### GOOD FRIDAY FEAST PRELUDE
 
-> Then He began to teach them that the Son of Man must suffer many things and be rejected by the elders, chief priests, and scribes, and that He must be killed and after three days rise again
+> Then He began to teach them that the Son of Man must suffer many things and be rejected by the elders, chief priests, and scribes, and that He must be killed and after three days rise again.
 
 << Mark 8:31
 
@@ -12,7 +12,7 @@
 
 << Jeremy Taylor, "On Good Friday"
 
-This Good Friday feast is a community meal that se
+This Good Friday feast is a community meal that solemnly celebrates the great work of salvation accomplished for us on the cross. During this feast, churches remember Christ's death on the cross, considering the bitter cup of suffering and death that he would drink. We feast slowly and prayerfully lest we rush too quickly and recklessly past the landmark event of sacrifice and substitution which is for us salvation and 
 
 ## Feast Liturgy
 
