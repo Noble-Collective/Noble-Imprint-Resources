@@ -3632,10 +3632,7 @@ Leighton, Frederic. _Oh, That I Had Wings Like a Dove_. 1865. Oil on fabric, 96.
 
 << John Flavel, _The Fountain of Life_
 
-This week, we reflect on teachings: New Testament instruction about how Jesus accomplished salvation for unworthy sinners. Jesus is the true revelation of God and the only true means of restoring relationship between perfect God and erring mankind. 
-Relish the ransoming blood of the Lamb and the imperishable future inheritance. Study about sacrifice, covenant, promise, and cleansing. Go deep into justification, redemption, propitiation, reconciliation 
-
-about desires and deep yearnings from the Psalms which point us to satisfaction in Jesus. The rich language of the psalmists direct our hearts to find Jesus as our greatest joy. Jesus endured human suffering, faced divine judgment, and triumphed victoriously in order to accomplish our salvation and heal the broken cisterns of our hearts. Read about Sheol emptied and the Lord ascending on high. Journey through the pain of a friend's betrayal, persecuting foes, bodily sacrifice, shameful crucifixion, and physical death. Seek for Jesus and come away loving him more deeply, treasuring him as that which your heart most wants and needs.
+This week, we reflect on teachings: New Testament instruction about how Jesus accomplished salvation for unworthy sinners. Jesus is the true revelation of God and the only true means of restoring relationship between perfect God and erring mankind. Relish the ransoming blood of the Lamb and the imperishable future inheritance. Study about sacrifice, covenant, promise, and cleansing. Go deep into justification, redemption, propitiation, and reconciliation. Learn how Christ's enemies were disarmed and defeated, and muse on the unparalleled joys of his resurrection. Come to the borders and survey this vast territory of gracious redemption accomplished and applied. But do not stay on the margins. Plumb the depths of God's unconditional love for you.
 
 ## Twenty-Ninth Day of Lent
 
@@ -4558,7 +4555,7 @@ Vermehren, Frederik. _A Sower_. 1859. Oil on canvas, 76 x 89 cm. National Galler
 
 << John Owen, _The Glory of Christ_
 
-Your introduction (up to 190 words)
+This week, we reflect on festivals: John's portrayal of Jesus as the fulfillment of the Old Testament feasts. Testament instruction about how Jesus accomplished salvation for unworthy sinners. Jesus is the true revelation of God and the only true means of restoring relationship between perfect God and erring mankind. Relish the ransoming blood of the Lamb and the imperishable future inheritance. Study about sacrifice, covenant, promise, and cleansing. Go deep into justification, redemption, propitiation, and reconciliation. Learn how Christ's enemies were disarmed and defeated, and muse on the unparalleled joys of his resurrection. Come to the borders and survey this vast territory of gracious redemption accomplished and applied. But do not stay on the margins. Plumb the depths of God's unconditional love for you.
 
 ## Thirty-Sixth Day of Lent
 
