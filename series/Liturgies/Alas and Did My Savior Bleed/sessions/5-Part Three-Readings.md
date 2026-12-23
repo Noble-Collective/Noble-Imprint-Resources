@@ -746,6 +746,8 @@ Enraptur’d with his sacrifice.
 
 ### CONFESSIONAL INSTRUCTION
 
+#### Bearing the Sins of His People
+
 This man Christ Jesus suffered death under Pilate, at the request of the Jews, bearing the sins of his people on his own body on the cross, according to the will of God, being made sin for us, and so was also made a curse for us, that we might be made the righteousness of God in him and by his death upon the cross, he has obtained eternal redemption and deliverance for his church. This same Jesus having thus suffered death for our sins, was buried, and was also raised by the power of God the third day According to the scriptures, for our Justification. After he had been seen forty days upon the earth, manifesting himself to his disciples, he ascended into the heavens, and is set on the right hand of the throne of God, whom the heavens must receive until the time of the Restitution of all things.
 
 << “A Confession of the Faith of Several Churches of Christ”
@@ -762,7 +764,7 @@ O Lord, pardon me, me, all those sins which Your Son Christ Jesus suffered for, 
 
 ### SCRIPTURE READING
 
-#### Your Enemies Into Your Hand
+#### Delivered Your Enemies Into Your Hand
 
 In those days Amraphel king of Shinar, Arioch king of Ellasar, Chedorlaomer king of Elam, and Tidal king of Goiim went to war against Bera king of Sodom, Birsha king of Gomorrah, Shinab king of Admah, Shemeber king of Zeboiim, and the king of Bela (that is, Zoar). The latter five came as allies to the Valley of Siddim (that is, the Salt Sead ). For twelve years they had been subject to Chedorlaomer, but in the thirteenth year they rebelled. In the fourteenth year, Chedorlaomer and the kings allied with him went out and defeated the Rephaites in Ashteroth-karnaim, the Zuzites in Ham, the Emites in Shaveh- kiriathaim, and the Horites in the area of Mount Seir, as far as El-paran, which is near the desert. Then they turned back to invade En-mishpat (that is, Kadesh), and they conquered the whole territory of the Amalekites, as well as the Amorites who lived in Hazazon-tamar. 
 

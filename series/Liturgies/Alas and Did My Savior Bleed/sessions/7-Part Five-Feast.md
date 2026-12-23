@@ -405,7 +405,7 @@ Tonight, we remember God’s gracious redemption for all who place their faith i
 
 God who gives unending joy, we drink this cup in celebration of Your immeasurable greatness, unimaginable generosity, and countless mercies. We love you! Amen.
 
-##### JESUS AS THE LIGHT OF THE WORLD
+#### Jesus as the Light of the World
 
 *Point (or hold up) to the unlit candle.*
 
