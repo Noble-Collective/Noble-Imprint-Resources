@@ -12,7 +12,7 @@
 
 << Jonathan Edwards, _Miscellanies_
 
-This week, we meditate on foreshadowings: figures, events, and places in the Old Testament that point to Christ. These are but dim shadows; Jesus is the brilliant substance of all these things, the fulfillment of God's grand work of redemption. Throughout history, God has worked through people and events that hinted at the full salvation found in Christ. Remember Isaac on Moriah, the bread from heaven, suffering Jeremiah, the Passover lamb, Boaz, the bronze serpent Abram and Melchizedek. These shadows
+This week, we meditate on foreshadowings: figures, events, and places in the Old Testament that point to Christ. These are but dim shadows; Jesus is the brilliant substance of all these things, the fulfillment of God's grand work of redemption. Throughout history, God has worked through people and events that subtly hinted at the full salvation found in Christ. Remember Isaac on Moriah, the bread from heaven, the suffering Jeremiah, and the Passover lamb. Meditate again on Boaz redeeming Ruth, the healing bronze serpent, the warrior Abram, and the priest-king Melchizedek. These peopl
 
 1. **Name the week:** what these seven days gather, such as the foreshadowings in Week One.
 2. **Show a glimpse:** two or three images from that week's readings. Week One has the ram on Moriah, the manna and the bronze serpent.
