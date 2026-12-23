@@ -113,7 +113,7 @@ Calls from His height of woe;—His bleeding brows
 
 We undoubtedly believe that, insomuch as it was impossible that the dolors of death should retain in bondage the Author of life, that our Lord Jesus, crucified, dead, and buried, who descended into hell, did rise again for our justification, and, destroying of him who was the author of death, brought life again to us that were subject to death, and to the bondage of the same. We know that his resurrection was confirmed by the testimony of his very enemies, by the resurrection of the dead, whose sepulchers did open, and they did arise, and appeared to many, within the city of Jerusalem. It was also confirmed by the testimony of his angels, and by the senses and judgments of his apostles and others, who had conversation, and did eat and drink with him after his resurrection.
 
-<< Confession of Scotland
+<< Scots Confession
 
 ### REFLECTIVE PRAYER
 
@@ -1597,7 +1597,7 @@ Nor ever crucify afresh
 
 The Son, which is the Word of the Father, begotten from everlasting of the Father, the true and eternal God—of one substance with the Father—took man’s nature in the womb of the blessed Virgin, of her substance, so that two whole and perfect natures—that is to say, the Godhead and manhood—were inseparably joined in one person, making one Christ very God and very man.
 
-Christ, in the truth of our nature, was made like unto us in all things—sin only excepted—from which he was clearly void, both in his life and in his nature. He came as a lamb without spot to take away the sins of the world, by the sacrifice of himself once made, and sin was not in him. He fulfilled the law for us perfectly For our sakes he endured most grievous torments immediately in his soul, and most painful sufferings in his body. He was crucified, and died to reconcile his Father unto us, and to be a sacrifice not only for original guilt, but also for all our actual transgressions. He was buried, and descended into hell, and the third day rose from the dead, and took again his body, with flesh, bones, and all things appertaining to the perfection of man’s nature: wherewith he ascended into Heaven, and there sitteth at the right hand of his Father, until he return to judge all men at the last day.
+Christ, in the truth of our nature, was made like unto us in all things—sin only excepted—from which he was clearly void, both in his life and in his nature. He came as a lamb without spot to take away the sins of the world, by the sacrifice of himself once made, and sin was not in him. He fulfilled the law for us perfectly: for our sakes he endured most grievous torments immediately in his soul, and most painful sufferings in his body. He was crucified, and died to reconcile his Father unto us, and to be a sacrifice not only for original guilt, but also for all our actual transgressions. He was buried, and descended into hell, and the third day rose from the dead, and took again his body, with flesh, bones, and all things appertaining to the perfection of man’s nature: wherewith he ascended into Heaven, and there sitteth at the right hand of his Father, until he return to judge all men at the last day.
 
 << The Irish Articles of Religion
 
