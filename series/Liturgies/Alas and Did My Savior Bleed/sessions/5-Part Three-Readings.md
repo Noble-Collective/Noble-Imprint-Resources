@@ -893,7 +893,7 @@ Cranach, Lucas. _The Sacrifice of Isaac_. 1530. Oil on panel, 83.5 x 116.7 cm. B
 
 << C. H. Spurgeon, “It Is Finished!”
 
-This week, we meditate on foreshadowings: figures, events, and places in the Old Testament that point to Christ. These are but dim shadows; Jesus is the brilliant substance of all these things, the fulfillment of God's grand work of redemption. Throughout history, God has worked through people and events that subtly hinted at the full salvation found in Christ. Remember Isaac on Moriah, the bread from heaven, the suffering Jeremiah, and the Passover lamb. Meditate again on Boaz redeeming Ruth, the healing bronze serpent, the warrior Abram, and the priest-king Melchizedek. With eyes of faith, these true and sacred stories can help you journey to Calvary and the empty tomb. Prayerfully journey in this sacred story.
+This week, we meditate on offerings: Old Testament sacrifices that prefigure Christ. These provided a temporary relief from sin, a partial covering a shame, and a provisional appeasement of divine wrath. These are but   are but dim shadows; Jesus is the brilliant substance of all these things, the fulfillment of God's grand work of redemption. Throughout history, God has worked through people and events that subtly hinted at the full salvation found in Christ. Remember Isaac on Moriah, the bread from heaven, the suffering Jeremiah, and the Passover lamb. Meditate again on Boaz redeeming Ruth, the healing bronze serpent, the warrior Abram, and the priest-king Melchizedek. With eyes of faith, these true and sacred stories can help you journey to Calvary and the empty tomb. Prayerfully journey in this sacred story.
 
 Red Sea, levitical sacrifices, and atonement 
 burnt grain peace sin guilt
