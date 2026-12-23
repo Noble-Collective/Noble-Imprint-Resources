@@ -12,7 +12,7 @@
 
 << Stephen Charnock, _The Acceptableness of Christ's Death_
 
-The way to heaven is opened by the suffering of Christ on Calvary. During Holy Week, we retrace the events that led up to Jesus' death on the cross, when he accomplished ultimate salvation for sinful humanity. We see his humble entry on Palm Sunday. On Monday, we hear Jesus curse the fig tree and see him cleanse the temple. We listen in on Tuesday as Jesus' replies to his hostile opponents. We see the plots prepared against We gather for the Passover meal on Maunday Thursday. Then, we ascend Calvary's mount as he is crucified on Good Friday. We sit in silence during the Sabbath rest of the Holy Saturday.
+The way to heaven is opened by the suffering of Christ on Calvary. During Holy Week, we retrace the events that led up to Jesus' death on the cross, when he accomplished ultimate salvation for sinful humanity. We see his humble entry on Palm Sunday. On Monday, we hear Jesus curse the fig tree and see him cleanse the temple. We listen in on Tuesday as Jesus' replies to his hostile opponents. We see the plots prepared against Jesus on Wednesday. We gather for the Passover meal on Maundy Thursday. Then, we ascend Calvary's mount as he is crucified on Good Friday. We sit in silence during the Sabbath rest of the Holy Saturday. Take this journey with Jesus, the way of cross, that you can rejoice in his sacrificial work and learn from his holy example.
 
 ## First Day of Holy Week: Palm Sunday
 
@@ -500,9 +500,9 @@ van der Ouderaa, Pieter. _The Holy Women Returning from Christ’s Grave_. 1893.
 
 ### EASTER WEEK PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> I want to know Christ and the power of His resurrection and the fellowship of His sufferings, being conformed to Him in His death, and so, somehow, to attain to the resurrection from the dead.
 
-<< Book 0:0
+<< Philippians 3:10–11
 
 > Historic quote (up to 90 words)
 
