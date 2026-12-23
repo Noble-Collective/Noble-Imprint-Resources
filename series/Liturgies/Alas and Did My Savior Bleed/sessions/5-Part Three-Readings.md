@@ -889,11 +889,9 @@ Cranach, Lucas. _The Sacrifice of Isaac_. 1530. Oil on panel, 83.5 x 116.7 cm. B
 
 << Romans 3:25
 
-> Blessed Savior! In You we see everything fulfilled, which God spoke of old by the prophets; in You we discover everything carried out in substance, which God had set forth us in the dim mist of sacrificial smoke. Glory be unto thy name! “It is finished”—everything is summed up in thee.
+> Blessed Savior! In You we see everything fulfilled, which God spoke of old by the prophets; in You we discover everything carried out in substance, which God had set forth us in the dim mist of sacrificial smoke. Glory be unto thy name! “It is finished”—everything is summed up in You.
 
-C. H. Spurgeon, “‘It Is Finished!,’” in The Metropolitan Tabernacle Pulpit Sermons, vol. 7 (London: Passmore & Alabaster, 1861), 587.
-
-<< Author, _Book Title_
+<< C. H. Spurgeon, “It Is Finished!”
 
 Your introduction (up to 190 words)
 ## Eighth Day of Lent
