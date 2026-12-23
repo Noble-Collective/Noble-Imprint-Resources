@@ -45,7 +45,7 @@ As you wait for the service to begin, reflect on this passage of the Bible:
 
 ### A FIRST WORD: AN INVITATION TO FEAST
 
-#### “Doxology”: A Gathering Song
+#### Doxology: A Gathering Song
 
 ##### PEOPLE
 
@@ -208,7 +208,7 @@ The Scriptures remind us of sin’s bitterness.
 
 Blessed are you, our God, Creator of the universe. All that you made was very good. But, the first man ate wrongly, loving the food more than the Giver of food. All creation was struck and groaned. We have been struck and we groan. Great giver of all good things we taste the bitterness and long for something greater. Amen.
 
-#### “Psalm 3”: A Lament Song
+#### Psalm 3: A Lament Song
 
 ##### PEOPLE
 
