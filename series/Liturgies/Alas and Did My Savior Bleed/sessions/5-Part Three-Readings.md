@@ -4247,49 +4247,48 @@ Our Lord came forth very man, adopted the person of Adam, and assumed his name, 
 << John Calvin, _Institutes of the Christian Religion_
 
 ### POETICAL VERSE
-
-#### Faithful Cross, True Sign of Triumph
+#### Faithful Cross, Above All Other
 
 <Poem>
 
-Sing, my tongue, the glorious battle;  
-Sing the ending of the fray.  
-Now above the cross, the trophy,  
-Sound the loud triumphant lay:  
-Tell how Christ, the world's Redeemer,  
-As a victim won the day.  
+Sing, my tongue, the glorious battle,
+    Sing the ending of the fray;
+Now above the Cross, the trophy,
+    Sound the loud triumphant lay:
+Tell how Christ, the world’s Redeemer,
+    As a Victim won the day.
 
-Tell how, when at length the fullness  
-Of the appointed time was come,  
-He, the Word, was born of woman,  
-Left for us His Father's home,  
-Blazed the path of true obedience,  
-Shone as light amidst the gloom.  
+Therefore when the appointed fullness
+    Of the holy time was come,
+He was sent who maketh all things
+    Forth from God’s eternal home;
+Thus he came to earth, incarnate,
+    Offspring of a maiden’s womb.
 
-Thus, with thirty years accomplished,  
-He went forth from Nazareth,   
-Destined, dedicated, willing,  
-Did His work, and met His death;  
-Like a lamb He humbly yielded  
-On the cross His dying breath.  
+Thirty years among us dwelling,
+    His appointed time fulfilled,
+Born for this, he meets his Passion,
+    For that this he freely willed,
+On the Cross the Lamb is lifted
+    Where his life-blood shall be spilled.
 
-Faithful cross, true sign of triumph,  
-Be for all the noblest tree;  
-None in foliage, none in blossom,  
-None in fruit your equal be;  
-Symbol of the world's redemption,  
-For the weight that hung on thee!  
+Faithful Cross! above all other,
+    One and only noble tree!
+None in foliage, none in blossom,
+    None in fruit thy peer may be;
+Sweetest wood and sweetest iron!
+    Sweetest weight is hung on thee.
 
-Unto God be praise and glory:  
-To the Father and the Son,  
-To the eternal Spirit honor  
-Now and evermore be done;  
-Praise and glory in the highest,  
-While the timeless ages run.
+To the Trinity be glory
+    Everlasting, as is meet;
+Equal to the Father, equal
+    To the Son, and Paraclete:
+Trinal Unity, whose praises
+    All created things repeat. Amen.
 
 </Poem>
 
-<< Venatius Fortunatus, “Sing, My Tongue, the Glorious Battle”
+<< Venantius Fortunatus, “Sing, My Tongue, the Glorious Battle”
 
 ### CONFESSIONAL INSTRUCTION
 
