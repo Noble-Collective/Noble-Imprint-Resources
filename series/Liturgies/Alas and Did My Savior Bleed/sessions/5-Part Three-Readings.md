@@ -4083,7 +4083,7 @@ So then, just as one trespass brought condemnation for all men, so also one act 
 
 ### DEVOTIONAL HYMN
 
-#### By One Man, Who Took Our Place
+#### Christ, the Second Adam, Came
 
 ##### VERSE 1
 
