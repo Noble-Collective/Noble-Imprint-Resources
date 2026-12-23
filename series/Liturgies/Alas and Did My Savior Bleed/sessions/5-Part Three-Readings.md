@@ -4293,7 +4293,6 @@ While the timeless ages run.
 
 </Poem>
 
-
 << Venatius Fortunatus, “Sing, My Tongue, the Glorious Battle”
 
 ### CONFESSIONAL INSTRUCTION
