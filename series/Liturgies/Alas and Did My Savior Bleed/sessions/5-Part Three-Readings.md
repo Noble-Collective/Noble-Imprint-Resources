@@ -1788,11 +1788,11 @@ Hunt, William Holman. _The Scapegoat_. 1854. Oil on canvas, 86 x 136 cm. Lady Le
 
 << John Newton, _Letters_
 
-This week, we consider foretellings: Old Testament prophecies that predicted redemption in Christ. These inspired oracles promised the coming of the Messiah and stirred God's people to a hope of deliverance. While the prophetic word whet the spiritual appetite of God's people, Jesus was the "Yes" and "Amen" to God's glorious promises. 
+This week, we consider foretellings: Old Testament prophecies that predicted redemption in Christ. These inspired oracles promised the coming of the Messiah and stirred God's people to a hope of deliverance. While the prophetic word whet the spiritual appetite of God's people, Jesus was the "Yes" and "Amen" to God's glorious promises. Read again about the suffering Servant and victorious Lord. Take in the prophecies about God's promised comfort, Jesus' humble coronation, and Judas' brutal betrayal. See the vision of a Shepherd pierced and struck while the sheep scatter. Come to the cleansing fountain and find your joy in the New Covenant. Remember what it was to wait with eager anticipation for the coming of redemption, and bask in the 
 
 . Recall the death of the firstborn and the parting of the Red Sea. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial goat—and the release from sin. With deeper love, allow these bloody offerings to cause you to cherish the blood of Christ offered for the forgiveness of your sin.
 
-Read again about the suffering Servant and victorious Lord. Take in the prophecies about promised comfort, humble coronation, brutal betrayal, pierced, shepherd New Covenant
+
 
 ## Fifteenth Day of Lent
 
