@@ -776,8 +776,6 @@ As the feast concludes, greet one another with the following blessing:
 
 “The grace of our Lord Jesus Christ be with you.” (Romans 16:20)
 
-More crucifixion centric section in middle
-
 ## Easter Postlude
 
 ### EASTER PRELUDE
@@ -792,4 +790,5 @@ More crucifixion centric section in middle
 
 Your introduction (up to 190 words)
 
-Brueghel, Pieter. _Adoration of the Magi in the Snow_. 1600. Oil on panel, 38 × 56 cm. Museo Correr.
+
+<!-- More crucifixion centric section in middle -->
