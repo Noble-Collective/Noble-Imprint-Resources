@@ -893,7 +893,7 @@ Cranach, Lucas. _The Sacrifice of Isaac_. 1530. Oil on panel, 83.5 x 116.7 cm. B
 
 << C. H. Spurgeon, “It Is Finished!”
 
-This week, we meditate on offerings: Old Testament sacrifices that prefigure Christ. These provided a temporary relief from sin, a partial covering a shame, and a provisional appeasement of divine wrath. These are but precursors to the once-for-all sacrifice of Christ. Recall the death of the firstborn and blood on the lintels. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial goat—and the release from sin. With deeper love, allow these bloody offerings to cause you to cherish the blood of Christ offered for the forgiveness of your sin.
+This week, we meditate on offerings: Old Testament sacrifices that prefigure Christ. These provided a temporary relief from sin, a partial covering a shame, and a provisional appeasement of divine wrath. These are but precursors to the once-for-all sacrifice of Christ. Recall the death of the firstborn and blood on the doorposts and lintels. Contemplate the Levitical sacrifices—burnt offering, grain offering, peace offering, sin offering, and guilt offering—by which Israel maintained relationship with God. Consider anew the Day of Atonement—both the scapegoat and sacrificial goat—and the release from sin. With deeper love, allow these bloody offerings to cause you to cherish the blood of Christ offered for the forgiveness of your sin.
 
 ## Eighth Day of Lent
 
@@ -2697,7 +2697,7 @@ Church, Frederic Edwin. _Jerusalem from the Mount of Olives_. 1870. Oil on canva
 
 << Anselm, _Proslogium_
 
-This week, we reflect on longings: intense desires and deep yearnings from the Psalms which point us to satisfaction in Jesus. The rich language of the psalmists direct our hearts to find Jesus as our greatest joy. Jesus endured human suffering, faced divine judgment, and triumphed victoriously in order to accomplish our salvation and heal the broken cisterns of our hearts. Read about Sheol emptied and the Lord ascending on high. Journey through the pain of a friend's betrayal, persecuting foes, bodily sacrifice, shameful crucifixion, and physical death. Seek for Jesus and come away loving him more deeply, treasuring him as that which your heart most wants and needs.
+This week, we reflect on longings: intense desires and deep yearnings from the Psalms which point us to satisfaction in Jesus. The rich language of the psalmists direct our hearts to find Jesus as our greatest joy. Jesus endured human suffering, faced divine judgment, and triumphed victoriously in order to accomplish our salvation and heal the broken cisterns of our hearts. Read about Sheol bested and the Lord ascending on high. Journey through the pain of a friend's betrayal, persecuting foes, bodily sacrifice, shameful crucifixion, and physical death. Seek for Jesus and come away loving him more deeply, treasuring him as that which your heart most wants and needs.
 
 ## Twenty-Second Day of Lent
 
