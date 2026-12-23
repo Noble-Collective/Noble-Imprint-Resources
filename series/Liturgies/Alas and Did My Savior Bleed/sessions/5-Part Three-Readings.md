@@ -2141,12 +2141,12 @@ Who manna gave in days of old.
 
 ##### VERSE 3
 
-To-day the Jews on Calvary
-A cruel Cross have raised,
-And nailed upon that Cross, their Lord
-Have wickedly abased,
-Who made a pathway through the sea
-And led them from captivity.
+To-day the spear is lifted high
+And thrust into His side,
+Who for His people raised His hand
+And wounded Egypt’s pride;
+They give Him vinegar and gall,
+Who showered down manna on them all.
 
 << Anonymous, “The Wily Judas Watches Near”
 
