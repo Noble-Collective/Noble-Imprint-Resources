@@ -889,7 +889,9 @@ Cranach, Lucas. _The Sacrifice of Isaac_. 1530. Oil on panel, 83.5 x 116.7 cm. B
 
 << Romans 3:25
 
-> Historic quote (up to 90 words)
+> Blessed Savior! In You we see everything fulfilled, which God spoke of old by the prophets; in You we discover everything carried out in substance, which God had set forth us in the dim mist of sacrificial smoke. Glory be unto thy name! “It is finished”—everything is summed up in thee.
+
+C. H. Spurgeon, “‘It Is Finished!,’” in The Metropolitan Tabernacle Pulpit Sermons, vol. 7 (London: Passmore & Alabaster, 1861), 587.
 
 << Author, _Book Title_
 
@@ -1785,7 +1787,7 @@ Hunt, William Holman. _The Scapegoat_. 1854. Oil on canvas, 86 x 136 cm. Lady Le
 
 > The whole Scripture, as it consists of histories, prophecies, doctrines, precepts, promises, exhortations, admonitions, encouragements, and reproofs, is the proper subject of the Gospel-ministry; in every compartment we exhibit, Jesus should be the capital figure; in whom the prophecies are fulfilled, the promises established.
 
-<< John Newton, Cardiphonia
+<< John Newton, Letters
 
 Your introduction (up to 190 words)
 
