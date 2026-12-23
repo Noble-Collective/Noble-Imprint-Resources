@@ -1,7 +1,22 @@
 # Part One: Commemoration
 
-## Commemoration Liturgy
+## Commemoration
 
+
+
+### LENT PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
+
+## Commemoration Liturgy
 ### LENT PREAMBLE
 
 #### Following and Beholding
