@@ -1,5 +1,19 @@
 # Part Five: Feast
 
+## Good Friday Feast
+
+### GOOD FRIDAY FEAST PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
+
 ## Feast Liturgy
 
 <!-- Drafting notes from the Easter file, kept word for word:
@@ -763,5 +777,19 @@ As the feast concludes, greet one another with the following blessing:
 “The grace of our Lord Jesus Christ be with you.” (Romans 16:20)
 
 More crucifixion centric section in middle
+
+## Easter Postlude
+
+### EASTER PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
 
 Brueghel, Pieter. _Adoration of the Magi in the Snow_. 1600. Oil on panel, 38 × 56 cm. Museo Correr.

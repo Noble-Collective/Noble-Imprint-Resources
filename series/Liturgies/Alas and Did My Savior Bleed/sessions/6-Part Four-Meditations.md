@@ -1,9 +1,22 @@
 # Part Four: Meditations
 
+## Holy Week
+
+### HOLY WEEK PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
+
 ## First Day of Holy Week: Palm Sunday
 
 **Behold, Your King!**
-
 ### OPENING REFLECTION (1 paragraph; 225-250 words)
 
 > Come to Me, all you who are weary and burdened, and I will give you rest. Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls. For My yoke is easy and My burden is light.
@@ -480,7 +493,19 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 2. Why is it significant that these events took place during the day of Preparation and the High Sabbath? How is Jesus's work on the cross rest-giving to believers?
 3. How did Joseph and Nicodemus serve Jesus? What was important about the tomb in which they laid Jesus?
 
+## Easter Week
 
+### Easter Week PRELUDE
+
+> Scripture epigraph (up to 30 words)
+
+<< Book 0:0
+
+> Historic quote (up to 90 words)
+
+<< Author, _Book Title_
+
+Your introduction (up to 190 words)
 ## First Day of Easter Week: Easter Sunday
 
 **He Has Risen**
