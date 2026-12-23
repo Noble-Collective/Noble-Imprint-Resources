@@ -80,7 +80,7 @@ Tonight, we remember and grieve the bitterness of sin. We drink this bitter cup 
 
 *Drink the cup.*
 
-_Point (or hold up) to the unlit candle._
+*Point (or hold up) to the unlit candle.*
 
 #### Light and Darkness
 
