@@ -4550,9 +4550,9 @@ Vermehren, Frederik. _A Sower_. 1859. Oil on canvas, 76 x 89 cm. National Galler
 
 << 1 Corinthians 5:7–8
 
-> Historic quote (up to 90 words)
+> Be not contented to have right notions of the love of Christ in your minds, unless you can attain a gracious taste of it in your hearts; no more than you would be to see a feast or banquet richly prepared, and partake of nothing of it unto your refreshment. We may taste that the Lord is gracious; and if we find not a relish of it in our hearts, we shall not long retain the notion of it in our minds. Christ is the meat, the bread, the food of our souls. Nothing is in him of a higher spiritual nourishment than his love, which we should always desire.
 
-<< Author, _Book Title_
+<< John Owen, _The Glory of Christ_
 
 Your introduction (up to 190 words)
 
