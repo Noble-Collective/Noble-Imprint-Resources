@@ -12,7 +12,7 @@
 
 << Jonathan Edwards, _Miscellanies_
 
-This week, we meditate on foreshadowings: figures and shadows in the Old Testament that point to Christ. He is the substance of all things, the fulfillment of God's grand work of redemption. Throughout history, God has worked through people and events that hinted at the full salvation found in Christ.  These shadows
+This week, we meditate on foreshadowings: figures, events, and places in the Old Testament that point to Christ. These are but dim shadows; Christ is the substance of all things, the fulfillment of God's grand work of redemption. Throughout history, God has worked through people and events that hinted at the full salvation found in Christ. Remember Isaac on Moriah, the bronze serpent These shadows
 
 1. **Name the week:** what these seven days gather, such as the foreshadowings in Week One.
 2. **Show a glimpse:** two or three images from that week's readings. Week One has the ram on Moriah, the manna and the bronze serpent.
