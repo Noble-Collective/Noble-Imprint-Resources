@@ -2149,7 +2149,7 @@ Thy mortal sorrow, and thy life’s oblation;
 Thy death of anguish and thy bitter passion,
 For my salvation.
 
-<< Johann Heermann, “Ah, Holy Jesu, How Hast Thou Offended” (tr. Robert Bridges)
+<< Johann Heermann, “Ah, Holy Jesu, How Hast Thou Offended”
 
 ### HISTORIC WITNESS
 #### There Is Something, O My Soul, in You
