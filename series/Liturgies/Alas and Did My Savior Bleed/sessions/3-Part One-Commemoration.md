@@ -8,7 +8,10 @@
 
 << Book 0:0
 
-> Historic quote (up to 90 words)
+> It is well that forgetful hearts like ours should be stirred up by way of remembrance. We are so apt to grow un mindful of the Rock that begat us, and to forget the God that gave us birth. Even the Lord, whose love effected a redemption which runs parallel with our lives, as a river beside a carnage road, needed to set up a memorial of his most precious death on our behalf. There is, therefore, a needs-be for these memorial stones to be erected beside our
+
+&quot;
+Jordans,
 
 << Author, _Book Title_
 
