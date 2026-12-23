@@ -1,5 +1,63 @@
 # Resources
 
+## Glossary
+
+### Benediction
+
+a blessing spoken over an assembled gathering, usually at the end of a corporate worship service
+
+### Canticle
+
+a non-Psalm song, hymn, or lyrical rendition in Scripture
+
+### Catechism
+
+a question and answer tool that establishes believers and churches in basic Christian doctrine
+
+### Confession
+
+an expanded statement of faith on core areas of Christian doctrine
+
+### Creed
+
+a short, terse statement of basic Christian belief
+
+### Feast
+
+a meal that celebrates a holy day of the year, marking a significant event in Jesus’ life and ministry
+
+### Homily
+
+a short address or sermon that aims for spiritual nourishment, pastoral instruction, devotional edification, and theological reflection
+
+### Lectionary
+
+a schedule of biblical and liturgical readings for worship and devotion
+
+### Litany
+
+a read-and-response prayer, many times put in a list of brief petitions followed by a brief congregational response
+
+### Liturgy
+
+an ordered sequence for guided worship incorporating prayers, songs, confessions, readings, and responses usually designed for corporate worship (and at times can be used for personal devotional worship)
+
+### Meditation
+
+a devotional reflection on a Scripture passage, theological idea, or spiritual reality that sounds like a short homily
+
+### Medley
+
+a thematic arrangement of biblical texts organized for public or devotional reading, usually organized around a key biblical motif
+
+### Reading
+
+a selection, excerpt or passage chosen for public or private reflection
+
+### Rite
+
+a symbolic act, ritual, or observance often done in the context of a corporate community or a sacred ceremony
+
 ## Endnotes
 
 ### Series’ Preface
