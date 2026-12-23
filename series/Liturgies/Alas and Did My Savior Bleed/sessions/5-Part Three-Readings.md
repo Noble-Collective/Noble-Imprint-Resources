@@ -4546,9 +4546,9 @@ Vermehren, Frederik. _A Sower_. 1859. Oil on canvas, 76 x 89 cm. National Galler
 
 ### LENT PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> Get rid of the old leaven, that you may be a new unleavened batch, as you really are. For Christ, our Passover lamb, has been sacrificed. Therefore let us keep the feast, not with the old bread, leavened with malice and wickedness, but with the unleavened bread of sincerity and of truth.
 
-<< Book 0:0
+<< 1 Corinthians 5:7–8
 
 > Historic quote (up to 90 words)
 
