@@ -4,9 +4,9 @@
 
 ### HOLY WEEK PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> But as for me, may I never boast, except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world.
 
-<< Book 0:0
+<< Galatians 6:14
 
 > Historic quote (up to 90 words)
 
