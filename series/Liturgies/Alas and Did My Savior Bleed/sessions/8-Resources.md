@@ -105,3 +105,36 @@
 ### Fourteenth Day of Lent
 
 (^1) A. Cleveland Coxe, “The Atonement,” in A. Cleveland Coxe, The Paschal: Poems for Passion-Tide and Easter, 2nd ed. (New York: James Pott & Company, 1892), 116–117.
+
+
+## Hymns, Songs, and Carols
+
+![Hymn-O Sacred Head, Now Wounded!](Hymn-O Sacred Head Now Wounded)
+
+![Hymn-Just As I Am](Hymn-Just As I Am)
+
+![Hymn-When I Survey the Wondrous Cross](Hymn-When I Survey the Wondrous Cross - Hamburg)
+
+![Hymn-My Hope Is Built on Nothing Less](Hymn-My Hope Is Built on Nothing Less)
+
+![Hymn-Praise God from Whom All Blessings Flow](Hymn-Praise God from Whom All Blessings Flow)
+
+![Hymn-Be Thou My Vision](Hymn-Be Thou My Vision)
+
+![Hymn-Amazing Grace](Hymn-Amazing Grace)
+
+![Hymn-We Give Thee but Thine Own](Hymn-We Give Thee but Thine Own)
+
+![Hymn-Comfort, Comfort Ye My People](Hymn-Comfort Comfort Ye My People)
+
+![Hymn-All Glory, Laud, and Honor](Hymn-All Glory Laud and Honor)
+
+![Hymn-Go to Dark Gethsemane](Hymn-Go to Dark Gethsemane)
+
+![Hymn-To Avert from Men God’s Wrath](Hymn-To Avert from Men Gods Wrath)
+
+![Hymn-The Strife Is O’er, the Battle Done](Hymn-The Strife Is Oer the Battle Done)
+
+![Hymn-Wake, Awake, for Night Is Flying](Hymn-Wake Awake for Night Is Flying)
+
+![Hymn-Shepherd of Tender Youth](Hymn-Shepherd of Tender Youth)
