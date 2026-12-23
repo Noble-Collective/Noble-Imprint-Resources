@@ -52,7 +52,7 @@ Series: A Table in the Wilderness: Ecclesial Liturgies for Christian Pilgrims
 Published by Noble Imprint (<https://www.nobleimprint.com>), a church-based publishing collaborative
 and ministry of Noble Collective (<https://www.noblecollective.org>).
 
-This book is published under a CC BY-SA license, which means that you have permission to copy, redistribute, remix, transform, and build upon the content for any purpose, even commercially, as long as you give appropriate credit, provide a link to the license, and indicate if changes were made. If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original. License details: <https://creativecommons.org/licenses/bysa/4.0/>.
+This book is published under a CC BY-SA license, which means that you have permission to copy, redistribute, remix, transform, and build upon the content for any purpose, even commercially, as long as you give appropriate credit, provide a link to the license, and indicate if changes were made. If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original. License details: <https://creativecommons.org/licenses/by-sa/4.0/>.
 
 Scripture quotations are from the BSB (The Holy Bible, Berean Standard Bible), and are dedicated to the public domain as of April 30, 2023.
 <br>
@@ -80,11 +80,11 @@ It did him good,
 
 Let us praise Him, Who prevailed and quickened us by His stripes! Praise we Him, Who took away the curse by His thorns! Praise we Him Who put death to death by His dying! Praise we Him, Who held His peace and justified us! Praise we Him Who watched and put to sleep him that led us captive. Praise we Him Who went to sleep, and chased our deep sleep away. Glory be to God Who cured weak manhood! Glory be to Him Who was baptized, and drowned our iniquity in the deep, and choked him that choked us! Let us glorify with all our mouths the Lord of all creatures!
 
-<< Ephrem the Syrian, Hymns on the Nativity
+<< Ephrem the Syrian, _Hymns on the Nativity_
 
 It is certain that Christ fought and overcame all his enemies: he gave them the last blow upon the cross, he seized on the spoil at his resurrection, and led them in triumph at his ascension into heaven, and by his peaceable possession of his throne his subjects enjoy the benefit of all.
 
-<< Thomas Boston, "Of Christ's Exaltation"
+<< Thomas Boston, “Of Christ’s Exaltation”
 
 <!-- page viii -->
 ### Poem
