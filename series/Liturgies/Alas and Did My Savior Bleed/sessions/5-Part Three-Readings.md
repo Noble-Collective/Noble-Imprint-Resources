@@ -4,9 +4,9 @@
 
 ### LENT PRELUDE
 
-> Scripture epigraph (up to 30 words)
+> For everything that was written in the past was written for our instruction, so that through endurance and the encouragement of the Scriptures, we might have hope.
 
-<< Book 0:0
+<< Romans 15:4
 
 > Historic quote (up to 90 words)
 
