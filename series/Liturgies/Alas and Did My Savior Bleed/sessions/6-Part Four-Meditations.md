@@ -8,11 +8,11 @@
 
 << Galatians 6:14
 
-> Historic quote (up to 90 words)
+> This sweet Savior exhaled from his voluntariness; he was not dragged to his sufferings, but suffered more willingly than we had greedily sinned against God. We had conscience checking us in sinning, but Christ had no conscience checking him in suffering; it was his meat and drink to do his Father’s will.
 
-<< Author, _Book Title_
+<< Stephen Charnock, _The Acceptableness of Christ's Death_
 
-Your introduction (up to 190 words)
+The way to heaven is opened by the suffering of Christ on Calvary. During Holy Week, we retrace the events that led up to Jesus' death on the cross, when he accomplished ultimate salvation for sinful humanity. We see his humble entry on Palm Sunday,
 
 ## First Day of Holy Week: Palm Sunday
 
