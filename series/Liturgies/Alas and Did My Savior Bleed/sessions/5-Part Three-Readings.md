@@ -2695,7 +2695,7 @@ Church, Frederic Edwin. _Jerusalem from the Mount of Olives_. 1870. Oil on canva
 
 > If Christ be strange to us, it is from ourselves, not from Christ; for he is all love. It is either because our loose hearts run after some carnal contents; and then no marvel though Christ show himself strange unto us, and we go mourning all the day long, without a sense of his love.
 
-<< John Flavel, _The Spouse_
+<< Richard Sibbes, _The Spouse_
 
 This week, we reflect on longings: intense desires and deep yearnings from the Psalms which point us to satisfaction in Jesus. The rich language of the psalmists direct our hearts to find Jesus as our greatest joy. Jesus endured human suffering, faced divine judgment, and triumphed victoriously in order to accomplish our salvation and heal the broken cisterns of our hearts. Read about Sheol bested and the Lord ascending on high. Journey through the pain of a friend's betrayal, persecuting foes, bodily sacrifice, shameful crucifixion, and physical death. Seek for Jesus and come away loving him more deeply, treasuring him as that which your heart most wants and needs.
 
