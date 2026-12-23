@@ -1,6 +1,6 @@
 # Part Four: Meditations
 
-## Holy Week
+## Holy Week: Passion
 
 ### HOLY WEEK PRELUDE
 
@@ -496,7 +496,7 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 ![Painting](10 E- van der Ouderaa - 1893 - The holy women returning from Christ’s grave)
 van der Ouderaa, Pieter. _The Holy Women Returning from Christ’s Grave_. 1893. Oil on canvas, 177 x 272 cm. Royal Museum of Fine Arts Antwerp.
 
-## Easter Week
+## Easter Week: Resurrection
 
 ### EASTER WEEK PRELUDE
 
