@@ -21,8 +21,8 @@ A Table in the Wilderness: Ecclesial Liturgies for Christian Pilgrims
 <br>
 
 <!-- page iii -->
-Come, Let Us Adore Him:
-A Community Liturgy for Advent, Nativity, and Epiphany
+Alas and Did My Savior Bleed: 
+A Community Liturgy for Lent, Good Friday, and Easter
 <br>
 <br>
 <br>
@@ -33,7 +33,7 @@ A Community Liturgy for Advent, Nativity, and Epiphany
 
 York, Pennsylvania
 Noble Imprint
-2025
+2027
 <br>
 <br>
 <br>
@@ -42,12 +42,12 @@ Noble Imprint
 <!-- page vi -->
 ### Publishing and Licensing
 
-_Come, Let Us Adore Him: A Community Liturgy for Advent, Nativity, and Epiphany_
+_Alas and Did My Savior Bleed: A Community Liturgy for Lent, Good Friday, and Easter_
 Pre-Release Edition
 
 Series: A Table in the Wilderness: Ecclesial Liturgies for Christian Pilgrims
 
-© 2025 by Matthew R. Lynskey, with a Creative Commons Attribution-ShareAlike license (CC BY-SA), version 4.0.
+© 2027 by Matthew R. Lynskey, with a Creative Commons Attribution-ShareAlike license (CC BY-SA), version 4.0.
 
 Published by Noble Imprint (<https://www.nobleimprint.com>), a church-based publishing collaborative
 and ministry of Noble Collective (<https://www.noblecollective.org>).
