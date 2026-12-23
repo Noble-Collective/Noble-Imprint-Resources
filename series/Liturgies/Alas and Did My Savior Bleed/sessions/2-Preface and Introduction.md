@@ -23,8 +23,6 @@ As the church occupies her _missional trenches_, she must be furnished with _dox
 
 ## Introduction
 
-### INTRODUCTION
-
 > You will sing as on the night of a holy festival, and your heart will rejoice like one who walks to the music of a flute, going up to the mountain of the Lord, to the Rock of Israel.
 
 << Isaiah 30:29

@@ -155,7 +155,7 @@ Then Jesus said, “There was a man who had two sons. The younger son said to hi
 
 ### SACRED SONG
 
-### There Is a Fountain
+#### There Is a Fountain
 
 #### VERSE 1
 
@@ -286,7 +286,7 @@ Then Jesus traveled throughout the towns and villages, teaching as He made His w
 
 ### SACRED SONG
 
-### Just As I Am
+#### Just As I Am
 
 #### VERSE 1
 
@@ -400,7 +400,8 @@ When Jesus noticed how the guests chose the places of honor, He told them a para
 << Luke 14:7–14
 
 ### SACRED SONG
-### Alas! and Did My Savior Bleed?
+
+#### Alas! and Did My Savior Bleed?
 
 #### VERSE 1
 
@@ -535,8 +536,9 @@ Lent is a season of sober self-examination: honest reflection about our present 
 
 << Luke 16:19–31
 
-### SACRED SONG
-### “When I Survey the Wondrous Cross”
+#### SACRED SONG
+
+#### When I Survey the Wondrous Cross
 
 #### VERSE 1
 
@@ -658,7 +660,8 @@ Once again, Jesus spoke to them in parables: “The kingdom of heaven is like a 
 << Matthew 22:1–14
 
 ### SACRED SONG
-### My Hope Is Built on Nothing Less
+
+#### My Hope Is Built on Nothing Less
 
 #### VERSE 1
 
