@@ -2119,7 +2119,6 @@ And the Lord said to me: “Take up once more the equipment of a foolish shepher
 
 ### DEVOTIONAL HYMN
 
-
 #### For Silver, See the Lord Is Sold
 
 ##### VERSE 1
@@ -2158,7 +2157,7 @@ And wounded Egypt’s pride;
 They give Him vinegar and gall,
 Who showered down manna on them all.
 
-<< Anonymous, “The Wily Judas Watches Near” (tr. John Brownlie)
+<< Anonymous, “The Wily Judas Watches Near”
 
 ### HISTORIC WITNESS
 #### There Is Something, O My Soul, in You
