@@ -2692,9 +2692,9 @@ Church, Frederic Edwin. _Jerusalem from the Mount of Olives_. 1870. Oil on canva
 
 << Ephesians 4:10
 
-> Historic quote (up to 90 words)
+> Be it mine to look up to Your light, even from afar, even from the depths. Teach me to seek You, and reveal Yourself to me, when I seek You, for I cannot seek You, except You teach me, nor find You, except You reveal Yourself. Let me seek You in longing, let me long for You in seeking; let me find You in love, and love You in finding.
 
-<< Author, _Book Title_
+<< Anselm, _Proslogium_
 
 Your introduction (up to 190 words)
 
