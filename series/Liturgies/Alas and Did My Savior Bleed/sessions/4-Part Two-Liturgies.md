@@ -218,12 +218,6 @@ We deserve all the blame. We are culpable of the most vile crimes. We have forsa
 
 ##### LEADER
 
-### BIBLICAL MEDLEY
-
-#### To Sinners and Prodigals
-
-##### LEADER
-
 For I know my transgressions, and my sin is always before me. Against You, You only, have I sinned and done what is evil in Your sight, so that You may be proved right when You speak and blameless when You judge. Because I have sinned against Him, I must endure the rage of the Lord, until He argues my case and executes justice for me. He will bring me into the light; I will see His righteousness. He who conceals his sins will not prosper, but whoever confesses and renounces them will find mercy. If we confess our sins, He is faithful and just to forgive us our sins and to cleanse us from all unrighteousness. I have sinned greatly in what I have done. Now, O Lord, I beg You to take away the iniquity of Your servant, for I have acted very foolishly. But God proves His love for us in this: While we were still sinners, Christ died for us. This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst. For there is one God, and there is one mediator between God and men, the man Christ Jesus. He has appeared once for all at the end of the ages to do away with sin by the sacrifice of Himself. O Lord, be gracious to me; heal me, for I have sinned against You. Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions. Wash me clean of my iniquity and cleanse me from my sin. Purify me with hyssop, and I will be clean; wash me, and I will be whiter than snow. Create in me a clean heart, O God, and renew a right spirit within me. “Come now, let us reason together,” says the Lord. “Though your sins are like scarlet, they will be as white as snow; though they are as red as crimson, they will become like wool.”
 
 << Psalm 51:3–4; Micah 7:9; Proverbs 28:13; 1 John 1:9;
@@ -240,22 +234,6 @@ For I know my transgressions, and my sin is always before me. Against You, You o
 Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the Lord, O my soul, and do not forget all His kind deeds—He who forgives all your iniquities and heals all your diseases, who redeems your life from the Pit and crowns you with loving devotion and compassion, who satisfies you with good things, so that your youth is renewed like the eagle’s. The Lord is compassionate and gracious, slow to anger, abounding in loving devotion. He will not always accuse us, nor harbor His anger forever. He has not dealt with us according to our sins or repaid us according to our iniquities. For as high as the heavens are above the earth, so great is His loving devotion for those who fear Him. As far as the east is from the west, so far has He removed our transgressions from us. As a father has compassion on his children, so the Lord has compassion on those who fear Him.
 
 << Psalm 103:1–5, 8–13
-
-
-<< Psalm 51:3–4; Micah 7:9; Proverbs 28:13; 1 John 1:9;
-<< Psalm 32:3–5; 2 Samuel 24:10; Romans 5:8; 1 Timothy 1:15;
-<< 1 Timothy 2:5; Hebrews 9:26; Psalm 41:4; Psalm 51:1–2, 7, 10;
-<< Isaiah 1:18
-
-### SCRIPTURAL CANTICLE
-
-#### He Who Forgives All Your Iniquities
-
-##### ALL
-
-Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the Lord, O my soul, and do not forget all His kind deeds—He who forgives all your iniquities and heals all your diseases, who redeems your life from the Pit and crowns you with loving devotion and compassion, who satisfies you with good things, so that your youth is renewed like the eagle’s. The Lord executes righteousness and justice for all the oppressed. He made known His ways to Moses, His deeds to the people of Israel. The Lord is compassionate and gracious, slow to anger, abounding in loving devotion. He will not always accuse us, nor harbor His anger forever. He has not dealt with us according to our sins or repaid us according to our iniquities. For as high as the heavens are above the earth, so great is His loving devotion for those who fear Him. As far as the east is from the west, so far has He removed our transgressions from us. As a father has compassion on his children, so the Lord has compassion on those who fear Him.
-
-<< Psalm 103:1–13
 
 ### BLESSING AND BENEDICTION
 
