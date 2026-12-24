@@ -375,7 +375,7 @@ Blessed are you, O Israel! Who is like you, a people saved by the Lord? He is th
 
 << Psalm 30:1–3
 
-> Be it mine to look up to Your light, even from afar, even from the depths. Teach me to seek You, and reveal Yourself to me, when I seek You, for I cannot seek You, except You teach me, nor find You, except You reveal Yourself. Let me seek You in longing, let me long for You in seeking; let me find You in love, and love You in finding.
+> Teach me to seek You, and reveal Yourself to me, when I seek You, for I cannot seek You, except You teach me, nor find You, except You reveal Yourself. Let me seek You in longing, let me long for You in seeking; let me find You in love, and love You in finding.
 
 << Anselm of Canterbury, _Proslogium_
 
