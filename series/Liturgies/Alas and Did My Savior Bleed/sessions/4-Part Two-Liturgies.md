@@ -164,13 +164,6 @@ Drawn from Immanuel’s veins,
 And sinners plunged beneath that flood,  
 Lose all their guilty stains.
 
-#### REFRAIN
-
-Oh, glorious fountain!  
-Here will I stay,  
-And in thee ever  
-Wash my sins away.
-
 #### VERSE 2
 
 The dying thief rejoiced to see,  
