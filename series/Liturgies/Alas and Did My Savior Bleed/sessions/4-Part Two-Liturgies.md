@@ -129,7 +129,7 @@ Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are
 
 << Romans 11:26–27
 
-> If we do not perceive our wretchedness and poverty, we shall never know how desirable is that remedy which Christ has brought to us. Let every one consider and examine himself, so as to acknowledge that he is ruined till he is redeemed by Christ>
+> If we do not perceive our wretchedness and poverty, we shall never know how desirable is that remedy which Christ has brought to us. Let every one consider and examine himself, so as to acknowledge that he is ruined till he is redeemed by Christ.
 
 << John Calvin, _Commentary on Isaiah_
 
