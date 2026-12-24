@@ -95,7 +95,7 @@ When Eden was lost, creation sank into a bitter pit. Our only recourse is the gr
 
 ##### ALL
 
-O LORD, the hope of Israel, all who abandon You will be put to shame. All who turn away will be written in the dust, for they have abandoned the Lord, the fountain of living water. Heal me, O Lord, and I will be healed; save me, and I will be saved, for You are my praise.
+O Lord, the hope of Israel, all who abandon You will be put to shame. All who turn away will be written in the dust, for they have abandoned the Lord, the fountain of living water. Heal me, O Lord, and I will be healed; save me, and I will be saved, for You are my praise.
 
 << Jeremiah 17:13–14
 
