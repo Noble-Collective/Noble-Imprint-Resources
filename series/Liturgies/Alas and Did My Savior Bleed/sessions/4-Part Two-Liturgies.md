@@ -260,7 +260,7 @@ Blessed are they whose lawless acts are forgiven, whose sins are covered. Blesse
 
 << 1 Peter 2:9
 
-> Jesus Christ is mine. I can with the greatest confidence and boldness affirm it: he is my head, my husband, my Lord, my Redeemer, my Justifier, my Saviour; and I am his. I am as sure that I am his, as I am sure that I live. I am his by purchase, and I am his by conquest; I am his by donation, and I am his by election; I am his by covenant, and I am his by marriage. I am wholly his; I am peculiarly his; I am universally his; I am eternally his.
+> Jesus Christ is mine. He is my head, my husband, my Lord, my Redeemer, my Justifier, my Saviour; and I am his. I am as sure that I am his, as I am sure that I live. I am his by purchase, and I am his by conquest; I am his by donation, and I am his by election; I am his by covenant, and I am his by marriage. I am wholly his; I am peculiarly his; I am universally his; I am eternally his.
 
 << Thomas Watson, _Works_
 
