@@ -256,7 +256,7 @@ Blessed are they whose lawless acts are forgiven, whose sins are covered. Blesse
 
 ### LENT PRELUDE
 
-> But you are a chosen people, a royal priesthood, a holy nation, a people for God’s own possession
+> But you are a chosen people, a royal priesthood, a holy nation, a people for God’s own possession.
 
 << 1 Peter 2:9
 
