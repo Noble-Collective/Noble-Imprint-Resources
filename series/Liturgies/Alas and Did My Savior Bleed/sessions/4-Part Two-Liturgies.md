@@ -231,9 +231,9 @@ For I know my transgressions, and my sin is always before me. Against You, You o
 
 ##### ALL
 
-Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the Lord, O my soul, and do not forget all His kind deeds—He who forgives all your iniquities and heals all your diseases, who redeems your life from the Pit and crowns you with loving devotion and compassion, who satisfies you with good things, so that your youth is renewed like the eagle’s. The Lord is compassionate and gracious, slow to anger, abounding in loving devotion. He will not always accuse us, nor harbor His anger forever. He has not dealt with us according to our sins or repaid us according to our iniquities. For as high as the heavens are above the earth, so great is His loving devotion for those who fear Him. As far as the east is from the west, so far has He removed our transgressions from us. As a father has compassion on his children, so the Lord has compassion on those who fear Him.
+Bless the Lord, O my soul; all that is within me, bless His holy name. Bless the Lord, O my soul, and do not forget all His kind deeds—He who forgives all your iniquities and heals all your diseases, who redeems your life from the Pit and crowns you with loving devotion and compassion, who satisfies you with good things, so that your youth is renewed like the eagle’s. The Lord executes righteousness and justice for all the oppressed. He made known His ways to Moses, His deeds to the people of Israel. The Lord is compassionate and gracious, slow to anger, abounding in loving devotion. He will not always accuse us, nor harbor His anger forever. He has not dealt with us according to our sins or repaid us according to our iniquities. For as high as the heavens are above the earth, so great is His loving devotion for those who fear Him. As far as the east is from the west, so far has He removed our transgressions from us. As a father has compassion on his children, so the Lord has compassion on those who fear Him.
 
-<< Psalm 103:1–5, 8–13
+<< Psalm 103:1–13
 
 ### BLESSING AND BENEDICTION
 
