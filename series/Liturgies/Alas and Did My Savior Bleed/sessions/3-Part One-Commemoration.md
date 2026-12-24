@@ -130,7 +130,6 @@ For you are a people holy to the Lord your God. The Lord has chosen you to be a 
 ### SACRED SONG
 
 #### O Sacred Head, Now Wounded!
-
 ##### VERSE 1
 
 O sacred head, now wounded!  
@@ -144,6 +143,28 @@ I joy to call thee mine.
 
 ##### VERSE 2
 
+O noblest brow, and dearest!  
+In other days the world  
+All feared when thou appearedst:  
+What shame on thee is hurled!  
+How art thou pale with anguish,  
+With sore abuse and scorn;  
+How does that visage languish,  
+Which once was bright as morn!
+
+##### VERSE 3
+
+The blushes late residing  
+Upon that holy cheek,  
+The roses once abiding  
+Upon those lips so meek,  
+Alas! they have departed;  
+Wan Death has rifled all!  
+For weak and broken-hearted,  
+I see thy body fall.
+
+##### VERSE 4
+
 What thou, my Lord! hast suffered  
 Was all for sinners’ gain;  
 Mine, mine was the transgression,  
@@ -153,7 +174,29 @@ Lo! here I fall, my Savior!
 Look on me with thy favor;  
 Vouchsafe to me thy grace.
 
-##### VERSE 3
+##### VERSE 5
+
+Receive me, my Redeemer:  
+My Shepherd, make me thine;  
+Of every good the fountain,  
+Thou art the spring of mine.  
+Thy lips with love distilling,  
+And milk of truth sincere,  
+With heaven’s bliss are filling  
+The soul that trembles here.
+
+##### VERSE 6
+
+Beside thee, Lord, I’ve taken  
+My place—forbid me not!  
+Hence will I ne’er be shaken,  
+Though thou to death be brought.  
+If pain’s last paleness hold thee,  
+In agony opprest,  
+Then, then, will I enfold thee  
+Within this arm and breast!
+
+##### VERSE 7
 
 The joy can ne’er be spoken,  
 Above all joys beside,  
@@ -163,6 +206,41 @@ My Lord of life! desiring
 Thy glory now to see,  
 Beside thy cross expiring,  
 I’d breathe my soul to thee.
+
+##### VERSE 8
+
+What language shall I borrow  
+To thank thee, dearest Friend,  
+For this, thy dying sorrow,  
+Thy pity without end!  
+O make me thine for ever;  
+And should I fainting be,  
+Lord, let me never, never  
+Outlive my love to thee.
+
+##### VERSE 9
+
+And when I am departing,  
+O part not thou from me!  
+When mortal pangs are darting,  
+Come, Lord, and set me free!  
+And when my heart must languish  
+Amidst the final throe,  
+Release me from mine anguish  
+By thine own pain and woe!
+
+##### VERSE 10
+
+Be near me when I’m dying,  
+Oh! show thy cross to me;  
+And for my succor flying,  
+Come, Lord, and set me free!  
+These eyes new faith receiving  
+From Jesus shall not move;  
+For he, who dies believing,  
+Dies safely through thy love.
+
+<< Paul Gerhardt, “O Sacred Head, Now Wounded!”
 
 << Paul Gerhardt, “O Sacred Head, Now Wounded!”
 
