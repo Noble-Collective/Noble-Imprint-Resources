@@ -371,9 +371,9 @@ Blessed are you, O Israel! Who is like you, a people saved by the Lord? He is th
 
 ### LENT PRELUDE
 
-> I will exalt You, O Lord, for You have lifted me up and have not allowed my foes to rejoice over me. Lord my God, I cried to You for help, and You healed me. Lord, You pulled me up from Sheol; You spared me from descending into the Pit.
+> My soul longs for You in the night; indeed, my spirit seeks You at dawn.
 
-<< Psalm 30:1–3
+<< Isaiah 26:9
 
 > Teach me to seek You, and reveal Yourself to me, when I seek You, for I cannot seek You, except You teach me, nor find You, except You reveal Yourself. Let me seek You in longing, let me long for You in seeking; let me find You in love, and love You in finding.
 
