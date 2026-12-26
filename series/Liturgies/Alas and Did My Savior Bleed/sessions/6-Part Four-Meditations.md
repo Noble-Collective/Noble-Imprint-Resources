@@ -137,7 +137,7 @@ If you have come to question the Christ, let him question you. Christ, who dwelt
 
 ### RESPONSIVE PRAYER (75 words)
 
-Righteous Lord, rescue us from being outside of Christ. Cleanse us from pride and conceit. May we not lift ourselves above Jesus. Remove from us the blindness of stubborn unbelief. Make us childlike in our trust of the Son of God. Guard us from a self-righteous spirit. Help us to know Christ as a loving and life-giving Lord. Protect us from falsehood and error. Enable us to proclaim our common confession of faith: Jesus is Lord of all. Amen.
+Righteous Lord, cleanse us from pride and conceit. May we not lift ourselves above Jesus. Remove from us the blindness of stubborn unbelief. Make us childlike in our trust of the Son of God. Guard us from a self-righteous spirit. Protect us from falsehood and error. Enable us to proclaim our common confession of faith: Jesus is Lord of all. Amen.
 
 ### REFLECTION QUESTIONS
 
