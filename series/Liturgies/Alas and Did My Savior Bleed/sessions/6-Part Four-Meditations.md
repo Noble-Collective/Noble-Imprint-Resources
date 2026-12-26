@@ -95,7 +95,7 @@ Holy Jesus, my heart is unfit for you to dwell within me. Drive out the godless 
 
 1. How do the cursing of the fig tree and the cleansing of the temple illustrate the idea of God's righteous judgment?
 2. What are the stern warnings that this passage gives? What hope does this passage offer?
-3. Do you allow Jesus to stand guard in your heart as he did in the temple courts? Are you bearing fruit as evidence of genuine faith? 
+3. Do you allow Jesus to stand guard in your heart as he did in the temple? Are you bearing fruit as evidence of genuine faith? 
 
 ## Third Day of Holy Week: Holy Tuesday
 
