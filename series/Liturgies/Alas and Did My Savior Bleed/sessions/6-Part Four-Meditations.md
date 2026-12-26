@@ -143,7 +143,7 @@ Righteous Lord, rescue us from being outside of Christ. Cleanse us from pride an
 
 1. How did the Sadducees and the Pharisees challenge Jesus? With what kind of spirit or attitude did they confront Jesus? 
 2. How did Jesus masterfully respond to each of these conspiracies against him? What does this teach us about Jesus?
-3. Why is it important that Jesus became the questioner at the end of this scene? How does this inform the way we should examine our own lives?
+3. Why is it important that Jesus became the questioner at the end of this scene? How does this call us to examine our own lives?
 
 
 ## Fourth Day of Holy Week: Holy Wednesday
