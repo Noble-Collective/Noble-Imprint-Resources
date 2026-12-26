@@ -125,7 +125,7 @@ While the Pharisees were assembled, Jesus questioned them: “What do you think 
 
 ### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
 
-The Sadducees denied the resurrection, disdaining the glory of hope beyond the grave. The Pharisees feigned devotion with an exacting obedience to the law. These Jewish elite measured their worth with a law-abiding fervor, building a toppling tower of their own merit. The props of their religious performance could not withstand the weight of their sinful condition. External piety is never able to rescue from a total depravity. Compliant conduct ever fails to win God's favor. Special ritual and spiritual discipline could never span the chasm between God and sinful men. Their miscalculations in the Jewish faith had led them into error and falsehood. They could not see Jesus as he truly is. False teaching and empty devotion had formed an ungodly federation that opposed the Christ, the promised deliverer of sinful mankind. 
+The Sadducees denied the resurrection, disdaining hope beyond the grave. The Pharisees feigned devotion with exacting obedience to the law. Jewish elites measured their worth with law-abiding fervor, building a toppling tower of their own merit. The props of their religious performance could not withstand the weight of their sinful condition. External piety is never able to rescue from a total depravity. Compliant conduct ever fails to win God's favor. Special ritual and spiritual discipline could never span the chasm between God and sinful men. Their miscalculations in the Jewish faith had led them into error and falsehood. They could not see Jesus as he truly is. False teaching and empty devotion had formed an ungodly federation that opposed the Christ, the promised deliverer of sinful mankind. 
 
 When the Sadducees challenged Jesus on the resurrection, their inquisition was met with an astonishing teaching: God is the God of the living, not of the dead. Jesus had confounded his conspirators, those whose minds were blinded by false teaching and heedless error. The brazen Pharisee, an expert in the law, conspired against Jesus with a legal inquiry. He wanted to know the greatest commandment. Jesus summed up the whole law with a profound message: God is a God of love, requiring love to God and love to neighbor. These Jewish religionists faced Jesus' own questioning. He asked them about the Messiah. Jesus expounded their simple answer with an eternal truth: Jesus is Lord, the promised Christ and divine Son of David. 
 
@@ -143,7 +143,7 @@ Righteous Lord, cleanse us from pride and conceit. May we not lift ourselves abo
 
 1. How did the Sadducees and the Pharisees challenge Jesus? With what kind of spirit or attitude did they confront Jesus? 
 2. How did Jesus masterfully respond to each of these conspiracies against him? What does this teach us about Jesus?
-3. Why is it important that Jesus became the questioner at the end of this scene? How does this call us to examine our own lives?
+3. Why is it important that Jesus became the questioner at the end of the story? How does He call us to examine our own lives?
 
 
 ## Fourth Day of Holy Week: Holy Wednesday
