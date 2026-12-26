@@ -17,7 +17,7 @@ The way to heaven is opened by the suffering of Christ on Calvary. During Holy W
 ## First Day of Holy Week: Palm Sunday
 
 **Behold, Your King!**
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > Come to Me, all you who are weary and burdened, and I will give you rest. Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls. For My yoke is easy and My burden is light.
 
@@ -29,13 +29,13 @@ The way to heaven is opened by the suffering of Christ on Calvary. During Holy W
 
 Today, we remember how Jesus entered into Jerusalem: humble and majestic, lowly and glorious, meek and mighty, gentle and powerful, patient and most worthy. Forever etched in human history, the events of this day foreshadowed Jesus' person and purpose. On this day, prophecies were fulfilled, garments were spread, donkeys were borrowed, a multitude exclaimed, branches were lain, and a whole city stirred. On the road from Bethphage to Jerusalem, Christ's coronation unfolded, but not in the way most humans would expect. Certainly, the proclamations of the crowd were true beyond what they knew at the time. Jesus road into Zion's city as Israel's Messiah and the world's Savior. This humble road to Israel's capital was the Redeemer's path to secure salvation for sinful mankind. His earthly transport made the way open for our pilgrimage to the eternal city. But his entrance showed us the lowly nature of his kingdom. "Hosanna in the highest" is announced to the humble one riding on a borrowed foal. Today, we come to our King who has come to us! We may not find him as the world expects, but we find him as we most need him: the lowly and mighty King, willing to lower himself on the raised cross and able to win salvation by losing his life on Calvary's hill.
 
-### SCRIPTURE READING (360 words)
+### SCRIPTURE READING
 
 As they approached Jerusalem and came to Bethphage on the Mount of Olives, Jesus sent out two disciples, saying to them, “Go into the village ahead of you, and at once you will find a donkey tied there, with her colt beside her. Untie them and bring them to Me. If anyone questions you, tell him that the Lord needs them, and he will send them right away.” This took place to fulfill what was spoken through the prophet: “Say to the Daughter of Zion, ‘See, your King comes to you, gentle and riding on a donkey, on a colt, the foal of a donkey.’” So the disciples went and did as Jesus had directed them. They brought the donkey and the colt and laid their cloaks on them, and Jesus sat on them. A massive crowd spread their cloaks on the road, while others cut branches from the trees and spread them on the road. The crowds that went ahead of Him and those that followed were shouting: “Hosanna to the Son of David!” “Blessed is He who comes in the name of the Lord!” “Hosanna in the highest!” When Jesus had entered Jerusalem, the whole city was stirred and asked, “Who is this?” The crowds replied, “This is Jesus, the prophet from Nazareth in Galilee.”
 
 << Matthew 21:1–11
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers were unmanned by the might of his formidable gentleness. Imperial treasuries  were as meager mites compared to the riches of his unhurried patience. Human prestige and manly preeminence were but hollow and frail when met with the glory of this noble lowliness. The strongest warriors and mightiest militants were feeble and frail in contest against the courage of of Christ's self-denying power. Can you see yourself along the road? Can you hear yourself among the shouts?
 
@@ -47,7 +47,7 @@ Our King paved the path for our eternal salvation, but he has also pioneered the
 
 ### RESPONSIVE PRAYER
 
-Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to the Israel's King, Zion's Lord, and the world's Savior. Thanks be to God that our King has come to us. Your entrance into Jerusalem was our access to eternal life. Jesus, we trust you as our Savior. We hope in you as the promised Son of David. We exalt you as the highest Sovereign. We follow you as our perfect Teacher. We surrender to you as our gracious Master. Help us to herald your great worth to the ends of the earth. Amen.
+Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to the Israel's King, Zion's Lord, and the world's Savior. Thanks be to God that our King has come to us. Your entrance into Jerusalem was our access to eternal life. Jesus, we trust you as our Savior, embrace you as the Son of David, follow you as our perfect Teacher, and exalt you as our highest Sovereign. We hope in you as the promised Son of David. We exalt you as the highest Sovereign. We follow you as our perfect Teacher. We surrender to you as our gracious Master. Help us to herald your great worth to the ends of the earth. Amen.
 
 ### REFLECTION QUESTIONS
 
