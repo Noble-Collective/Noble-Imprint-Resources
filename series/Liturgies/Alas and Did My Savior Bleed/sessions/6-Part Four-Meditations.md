@@ -95,7 +95,7 @@ Holy Jesus, hear my prayer! My heart is unfit for you to dwell within me. Cleans
 
 1. How do the cursing of the fig tree and the cleansing of the temple illustrate the idea of God's righteous judgment?
 2. What are the stern warnings that this passage gives? What hope does this passage offer?
-3. What would it look like for Jesus to stand guard in your heart as he did in the temple courts? What would it look like to bear fruit in your life as evidence of genuine faith? 
+3. Do you allow Jesus to stand guard in your heart as he did in the temple courts? Are you bearing fruit as evidence of genuine faith? 
 
 ## Third Day of Holy Week: Holy Tuesday
 
