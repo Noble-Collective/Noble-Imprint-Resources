@@ -47,7 +47,7 @@ Our King paved the path for our eternal salvation, but he has also pioneered the
 
 ### RESPONSIVE PRAYER
 
-Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to the Israel's King, Zion's Lord, and the world's Savior. Thanks be to God that our King has come to us. Your entrance into Jerusalem was our access to eternal life. Jesus, we trust you as our Savior, embrace you as the Son of David, follow you as our perfect Teacher, and exalt you as our highest Sovereign. We hope in you as the promised Son of David. We exalt you as the highest Sovereign. We follow you as our perfect Teacher. We surrender to you as our gracious Master. Help us to herald your great worth to the ends of the earth. Amen.
+Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to the Israel's King, Zion's Lord, and the world's Savior. Thanks be to God that our King has come to us. Your entrance into Jerusalem was our access to eternal life. Jesus, we trust you as our Savior, embrace you as the Son of David, follow you as our perfect Teacher, and exalt you as our highest Sovereign. Help us to herald your great worth to the ends of the earth. Amen.
 
 ### REFLECTION QUESTIONS
 
