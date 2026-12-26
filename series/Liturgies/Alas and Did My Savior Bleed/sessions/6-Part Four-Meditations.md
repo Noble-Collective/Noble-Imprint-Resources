@@ -45,7 +45,7 @@ On this day, our unassuming Royal paved the road for all true disciples. Salvati
 
 Our King paved the path for our eternal salvation, but he has also pioneered the way for a self-denying life. Entrust yourself to Christ the King, and embrace his meek and mild way. Commit your well-being to Christ the Lord, and learn to live in obscurity and selflessness. Surrender your life to Christ the Savior, and take up the mantle of godliness and patience. Serve our Lord like the borrowed colt, and carry Jesus to the world's end. Give not into the applause of the world or the brittle displays of worldly eminence. Fall not prey to their malicious summons or empty appeal. Line not your way with garments of earthly glory, but tread on the cloaks of lowliness and humility. The one who has made an entrance for you into heavenly paradise has become your exemplar for a life of enduring worth. Behold, your King has come!
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to the Israel's King, Zion's Lord, and the world's Savior. Thanks be to God that our King has come to us. Your entrance into Jerusalem was our access to eternal life. Jesus, we trust you as our Savior. We hope in you as the promised Son of David. We exalt you as the highest Sovereign. We follow you as our perfect Teacher. We surrender to you as our gracious Master. Help us to herald your great worth to the ends of the earth. Amen.
 
