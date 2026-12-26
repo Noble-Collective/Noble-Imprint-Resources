@@ -89,7 +89,7 @@ Do not let the strictness of his words cause you to flee. Come to the one who sp
 
 ### RESPONSIVE PRAYER (75 words)
 
-Holy Jesus, my heart is unfit for you to dwell within me. Drive out the godless merchants and vain merchandise I have grown to love. Make my love for you singular, exclusive, and unmixed. Help me not hide behind mere appearances of external religion. Grant me genuine faith. Lavish forgiveness on me. Take up residence within me. Amen.
+Holy Jesus, my heart is unfit for you to dwell within me. Drive out godless merchants and vain merchandise from my heart. Make my love for you singular, exclusive, and unmixed. Help me not hide behind mere appearances of external religion. Grant me genuine faith. Lavish forgiveness on me. Take up residence within me. Amen.
 
 ### REFLECTION QUESTIONS
 
