@@ -266,7 +266,7 @@ Behold the paradox! The innocent one is treated like an outlaw. The sovereign on
 
 ### RESPONSIVE PRAYER
 
-Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to stay awake and remain watchful. Bring me frequently to my knees in earnest prayer. Heal my prayerless spirit. May I stand guard with Jesus against the unseen forces so that I can remain alert in the world that is seen. Though the hour is long and dark, give us hope that light will certainly prevail. Amen.
+Merciful Lord, thank you for Jesus' endurance. Help me stay awake and remain watchful. Bring me frequently to my knees. Heal my prayerless spirit. May I stand guard with Jesus. Make me alert against forces seen and unseen. the world that is seen. Though the hour is long and dark, give us hope that light will certainly prevail. Amen.
 
 ### REFLECTION QUESTIONS
 
