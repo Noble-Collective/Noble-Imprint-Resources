@@ -182,12 +182,12 @@ If you find conspiracy and betrayal in your heart, pay close attention. If you c
 
 ### RESPONSIVE PRAYER
 
-Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and intention, I have betrayed the Son of God. I am not immune to the plots of priests and Judas' betrayalI see the wickedness of the plotting priests and the covetous of the betraying Judas in my own heart. Forgive me. Cleanse me. Pardon me. May your own willing sacrifice, offering yourself to the hands of sinful men, be my remedy and cure, for your mercy is wider than my wickedness, your grace is deep than my sin. Amen.
+Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and intention, I have betrayed the Son of God. I am not immune to the plots of priests or Judas' betrayal. Forgive me. Pardon me. Make your Son's sacrifice my remedy and cure. Your mercy is wider than my wickedness, your grace is deeper than my sin. Amen.
 
 ### REFLECTION QUESTIONS
 
 1. What is important about Jesus' words of watchfulness? Why do we need to adopt a vigilant and watchful spirit?
-2. What are the dangers of be unwatchful? If we are not careful, how could we fall into similar traps of the chief priests, scribes, and Judas?
+2. What are dangers of being unwatchful? If not careful, how could we similarly err like the chief priests, scribes, and Judas?
 3. How does Jesus' willing surrender to the plans of man show the sovereign plan of God? How does this betrayal serve as a means for my own reconciliation with God?
 
 ## Fifth Day of Holy Week, Part I: Maundy Thursday
