@@ -226,13 +226,13 @@ Heed Judas' woe as your grave warning. Receive Peter's rebuke as your own chasti
 
 ### RESPONSIVE PRAYER
 
-Gracious God, I know not how deep my sinful condition runs, but I know it tragic and serious. Easily, I can fall prey to treason. Quickly, I can abandon my Lord. In fear, I scatter and abandon my Lord. Heal my broken condition with the broken body of Christ. Cleanse my sin with his blood poured out. Appease your wrath with the Shepherd struck for the sheep. Help me feast on the Christ as my life and redemption. Amen.
+Gracious God, I know my sinful condition runs deep—it is tragic and serious. Easily, I can fall prey to treason. Quickly, I can abandon my Lord. In fear, I scatter and abandon. Heal my brokenness with the broken body of Christ. Cleanse my sin with his blood poured out. Appease your wrath with the Shepherd struck for the sheep. Help me feast on the Christ as my life and redemption. Amen.
 
 ### REFLECTION QUESTIONS
 
 1. Why is Jesus' final meal with his disciples important? How did Jesus transform this meal to teach people about himself?
 2. What warnings did Jesus give against Judas, Peter, and the disciples? How are these warnings to us as well?
-3. What does it mean to feast on Christ as the remedy for our sinful condition?
+3. What does it mean to feast on Christ as the remedy for our sinful condition? How should Jesus' final meal strengthen our faith?
 
 ## Fifth Day of Holy Week, Part II: Maundy Thursday
 
