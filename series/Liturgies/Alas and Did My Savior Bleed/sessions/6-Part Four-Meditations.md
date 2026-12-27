@@ -59,7 +59,7 @@ Hail our majestic Lord! All praise, glory, honor, laud, and majesty be given to 
 
 **Have Faith in God**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > The axe lies ready at the root of the trees, and every tree that does not produce good fruit will be cut down and thrown into the fire.
 
@@ -77,7 +77,7 @@ Then Jesus entered Jerusalem and went into the temple courts. He looked around a
 
 << Mark 11:11–25
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 This was no ill-tempered moment of our ever-patient Lord. He did not fall to irritability or impatience. Hunger pangs did no violence to his poised righteousness or abundant grace. To tree and temple, Christ spoke with judgment and mercy in perfect matrimony. It was not the season for figs, but surely leafy branches could have yielded some fruit for our Lord. But not even an early fig was found. Leafy but fruitless, the tree was cursed by Jesus. Surely, the temple stones that housed Israel's sacred worship would remain undefiled and uncontaminated. But depraved human hearts had brought impurity into the temple courts. Noisy with the world's business, this house of prayer fell subject to Christ's banishment.
 
@@ -87,7 +87,7 @@ The fruitless tree is your stern warning: "Bear fruit in keeping with repentance
 
 Do not let the strictness of his words cause you to flee. Come to the one who speaks justice and judgment, grace and mercy. Come humbly and without pretense. He is far more ready to forgive than we are ready to receive. Make your heart a house of prayer. Plead for forgiveness. His grace is rich toward those who heed his exacting judgment. Ask God to move a mountain and throw it into the sea—to heal your stony heart with his cleansing tide. God purifies sullied hearts to take up residence with his people. The smallest seed of faith can receive Jesus' extravagant kindness. Practice the forgiveness you received. Do not withhold from your fellow man what God has given to you in abundance. Do not be meager with divine grace; God has been generous and bountiful with you!
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Holy Jesus, my heart is unfit for you to dwell within me. Drive out godless merchants and vain merchandise from my heart. Make my love for you singular, exclusive, and unmixed. Help me not hide behind mere appearances of external religion. Grant me true faith. Lavish forgiveness on me. Take up residence within me. Amen.
 
@@ -101,7 +101,7 @@ Holy Jesus, my heart is unfit for you to dwell within me. Drive out godless merc
 
 **Whose Son Is He?**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > As you come to Him, the living stone, rejected by men but chosen and precious in God’s sight, you also, like living stones, are being built into a spiritual house to be a holy priesthood, offering spiritual sacrifices acceptable to God through Jesus Christ.
 
@@ -111,7 +111,7 @@ Holy Jesus, my heart is unfit for you to dwell within me. Drive out godless merc
 
 << Joseph Parker, _The People's Bible_
 
-This day is marked by religious controversy and confounding teaching—Sadducees and Pharisees in an unlikely coalition against the Lord. One group came after another, knowing not that they were joined together in their shared opposition of Christ. Two groups of religious elites found an improbable but common ground in challenging the person of Christ. One denied the resurrection; another mistook themselves for authorities of the law. Self-righteousness, disguised as religious zeal, made them unworthy to share in eternal life. Inflated ego and damning pride made them unfit for the kingdom of God. Crippling cynicism made them unable to understand the gospel. In stubborn unbelief, they would not trust in Jesus. But in the midst of this day of conspiracy and controversy, Jesus spoke divine truth. In full conviction, he announced God as a God of resurrection life. He unashamedly called people to the double love of God and neighbor. With unswerving confidence, he showed himself as the Messiah—David's Son, promised Christ, and eternal Lord. He silenced his interlocutors and called us all to self-examination and introspection. May we not be found among the Sadducees and Pharisees. May we not be the enemies put under his feet. May we not be those who stumble on Christ. On this day, we heed his words making make him our cornerstone, now and in the world to come.
+This day is marked by religious controversy and confounding teaching—Sadducees and Pharisees in an unlikely coalition against the Lord. One group came after another, knowing not that they were joined together in their shared opposition of Christ. Two groups of religious elites found an improbable but common ground in challenging the person of Christ. One denied the resurrection; another mistook themselves for authorities of the law. Self-righteousness, disguised as religious zeal, made them unworthy to share in eternal life. Inflated ego and damning pride made them unfit for the kingdom of God. Crippling cynicism made them unable to understand the gospel. In stubborn unbelief, they would not trust in Jesus. But in the midst of this day of conspiracy and controversy, Jesus spoke divine truth. In full conviction, he announced God as a God of resurrection life. He unashamedly called people to the double love of God and neighbor. With unswerving confidence, he showed himself as the Messiah—David's Son, promised Christ, and eternal Lord. He silenced his interlocutors and called us all to self-examination and introspection. May we not be found among the Sadducees and Pharisees. May we not be the enemies put under his feet. May we not be those who stumble on Christ. On this day, we heed his words, making him our cornerstone, now and in the world to come.
 
 ### SCRIPTURE READING (360 words)
 
@@ -123,7 +123,7 @@ While the Pharisees were assembled, Jesus questioned them: “What do you think 
 
 << Matthew 22:23–46
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 Sadducees denied the resurrection, disdaining hope beyond the grave. Pharisees feigned devotion with exacting obedience to the law. Jewish elites measured their worth with law-abiding fervor, building a toppling tower of their own merit. Their props of religious performance could not withstand the weight of their sinful condition. External piety never rescues the totally depraved. Compliant conduct ever fails to win God's favor. Special ritual and spiritual discipline cannot span the chasm between God and sinful men. Impious miscalculations lead to error, blinding vision of Jesus. False teaching and empty devotion had formed an ungodly federation that opposed the Christ, the promised deliverer of sinful mankind. 
 
@@ -135,7 +135,7 @@ For all the self-assured, who fill their imaginations with fanciful error, hear 
 
 If you have come to question the Christ, let him question you. Christ, who dwelt on earth, now sits at God's right hand. His rule is firm. He has dominion over friend and foe. He is fully God, equal to the Father. His victory is sure and his kingdom has no end. Be done with your schemes against the eternal Lord. Submit to his loving interrogation. Yield to his authoritative teaching. Heed his stern warning. Come under his sovereign rule, now as his friend so that you are not crushed as an enemy under his foot.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Righteous Lord, cleanse us from pride and conceit. May we not lift ourselves above Jesus. Remove the blindness of stubborn unbelief. Make us childlike in our trust of the Son of God. Guard us from a self-righteous spirit. Protect us from falsehood. Enable us to proclaim our common confession of faith: Jesus is Lord of all. Amen.
 
@@ -150,7 +150,7 @@ Righteous Lord, cleanse us from pride and conceit. May we not lift ourselves abo
 
 **Watch Yourselves**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > Be sober-minded and alert. Your adversary the devil prowls around like a roaring lion, seeking someone to devour.
 
@@ -170,7 +170,7 @@ Every day Jesus taught at the temple, but every evening He went out to spend the
 
 << Luke 21:34–22:6
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 Depravity had reached a deplorable depth! The chief priests and the scribes conspired against the Christ. Sinister men plotted against the Son of Man. Unbelievers schemed against the Son of God. How could this be? Despite their religious post, they could not see his sterling innocence and were blind to his eternal majesty. Surreptitious spiritual leaders became secret spies against the all-knowing Lord. Is it true: priests as conspirators and scribes as traitors? They betrayed the sacred calling with their hateful eye on the loving Messiah. Israel's elite took up murderous intent against the Only Begotten. But what they concocted in word they harbored the worse in their hearts. Devious plans to kill Jesus were conceived by the seeds of pride, jealousy, greed, and unbelief. In these men, the fear of the people was greater than the fear of God. In a way, they did fear Christ's sovereignty, viewing him as a threatening rival to their miniature kingdoms and personal empires. 
 
@@ -180,7 +180,7 @@ All these plots and plans were devised in secret meetings and unholy conclaves. 
 
 But if you find conspiracy and betrayal in your heart, pay close attention. If you can see yourself guilty among the Jewish elite, draw near and listen. If you sense a bit of Judas in your own spirit, come to the truth. The love of Christ is wide enough to redeem the guilty, forgive the sinner, and cleanse the most vile. Christ was betrayed by his close friend to make hostile enemies friends of God. That day, these human priests had planned to offer Christ as a sacrifice to preserve their own covetous and jealous ways. They had not know that the sacrifice of his life—giving freely of his own accord—would be the once for all sacrifice to deal with human sin. Offering himself into the hands of sinful men, he purchased salvation for the most vile sinner. Stand before the Son of Man in faith, repentance, and devotion. Stand before him in faith now so that you can stand before him in judgment then. Although his path is cruciform, rest in the peace of willing self-surrender. Leave the fear of men and rest in the fear of God.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and intention, I have betrayed the Son of God. I see the wickedness of the plotting priests and the covetous of the betraying Judas in my own heart. Forgive me. Cleanse me. Pardon me. May your own willing sacrifice, offering yourself to the hands of sinful men, be my remedy and cure, for your mercy is wider than my wickedness, your grace is deep than my sin. Amen.
 
@@ -194,7 +194,7 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 
 **One Who Is Eating with Me**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > Jesus answered, "I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst." 
 
@@ -212,7 +212,7 @@ When evening came, Jesus arrived with the Twelve. And while they were reclining 
 
 << Mark 14:17–31
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 The preparations were made. In a large upper room, the disciples and the Lord gathered for a final meal. Passover was at hand—the memorial feast celebrating God mercifully rescuing his enslaved people from Egyptian bondage. But another meal was taking place in that upper guest room. In the holy city, the Passover lamb was ready for offering. In the upper room was the Lamb who takes away the sins of the world. Among the Jews, the Passover sacrifice would give way to the Feast of Unleavened. With his disciples, Jesus broke bread to symbolize his broken body as the only healing for sinful mankind. Scattered throughout holy Jerusalem, Israel remembered God's faithful covenant promises across the generations. During this feast of love and communion, Jesus and his followers drank from a common cup, inaugurating a new covenant through his poured out blood.
 
@@ -224,7 +224,7 @@ Surrounding Jesus' covenant words are words of warning: prophesy and prediction 
 
 Heed Judas' woe as your grave warning. Receive Peter's rebuke as your own chastisement. Take in the prophetic word, and notice your tendency to scatter, flee, and deny the Lord. But do not let these warnings and woes write the end of your story. If you find in yourself a betrayer's heart, repent and take refuge in the broken body of Christ. If you discover that Peter's denying cowardice lives within you, flee to Jesus and take shelter in his shed blood. If you sense yourself scattering from the Lord, come and take rest in safety of his new covenant. If you recognize your guilt before God as great, believe and entrust yourself to the Shepherd struck for the salvation of the lost. 
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Gracious God, I know not how deep my sinful condition runs, but I know it tragic and serious. Easily, I can fall prey to treason. Quickly, I can abandon my Lord. In fear, I scatter and abandon my Lord. Heal my broken condition with the broken body of Christ. Cleanse my sin with his blood poured out. Appease your wrath with the Shepherd struck for the sheep. Help me feast on the Christ as my life and redemption. Amen.
 
@@ -238,7 +238,7 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 
 **That You Will Not Enter Temptation**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence. Although He was a Son, He learned obedience from what He suffered. And having been made perfect, He became the source of eternal salvation to all who obey Him.
 
@@ -256,7 +256,7 @@ Jesus went out as usual to the Mount of Olives, and the disciples followed Him. 
 
 << Luke 22:39–53
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 While Jesus prayed, his disciples slept. Squeezed like an olive in a press, Jesus sweat drops of blood as he faced the trial before him. Meanwhile, his disciples slumbered under the weight of heavy eyes and sad news. Wearied, worn, and weakened, Jesus took strength from an angelic messenger. While this heavenly minister encouraged our Lord, drowsiness and fatigue overwhelmed the disciples, absent from their spiritual post of prayer and supplication. Jesus was vigilant on his knees, and his disciples has retired behind closed eyes. Christ was earnest in his petitions; his followers were unaware and unguarded. Our Lord submitted himself to the Father; the disciples ignored Jesus' words. The Messiah had come to the Mount of Olives ready for battle, but his inattentive and heedless band of devotees had slept while a great treachery was unfolding. Trial, tribulation, and temptation are confronting the Son of Man and the sons of God. We cannot slumber when a war rages, especially when this war is waged in the unseen realm.
 
@@ -266,7 +266,7 @@ Too late, the disciples rushed to their Master's defense. They wanted to fend of
 
 Behold the paradox! The innocent one is treated like an outlaw. The sovereign one voluntarily hands himself over to a motley crowd of arresters. The light of the world is arrested in this bleak hour of darkness. This dark hour belongs to his hostile opponents. This dark hour belongs to us. We have not stayed vigilant with our Lord. We have given into temptation. We have chosen slumber over earnest prayer. We have evaded the pressure of trial and tribulation for the supposed ease of obliviousness to the spiritual hour. We have feigned friendship with the Lord and given him unholy kisses. We have brandished the wrong weapons at a time of grave spiritual conflict. But however much this hour belongs to the darkness, we know that evil will not prevail. Dark hours ever destroy themselves in a conquest of evil's own making. Although the crowd thought it was apprehending a troublesome and misguided religious teacher, it was really fulfilling God's sovereign plan to upend all wickedness. In Jesus' betrayal and arrest, he was drinking a bitter cup that would accomplish glorious salvation.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to stay awake, keep alert, and remain watchful. Bring me frequently to my knees in earnest prayer. Heal my prayerless spirit. Assist me to stand guard with Jesus against the forces in the unseen realm so that I can remain faithful and steadfast in the world that is seen. Thought the hour seems to belong to darkness, give us hope that light will certainly prevail. At this difficult time, help us not to enter into temptation. Amen.
 
@@ -280,7 +280,7 @@ Merciful Lord, thank you for Jesus' endurance on the Mount of Olives. Help me to
 
 **In the Courtroom and in the Courtyard**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > God made Him who knew no sin to be sin on our behalf, so that in Him we might become the
 
@@ -300,7 +300,7 @@ While Peter was in the courtyard below, one of the servant girls of the high pri
 
 << Mark 14:55–72
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 The Innocent One is on trial before the religious leaders. Unwittingly, this late night litigation exposed human depravity even though it attempted to indict the Son of God. Behold the array of religious potentates—high priest, chief priests, elders, and scribes assembled for the trial. The Jewish leaders seek to put the Creator of the world to death. Proud opponents sought for damning testimony against the Righteous One. False accusers claimed sundry crimes against the blameless Lamb of God. High human position recklessly presumed authority over the Son of Man who rightfully sits at the right hand of Power. Religious eminence defended temple and creed with ignorant allegations against the incarnate God who tabernacled among men. The marshal the full force of law and circumstance against him. But they still cannot make their case against him. Who is really on trial? The Lord of Heaven is found in an earthly court, but his sterling character, inestimable beauty, and incomparable person upend human scheme and turn interrogation to ourselves.
 
@@ -310,7 +310,7 @@ But at a distance is Peter, the Lord's leading disciple. Why is he so far away? 
 
 Do not rush too quickly from this courtroom. Do not leave its fateful halls without hearing the good news proclaimed. For in the collective ignorance of this unheavenly tribunal, the gospel is preached to us. The eternal Son of God, the promised Christ, has come into the world as a human. The temple of Jesus' body would be torn down with human hands and raised again to new life. The Son of Man would ascend in victory and return in conquering triumph. The jeering words against Christ signal that he is the fulfillment of God's promises to redeem mankind. How can this be: the good news concealed in godless speech? Can we ever unhear these glad tidings? All who are guilty, come to the Christ. He has born reproaches and remained silent. He was reviled and did not insult in return. Our guilt on him in condemning death is our escape from divine punishment.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Righteous King, your Son stood before the court of men, wrongly accused and hastily judged. I will stand before the court of heaven and be declared guilty. But there is an Advocate, Jesus, the Son of God and Son of Man. I take cover in his righteousness and find shelter in his innocence. His undeserved punishment is my pardon from divine wrath. Forgive me, O God, because of the merit and worthiness of your Son. Amen.
 
@@ -324,7 +324,7 @@ Righteous King, your Son stood before the court of men, wrongly accused and hast
 
 **Sitting on the Judgment Seat**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > Such a high priest truly befits us—One who is holy, innocent, undefiled, set apart from sinners, and exalted above the heavens. Unlike the other high priests, He does not need to offer daily sacrifices, first for His own sins and then for the sins of the people; He sacrificed for sin once for all when He offered up Himself.
 
@@ -342,7 +342,7 @@ Meanwhile Jesus stood before the governor, who questioned Him: “Are You the Ki
 
 << Matthew 27:11–25
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 Jesus' night trial before the religious leaders transitions to his morning hearing before a worldly audience. Pilate questions Christ, "Are You the King of the Jews?" Still in the background are the accusations from the chief priests and elders. Jesus confesses to Pilate that he is King, but he refuses to answer the Jewish allegations. He defends the truth of his identity without securing his own safety. Do you see his example! Do you love his obedience to the point of death! Do you cherish the way he stood trial, innocent and immovable! Only loving self-sacrifice could cause one to act so boldly. Only godly self-restraint could energize such enduring patience. Only humble self-denial would keep a righteous sufferer from being quick to seek personal vindication. Only gracious self-giving could amaze worldly powers inebriated on ego, armed with earthly power, and sponsored by temporary wealth.
 
@@ -352,7 +352,7 @@ But what takes place but a complete reversal. The innocent is condemned and the 
 
 But don't leave too quickly to Calvary's hill. Remain near this Roman judgment seat to see God's own verdict. See where the guilt lies. Discover where the blame is duly place. Pilate washes his hands, seeking to vindicate himself. But this water cannot cleanse a depraved life and a guilty conscience. Pilate washed himself of the only thing that could cleanse his guilt: the blood of this innocent man, Christ. Pilate asserts his own innocence, but his guilt and complicity remain with him. He tries to transfer the guilt to the crowd. They accept his offer, only so they may do violence to the Christ. They admit responsibility, and they speak for all humanity, "His blood be on us and on our children!" The particular guilt of that crowd is the shared guilt of all humanity. Our sin has led Christ to be crucified. But let these words resonate in your ears and become planted in your souls. Christ's blood on us is healing remedy for our most grievous guilt. Only when Christ's blood is applied to us can we find escape, release, and pardon.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Gracious God, we entrust ourselves to you. In your Son, you have provided release for the prisoner. Christ has taken my guilt and given me his innocence. I bear responsibility for the death of Christ. The guilt of his blood is upon me. But by faith in Christ, his redeeming blood is also upon me. I rest with peace in this life and in the life to come upon the flowing blood of Christ. Amen.
 
@@ -367,7 +367,7 @@ Gracious God, we entrust ourselves to you. In your Son, you have provided releas
 
 **Here Is Your King**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > Jesus answered, "My kingdom is not of this world; if it were, My servants would fight to prevent My arrest by the Jews. But now My kingdom is not of this realm."
 
@@ -385,7 +385,7 @@ Then Pilate took Jesus and had Him flogged. The soldiers twisted together a crow
 
 << John 19:1–16
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 The heavenly King undergoes extreme humiliation at the hands of sinful men. See him flogged by the hands he gently formed and fashioned. Grieve the scourging of the incarnate God! Witness the soldiers twist a crown of thorns and place it on our Savior's head. Lament this mockery of the King of Kings! Take in the sight of the purple robe that dressed the humiliated Lord of Lords. Mourn this gross mistreatment of our heavenly Royal! Hear the words of mocking salute that refuse to honor the eternal Word. Protest their faux fealty and take up the confession as your heartfelt cry, "Hail, King of the Jews!" Watch as they slap Jesus in the face with ridicule and scorn. Feel these illicit blows as pangs of conviction in your own heart! 
 
@@ -397,7 +397,7 @@ The Jews appeal to the law. Pilate appeals to his puny position. The crowd appea
 
 The King has arrived. But his arrival is a scandal for those who have not ears to hear. Rather than shielding himself from infamy, the King made himself a target of human ill. He descended into the mire of mankind's. But he ascended with a pathway to glory. Do you find his company off-putting? If you are no friend to his disrepute, you can find no share in his glory? But if companionship in his sufferings is a balm to your worn and wearied soul, you will find your humble King a gracious restorer.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Glorious God, I live under the weighty cloud of disgrace and shame. I daily face the burden of things I have done and the baggage of things done against me. I am both helpless victim and guilty villain. Remove my shame. Cover my disgrace. Heal my wounds. Let me hide in the sufferings of Christ so that I may share in his eternal glory. Amen.
 
@@ -412,7 +412,7 @@ Glorious God, I live under the weighty cloud of disgrace and shame. I daily face
 
 **He Breathed His Last**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > Let us fix our eyes on Jesus, the author and perfecter of our faith, who for the joy set before Him endured the cross, scorning its shame, and sat down at the right hand of the throne of God. 
 
@@ -430,7 +430,7 @@ Now Simon of Cyrene, the father of Alexander and Rufus, was passing by on his wa
 
 << Mark 15:21–39
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 On Calvary's hill Christ won salvation for mankind. See each event unfold. Hear each word spoken. Take in the scene—it is your salvation being accomplished this day. He was led to the hill of crucifixion and nailed to the cross. The soldiers gambled for his clothes. Passersby heaped insults and wagged their heads. The Jewish leaders mocked him among themselves. The robbers berated him. The world was against the Son of God. They first offered him wine and myrrh, but Jesus needed not human tinctures. At the end, they offered him sour wine, but Jesus' had already drank the bitter cup of his suffering for our sin. No human elixir could take away the suffering for human sin. Jesus himself was the holy tonic to remedy human misery.
 
@@ -442,7 +442,7 @@ The scourged Christ is led to mountain of death—Golgotha, The Place of the Sku
 
 Notice the beginning and the end—two acts that call us to faith. See Simon carrying the cross for our Lord. On his way from the country, he enters the road with Christ—a course of suffering, a path of crucifixion, a way to salvation. Along with Jesus, Simon embraces the self-denying way, taking up the cross as would a follower of the way. He is compelled into this work, becoming a servant of Christ. Then hear the testimony of the centurion. This Roman soldier had come to learn the true identity of the man on the cross. Now Jesus' last breath has expired, and the centurion is convinced about Christ. He knows him for who he really is. In contrast to the derision from the crowd, the taunts of Jewish leaders, and the ridicule from the robbers, he offers a true confession of our Lord, "Truly this man was the Son of God!" Heed these examples of faith. Follow Christ on the road of salvation and suffering. Confess Christ as King and Lord—God's one and only Son sent for the salvation of sinful men.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Gracious God, thank you for the cross. My guilt makes me deserving of condemnation. Yet in your grace you placed the crushing weight of divine wrath on your Son. He became curse and sin for me, although he is righteous and holy. I cling to the cross as my life. I trust in the cross for my salvation. I surrender my life my crucified Lord. Like Simon, I take up the cross to follow Christ. Like the centurion, I confess Christ as the Son of God. Help me to walk the narrow road to life. Amen.
 
@@ -455,7 +455,7 @@ Gracious God, thank you for the cross. My guilt makes me deserving of condemnati
 ## Seventh Day of Holy Week: Holy Saturday
 
 **High Sabbath**
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > There remains, then, a Sabbath rest for the people of God. For whoever enters God’s rest also rests from his own work, just as God did from His.
 
@@ -473,7 +473,7 @@ It was the day of Preparation, and the next day was a High Sabbath. In order tha
 
 << John 19:31–42
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 The work was accomplished. The prophecies were fulfilled. Christ was dead and buried for sinful mankind. With bones unbroken, his body was taken down from the unseemly cross. The once for all sacrifice had redeemed mankind, himself the offering for sin. With side pierced, the crucified Christ was removed from the tree of cursing. The Lamb who was slain had taken away the sins of the world. Dead on Calvary's mount, the eternal Son's breathless body did not remain on the cross. The one mediator between God and man was taken down, the work accomplished as the sinner's substitute and the Father's wrath-absorbing propitiation. 
 
@@ -483,7 +483,7 @@ On this day, the Jews wanted the crosses empty. They wanted to honor the Sabbath
 
 Here they come, Joseph and Nicodemus! The soldiers took Jesus from the cross, but Joseph and Nicodemus finally get Jesus' body. Here they honor their Lord. They wrap his body in grave linens. They apply the spices. And where do they put him? These faithful ones place Jesus in a nearby tomb. The Sabbath was coming. No corpses lived in this tomb. It was new and unused by the dead, showing a new way for his people to go through death. It was a garden tomb. Planted in this garden grave, Christ would bring about a new garden paradise for God's people. Laid to rest in this borrowed tomb, Jesus would give all saints the hope of resurrection life. Bound for a moment by linen, Jesus would break the bonds of death with a resurrection finale.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Gracious King, we thank you for the crucified Christ, dead and buried. He is our Sabbath rest. The world is filled with commotion and clamor. Our hearts are restless with distraction and unease. Our work is filled with sweat and toil. Apply the remedy of your Son to our disquiet. Let his death and burial heal the wounds of the fall. Let us share in his rest. Make us new creatures in Christ. Amen.
 
@@ -513,7 +513,7 @@ Christ is risen! He has conquered death, sin, and Satan! As we live because of h
 ## First Day of Easter Week: Easter Sunday
 
 **He Has Risen**
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > I want to know Christ and the power of His resurrection and the fellowship of His sufferings, being conformed to Him in His death, and so, somehow, to attain to the resurrection from the dead.
 
@@ -531,7 +531,7 @@ After the Sabbath, at dawn on the first day of the week, Mary Magdalene and the 
 
 << Matthew 28:1–15
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 The pains of Friday and the tomb of Saturday are past. Now it is Sunday, the first day of the week. It is a bright new morning! It is a brand new day! A new creation has come. The world is being remade. Grave is defeated. Satan is conquered. Sin is overcome. Christ has risen from the dead! Follow the two Marys as they go to the tomb. Feel the earthquake as it pulses the ground! God has shook the world's foundations with an unexpected triumph. See the amazing sight of the stone rolled away! God has rendered the grip of death powerless. Observe the trembling soldiers who are deathly afraid of the angel bringing glad tidings of life raised from the dead. They appear like dead men while the dead Christ lives! Speak to this angel, brilliant and white! Take in the message of comfort and peace! The angel and Jesus concur, "Do not be afraid." But do not stay outside. Come inside the empty tomb. See the place where Jesus lay and mark the absence of his body. Do you not know? The empty tomb and absent body are the eviction of all your fears.
 
@@ -541,7 +541,7 @@ But as the women bear the tidings, the worldly authorities seek to discredit the
 
 But come and see him for yourself. The resurrected Christ does not stay hidden. He is not in the grave, but he appears to his disciples. As the women messengers race to share the news, Jesus meets them. This is no apparition. This is no bodiless Christ. This is no ghost. They see the Lord in bodily form. They hear his welcomed greetings. They grasp his feet, three days earlier pierced for their sin. They worship him—the God-Man raised to new life. He is their joy and the true hope of the whole world. He is the blessed firstfruits from the dead. He is our reigning King and living Master. He is the anchor of our life and faith. He is our message to a lost and dying world.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Resurrected Christ, we cling to you as our only hope. We worship you as the exalted Lord. We celebrate you as our perfect Savior. We embrace you as our only true comfort. Help us speak of you without regard for our personal safety, ease, or well-being. In your resurrection, you have already secured for us world without end. Make us your joy-filled heralds to the ends of the earth. Amen.
 
@@ -555,7 +555,7 @@ Resurrected Christ, we cling to you as our only hope. We worship you as the exal
 
 **Inside and Outside the Tomb**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > But Christ has indeed been raised from the dead, the firstfruits of those who have fallen asleep. For since death came through a man, the resurrection of the dead comes also through a man. For as in Adam all die, so in Christ all will be made alive.
 
@@ -573,7 +573,7 @@ Early on the first day of the week, while it was still dark, Mary Magdalene went
 
 << John 20:1–18
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 Here comes Mary running to Peter and John. She has seen the rolled stone and brings tidings of an empty tomb. Her testimony causes their haste. The Sabbath rest has ended; a Sunday race has begun. The eager disciples rush to the grave. They start together but one outpaces the other. The disciple whom Jesus loved is first to arrive at the tomb. The disciple who thrice denied his Master is first to enter the tomb. Love outpaces infidelity, but the contrite unfaithful are most uninhibited. Both disciples see. The one disciple sees and believes. They only later come to understand what the Scriptures foretold. Let Christ's love for you compel you to come to him. Let your sight be not an obstacle to faith but its maidservant. Let your belief crystallize with childlike trust. Let your understanding grow in the soil of fertile belief.
 
@@ -583,7 +583,7 @@ Do not leave the tomb yet. Even though Peter and John have returned home, linger
 
 Mary cannot quite see who is directly in front of her. Her vision is obscured by the flurry of astonishing events, the rush of heavy emotion, and the limits of human sight. But all it takes is Jesus saying her name. Suddenly, the darkness of the obscuring dawn is gone and clarity of spiritual understanding is revealed. There stands the resurrected Christ. He is no gardener; he is the restorer of Eden's lost paradise. He is no nameless man tending the tomb; he is the Teacher and Master. He is not a mere man buried in the grave; he is the resurrected Son of God. He is no lost or stolen corpse; he is the risen Lord. Let your love of Christ constrain you to run to the empty tomb. Let your faith in Christ claim him as risen as the Scriptures foretold. Let your encounter with Christ transfigure you into a worldwide gospel witness.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe with a childlike faith. Comfort my weeping and wipe away my tears of this long, dark night. Let the dawn of resurrection hope break into this sinful world. Roll away the stone of my hardened heart so I can rest in risen Christ. Amen.
 
@@ -597,7 +597,7 @@ Life-Giving Lord, help me see what the Scriptures foretold. Enable me to believe
 
 **Then Their Eyes Were Opened**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > At first His disciples did not understand these things, but after Jesus was glorified they remembered what had been done to Him, and they realized that these very things had also been written about Him.
 
@@ -617,7 +617,7 @@ That same day two of them were going to a village called Emmaus, about seven mil
 
 << Luke 24:13–31
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 After the events of the glorious resurrection morning, Jesus walks along the Emmaus road with two unassuming disciples. The sojourn is stunning as it is instructive. Spectacular resurrection treads on ordinary roads. Risen Christ speaks with common disciples. Extraordinary victor over death strode to familiar village of Emmaus. Bodily transformed by glorious resurrection, Jesus sits at the table with his unknowing followers, offering them bread he no longer needs to nourish himself. The heavenly and glorious Son of God has been raised to life and encounters humans in their ordinary lives. Take comfort in his appearances, these are a boon to your faith. Do not race from resurrection to ascension without pausing at each moment the risen Lord meets his own. Each Christ appearance is evidence to strengthen your faith, comfort to mend your sad hearts, and energize to boldly bear witness. The Christ who appeared to his disciples that resurrection day promises to be with his disciples until the very end of the age.
 
@@ -627,7 +627,7 @@ The account of the disciples feels like a tragic tale: a murdered prophet dashin
 
 But eventually these disciples come to see with new eyes. Come and acquire their eyes of faith. Opened Scriptures on the road enable opened eyes at the dinner feast. Broken bread in the Emmaus village bears witness of the crucified Christ in Jerusalem. The disciples and Jesus reach the end of the road. The seven-mile journey from Jerusalem to Emmaus expires, but the disciples want Jesus to remain with them. Leave the Emmaus road and enter into the house. Recline at the table with these inquiring hosts. Dine with them in sweet table fellowship. But let Christ be the host in your own house and heart. Like he did during the final meal with his disciples, Jesus takes the break, speaks a blessing, and gives broken bread to his dinner companions. O Bread of Life, already offered up for the salvation of mankind. O broken body that heals fallen humanity. O Word of blessing that restores peace to a cursed world. Feeds us, your unworthy hosts. Only at the breaking of bread could they really see. May the breaking of this break be an opening up of our own eyes. 
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us from the blindness of a foolish heart. Help us to see Jesus for who he really is. Help us to live our ordinary days in the power of Christ's resurrection. Enable us to sojourn each day with the living Christ as our companion. Amen.
 
@@ -641,7 +641,7 @@ All-Knowing God, give us the eyes of faith. Quicken us to believe. Rescue us fro
 
 **Why Are You Troubled?**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > That which was from the beginning, which we have heard, which we have seen with our own eyes, which we have gazed upon and touched with our own hands—this is the Word of life. And this is the life that was revealed; we have seen it and testified to it, and we proclaim to you the eternal life that was with the Father and was revealed to us
 
@@ -659,7 +659,7 @@ And they got up that very hour and returned to Jerusalem. There they found the E
 
 << Luke 24:36–49
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 Back in Jerusalem, the Emmaus road travelers give their testimony: the risen Jesus has appeared to us. The two disciples tell the eleven apostles about the conversation on the road, the breaking of bread, the evening meal, and the appearance of Christ. In Emmaus, he suddenly vanished from their sight, but now in Jerusalem, he unexpectedly appears to his followers. Without announcement, Christ is standing there next to his own. Can you see what they see? Do you feel what they feel? Could this be Jesus, who was crucified on the tree? Is this a spirit, a vision of our own imagination? Who is this that has suddenly appeared in their midst? They are startled by the sight. Their eyes are in conflict with their hearts. They are frightened by the appearance. They are troubled by this happening. They doubt in their hearts what they see with their eyes. O hidden mystery! O comforting word! Their disbelief is mixed with joy, alarm with amazement, confusion with hope. To his startled companions and to our own unsettled hearts, hear the caring words of Jesus, "Peace be with you."
 
@@ -669,7 +669,7 @@ But plead with Christ to give you illumination. Seek God for spiritual understan
 
 But hear the final words of the risen Christ. The historical events are good news to the world. What happened then remains relevant for today—in all generations, in all cultures, in all classes. The prophetic fulfillments are glad tidings to fallen mankind. The risen Christ speaks gospel to our hurting world. Christ risen from the dead summons repentance from sin. He announces forgiveness of sins. He promises the indwelling and empowering presence of the Holy Spirit. Turn from your sin and be cleansed! Receive Christ and be forgiven! Trust in Jesus for your redemption! Confess the good news and be saved! But do not retire after receiving your own salvation. Bear witness of Christ to the nations. Herald the risen Christ far and wide. Suffer for him as a testimony to the world that there is life beyond the grave. Let your hands perform deeds that show forth the risen Christ. Let your feet take you to the ends of the earth as an apostle of our Lord. Let your words boldly announce repentance and forgiveness in Christ. Be witnesses of these things.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Mighty God, speak Christ's peace into my troubled heart. Let me experience the gift of joy in the risen Christ. What I read in Scripture help me to joyously embrace with a believing heart. Make me an unashamed witness of the gospel everywhere I go. Empower me by the Holy Spirit to boldly speak the good news. Help me to preach Christ's death and resurrection without regard for my personal safety. Make me a faithful witness of the Lord. Amen.
 
@@ -683,7 +683,7 @@ Mighty God, speak Christ's peace into my troubled heart. Let me experience the g
 
 **My Lord and My God**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > Now faith is the assurance of what we hope for and the certainty of what we do not see. This is why the ancients were commended.
 
@@ -701,7 +701,7 @@ It was the first day of the week, and that very evening, while the disciples wer
 
 << John 20:19–31
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 Behind the locked doors, the disciples shutter in fear. They dread a break-in from attacking foes. But their emblem of fear is Jesus' sign of power. He enters the room without opening the door. The one who loosed the bonds of death need not unfasten bolt or latch. No earthly barrier can obstruct the resurrected Lord. Behold what gracious gifts he brings! See what wonderful mercies he bequeaths! Observe what unexpected kindnesses come from the risen Christ! He speaks comfort to his quivering disciples, "Peace be with you." He brings joy by his very presence. He offers the promised gift from on high, "Receive the Holy Spirit." He announces forgiveness. He gives a commission into the world. Both spoken word and exhaled breath become blessing and purpose from the Word of Life. It is an amazing development: disciples sent into the world as Christ was sent into the world. Armed with the heavenly weaponry of peace, joy, and forgiveness, we go forth in the power of the Holy Spirit.
 
@@ -711,7 +711,7 @@ Once again, the disciples are behind locked doors. Consider the gravity of their
 
 The transformation happens. Thomas is given fresh eyes. The resurrected Christ becomes the new way he will see the world. Christ is Lord! Christ is God! But now Christ is his Lord and his God! Will you follow Thomas in his journey from doubt to faith? His blessing is great, but yours is greater. Truly, through Scripture, we can see what Thomas has seen. But those who have not seen the resurrected Lord in the flesh do not lack divine favor. Believe in Jesus. Believe the signs he has performed. Believe the words recorded about him. Believe in the eyewitness testimony. Believe even though you have not yet seen. Believe in Christ and receive life in his name. If you do, one day you will see him face to face. You will pass through the locked doors that separate heaven and earth. You will penetrate through the bolts of fearful death and dwell with the Lord forever.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 All-Powerful God, help me to see by the light of Jesus' resurrection. Give you peace for this harrowing journey. Grant your joy that our trouble would turn to holy gladness. Forgive us our sins. Help us extend forgiveness to others. Empower us by the Holy Spirit to be witnesses in your world. Heal any doubt or demands that have plagued our hearts. Bring us to uninhibited faith in your Son. Amen.
 
@@ -725,7 +725,7 @@ All-Powerful God, help me to see by the light of Jesus' resurrection. Give you p
 
 **Come, Have Breakfast**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > And after you have suffered for a little while, the God of all grace, who has called you to His eternal glory in Christ, will Himself restore you, secure you, strengthen you, and establish you. To Him be the power forever and ever. Amen.
 
@@ -743,7 +743,7 @@ Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He
 
 << John 21:1–14
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 Jesus had committed his disciples to a time of seeing, hearing, and waiting. With every appearance, Jesus was revealing himself to them and to us. He was making their faith solid. He was galvanizing their eyewitness testimony. He was also healing their spiritual wounds. These important moments would prepare them for a future work. For now, they go back to their old work: fishing on the waters of the Sea of Tiberias. Not quite sure of what precisely lies ahead, the drifting disciples discover that they cannot return to what lay behind. They spend the whole night fishing but catch nothing. There was nothing for these disciples in their old life. The only clarity they needed came from the distant shore.
 
@@ -755,7 +755,7 @@ While they bring in the sea-harvest haul, Jesus has already set other fish on th
 
 He calls them breakfast. He asks for some of the fish from the haul. Witness this incredible act! Jesus asks his disciples to share in the meal but also to contribute to the meal, using the very resources he has provided for them. Jesus seeks a larger and greater harvest than a full net of large fish. He seeks a harvest from the nations of the world—believers from every nation and tongue. The net of this harvest will not tear. He will not lose one of his own, not even Peter and the others. Behold his tender power! Witness his gracious work! Join his this meal of restoration and commissioning feast! As the disciples, we must learn of Christ's restoring love for us before we become witnesses of his redeeming love to the world.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Loving Lord, show me your true glory fully revealed in the incarnate Son. Help me learn of your compassion from the forgiving Christ. Secure me in divine power by the accompanying presence of the resurrected Jesus. Nourish me by the abundant provisions graciously offered in the risen Messiah. Use me for your worldwide harvest. Amen.
 
@@ -769,7 +769,7 @@ Loving Lord, show me your true glory fully revealed in the incarnate Son. Help m
 
 **Feed My Sheep**
 
-### OPENING REFLECTION (1 paragraph; 225-250 words)
+### OPENING REFLECTION
 
 > He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart. He gently leads the nursing ewes.
 
@@ -787,7 +787,7 @@ When they had finished eating, Jesus asked Simon Peter, “Simon son of John, do
 
 << John 21:15–25
 
-### DEVOTIONAL MEDITATION (4 paragraphs; 650 words)
+### DEVOTIONAL MEDITATION
 
 Listen to Peter and Jesus talk after breakfast. The denying Peter gains a private audience with the forgiving Christ. Should such a personal dialogue have visitors? Can we intrude on this intimate discourse? We must attend this meeting with disciple and Master, for our good and God's glory. It is an amazing event: Jesus comes to his disciple with words of affection, not harsh tones of reproach. Hear Jesus' threefold question, "Do you love me?" Then, consider Peter's predictable affirmations: "You know I love you." But see in the pauses that Peter is deeply hurt. How could the Lord thrice question his servant? But more, how could Peter have thrice denied his Lord? Jesus proves true that the wounds of a friend are faithful while the kisses of an enemy are devious. But equally find comfort in Peter's confession, "Lord, You know all things." Our all-knowing Lord is aware of our faults and is ready for our restoration.
 
@@ -797,7 +797,7 @@ Peter nearly lost his focus. During his redeployment into God's work, he caught 
 
 So much has been recorded in Holy Scripture. But so much of Jesus' deeds were unwritten. The world could not contain full records of all that happened. We have sufficient testimony in God's word—enough to know Christ, trust Christ, and share Christ. But let us continue to fill the world with true testimonies of Christ's deeds. For he continues to work in the world. Let your transformed life be a Gospel account—a living epistle of the Lord. Let the lives of the saints living records of the many more things Jesus continues to do in the world. Let the world be filled with them. Make the world overcrowded with true testimonies of God's grace to unworthy sinners. Let your life and your word announce the love and mercy of Christ—the resurrected Lord who will soon return for his own.
 
-### RESPONSIVE PRAYER (75 words)
+### RESPONSIVE PRAYER
 
 Good Shepherd, deepen my love for you. Let it be wholehearted and sincere. Empower me to follow you every day. Outfit me for your shepherding work. Make me tender and true. Make my life a living witness to your glorious gospel. May it play a small part in filling the world with an abundant supply of your redeeming grace and resurrection power.
 
