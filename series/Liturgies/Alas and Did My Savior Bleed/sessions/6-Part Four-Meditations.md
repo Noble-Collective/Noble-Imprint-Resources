@@ -188,7 +188,7 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 
 1. What is important about Jesus' words of watchfulness? Why do we need to adopt a vigilant and watchful spirit?
 2. What are dangers of being unwatchful? If not careful, how could we similarly err like the chief priests, scribes, and Judas?
-3. How does Jesus' willing surrender to the plans of man show the sovereign plan of God? How does this betrayal serve as a means for my own reconciliation with God?
+3. How does Jesus' willing surrender to men's plans show the sovereign plan of God? How is Jesus' betrayal a means of reconciliation?
 
 ## Fifth Day of Holy Week, Part I: Maundy Thursday
 
