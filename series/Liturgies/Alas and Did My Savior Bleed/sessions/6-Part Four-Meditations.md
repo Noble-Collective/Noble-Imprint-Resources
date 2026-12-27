@@ -238,11 +238,11 @@ Gracious God, I know my sinful condition runs deep—it is tragic and serious. E
 
 ### OPENING REFLECTION
 
-> During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence. Although He was a Son, He learned obedience from what He suffered. And having been made perfect, He became the source of eternal salvation to all who obey Him.
+> During the days of Jesus’ earthly life, He offered up prayers and petitions with loud cries and tears to the One who could save Him from death, and He was heard because of His reverence. Although He was a Son, He learned obedience from what He suffered.
 
-<< Hebrews 5:7–9
+<< Hebrews 5:7–8
 
-> There is no man wholly free from temptations so long as he lives, because we have the root of temptation within ourselves, in that we are born in concupiscence. One temptation or sorrow passes, and another comes; and always we shall have somewhat to suffer, for we have fallen from perfect happiness. Many who seek to fly from temptations fall yet more deeply into them. By flight alone we cannot overcome, but by endurance and true humility we are made stronger than all our enemies .... Little by little, through patience and longsuffering, thou shalt conquer by the help of God, rather than violence and thine own strength of will.
+> Many who seek to fly from temptations fall yet more deeply into them. By flight alone we cannot overcome, but by endurance and true humility we are made stronger than all our enemies. Little by little, through patience and longsuffering, you shall conquer by the help of God, rather than your own strength of will.
 
 << Thomas A Kempis, _The Imitation of Christ_
 
