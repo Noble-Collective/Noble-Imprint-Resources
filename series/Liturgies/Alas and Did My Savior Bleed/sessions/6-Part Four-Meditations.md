@@ -230,9 +230,9 @@ Gracious God, I know not how deep my sinful condition runs, but I know it tragic
 
 ### REFLECTION QUESTIONS
 
-1. What was the significance of the meal Jesus shared with his disciples? How was Jesus transforming this meal to teach people about himself?
+1. Why is Jesus' final meal with his disciples important? How did Jesus transform this meal to teach people about himself?
 2. What warnings did Jesus give against Judas, Peter, and the disciples? How are these warnings to us as well?
-3. What responses should follow a heavy spiritual text like this one? What does it mean to feast on Christ as the remedy for our sinful condition?
+3. What does it mean to feast on Christ as the remedy for our sinful condition?
 
 ## Fifth Day of Holy Week, Part II: Maundy Thursday
 
