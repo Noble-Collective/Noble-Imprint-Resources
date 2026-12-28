@@ -355,8 +355,8 @@ Gracious God, we entrust ourselves to you. In your Son, you have provided releas
 ### REFLECTION QUESTIONS
 
 1. What takes place as Jesus stands trial before Pilate and the crowd? What does this intense scene teach us about Christ?
-2. What is significant about the release of Barabbas and condemnation of Christ? How is this dramatic reversal both a testimony of human guilt and a rich testimony of the gospel?
-3. Where does guilt and innocence lie in this scene? What do we learn about the true nature of human guilt and becoming right with God?
+2. How is this dramatic reversal of Jesus and Barabbas both a testimony of human guilt and a rich testimony of the gospel?
+3. Where is guilt and innocence in this story? What do we learn about the true nature of human guilt and becoming right with God?
 
 
 ## Sixth Day of Holy Week, Part II: Good Friday
