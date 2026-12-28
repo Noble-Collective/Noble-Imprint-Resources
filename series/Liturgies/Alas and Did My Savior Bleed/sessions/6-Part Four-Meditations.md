@@ -350,13 +350,13 @@ But don't leave too quickly to Calvary's hill. Remain near this Roman judgment s
 
 ### RESPONSIVE PRAYER
 
-Gracious God, we entrust ourselves to you. In your Son, you have provided release for the prisoner. Christ has taken my guilt and given me his innocence. I bear responsibility for the death of Christ. The guilt of his blood is upon me. But by faith in Christ, his redeeming blood is also upon me. I rest with peace in this life and in the life to come upon the flowing blood of Christ. Amen.
+Gracious God, your Son has provided release for the prisoner. Christ has taken my guilt and given me his innocence. I bear responsibility for Jesus' death: his blood is on me. But I take shelter in this same his redeeming blood is also upon me. I rest with peace in this life and in the life to come upon the flowing blood of Christ. Amen.
 
 ### REFLECTION QUESTIONS
 
 1. What takes place as Jesus stands trial before Pilate and the crowd? What does this intense scene teach us about Christ?
 2. How is this dramatic reversal of Jesus and Barabbas both a testimony of human guilt and a rich testimony of the gospel?
-3. Where is guilt and innocence in this story? What do we learn about the true nature of human guilt and becoming right with God?
+3. Where is guilt and innocence in this story? How does it teach us about how to become right with God?
 
 
 ## Sixth Day of Holy Week, Part II: Good Friday
