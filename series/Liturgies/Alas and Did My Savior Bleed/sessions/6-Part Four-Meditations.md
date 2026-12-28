@@ -350,7 +350,7 @@ But don't leave too quickly to Calvary's hill. Remain near this Roman judgment s
 
 ### RESPONSIVE PRAYER
 
-Gracious God, your Son has provided release for the prisoner. Christ has taken my guilt and given me his innocence. I bear responsibility for Jesus' death: his blood is on me. But I take shelter in this same his redeeming blood is also upon me. I rest with peace in this life and in the life to come upon the flowing blood of Christ. Amen.
+Gracious God, your Son has provided release for the prisoner. Christ has taken my guilt and given me his innocence. I bear responsibility for Jesus' death: his blood is on me. But I rest in his death as my shelter. I wash in his blood for my cleansing. Amen.
 
 ### REFLECTION QUESTIONS
 
