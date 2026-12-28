@@ -82,3 +82,13 @@ Pushing does **not** generate audio: automatic generation has been off since 202
 
 - [Noble-Imprint-Resource-Website](https://github.com/Noble-Collective/Noble-Imprint-Resource-Website) -- Web application that renders and serves this content
 - [Noble-Imprint-Audiobooks](https://github.com/Noble-Collective/Noble-Imprint-Audiobooks) -- Audiobook generation pipeline (ElevenLabs TTS)
+
+## License
+
+Unless a file says otherwise, the content in this repository is licensed under the
+[Creative Commons Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0)](LICENSE).
+
+- **Books:** each book's front matter names its copyright holder (its author or authors) and its CC BY-SA 4.0 license.
+- **Public-domain source texts** reprinted in A Library of Classics (for example, older translations of Gregory Nazianzen) remain public domain; the CC BY-SA license covers Noble Collective's editing, arrangement and added material.
+- **Bibles:** the Berean Standard Bible (`bibles/bsb`) and the King James Version (`bibles/kjv`) are in the public domain.
+- **Icons:** the SVGs in `icons/infographic` are from Font Awesome Free, licensed CC BY 4.0 by Fonticons, Inc. (see the notice in each file).
