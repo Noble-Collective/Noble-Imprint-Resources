@@ -308,7 +308,7 @@ Do not rush quickly from the courtroom. Do not leave its fateful halls without h
 
 ### RESPONSIVE PRAYER
 
-Righteous King, your Son stood before the court of men, wrongly accused and hastily judged. I will stand before the court of heaven. My guilt is sure. But there is an Advocate: Jesus, the Son of God and Son of Man. I take cover in his righteousness and find shelter in his innocence. His undeserved punishment is my pardon from divine wrath. Amen.
+Righteous King, your Son stood before the court of men, wrongly accused and hastily judged. I will stand before the court of heaven. My guilt is sure. But there is an Advocate: Jesus the Christ. I take cover in his righteousness and find shelter in his innocence. His undeserved punishment is my pardon from divine wrath. Amen.
 
 ### REFLECTION QUESTIONS
 
