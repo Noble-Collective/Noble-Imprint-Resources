@@ -16,7 +16,7 @@ This week, we meditate on foreshadowings: figures, events, and places in the Old
 
 ## First Day of Lent
 
-
+**Life on the Mount**
 
 ### SCRIPTURE READING
 
@@ -142,6 +142,8 @@ O to feel more sensibly, more deeply, more constantly, the power of his resurrec
 << Octavius Winslow, _The Inner Life_
 
 ## Second Day of Lent
+
+**A Wilderness Feast**
 
 ### SCRIPTURE READING
 
@@ -290,6 +292,8 @@ Be to me, O Lord, that living Bread that gives life to the world, and supports w
 << Jeremias Drexel, _The Devout Christian’s Hourly Companion_
 
 ## Third Day of Lent
+
+
 
 ### SCRIPTURE READING
 
