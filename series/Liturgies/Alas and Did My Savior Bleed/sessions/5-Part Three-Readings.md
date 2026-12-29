@@ -3017,7 +3017,7 @@ Your favor is the end of all my wishes, the constant subject of my prayer. Oh! Y
 
 ## Twenty-Fourth Day of Lent
 
-
+**Sackcloth My Clothing**
 
 ### SCRIPTURE READING
 
@@ -3134,6 +3134,8 @@ O Lord Jesus Christ, grant unto us whom You have delivered, that fully and perfe
 << Myles Coverdale, _Fruitful Lessons_
 
 ## Twenty-Fifth Day of Lent
+
+**Sacrifice and Offering**
 
 ### SCRIPTURE READING
 
@@ -3274,6 +3276,8 @@ O Almighty God, who are exalted far above all praises—how great is Your mercy 
 
 ## Twenty-Sixth Day of Lent
 
+**In the Dust of Death**
+
 ### SCRIPTURE READING
 
 #### Why Have You Forsaken Me?
@@ -3400,6 +3404,8 @@ By the love of Your cross, O Jesus, I live; in that I will only glory, that abov
 << Thomas Ken, _An Exposition on the Church Catechism_
 
 ## Twenty-Seventh Day of Lent
+
+**You Have Redeemed Me**
 
 ### SCRIPTURE READING
 
@@ -3546,6 +3552,8 @@ Almighty God, we know thee through Jesus Christ our Lord, our Priest and Saviour
 << Joseph Parker, _These Sayings of Mine_
 
 ## Twenty-Eighth Day of Lent
+
+
 
 ### SCRIPTURE READING
 
