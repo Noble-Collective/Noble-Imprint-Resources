@@ -484,7 +484,7 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 ### REFLECTION QUESTIONS
 
 1. What important events too place during Jesus' death and burial? How were these events fulfillments of prophecies?
-2. Why is it significant that these events took place during the day of Preparation and the High Sabbath? How is Jesus's work on the cross rest-giving to believers?
+2. Why are the events on this day important? How is Jesus's work on the cross rest-giving to believers?
 3. How did Joseph and Nicodemus serve Jesus? What was important about the tomb in which they laid Jesus?
 
 ![Painting](10 E- van der Ouderaa - 1893 - The holy women returning from Christ’s grave)
