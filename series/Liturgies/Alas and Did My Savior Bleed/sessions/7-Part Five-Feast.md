@@ -890,11 +890,6 @@ His body has redeemed our loss;
 And tasting of His roseate blood,
 Our lives are hid with Him in God.
 
-Protected in the Paschal night
-From the destroying angel’s might,
-In triumph went the ransomed free
-From Pharaoh’s cruel tyranny.
-
 Now Christ, our Passover, is slain,
 The Lamb of God without a stain;
 His flesh, the true unleavened bread,
