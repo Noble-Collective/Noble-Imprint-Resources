@@ -1047,7 +1047,7 @@ O God Of Life, You have filled our hearts with joy unspeakable and full of glory
 
 ## Ninth Day of Lent
 
-**On the Altar**
+**A Burnt Offering**
 
 ### SCRIPTURE READING
 
@@ -1153,11 +1153,11 @@ O most loving Father, weigh not my sins, but remember the most gentle promises. 
 
 ## Tenth Day of Lent
 
-**Offering Made by Fire**
+**A Grain Offering**
 
 ### SCRIPTURE READING
 
-#### A Grain Offering of Firstfruits to the Lord
+#### Firstfruits to the Lord
 
 When anyone brings a grain offering to the Lord, his offering must consist of fine flour. He is to pour olive oil on it, put frankincense on it, and bring it to Aaron’s sons the priests. The priest shall take a handful of the flour and oil, together with all the frankincense, and burn this as a memorial portion on the altar, an offering made by fire, a pleasing aroma to the Lord. The remainder of the grain offering shall belong to Aaron and his sons; it is a most holy part of the offerings made by fire to the Lord. 
 
@@ -1297,11 +1297,11 @@ Draw us, we beseech You, to Yourself by thoughts of You; and when there rise up 
 
 ## Eleventh Day of Lent
 
-**All the Fat Is the Lord’s**
+**A Peace Offering to the Lord**
 
 ### SCRIPTURE READING
 
-#### One’s Peace Offering to the Lord
+#### All the Fat Is the Lord’s
 
 If one’s offering is a peace offering and he offers an animal from the herd, whether male or female, he must present it without blemish before the Lord. He is to lay his hand on the head of the offering and slaughter it at the entrance to the Tent of Meeting. Then Aaron’s sons the priests shall sprinkle the blood on all sides of the altar. From the peace offering he is to bring an offering made by fire to the Lord: the fat that covers the entrails, all the fat that is on them, both kidneys with the fat on them near the loins, and the lobe of the liver, which he is to remove with the kidneys. Then Aaron’s sons are to burn it on the altar atop the burnt offering that is on the burning wood, as an offering made by fire, a pleasing aroma to the Lord. 
 
@@ -1820,6 +1820,8 @@ This week, we consider foretellings: Old Testament prophecies that predicted red
 
 ## Fifteenth Day of Lent
 
+**Stricken by God**
+
 ### SCRIPTURE READING
 
 #### He Was Crushed for Our Iniquities
@@ -1945,6 +1947,8 @@ Meanwhile I come to the cross with all my sins, negligences, and ignorances, and
 << William Wilberforce, Journal (1807)
 
 ## Sixteenth Day of Lent
+
+**Comfort, Comfort My People**
 
 ### SCRIPTURE READING
 
@@ -2073,6 +2077,8 @@ Eternal God, Thou dost teach me, and ask of me a hearty reliance on Thee in all 
 << Martin Luther, “A Simple Way to Pray”
 
 ## Seventeenth Day of Lent
+
+
 
 ### SCRIPTURE READING
 
