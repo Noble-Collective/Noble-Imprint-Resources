@@ -3553,11 +3553,11 @@ Almighty God, we know thee through Jesus Christ our Lord, our Priest and Saviour
 
 ## Twenty-Eighth Day of Lent
 
-
+**You Have Led Captives Away**
 
 ### SCRIPTURE READING
 
-#### You Have Ascended on High, You Have Led Captives Away
+#### You Have Ascended on High
 
 God arises. His enemies are scattered, and those who hate Him flee His presence. As smoke is blown away, You will drive them out; as wax melts before the fire, the wicked will perish in the presence of God. But the righteous will be glad and rejoice before God; they will celebrate with joy. Sing to God! Sing praises to His name. Exalt Him who rides on the clouds—His name is the Lord—and rejoice before Him. A father of the fatherless, and a defender of the widows, is God in His holy habitation. God settles the lonely in families; He leads the prisoners out to prosperity, but the rebellious dwell in a sun-scorched land. 
 
@@ -3692,9 +3692,11 @@ This week, we reflect on teachings: New Testament instruction about how Jesus ac
 
 ## Twenty-Ninth Day of Lent
 
+**New Birth Into a Living Hope**
+
 ### SCRIPTURE READING
 
-#### You Were Redeemed From the Empty Way of Life
+#### Redeemed From the Empty Way of Life
 
 Blessed be the God and Father of our Lord Jesus Christ! By His great mercy He has given us new birth into a living hope through the resurrection of Jesus Christ from the dead, and into an inheritance that is imperishable, undefiled, and unfading, reserved in heaven for you, who through faith are shielded by God’s power for the salvation that is ready to be revealed in the last time. In this you greatly rejoice, though now for a little while you may have had to suffer grief in various trials so that the proven character of your faith—more precious than gold, which perishes even though refined by fire—may result in praise, glory, and honor at the revelation of Jesus Christ. Though you have not seen Him, you love Him; and though you do not see Him now, you believe in Him and rejoice with an inexpressible and glorious joy, now that you are receiving the goal of your faith, the salvation of your souls. 
 
@@ -3827,6 +3829,8 @@ Withdraw our hearts from all earthly love of creatures, and from filthiness, up 
 
 ## Thirtieth Day of Lent
 
+**Mediator of a New Covenant**
+
 ### SCRIPTURE READING
 
 #### Thus Securing Eternal Redemption
@@ -3955,6 +3959,8 @@ O Lord, I have heard Your speech, and I was afraid; I considered Your works and 
 
 ## Thirty-First Day of Lent
 
+**Once for All Sacrifice**
+
 ### SCRIPTURE READING
 
 #### He Offered for All Time One Sacrifice for Sins
@@ -4078,6 +4084,8 @@ Forgive us our sins, forgive us our iniquities, cleanse us from our filthiness, 
 << John Bradford, “Prayer on the Wrath of God Against Sin”
 
 ## Thirty-Second Day of Lent
+
+
 
 ### SCRIPTURE READING
 
