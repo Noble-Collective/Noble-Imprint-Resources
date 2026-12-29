@@ -34,7 +34,9 @@ For to this you were called, because Christ also suffered for you, leaving you a
 
 ### A FIRST WORD: AN INVITATION TO FEAST
 
-#### Doxology: A Gathering Song
+### GATHERING SONG
+
+#### Doxology
 
 ##### PEOPLE
 
@@ -43,13 +45,13 @@ Praise Him all creatures here below.
 Praise Him above ye heav’nly host.
 Praise Father, Son, and Holy Ghost.
 
-#### Greetings
+### GREETINGS
 
 ##### LEADER
 
 Greetings in the name of Christ! This evening we come to feast. Around this symbolic meal, we gather to remember, to confess, to fellowship, and (even) to celebrate. As pilgrims longing for our permanent residence in “the city of the living God” (Hebrews 12:22), this feast strengthens us in our present sojourn as we trek together toward our future homeland. Tonight, the cross is at the center of our gathering, as it is ever at the center of our faith. The cross—that object which represents suffering, judgment, and death—is God’s divine instrument for salvation, forgiveness, and mercy. This evening, we invite you to listen, look, eat, sing, and pray—to engage your whole being—so that your faith will be nourished. As we will see, God really can “prepare a table in the wilderness” (Psalm 78:19). In fact, God can transform a wilderness feast into a banquet of joy and hope. Let us pray!
 
-#### Prayer for Help
+### PRAYER FOR HELP
 
 ##### LEADER
 
@@ -57,7 +59,7 @@ God of mercy and grace. We gather tonight to remember your love toward us in Chr
 
 ### FEASTING IN LAMENT: GRIEVING THE BURDEN AND BONDAGE OF SIN
 
-#### Cup of Bitterness
+### CUP OF BITTERNESS
 
 *Hold up the cup.*
 
@@ -71,7 +73,7 @@ Tonight, we remember and grieve the bitterness of sin. We drink this bitter cup 
 
 *Point (or hold up) to the unlit candle.*
 
-#### Light and Darkness
+### LIGHT AND DARKNESS
 
 ##### LEADER
 
@@ -87,7 +89,9 @@ When God made the world, all creation was a perfect and flourishing paradise. Al
 
 *Blow out the candle.*
 
-#### The Egg and Our Sinful Condition
+### THE EGG
+
+#### Our Sinful Condition
 
 *Hold up the egg.*
 
@@ -139,7 +143,7 @@ O God, we cry out to you in our sinful exile! Help us, O God!
 
 O God, we cry out to you in our sinful exile! Help us, O God!
 
-#### Catechism Questions
+### CATECHISM QUESTIONS
 
 ##### LEADER
 
@@ -157,7 +161,9 @@ What is sin?
 
 Sin is any lack of conformity to God: breaking God’s law, rebelling against God’s rule, doubting God’s word, and stealing God’s glory.
 
-#### Bitter Herbs and the Bitterness of Sin
+### BITTER HERBS
+
+#### The Bitterness of Sin
 
 *Hold up the horseradish.*
 
@@ -197,7 +203,9 @@ The Scriptures remind us of sin’s bitterness.
 
 Blessed are you, our God, Creator of the universe. All that you made was very good. But, the first man ate wrongly, loving the food more than the Giver of food. All creation was struck and groaned. We have been struck and we groan. Great giver of all good things we taste the bitterness and long for something greater. Amen.
 
-#### Psalm 3: A Lament Song
+### LAMENT SONG
+
+#### Psalm 3
 
 ##### PEOPLE
 
@@ -240,7 +248,7 @@ Salvation is yours!
 
 ### FEASTING IN CONFESSION: ACKNOWLEDGING OUR GUILT AND SHAME
 
-#### Cup of Confession
+### CUP OF CONFESSION
 
 *Hold up the cup.*
 
@@ -252,7 +260,9 @@ Tonight, we offer ourselves to God in full disclosure. We drink this sour cup to
 
 *Drink the cup.*
 
-#### Parsley and Our Remorse for Sin
+### PARSLEY
+
+#### Our Remorse for Sin
 
 *Hold up the parsley and salt water.*
 
@@ -280,7 +290,9 @@ The Scriptures help us lament in prayer to God.
 
 “God, have mercy on me, a sinner!” (Luke 18:13)
 
-#### Leaven and the Cleansing from Sin
+### LEAVEN
+
+#### The Cleansing from Sin
 
 *Hold up the leaven or leavened bread.*
 
@@ -302,7 +314,9 @@ Like sin can be hidden in our hearts, leavened bread is hidden throughout this r
 
 Blessed are you, our God. It is you who makes us holy and commands us to go and sin no more. As a picture of our scorn of sin and worldly, lesser desires, we remove the leaven of this place. May we always be so fervent in removing those things that harm our relationship with you, harm our relationship with our neighbor, and harm ourselves. Any leaven which is in our possession that we did not see, any sin in us that we did not see, which we did not remove, we leave in your hands to rid. Amen.
 
-#### Haroset and the Confession of Sin
+### HAROSET
+
+#### The Confession of Sin
 
 *Hold up the apple mixture.*
 
@@ -328,7 +342,9 @@ The Scriptures help us confess our sin to God.
 
 Now, pause in silence to offer your own confession of sin to God.
 
-#### There Is a Fountain: A Confession Song
+### CONFESSION SONG
+
+#### There Is a Fountain
 
 ##### PEOPLE
 
@@ -378,7 +394,7 @@ And shall be till I die.
 
 ### FEASTING IN FAITH: CELEBRATING REDEMPTION IN CHRIST
 
-#### Cup of Faith
+### CUP OF FAITH
 
 *Hold up the cup.*
 
@@ -394,7 +410,7 @@ Tonight, we remember God’s gracious redemption for all who place their faith i
 
 God who gives unending joy, we drink this cup in celebration of Your immeasurable greatness, unimaginable generosity, and countless mercies. We love you! Amen.
 
-#### Jesus as the Light of the World
+### LIGHT OF THE WORLD
 
 *Point (or hold up) to the unlit candle.*
 
@@ -412,7 +428,7 @@ God sent his son, Jesus, into the world to save us from our sin. Into the darkne
 
 As the light of the world, Jesus rescues us from the darkness of sin, death, judgment. We celebrate this work of salvation on the cross. The Bible testifies to this work of salvation.
 
-#### Jesus as the Savior of the World
+### SAVIOR OF THE WORLD
 
 ##### LEADER
 
@@ -470,7 +486,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16).
 
-#### On This Night
+### ON THIS NIGHT
 
 ##### LEADER
 
@@ -532,7 +548,7 @@ On this night we remember that Jesus bore the curse by being hung on a tree…
 
 …so that on every other night we who believe in him can live with the promise and hope of eternal life as an anchor for our souls.
 
-#### Washing of Hands
+### WASHING OF HANDS
 
 *Hold up the water.*
 
@@ -544,7 +560,7 @@ Each table host should bring the bowl of water around to the members of your tab
 
 *Dip your hands in water.*
 
-#### Preparation for the Main Meal
+### PREPARATION FOR THE MAIN MEAL
 
 ##### LEADER
 
@@ -558,13 +574,13 @@ Loving God, Thank you for the gift of your Son. You did not abandon us to condem
 
 Let’s enjoy a meal together!
 
-#### Main Meal Fellowship
+### MAIN MEAL FELLOWSHIP
 
 *Fellowship together around the main meal.*
 
 ### FEASTING IN OBEDIENCE: WALKING FAITHFULLY IN GOD’S WAYS
 
-#### Cup of Obedience
+### CUP OF OBEDIENCE
 
 *Hold up the cup.*
 
@@ -580,7 +596,9 @@ Tonight, we remember what it means to be a redeemed people: saved from sin, sanc
 
 “For the grace of God has appeared, bringing salvation to everyone. It instructs us to renounce ungodliness and worldly passions, and to live sensible, upright, and godly lives in the present age, as we await the blessed hope and glorious appearance of our great God and Savior Jesus Christ. He gave Himself for us to redeem us from all lawlessness and to purify for Himself a people for His own possession, zealous for good deeds.” (Titus 2:11–14)
 
-#### Salt and the Witness of God’s People
+### SALT
+
+#### The Witness of God’s People
 
 ##### LEADER
 
@@ -598,7 +616,9 @@ Let us confess together our God-given vocation as the people of God.
 
 May we be the salt of the earth!
 
-#### Light and the Witness of God’s People
+### LIGHT
+
+#### The Witness of God’s People
 
 Turn down the lights in the room. Point (or hold up) to the candle on the center table.
 
@@ -616,7 +636,7 @@ Light candles at individual tables. Either send one person to light the candle f
 
 May we be the light of the world!
 
-#### Seeking God’s Gracious Help
+### SEEKING GOD’S GRACIOUS HELP
 
 ##### LEADER
 
@@ -626,7 +646,9 @@ May we be the light of the world!
 
 Most Holy God, you make us holy through the blood of your Son, Jesus Christ. We drink this cup as a symbol of the Blood that not only saves us but sanctifies us. Amen!
 
-#### Be Thou My Vision: A Petition Song
+### PETITION SONG
+
+#### Be Thou My Vision
 
 ##### VERSE 1
 
@@ -658,7 +680,7 @@ Still be my Vision, O Ruler of all.
 
 ### FEASTING IN HOPE: LOOKING FORWARD TO THE LIFE TO COME
 
-#### Cup of Hope
+### CUP OF HOPE
 
 *Hold up the cup.*
 
@@ -672,7 +694,9 @@ Put down the cup on the table. Leave it full and do not drink from it.
 
 *Leave the full cup on the table without drinking from it.*
 
-#### Grapes and the Future Promise
+### GRAPES
+
+#### The Future Promise
 
 *Hold up a vine of grapes.*
 
@@ -720,7 +744,9 @@ Amen! Come, risen Lord Jesus!
 
 Amen! Come, risen Lord Jesus!
 
-#### Amazing Grace: A Celebration Song
+### CELEBRATION SONG
+
+#### Amazing Grace
 
 ##### VERSE 1
 
