@@ -684,7 +684,7 @@ May I reach heaven’s joys, O bright heaven’s Sun!
 Heart of my own heart, whatever befall,
 Still be my Vision, O Ruler of all.
 
-## FEASTING IN HOPE: LOOKING FORWARD TO THE LIFE TO COME
+## Feasting in Hope: Looking Forward to the Life to Come
 
 ### CUP OF HOPE
 
@@ -782,7 +782,7 @@ Bright shining as the sun
 We’ve no less days to sing God’s praise
 Than when we’ve first begun
 
-### A LAST WORD: BENEDICTION AND BLESSING
+## A Last Word: Benediction and Blessing
 
 ##### LEADER
 
