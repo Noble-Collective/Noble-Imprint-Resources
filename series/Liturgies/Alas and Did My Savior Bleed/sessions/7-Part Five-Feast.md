@@ -944,7 +944,6 @@ Their fragrance ever sweet.
 
 << Matthew Bridges and Godfrey Thring, “Crown Him with Many Crowns”
 
-
 ### BENEDICTION
 
 ##### LEADER
@@ -952,7 +951,6 @@ Their fragrance ever sweet.
 But our citizenship is in heaven, and we eagerly await a Savior from there, the Lord Jesus Christ, who, by the power that enables Him to subject all things to Himself, will transform our lowly bodies to be like His glorious body. Therefore, my brothers, whom I love and long for, my joy and crown, that is how you must stand firm in the Lord, my beloved.
 
 << Philippians 3:20–4:1
-
 
 
 
