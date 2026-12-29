@@ -18,15 +18,19 @@ This Good Friday feast is a community meal that solemnly celebrates the great wo
 
 As you gather for the feast, take time to quiet your heart, still your mind, and focus your attention. Tonight we will remember the rejection, suffering, and crucifixion of Christ. You can pray this prayer to help you prepare for the evening together.
 
-> Gracious God, Thank you for your Son and his sacrifice on the cross. Jesus is payment for sin. Through faith, may I live in the righteousness of his life. He is the light of the world. By believing in his name, may his light dispel all darkness in me. Jesus is the promised Savior. With full and complete trust, may I learn to surrender my life to Jesus as my Redeemer and Lord. May I humbly receive his love so that I can love God fully and love others truly. Amen!
+Gracious God, Thank you for your Son and his sacrifice on the cross. Jesus is payment for sin. Through faith, may I live in the righteousness of his life. He is the light of the world. By believing in his name, may his light dispel all darkness in me. Jesus is the promised Savior. With full and complete trust, may I learn to surrender my life to Jesus as my Redeemer and Lord. May I humbly receive his love so that I can love God fully and love others truly. Amen!
 
 As others gather at your table, greet them with the following words:
 
-> “Grace and peace to you from God our Father and the Lord Jesus Christ.” (Philippians 1:2)
+Grace and peace to you from God our Father and the Lord Jesus Christ.
+
+<< Philippians 1:2
 
 As you wait for the service to begin, reflect on this passage of the Bible:
 
-For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps: ‘He committed no sin, and no deceit was found in His mouth.’ When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats, but entrusted Himself to Him who judges justly. He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. ‘By His stripes you are healed.’ For ‘you were like sheep going astray,’ but now you have returned to the Shepherd and Overseer of your souls. 1 Peter 2:21–25)
+For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps: ‘He committed no sin, and no deceit was found in His mouth.’ When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats, but entrusted Himself to Him who judges justly. He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. ‘By His stripes you are healed.’ For ‘you were like sheep going astray,’ but now you have returned to the Shepherd and Overseer of your souls. 
+
+<< 1 Peter 2:21–25
 
 ### A FIRST WORD: AN INVITATION TO FEAST
 
