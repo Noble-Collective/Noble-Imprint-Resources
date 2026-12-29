@@ -54,7 +54,7 @@ Noble Imprint
 <br>
 <br>
 
-### Publishing and Licensing ###
+### Publishing and Licensing
 
 _The Call of Christ: A Narrative Journey of Christian Faith_
 
