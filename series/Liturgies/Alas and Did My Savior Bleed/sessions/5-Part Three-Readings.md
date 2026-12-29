@@ -1297,7 +1297,7 @@ Draw us, we beseech You, to Yourself by thoughts of You; and when there rise up 
 
 ## Eleventh Day of Lent
 
-**A Peace Offering to the Lord**
+**A Peace Offering**
 
 ### SCRIPTURE READING
 
