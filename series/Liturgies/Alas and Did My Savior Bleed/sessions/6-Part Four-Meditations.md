@@ -705,11 +705,11 @@ The transformation happens. Thomas is given fresh eyes. The resurrected Christ b
 
 ### RESPONSIVE PRAYER
 
-All-Powerful God, help me see by the light of Jesus' resurrection. Give me peace for this harrowing journey. Grant your joy that our trouble would turn to holy gladness. Forgive us our sins. Help us extend forgiveness to others. Empower us by the Holy Spirit to be witnesses in your world. Heal any doubt or demands that have plagued our hearts. Bring us to uninhibited faith in your Son. Amen.
+All-Powerful God, help me see by the light of Jesus' resurrection. Give me peace for this harrowing journey. Grant your joy to my troubled heart. Help me forgive others as you have forgiven me. Empower me by the Holy Spirit. Heal any doubt or demand that plagues my hearts. Make me your witness to the world. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. How did Jesus appear to this disciples as they were locked behind the door? What did he offer them in their moment of fear?
+1. How did Jesus appear to this disciples behind the locked door? What did he offer them in their moment of fear?
 2. What kept Thomas from believing in Jesus? What is the nature of doubt and skepticism when it comes to the faith?
 3. How are reason and faith rightly related to one another? How does this narrative help us understand the nature of true belief?
 
