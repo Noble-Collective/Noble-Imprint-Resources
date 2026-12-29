@@ -129,9 +129,9 @@ Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are
 
 << Romans 11:26–27
 
-> If we do not perceive our wretchedness and poverty, we shall never know how desirable is that remedy which Christ has brought to us. Let every one consider and examine himself, so as to acknowledge that he is ruined till he is redeemed by Christ.
+> He had once for all surrendered Himself as a man, to live only in and for the will of God, and was always ready, even to the sacrifice of Gethsemane and Calvary, to do that will alone.
 
-<< John Calvin, _Commentary on Isaiah_
+<< Andrew Murray, _Like Christ_
 
 Sin has fractured the intimate communion once enjoyed by Creator and creation. Defying God's command, we have offended God's holiness and violated God's justice. We traded God's good government for our own self-rule. Now, we live in a shroud of guilt, shame, and impurity. There is blood on our hands. So wretched is our condition, we are infected by sin in body and soul, deed and thought, word and intention. In vain, humans have sought to make payment for their sin, to ease divine anger for sin. But there is no human fix to this ruin of our own making. Our crime is too great. To be made right with God, there must be an offering for sin. And this God has provided. Divine pardon is made possible through the sacrifice of God's one and only Son. In Christ, God's wrath is appeased, guilt atoned, and shame is removed. God has achieved what we could not. In confession, we acknowledge the guilt of our sins—sins which have been laid upon Christ. During Lent, we act like the Old Testament saint, admitting blame and receiving the pardon of a sufficient sacrifice. This week we recount Old Testament sacrifices that served as shadows of our full pardon in Jesus Christ. The Passover Lamb, the Levitical offerings, and the Day of Atonement will serve as ancient escorts for our lenten journey—passage from humility to confession of sin.
 
