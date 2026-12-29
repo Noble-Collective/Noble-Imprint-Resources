@@ -826,6 +826,12 @@ Ours the cross, the grave, the skies, Alleluia!
 
 ### COMMUNITY CONFESSION
 
+##### ALL
+
+The Son of Man must be delivered into the hands of sinful men, and be crucified, and on the third day rise again.
+
+<< Luke 24:7
+
 ##### LEADER
 
 Why are you weeping?
@@ -852,27 +858,27 @@ He is not here; He has risen!
 
 ##### LEADER
 
-The Son of Man must be delivered into the hands of sinful men, and be crucified, and on the third day rise again.
+Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. 
 
-<< Luke 24:7
+<< Mark 16:6 
+
+##### PEOPLE
+
+He has risen! He is not here!
+
+<< Mark 16:6
 
 ##### LEADER
 
-Do not be afraid, for I know that you are looking for Jesus, who was crucified. He is not here; He has risen, just as He said! Come, see the place where He lay.
+Do not be afraid, for I know that you are looking for Jesus, who was crucified.
 
 << Matthew 28:5
 
-##### LEADER
+##### PEOPLE
 
 He is not here; He has risen, just as He said!
 
 << Matthew 28:6
-
-Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. 
-
-<< Mark 16:6 He has risen! He is not here! See the place where they put Him.
-
-<< Mark 16:6
 
 
 ### BIBLICAL MEDLEY
@@ -940,6 +946,8 @@ Their fragrance ever sweet.
 
 
 ### BENEDICTION
+
+
 
 
 
