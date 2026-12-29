@@ -765,7 +765,7 @@ As the feast concludes, greet one another with the following blessing:
 ![Painting](12 E- Ancher - 1899 - Communion in Skagen Church)
 Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. Oil on canvas, 62 x 81 cm. Private collection.
 
-## Easter POSTLUDE: Let Us Rejoice
+## Easter Postlude: Let Us Rejoice
 
 ### EASTER PRELUDE
 
