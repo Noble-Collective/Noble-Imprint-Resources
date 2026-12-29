@@ -16,6 +16,8 @@
 //                                                                       when before..sha touched its config.
 //   node .github/scripts/advance-live.mjs classify <sha>               — first: tier 0/1/2 of live..sha (never fails:
 //                                                                       any error = tier 2, check everything).
+//   node .github/scripts/advance-live.mjs settle <sha>                 — P4, tiers 1–2 only: wait for main to settle
+//                                                                       (writes go=true|false; never fails).
 //   node .github/scripts/advance-live.mjs advance <sha> [--override]  — after the checks pass (env TIER from classify).
 // Both write key=value lines to $GITHUB_OUTPUT (live_exists, live_sha, advanced, refresh_website, …).
 import fs from 'node:fs';
@@ -110,6 +112,73 @@ export async function classify({ files, truncated = false, isBook, statusAt }) {
 
 const short = (s) => (s ? String(s).slice(0, 7) : String(s));
 
+// --- P4 batching (Collective-Shared plans/2026-12-08-content-gate-tiers.md §2.2) -----------------------------------
+// Tiers 1–2 only (tier 0 never waits): before the paid product checks, wait until main has had no push for 10 min,
+// capped at 30 min after the oldest unpublished commit. The waiting happens in this public repo's own job (free).
+// Then:
+//   - live already has this commit (an earlier batch published it) → nothing to check: exit in seconds;
+//   - main's head is this commit → check it;
+//   - main moved on and the newer push has its own gate run queued or going → step aside: that run checks main's head
+//     (the concurrency group keeps exactly one waiting run, always the newest push's). Only a run that WAITED steps
+//     aside: a run that is already past quiet/cap at its first look checks its own commit at once, so a burst of
+//     pushes can never make runs chase each other forever;
+//   - the newer push has no run (e.g. "[skip ci]") or GitHub can't say → check this commit (as before P4).
+// Every check therefore runs on its own run's head_sha, so the report, the product runs, advance and the website's
+// tick (content-gate-digest.js, which reads the newest run on main) need no change. Never fails: an error = go now.
+export const SETTLE_QUIET_MS = 10 * 60 * 1000;
+export const SETTLE_CAP_MS = 30 * 60 * 1000;
+const SETTLE_POLL_MS = 60 * 1000;
+const SETTLE_MAX_MS = 35 * 60 * 1000; // a hard stop, whatever the clock says
+
+// Pure: go now, or how long until quiet/cap. Unreadable times = go (never wait on bad data).
+export function settleDecision({ now, lastPushAt, oldestAt, quietMs = SETTLE_QUIET_MS, capMs = SETTLE_CAP_MS }) {
+  const sinceLast = now - lastPushAt;
+  const sinceOldest = now - oldestAt;
+  if (!Number.isFinite(sinceLast) || !Number.isFinite(sinceOldest)) return { go: true, reason: 'unknown', waitMs: 0 };
+  if (sinceLast >= quietMs) return { go: true, reason: 'quiet', waitMs: 0 };
+  if (sinceOldest >= capMs) return { go: true, reason: 'cap', waitMs: 0 };
+  return { go: false, reason: 'wait', waitMs: Math.min(quietMs - sinceLast, capMs - sinceOldest) };
+}
+
+const inLive = (cmp) => cmp && (cmp.status === 'identical' || cmp.status === 'behind');
+const mins = (ms) => `${Math.round(ms / 6000) / 10} min`;
+
+// api: liveSha, mainHead → { sha, date }, compare (with commits [{ sha, date }] + totalCommits), lastPushAt(sha) → ISO
+// or null, hasActiveRun(sha) → bool. Returns { go, reason, message, log }.
+export async function settle({ api, sha, now = () => Date.now(), sleep = (ms) => new Promise((r) => setTimeout(r, ms)), quietMs, capMs }) {
+  const log = [];
+  const started = now();
+  const done = (go, reason, message) => { log.push(message); return { go, reason, message, log }; };
+  try {
+    for (let first = true; ; first = false) {
+      const liveSha = await api.liveSha();
+      if (!liveSha) return done(true, 'no-live', 'No live branch: nothing to batch, checking now.');
+      if (inLive(await api.compare(liveSha, sha))) return done(false, 'already', `live already has ${short(sha)} (an earlier run published it): nothing to check.`);
+      const head = await api.mainHead();
+      const cmp = await api.compare(liveSha, head.sha);
+      if (inLive(cmp)) return done(false, 'already', `live already has main's head ${short(head.sha)}: nothing to check.`);
+      const commits = (cmp && cmp.commits) || [];
+      const partial = !commits.length || (cmp.totalCommits || 0) > commits.length;
+      const oldestAt = partial ? 0 : Math.min(...commits.map((c) => Date.parse(c.date)));
+      const lastPushAt = Date.parse((await api.lastPushAt(head.sha).catch(() => null)) || head.date);
+      const t = now();
+      const d = settleDecision({ now: t, lastPushAt, oldestAt, quietMs, capMs });
+      if (d.go) {
+        const why = d.reason === 'quiet' ? `main has been still for ${mins(t - lastPushAt)}` : d.reason === 'cap' ? `the oldest unpublished commit is ${mins(t - oldestAt)} old (cap)` : 'times unreadable';
+        if (head.sha !== sha && !first && (await api.hasActiveRun(head.sha).catch(() => false))) {
+          return done(false, 'superseded', `${why}; main moved on to ${short(head.sha)}, whose own gate run checks it. Stepping aside.`);
+        }
+        return done(true, d.reason, `${why}: checking ${short(sha)}${head.sha !== sha ? ` (main is at ${short(head.sha)}, which has no gate run of its own)` : ''}.`);
+      }
+      if (t - started >= SETTLE_MAX_MS) return done(true, 'timeout', `Waited ${mins(t - started)}: checking ${short(sha)} now.`);
+      if (first) log.push(`Main is still moving (last push ${mins(t - lastPushAt)} ago, ${commits.length} unpublished commit(s)): waiting up to ${mins(d.waitMs)}.`);
+      await sleep(Math.max(1000, Math.min(d.waitMs, SETTLE_POLL_MS)));
+    }
+  } catch (e) {
+    return done(true, 'error', `Could not settle (${e.message}): checking ${short(sha)} now.`);
+  }
+}
+
 // --- GitHub REST (injectable for tests) ---------------------------------------------------------------------------
 
 export function githubApi({ token = process.env.GITHUB_TOKEN, repo = process.env.GITHUB_REPOSITORY, fetchImpl = fetch } = {}) {
@@ -142,7 +211,24 @@ export function githubApi({ token = process.env.GITHUB_TOKEN, repo = process.env
       // A rename counts on both sides (a book moved out of / into a folder).
       const files = (c.files || []).flatMap((f) => (f.previous_filename ? [f.filename, f.previous_filename] : [f.filename]));
       const n = (c.files || []).length;
-      return { status: c.status, files, truncated: n >= 300 || (c.total_commits > 0 && !c.files) };
+      const commits = (c.commits || []).map((x) => ({ sha: x.sha, date: x.commit?.committer?.date || x.commit?.author?.date }));
+      return { status: c.status, files, truncated: n >= 300 || (c.total_commits > 0 && !c.files), commits, totalCommits: c.total_commits || 0 };
+    },
+    // P4: main's head and its commit time.
+    async mainHead() {
+      const c = await call('GET', '/commits/main');
+      return { sha: c.sha, date: c.commit?.committer?.date };
+    },
+    // P4: when the push that made `sha` main's head happened (the repo activity feed), or null.
+    async lastPushAt(sha) {
+      const a = await call('GET', '/activity?ref=refs/heads/main&activity_type=push&per_page=5');
+      const hit = (a || []).find((x) => x.after === sha);
+      return hit ? hit.timestamp : null;
+    },
+    // P4: does a content-gate push run for `sha` wait or run right now?
+    async hasActiveRun(sha) {
+      const r = await call('GET', `/actions/workflows/content-gate.yml/runs?event=push&head_sha=${sha}&per_page=10`);
+      return ((r && r.workflow_runs) || []).some((x) => x.status !== 'completed');
     },
     async moveLive(sha) {
       await call('PATCH', '/git/refs/heads/live', { sha, force: false });
@@ -243,8 +329,8 @@ function writeOutputs(out) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   const [cmd, sha, arg3] = process.argv.slice(2);
-  if (!['probe', 'advance', 'classify'].includes(cmd) || !/^[0-9a-f]{40}$/.test(sha || '')) {
-    console.log('::error::Usage: advance-live.mjs probe|classify|advance <40-char sha> [before]');
+  if (!['probe', 'advance', 'classify', 'settle'].includes(cmd) || !/^[0-9a-f]{40}$/.test(sha || '')) {
+    console.log('::error::Usage: advance-live.mjs probe|classify|settle|advance <40-char sha> [before]');
     process.exit(2);
   }
   const api = githubApi();
@@ -254,6 +340,13 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
       const out = await runClassify({ api, sha }).catch((e) => ({ tier: '2', tier_reason: `classify failed (${e.message}): checking everything` }));
       console.log(`Tier ${out.tier}: ${out.tier_reason}`);
       writeOutputs(out);
+      process.exit(0);
+    }
+    if (cmd === 'settle') {
+      // Never fails: any error = go (check now).
+      const r = await settle({ api, sha });
+      r.log.forEach((l) => console.log(l));
+      writeOutputs({ go: r.go ? 'true' : 'false', settle_reason: r.reason });
       process.exit(0);
     }
     if (cmd === 'probe') {

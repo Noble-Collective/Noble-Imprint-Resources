@@ -293,3 +293,122 @@ test('content-gate.yml: every step runs with pipefail, so a check piped into tee
   // and no step overrides it with a shell that drops pipefail
   assert.doesNotMatch(job, /\n\s+shell: (sh|bash -e \{0\})/);
 });
+
+// --- P4 batching (Collective-Shared plans/2026-12-08-content-gate-tiers.md §2.2) -----------------------------------
+import { settleDecision, settle } from './advance-live.mjs';
+
+const MIN = 60 * 1000;
+const HOURS = 60 * MIN;
+
+test('settleDecision: go once main has been quiet 10 min, or 30 min after the oldest unpublished commit', () => {
+  const t = Date.parse('2026-12-29T12:00:00Z');
+  // quiet
+  assert.deepEqual(settleDecision({ now: t, lastPushAt: t - 10 * MIN, oldestAt: t - 12 * MIN }), { go: true, reason: 'quiet', waitMs: 0 });
+  // cap, even while pushes keep coming
+  assert.deepEqual(settleDecision({ now: t, lastPushAt: t - MIN, oldestAt: t - 30 * MIN }), { go: true, reason: 'cap', waitMs: 0 });
+  // wait: whichever comes first
+  assert.deepEqual(settleDecision({ now: t, lastPushAt: t - 3 * MIN, oldestAt: t - 5 * MIN }), { go: false, reason: 'wait', waitMs: 7 * MIN });
+  assert.deepEqual(settleDecision({ now: t, lastPushAt: t - MIN, oldestAt: t - 27 * MIN }), { go: false, reason: 'wait', waitMs: 3 * MIN });
+  // bad data never waits
+  assert.equal(settleDecision({ now: t, lastPushAt: NaN, oldestAt: t }).go, true);
+  assert.equal(settleDecision({ now: t, lastPushAt: t, oldestAt: undefined }).go, true);
+});
+
+// A fake main: pushes = [{ sha, at }] (oldest first); live = a sha in that list (or null). `runs` = shas with a gate run
+// queued or going. The clock moves only when the settle step sleeps.
+function settleWorld({ pushes, live, runs = [], startAt, failHead = false }) {
+  const w = { now: startAt, slept: [], calls: { hasRun: [] } };
+  const visible = () => pushes.filter((p) => p.at <= w.now);
+  const idx = (sha) => pushes.findIndex((p) => p.sha === sha);
+  w.api = {
+    async liveSha() { return live; },
+    async mainHead() { if (failHead) throw new Error('boom'); const v = visible(); const h = v[v.length - 1]; return { sha: h.sha, date: new Date(h.at).toISOString() }; },
+    async compare(base, head) {
+      const b = idx(base), h = idx(head === 'main' ? visible().at(-1).sha : head);
+      const status = b === h ? 'identical' : b < h ? 'ahead' : 'behind';
+      const commits = pushes.slice(b + 1, h + 1).map((p) => ({ sha: p.sha, date: new Date(p.at).toISOString() }));
+      return { status, files: [], truncated: false, commits, totalCommits: commits.length };
+    },
+    async lastPushAt(sha) { const p = pushes[idx(sha)]; return p ? new Date(p.at).toISOString() : null; },
+    async hasActiveRun(sha) { w.calls.hasRun.push(sha); return runs.includes(sha); },
+  };
+  w.opts = { now: () => w.now, sleep: async (ms) => { w.slept.push(ms); w.now += ms; } };
+  return w;
+}
+const T = Date.parse('2026-12-29T15:00:00Z');
+
+test('settle: a quiet single edit waits until main has been still 10 min, then checks its own commit', async () => {
+  const w = settleWorld({ pushes: [{ sha: A, at: T - HOURS }, { sha: B, at: T }], live: A, startAt: T + 20 * 1000 });
+  const r = await settle({ api: w.api, sha: B, ...w.opts });
+  assert.equal(r.go, true);
+  assert.equal(r.reason, 'quiet');
+  assert.ok(w.now >= T + 10 * MIN && w.now <= T + 11 * MIN, `went at +${(w.now - T) / MIN} min`);
+  assert.ok(w.slept.every((ms) => ms <= MIN), 'polls at least once a minute (to see new pushes)');
+});
+
+test('settle: live already has the commit (an earlier batch published it) → exits at once, nothing to check', async () => {
+  const w = settleWorld({ pushes: [{ sha: A, at: T - 5 * MIN }, { sha: B, at: T - 4 * MIN }], live: B, startAt: T });
+  const r = await settle({ api: w.api, sha: A, ...w.opts });
+  assert.deepEqual([r.go, r.reason], [false, 'already']);
+  assert.equal(w.slept.length, 0);
+});
+
+test('settle: after waiting, main moved on and the newer push has its own run → this run steps aside (that run checks main\'s head)', async () => {
+  const pushes = [{ sha: A, at: T - HOURS }, { sha: B, at: T }, { sha: C, at: T + 4 * MIN }];
+  const w = settleWorld({ pushes, live: A, runs: [C], startAt: T + 10 * 1000 });
+  const r = await settle({ api: w.api, sha: B, ...w.opts });
+  assert.deepEqual([r.go, r.reason], [false, 'superseded']);
+  assert.ok(w.now >= T + 14 * MIN && w.now <= T + 15 * MIN, `quiet 10 min after C, went at +${(w.now - T) / MIN} min`);
+  assert.deepEqual(w.calls.hasRun, [C]);
+});
+
+test('settle: Matt saving every 2 minutes → the 30-min cap; the run that STARTS past the cap checks its own commit at once', async () => {
+  const pushes = [{ sha: A, at: T - HOURS }];
+  const shas = [];
+  for (let i = 0; i <= 40; i++) { const s = String(i).padStart(2, '0').repeat(20); shas.push(s); pushes.push({ sha: s, at: T + i * 2 * MIN }); }
+  // The first run waits to the cap, then steps aside for the newest push's run.
+  const w1 = settleWorld({ pushes, live: A, runs: shas, startAt: T + 15 * 1000 });
+  const r1 = await settle({ api: w1.api, sha: shas[0], ...w1.opts });
+  assert.deepEqual([r1.go, r1.reason], [false, 'superseded']);
+  assert.ok(w1.now >= T + 30 * MIN && w1.now <= T + 31 * MIN, `cap at +${(w1.now - T) / MIN}`);
+  // That run starts seconds later (a newer push may already exist): past the cap at its first look → goes, never chases.
+  const w2 = settleWorld({ pushes, live: A, runs: shas, startAt: w1.now + 30 * 1000 });
+  const own = pushes.filter((p) => p.at <= w1.now).at(-1).sha;
+  const r2 = await settle({ api: w2.api, sha: own, ...w2.opts });
+  assert.deepEqual([r2.go, r2.reason], [true, 'cap']);
+  assert.equal(w2.slept.length, 0);
+});
+
+test('settle: the newer push has no run (e.g. [skip ci]) → this run checks its own commit rather than leave it unchecked', async () => {
+  const pushes = [{ sha: A, at: T - HOURS }, { sha: B, at: T }, { sha: C, at: T + 2 * MIN }];
+  const w = settleWorld({ pushes, live: A, runs: [], startAt: T + 10 * 1000 });
+  const r = await settle({ api: w.api, sha: B, ...w.opts });
+  assert.equal(r.go, true);
+});
+
+test('settle: never fails and never waits forever — an API error means go now; a hard stop at 35 min', async () => {
+  const w = settleWorld({ pushes: [{ sha: A, at: T - HOURS }, { sha: B, at: T }], live: A, startAt: T, failHead: true });
+  const r = await settle({ api: w.api, sha: B, ...w.opts });
+  assert.equal(r.go, true);
+  assert.match(r.message, /boom/);
+  // An api whose clock never satisfies quiet/cap (bad dates read as "now" each time) still stops.
+  const w2 = settleWorld({ pushes: [{ sha: A, at: T - HOURS }, { sha: B, at: T }], live: A, startAt: T });
+  w2.api.lastPushAt = async () => new Date(w2.now).toISOString();
+  w2.api.compare = async (b, h) => ({ status: 'ahead', files: [], commits: [{ sha: B, date: new Date(w2.now).toISOString() }], totalCommits: 1 });
+  const r2 = await settle({ api: w2.api, sha: B, ...w2.opts });
+  assert.equal(r2.go, true);
+  assert.ok(w2.now - T <= 36 * MIN);
+});
+
+test('content-gate.yml: tier 0 never waits; tiers 1–2 settle in the free settle job before the paid checks; gate needs it', async () => {
+  const { readFileSync } = await import('node:fs');
+  const yml = readFileSync(new URL('../workflows/content-gate.yml', import.meta.url), 'utf8').replace(/\r/g, '');
+  const settleJob = yml.slice(yml.indexOf('\n  settle:\n'), yml.indexOf('\n  gate:\n'));
+  assert.match(settleJob, /advance-live\.mjs classify/);
+  assert.match(settleJob, /advance-live\.mjs settle/);
+  assert.match(settleJob, /steps\.classify\.outputs\.tier != '0'/);
+  const gate = yml.slice(yml.indexOf('\n  gate:\n'));
+  assert.match(gate, /needs: settle/);
+  assert.match(gate, /needs\.settle\.outputs\.go == 'true'/);
+  assert.doesNotMatch(gate, /steps\.classify\./, 'the gate reads the tier from the settle job');
+});
