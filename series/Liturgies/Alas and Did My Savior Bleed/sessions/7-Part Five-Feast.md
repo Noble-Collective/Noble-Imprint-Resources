@@ -685,7 +685,9 @@ Most Holy God, you make us holy through the blood of your Son, Jesus Christ. We 
 
 ##### LEADER
 
-The Lord is compassionate and gracious, slow to anger, abounding in loving devotion. He will no
+And now, O Israel, what does the Lord your God ask of you but to fear the Lord your God by walking in all His ways, to love Him, to serve the Lord your God with all your heart and with all your soul, and to keep the commandments and statutes of the Lord that I am giving you this day for your own good? Behold, to the Lord your God belong the heavens, even the highest heavens, and the earth and everything in it. Yet the Lord has set His affection on your fathers and loved them. And He has chosen you, their descendants after them, above all the peoples, even to this day. Circumcise your hearts, therefore, and stiffen your necks no more. For the Lord your God is God of gods and Lord of lords, the great, mighty, and awesome God, showing no partiality and accepting no bribe. He executes justice for the fatherless and widow, and He loves the foreigner, giving him food and clothing. So you also must love the foreigner, since you yourselves were foreigners in the land of Egypt. You are to fear the Lord your God and serve Him. Hold fast to Him and take your oaths in His name. He is your praise and He is your God, who has done for you these great and awesome wonders that your eyes have seen.
+
+<< Deuteronomy 10:12–21
 
 ### PETITION SONG
 
@@ -784,6 +786,14 @@ Amen! Come, risen Lord Jesus!
 ##### PEOPLE
 
 Amen! Come, risen Lord Jesus!
+
+### DECLARATION OF HOPE
+
+##### LEADER
+
+And now, O Israel, what does the Lord your God ask of you but to fear the Lord your God by walking in all His ways, to love Him, to serve the Lord your God with all your heart and with all your soul, and to keep the commandments and statutes of the Lord that I am giving you this day for your own good? Behold, to the Lord your God belong the heavens, even the highest heavens, and the earth and everything in it. Yet the Lord has set His affection on your fathers and loved them. And He has chosen you, their descendants after them, above all the peoples, even to this day. Circumcise your hearts, therefore, and stiffen your necks no more. For the Lord your God is God of gods and Lord of lords, the great, mighty, and awesome God, showing no partiality and accepting no bribe. He executes justice for the fatherless and widow, and He loves the foreigner, giving him food and clothing. So you also must love the foreigner, since you yourselves were foreigners in the land of Egypt. You are to fear the Lord your God and serve Him. Hold fast to Him and take your oaths in His name. He is your praise and He is your God, who has done for you these great and awesome wonders that your eyes have seen.
+
+<< Deuteronomy 10:12–21
 
 ### CELEBRATION SONG
 
