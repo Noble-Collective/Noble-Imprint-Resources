@@ -155,44 +155,45 @@ There was a man who had two sons. The younger son said to him, “Father, give m
 
 ### SACRED SONG
 
-#### There Is a Fountain
+#### Rock of Ages
 
 #### VERSE 1
 
-There is a fountain filled with blood,  
-Drawn from Immanuel’s veins,  
-And sinners plunged beneath that flood,  
-Lose all their guilty stains.
+Rock of Ages, cleft for me,  
+Let me hide myself in Thee;  
+Let the water and the blood,  
+From Thy riven side which flowed,  
+Be of sin the double cure,  
+Cleanse me from its guilt and power.
 
 #### VERSE 2
 
-The dying thief rejoiced to see,  
-That fountain in his day,  
-And there may I, though vile as he,  
-Wash all my sins away.
+Not the labors of my hands  
+Can fulfill Thy law’s demands;  
+Could my zeal no respite know,  
+Could my tears for ever flow,  
+All for sin could not atone;  
+Thou must save, and Thou alone.
 
 #### VERSE 3
 
-Thou dying Lamb, thy precious blood,  
-Shall never lose its power,  
-Till all the ransomed church of God,  
-Are saved to sin no more.
+Nothing in my hand I bring,  
+Simply to Thy cross I cling;  
+Naked, come to Thee for dress,  
+Helpless, look to Thee for grace;  
+Foul, I to the fountain fly;  
+Wash me, Savior, or I die.
 
 #### VERSE 4
 
-E’er since by faith I saw the stream  
-Thy flowing wounds supply,  
-Redeeming love has been my theme,  
-And shall be till I die.
+While I draw this fleeting breath,  
+When my eyelids close in death,  
+When I soar to worlds unknown,  
+See Thee on Thy judgment throne,  
+Rock of Ages, cleft for me,  
+Let me hide myself in Thee.
 
-#### VERSE 5
-
-And when this feeble, faltering tongue  
-Lies silent in the grave,  
-Then in a nobler, sweeter song,  
-I’ll sing thy power to save.
-
-<< William Cowper, “There Is a Fountain Filled with Blood”
+<< Augustus M. Toplady, “Rock of Ages, Cleft for Me”
 
 ### GOSPEL NARRATIVE
 
