@@ -876,39 +876,43 @@ O Father of all mercy, who have begun Your work in us, further endow us with all
 
 ### POETICAL VERSE
 
+### From Death Returning, Strong to Save
+
 <Poem>
 
-The day of resurrection,
-    Earth, tell it out abroad:
-The Passover of gladness,
-    The Passover of God.
-From death to life eternal,
-    From earth unto the sky,
-Our Christ hath brought us over,
-    With hymns of victory.
+The Lamb’s high banquet we await,
+In snow-white robes of royal state;
+And now, the Red Sea’s channel past,
+To Christ our Prince we sing at last.
 
-Our hearts be pure from evil,
-    That we may see aright
-The Lord in rays eternal
-    Of resurrection light;
-And, listening to His accents,
-    May hear, so calm and plain,
-His own “All hail!” and, hearing,
-    May raise the victor-strain.
+Upon the altar of the cross,
+His body has redeemed our loss;
+And tasting of His roseate blood,
+Our lives are hid with Him in God.
 
-Now let the heavens be joyful,
-    Let earth her song begin,
-Let the round world keep triumph,
-    And all that is therein;
-In grateful exultation
-    Their notes let all things blend,
-For Christ the Lord is risen,
-    Our Joy that hath no end.
+Protected in the Paschal night
+From the destroying angel’s might,
+In triumph went the ransomed free
+From Pharaoh’s cruel tyranny.
+
+Now Christ, our Passover, is slain,
+The Lamb of God without a stain;
+His flesh, the true unleavened bread,
+Is freely offered in our stead.
+
+O all-sufficient sacrifice!
+Beneath Him, hell defeated lies:
+The captives set free by the Lord,
+Whose crowns of life have been restored.
+
+We praise Him, rising from the grave,
+From death returning, strong to save;
+With His right hand the tyrant chains,
+And Paradise for us regains.
 
 </Poem>
 
-<< John of Damascus, “The Day of Resurrection” (tr. John Mason Neale)
-
+<< Latin hymn, “The Lamb’s High Banquet We Await”
 
 ### BIBLICAL MEDLEY
 
