@@ -18,7 +18,7 @@ This Good Friday feast is a community meal that solemnly celebrates the great wo
 
 As you gather for the feast, take time to quiet your heart, still your mind, and focus your attention. Tonight we will remember the rejection, suffering, and crucifixion of Christ. You can pray this prayer to help you prepare for the evening together.
 
-> Gracious God, Thank you for your Son and his sacrifice on the cross. Jesus is payment for sin. Through faith, may I live in the righteousness of his life. He is the light of world. By believing in his name, may his light dispel all darkness in me. Jesus is the promised Savior. With full and complete trust, may I learn to surrender my life to Jesus as my Redeemer and Lord. May I humbly receive his love so that I can love God fully and love others truly. Amen!
+> Gracious God, Thank you for your Son and his sacrifice on the cross. Jesus is payment for sin. Through faith, may I live in the righteousness of his life. He is the light of the world. By believing in his name, may his light dispel all darkness in me. Jesus is the promised Savior. With full and complete trust, may I learn to surrender my life to Jesus as my Redeemer and Lord. May I humbly receive his love so that I can love God fully and love others truly. Amen!
 
 As others gather at your table, greet them with the following words:
 
@@ -290,7 +290,7 @@ God promises to cleanse sinners who confess their sins in genuine faith and sinc
 
 “Your boasting is not good. Do you not know that a little leaven works through the whole batch of dough? Get rid of the old leaven, that you may be a new unleavened batch, as you really are. For Christ, our Passover lamb, has been sacrificed. Therefore let us keep the feast, not with the old bread, leavened with malice and wickedness, but with the unleavened bread of sincerity and of truth.” (1 Corinthians 5:6–8)
 
-Like sin can be hidden in our hearts, leavened bread is hidden throughout this room. All the children can stand and try to find all the bread in the room. Once you find some bread, your need to bring it here in the open so that it can be removed.
+Like sin can be hidden in our hearts, leavened bread is hidden throughout this room. All the children can stand and try to find all the bread in the room. Once you find some bread, you need to bring it here in the open so that it can be removed.
 
 *Instruct the children to find all of the leaven or leavened bread in the room. Bring it to the center and remove it from the room.*
 
@@ -304,7 +304,7 @@ Blessed are you, our God. It is you who makes us holy and commands us to go and 
 
 ##### LEADER
 
-This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters, “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar ... [and] every service they imposed was harsh” (Exodus 1:14). Greater than the burden of brick and mortar, we were all burdened under the harsh rule of sin and Satan. But, God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us of that genuine confession to God brings the sweetness of freedom and redemption.
+This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters, “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar ... [and] every service they imposed was harsh” (Exodus 1:14). Greater than the burden of brick and mortar, we were all burdened under the harsh rule of sin and Satan. But, God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us that genuine confession to God brings the sweetness of freedom and redemption.
 
 Take a piece of matzah and put some haroset on it. Let us eat to remember the burden of sin and sweet freedom of confession.
 
@@ -318,7 +318,7 @@ The Scriptures help us confess our sin to God.
 
 “O Israel, put your hope in the Lord, for with the Lord is loving devotion, and with Him is redemption in abundance. And He will redeem Israel from all iniquity.” (Psalm 130:7–8)
 
-“Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit.” (Psalm 31:1–2)
+“Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit.” (Psalm 32:1–2)
 
 ##### LEADER
 
@@ -580,11 +580,11 @@ Tonight, we remember what it means to be a redeemed people: saved from sin, sanc
 
 ##### LEADER
 
-God calls us to season the world with the grace of the gospel and the testimony of our lives. Jesus teaches us, “You are the salt of the earth. But if the salt loses its savor, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled by men” (Matthew 5:13). Paul also instructs us, “Act wisely toward outsiders, redeeming the time. Let your speech always be gracious, seasoned with salt, so that you may know how to answer everyone” (Colossians 4:4–5).
+God calls us to season the world with the grace of the gospel and the testimony of our lives. Jesus teaches us, “You are the salt of the earth. But if the salt loses its savor, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled by men” (Matthew 5:13). Paul also instructs us, “Act wisely toward outsiders, redeeming the time. Let your speech always be gracious, seasoned with salt, so that you may know how to answer everyone” (Colossians 4:5–6).
 
 We dip our finger into the bowl of salt water and spread it to the ground to represent our responsibility to season the earth with the grace of Christ.
 
-Dip your finger the salt water. Spread it to the ground.
+Dip your finger in the salt water. Spread it to the ground.
 
 ##### LEADER
 
@@ -610,7 +610,7 @@ Light candles at individual tables. Either send one person to light the candle f
 
 ##### PEOPLE
 
-May we be the light of world!
+May we be the light of the world!
 
 #### Seeking God’s Gracious Help
 
@@ -702,7 +702,7 @@ Amen! Come, risen Lord Jesus!
 
 ##### LEADER
 
-“The God of peace will soon crush Satan under your feet. The grace of our Lord Jesus Christ be with you.” (1 Corinthians 16:20)
+“The God of peace will soon crush Satan under your feet. The grace of our Lord Jesus Christ be with you.” (Romans 16:20)
 
 ##### PEOPLE
 
