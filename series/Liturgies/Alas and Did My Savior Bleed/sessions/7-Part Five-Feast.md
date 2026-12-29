@@ -876,7 +876,7 @@ O Father of all mercy, who have begun Your work in us, further endow us with all
 
 ### POETICAL VERSE
 
-### From Death Returning, Strong to Save
+#### From Death Returning, Strong to Save
 
 <Poem>
 
