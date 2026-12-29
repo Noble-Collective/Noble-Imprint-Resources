@@ -354,8 +354,6 @@ The Scriptures help us confess our sin to God.
 
 ##### PEOPLE
 
-“O Israel, put your hope in the Lord, for with the Lord is loving devotion, and with Him is redemption in abundance. And He will redeem Israel from all iniquity.” (Psalm 130:7–8)
-
 “Blessed is he whose transgressions are forgiven, whose sins are covered. Blessed is the man whose iniquity the Lord does not count against him, in whose spirit there is no deceit.” (Psalm 32:1–2)
 
 ##### LEADER
