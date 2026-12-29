@@ -32,7 +32,7 @@ Grace and peace to you from God our Father and the Lord Jesus Christ.
 
 ### REFLECTING ON THE WORD
 
-As you wait for the service to begin, reflect on this passage of the Bible.
+*As you wait for the service to begin, reflect on this passage of the Bible.*
 
 For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps: ‘He committed no sin, and no deceit was found in His mouth.’ When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats, but entrusted Himself to Him who judges justly. He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. ‘By His stripes you are healed.’ For ‘you were like sheep going astray,’ but now you have returned to the Shepherd and Overseer of your souls. 
 
