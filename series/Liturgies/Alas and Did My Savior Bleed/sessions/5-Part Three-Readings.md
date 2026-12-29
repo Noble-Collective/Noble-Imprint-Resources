@@ -4629,11 +4629,11 @@ This week, we reflect on festivals: John's portrayal of Jesus as the fulfillment
 
 ## Thirty-Sixth Day of Lent
 
-
+**I Will Raise It Up Again**
 
 ### SCRIPTURE READING
 
-#### In Three Days I Will Raise It Up Again
+#### The Fine Wine
 
 On the third day a wedding took place at Cana in Galilee. Jesus’ mother was there, and Jesus and His disciples had also been invited to the wedding. When the wine ran out, Jesus’ mother said to Him, “They have no more wine.” “Woman, what is that to you and to Me?” Jesus replied. “My hour has not yet come.” His mother said to the servants, “Do whatever He tells you.” Now six stone water jars had been set there for the Jewish rites of purification. Each could hold from twenty to thirty gallons. Jesus told the servants, “Fill the jars with water.” So they filled them to the brim. “Now draw some out,” He said, “and take it to the master of the banquet.” They did so, and the master of the banquet tasted the water that had been turned into wine. He did not know where it was from, but the servants who had drawn the water knew. Then he called the bridegroom aside and said, “Everyone serves the fine wine first, and then the cheap wine after the guests are drunk. But you have saved the fine wine until now!” Jesus performed this, the first of His signs, at Cana in Galilee. He thus revealed His glory, and His disciples believed in Him. After this, He went down to Capernaum with His mother and brothers and His disciples, and they stayed there a few days. 
 
@@ -4760,6 +4760,8 @@ Almighty God, Father of all mercies, we Your unworthy servants do give You most 
 << _The Book of Common Prayer_, “A General Thanksgiving”
 
 ## Thirty-Seventh Day of Lent
+
+**This Is the Sabbath Day**
 
 ### SCRIPTURE READING
 
@@ -4905,6 +4907,8 @@ To whom shall we come but unto the living one for life, and to the eternal for t
 
 ## Thirty-Eighth Day of Lent
 
+**Come Down from Heaven**
+
 ### SCRIPTURE READING
 
 #### True Bread From Heaven
@@ -5046,6 +5050,8 @@ Oh the precious juice of the fruit of the vine, wherewith You refresh my soul! I
 << Joseph Hall, _The Devout Soul_
 
 ## Thirty-Ninth Day of Lent
+
+
 
 ### SCRIPTURE READING
 
