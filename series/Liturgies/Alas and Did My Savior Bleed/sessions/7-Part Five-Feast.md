@@ -830,58 +830,43 @@ Ours the cross, the grave, the skies, Alleluia!
 
 The Son of Man must be delivered into the hands of sinful men, and be crucified, and on the third day rise again.
 
-<< Luke 24:7
-
 ##### LEADER
 
 Why are you weeping?
-
-<< John 20:13
 
 ##### PEOPLE
 
 Because they have taken my Lord away, and I do not know where they have put Him.
 
-<< John 20:13
-
 ##### LEADER
 
-Why do you look for the living among the dead? 
-
-<< Luke 24:5
+Why do you look for the living among the dead?
 
 ##### PEOPLE
 
-He is not here; He has risen! 
-
-<< Luke 24:6
+He is not here; He has risen!
 
 ##### LEADER
 
-Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. 
-
-<< Mark 16:6 
+Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified.
 
 ##### PEOPLE
 
 He has risen! He is not here!
 
-<< Mark 16:6
-
 ##### LEADER
 
 Do not be afraid, for I know that you are looking for Jesus, who was crucified.
-
-<< Matthew 28:5
 
 ##### PEOPLE
 
 He is not here; He has risen, just as He said!
 
-<< Matthew 28:6
+<< Luke 24:7; John 20:13; Luke 24:5–6;
+<< Mark 16:6; Matthew 28:5–6
 
 
-CORPORATE PRAYER
+### CORPORATE PRAYER
 
 ##### LEADER
 
