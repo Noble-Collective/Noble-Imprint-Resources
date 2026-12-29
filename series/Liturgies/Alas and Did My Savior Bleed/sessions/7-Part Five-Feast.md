@@ -681,6 +681,12 @@ May we be the light of the world!
 
 Most Holy God, you make us holy through the blood of your Son, Jesus Christ. We drink this cup as a symbol of the Blood that not only saves us but sanctifies us. Amen!
 
+### PROMISE OF OBEDIENCE
+
+##### LEADER
+
+The Lord is compassionate and gracious, slow to anger, abounding in loving devotion. He will no
+
 ### PETITION SONG
 
 #### Be Thou My Vision
