@@ -14,7 +14,9 @@
 
 This Good Friday feast is a community meal that solemnly celebrates the great work of salvation accomplished for us on the cross. During this feast, churches remember Christ's death on the cross, considering the bitter cup of suffering and death that he would drink. We feast slowly and prayerfully lest we rush too quickly and recklessly past the landmark event of sacrifice and substitution which is for us salvation and redemption.
 
-### GOOD FRIDAY PREAMBLE
+## Good Friday Preamble
+
+### 
 
 As you gather for the feast, take time to quiet your heart, still your mind, and focus your attention. Tonight we will remember the rejection, suffering, and crucifixion of Christ. You can pray this prayer to help you prepare for the evening together.
 
