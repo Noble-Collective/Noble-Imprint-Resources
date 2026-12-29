@@ -874,7 +874,7 @@ O Father of all mercy, who have begun Your work in us, further endow us with all
 
 << Martin Luther, _Luther’s Prayers_
 
-### BIBLICAL MEDLEY
+### POETICAL VERSE
 
 <Poem>
 
