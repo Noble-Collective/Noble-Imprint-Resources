@@ -26,5 +26,8 @@
     },
     "pronunciation_dictionary_id": null
   },
-  "maxNavHeadingLevel": 3
+  "maxNavHeadingLevel": 3,
+  "print": {
+    "edition": "Paperback, 2025"
+  }
 }
