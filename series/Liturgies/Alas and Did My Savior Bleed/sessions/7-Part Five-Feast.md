@@ -2,7 +2,7 @@
 
 ## Good Friday Feast: Let Us Remember
 
-### GOOD FRIDAY FEAST PRELUDE
+### GOOD FRIDAY PRELUDE
 
 > Then He began to teach them that the Son of Man must suffer many things and be rejected by the elders, chief priests, and scribes, and that He must be killed and after three days rise again.
 
@@ -14,22 +14,7 @@
 
 This Good Friday feast is a community meal that solemnly celebrates the great work of salvation accomplished for us on the cross. During this feast, churches remember Christ's death on the cross, considering the bitter cup of suffering and death that he would drink. We feast slowly and prayerfully lest we rush too quickly and recklessly past the landmark event of sacrifice and substitution which is for us salvation and redemption.
 
-## Feast Liturgy
-
-<!-- Drafting notes from the Easter file, kept word for word:
-Preparation, SONG, PRELUDE
-When stand and when sit.????
-Welcome to a Good Friday meal where we will celebrate deatho f Christ. We gather with somber hearts remembering our sin. PARAGRAPH Give instructions for setting things up; logistical talk
-Prelude
-INTRODUCTORY SONG
-VERY HEAVEY ON LEADER first two sections
-Italicized instructions that are not spoken
-Spoken instructions that guide meal
-Spoken instructions that prompt next readings : Let the people say the Leader will read and the people will respond
-Eat the egg and wait for people to finish.
-Readings
-Need time instructions to wait for cup to be filled; separate instruction or separating paragraphs
--->
+## G
 
 As you gather for the feast, take time to quiet your heart, still your mind, and focus your attention. Tonight we will remember the rejection, suffering, and crucifixion of Christ. You can pray this prayer to help you prepare for the evening together.
 
@@ -792,9 +777,114 @@ Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. O
 
 << J. Gresham Machen, _Christianity and Liberalism_
 
+Easter Preamble
+
 Death and sin are defeated. The victory of the cross gives way to the triumph of the empty tomb. We cannot find Good Friday to be good unless we know the empty tomb three days later. In this final corporate liturgy, raise your voices and lift your hearts with elevated joy at the God who promises you forgiven life in his death and unending life in his resurrection.
 
-<!-- More crucifixion centric section in middle -->
+### SACRED SONG
+
+#### Christ the Lord Is Risen Today
+
+##### VERSE 1
+
+Christ, the Lord, is risen today,  
+Sons of men and angels say:  
+Raise your joys and triumphs high;  
+Sing, ye heavens, and earth, reply.
+
+##### VERSE 2
+
+Love’s redeeming work is done;  
+Fought the fight, the battle won:  
+Lo! our Sun’s eclipse is o’er;  
+Lo! He sets in blood no more.
+
+##### VERSE 3
+
+Vain the stone, the watch, the seal;  
+Christ hath burst the gates of hell:  
+Death in vain forbids His rise;  
+Christ hath opened paradise.
+
+##### VERSE 4
+
+Lives again our glorious King:  
+Where, O death, is now thy sting?  
+Once He died our souls to save:  
+Where thy victory, O grave?
+
+##### VERSE 5
+
+Soar we now where Christ hath led,  
+Following our exalted Head;  
+Made like Him, like Him we rise;  
+Ours the cross, the grave, the skies.
+
+<< Charles Wesley, “Christ the Lord Is Risen Today”
+
+### SACRED SONG
+
+#### Crown Him with Many Crowns
+
+##### VERSE 1
+
+Crown Him with many crowns,  
+The Lamb upon His throne;  
+Hark, how the heavenly anthem drowns  
+All music but its own:  
+Awake, my soul, and sing  
+Of Him who died for thee,  
+And hail Him as thy matchless King  
+Through all eternity.
+
+##### VERSE 2
+
+Crown Him the Lord of love:  
+Behold His hands and side,  
+Rich wounds, yet visible above,  
+In beauty glorified:  
+No angel in the sky  
+Can fully bear that sight,  
+But downward bends his burning eye  
+At mysteries so bright.
+
+##### VERSE 3
+
+Crown Him the Lord of life,  
+Who triumphed o’er the grave,  
+And rose victorious in the strife  
+For those He came to save:  
+His glories now we sing,  
+Who died, and rose on high,  
+Who died eternal life to bring,  
+And lives that death may die.
+
+##### VERSE 4
+
+Crown Him the Lord of peace;  
+Whose power a scepter sways  
+From pole to pole, that wars may cease,  
+Absorbed in prayer and praise:  
+His reign shall know no end;  
+And round His piercèd feet  
+Fair flowers of Paradise extend  
+Their fragrance ever sweet.
+
+##### VERSE 5
+
+Crown Him the Lord of years,  
+The Potentate of time;  
+Creator of the rolling spheres,  
+Ineffably sublime:  
+All hail, Redeemer, hail!  
+For Thou hast died for me;  
+Thy praise shall never, never fail  
+Throughout eternity.
+
+<< Matthew Bridges and Godfrey Thring, “Crown Him with Many Crowns”
+
+
+
 
 ![Painting](13 E- van Gogh - 1890 - Almond blossom)
 van Gogh, Vincent. _Almond Blossom_. 1890. Oil on canvas, 73.5 x 92.4 cm. Van Gogh Museum.
