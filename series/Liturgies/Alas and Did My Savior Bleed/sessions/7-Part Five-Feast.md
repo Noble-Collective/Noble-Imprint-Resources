@@ -883,15 +883,11 @@ He is not here; He has risen, just as He said!
 
 CORPORATE PRAYER
 
-I thank You, dear God and Father, that You have called and permitted me to come into Your Church. I confess and lament my unbelief and thanklessness in not appreciating all these blessings. Grant me-a true and firm faith that will continue until I shall arrive where all things abide forever, which will be after the resurrection of the dead, in everlasting life. Amen.
+##### LEADER
 
-O God and Father, give us graciously what belongs to the body and its life. O Thou Son of God, free us from sin, and mercifully grant us Thy Spirit. O God, the Holy Ghost, heal, comfort, and make us strong against the devil,
+O Father of all mercy, who have begun Your work in us, further endow us with all fullness of wisdom and knowledge, that we may be assured in our hearts and fully know how the Spirit who has raised up our Lord also enlivens the faith within us, with like power and strength. Through Him we have also risen from the dead according to His mighty power, which works in us through Your holy word. Help us to grow in the knowledge of Your dear Son, our Lord Jesus Christ, and to remain firm in the confession of His blessed word. Give us the love to be of one mind and to serve one another in Christ, that we may not be afraid of that which is disagreeable, nor of the rage of the incendiary whose torch is almost extinguished. Dear Father, You will guard us, that his craftiness may not take the place of our pure faith. Grant that our cross and sufferings may tend to a blessed and sure hope of the coming of our Savior Jesus Christ, for whom we daily wait. Amen.
 
-and finally resurrection
-
-give us the victory, from the dead.
-
-and Amen.
+<< Martin Luther, _Luther’s Prayers_
 
 ### BIBLICAL MEDLEY
 
