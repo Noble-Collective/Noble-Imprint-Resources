@@ -14,7 +14,7 @@
 
 This Good Friday feast is a community meal that solemnly celebrates the great work of salvation accomplished for us on the cross. During this feast, churches remember Christ's death on the cross, considering the bitter cup of suffering and death that he would drink. We feast slowly and prayerfully lest we rush too quickly and recklessly past the landmark event of sacrifice and substitution which is for us salvation and redemption.
 
-## G
+### GOOD FRIDAY PREAMBLE
 
 As you gather for the feast, take time to quiet your heart, still your mind, and focus your attention. Tonight we will remember the rejection, suffering, and crucifixion of Christ. You can pray this prayer to help you prepare for the evening together.
 
@@ -765,7 +765,7 @@ As the feast concludes, greet one another with the following blessing:
 ![Painting](12 E- Ancher - 1899 - Communion in Skagen Church)
 Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. Oil on canvas, 62 x 81 cm. Private collection.
 
-## Easter Postlude: Let Us Rejoice
+## Easter POSTLUDE: Let Us Rejoice
 
 ### EASTER PRELUDE
 
@@ -777,10 +777,11 @@ Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. O
 
 << J. Gresham Machen, _Christianity and Liberalism_
 
-Easter Preamble
+This Easter liturgy is a community celebration of Christ's resurrection from the dead. The suffering of the Good Friday feast is a community meal that solemnly celebrates the great work of salvation accomplished for us on the cross. During this feast, churches remember Christ's death on the cross, considering the bitter cup of suffering and death that he would drink. We feast slowly and prayerfully lest we rush too quickly and recklessly past the landmark event of sacrifice and substitution which is for us salvation and redemption.
 
-Death and sin are defeated. The victory of the cross gives way to the triumph of the empty tomb. We cannot find Good Friday to be good unless we know the empty tomb three days later. In this final corporate liturgy, raise your voices and lift your hearts with elevated joy at the God who promises you forgiven life in his death and unending life in his resurrection.
+### EASTER PRELUDE
 
+Christ has risen. Death and sin are defeated. The victory of the cross gives way to the triumph of the empty tomb. We cannot find Good Friday to be good unless we know the empty tomb three days later. In this final corporate liturgy, raise your voices and lift your hearts with elevated joy at the God who promises you forgiven life in his death and unending life in his resurrection.
 ### SACRED SONG
 
 #### Christ the Lord Is Risen Today
