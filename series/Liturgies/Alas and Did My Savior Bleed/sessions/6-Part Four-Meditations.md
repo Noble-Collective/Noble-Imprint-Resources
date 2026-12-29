@@ -621,7 +621,7 @@ But eventually these disciples come to see anew. Come and acquire their eyes of 
 
 ### RESPONSIVE PRAYER
 
-All-Knowing God, give us eyes of faith. Quicken us to believe. Rescue us from the blindness of a dull and foolish heart. Help us to see Jesus for who he really is, to live our ordinary days in the power of Christ's resurrection, to sojourn each day with the living Christ as our companion. Amen.
+Loving Lord, give us eyes of faith. Quicken us to believe. Rescue us from a dull and foolish heart. Help us to see Jesus for who he really is, to live ordinary days in the power of Jesus' life, to sojourn each day with the risen Christ as our companion. Amen.
 
 ### REFLECTION QUESTIONS
 
