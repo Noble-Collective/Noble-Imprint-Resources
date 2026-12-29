@@ -4085,7 +4085,7 @@ Forgive us our sins, forgive us our iniquities, cleanse us from our filthiness, 
 
 ## Thirty-Second Day of Lent
 
-
+**To Be Just and to Justify**
 
 ### SCRIPTURE READING
 
@@ -4214,6 +4214,8 @@ Hear, O God of heaven, and record it in the book of Your remembrance, that hence
 << Philip Doddridge, _The Rise and Progress of Religion in the Soul_
 
 ## Thirty-Third Day of Lent
+
+**Now Received Reconciliation**
 
 ### SCRIPTURE READING
 
@@ -4344,6 +4346,8 @@ O Christ! You are my sin, in being made sin for me, and You are my curse, in bei
 
 ## Thirty-Fourth Day of Lent
 
+**Triumphing Over Them**
+
 ### SCRIPTURE READING
 
 #### He Disarmed the Powers and Authorities
@@ -4465,6 +4469,8 @@ Lord, I am Yours much more than my own; receive Your own, take care of Your own.
 << Richard Baxter, _The Last Work of a Believer_
 
 ## Thirty-Fifth Day of Lent
+
+**Put to Death Their Hostility**
 
 ### SCRIPTURE READING
 
@@ -4622,6 +4628,8 @@ Vermehren, Frederik. _A Sower_. 1859. Oil on canvas, 76 x 89 cm. National Galler
 This week, we reflect on festivals: John's portrayal of Jesus as the fulfillment of the Old Testament feasts. During Jesus ministry, he taught and acted in ways that would depict him as the climax of festal joy. In his life, death, and resurrection, Jesus brought an end to human hunger, thirst, death, and despair. Listen to Jesus during the marriage banquet in Cana and during the sacred feast of Passover. See him heal on the Sabbath and teach during the Feast of Tabernacles. During the Feast of Dedication, find him as the Good Shepherd. As his final Passover took place, discover Jesus as our atoning sacrifice, life-giving substitute, and loving master. Accept Jesus' invitation to his blessed banquet and find him as the feast's rich and promised fare.
 
 ## Thirty-Sixth Day of Lent
+
+
 
 ### SCRIPTURE READING
 
