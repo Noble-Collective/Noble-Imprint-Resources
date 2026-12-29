@@ -487,8 +487,8 @@ Gracious King, we thank you for the crucified Christ, dead and buried. He is our
 2. Why are the events on this day important? How is Jesus's work on the cross rest-giving to believers?
 3. How did Joseph and Nicodemus serve Jesus? What was important about the tomb in which they laid Jesus?
 
-![Painting](10 E- van der Ouderaa - 1893 - The holy women returning from Christ’s grave)
-van der Ouderaa, Pieter. _The Holy Women Returning from Christ’s Grave_. 1893. Oil on canvas, 177 x 272 cm. Royal Museum of Fine Arts Antwerp.
+![Painting](10 E- Zurbaran - 1635 - Agnus Dei)
+Zurbarán, Francisco de. _Agnus Dei_. 1635–1640. Oil on canvas, 37.3 x 62 cm. Museo del Prado.
 
 ## Easter Week: Resurrection
 

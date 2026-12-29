@@ -4610,8 +4610,8 @@ O dear Jesus, who have bought me with the precious price of Your own blood, let 
 
 << Richard Allestree, _The Whole Duty of Man_
 
-![Painting](08 E- Vermehren - 1859 - A sower)
-Vermehren, Frederik. _A Sower_. 1859. Oil on canvas, 76 x 89 cm. National Gallery of Denmark.
+![Painting](08 E- van Gogh - 1885 - Still life with Bible)
+van Gogh, Vincent. _Still Life with Bible_. 1885. Oil on canvas, 65.7 x 78.5 cm. Van Gogh Museum.
 
 ## Week Six: Festivals
 

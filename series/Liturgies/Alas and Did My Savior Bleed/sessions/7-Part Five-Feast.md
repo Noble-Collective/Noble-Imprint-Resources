@@ -857,8 +857,8 @@ As the feast concludes, greet one another with the following blessing:
 
 “The grace of our Lord Jesus Christ be with you.” (Romans 16:20)
 
-![Painting](12 E- Ancher - 1899 - Communion in Skagen Church)
-Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. Oil on canvas, 62 x 81 cm. Private collection.
+![Painting](12 E- van Eyck - 1432 - Adoration of the mystic lamb)
+van Eyck, Hubert and Jan. _Adoration of the Mystic Lamb_ (Ghent Altarpiece). 1432. Oil on panel, 134.3 x 237.5 cm. Saint Bavo’s Cathedral, Ghent.
 
 ## Easter Postlude: Let Us Rejoice
 
@@ -1073,8 +1073,6 @@ Their fragrance ever sweet.
 But our citizenship is in heaven, and we eagerly await a Savior from there, the Lord Jesus Christ, who, by the power that enables Him to subject all things to Himself, will transform our lowly bodies to be like His glorious body. Therefore, my brothers, whom I love and long for, my joy and crown, that is how you must stand firm in the Lord, my beloved.
 
 << Philippians 3:20–4:1
-
-
 
 ![Painting](13 E- van Gogh - 1890 - Almond blossom)
 van Gogh, Vincent. _Almond Blossom_. 1890. Oil on canvas, 73.5 x 92.4 cm. Van Gogh Museum.
