@@ -893,7 +893,6 @@ For what I received I passed on to you as of first importance: that Christ died 
 << Job 19:25–26; 1 Corinthians 15:54–57; Psalm 30:3;
 << Romans 6:5; 1 Corinthians 15:58
 
-
 ### SACRED SONG
 
 #### Crown Him with Many Crowns
@@ -938,7 +937,7 @@ Whose power a scepter sways
 From pole to pole, that wars may cease,  
 Absorbed in prayer and praise:  
 His reign shall know no end;  
-And round His piercèd feet  
+And round His pierced feet  
 Fair flowers of Paradise extend  
 Their fragrance ever sweet.
 
