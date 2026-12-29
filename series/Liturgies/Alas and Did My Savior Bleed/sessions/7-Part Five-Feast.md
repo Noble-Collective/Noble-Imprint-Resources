@@ -881,6 +881,18 @@ He is not here; He has risen, just as He said!
 << Matthew 28:6
 
 
+CORPORATE PRAYER
+
+I thank You, dear God and Father, that You have called and permitted me to come into Your Church. I confess and lament my unbelief and thanklessness in not appreciating all these blessings. Grant me-a true and firm faith that will continue until I shall arrive where all things abide forever, which will be after the resurrection of the dead, in everlasting life. Amen.
+
+O God and Father, give us graciously what belongs to the body and its life. O Thou Son of God, free us from sin, and mercifully grant us Thy Spirit. O God, the Holy Ghost, heal, comfort, and make us strong against the devil,
+
+and finally resurrection
+
+give us the victory, from the dead.
+
+and Amen.
+
 ### BIBLICAL MEDLEY
 
 #### To the Raised and Redeemed
