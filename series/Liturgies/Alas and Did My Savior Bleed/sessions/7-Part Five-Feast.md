@@ -63,7 +63,7 @@ Greetings in the name of Christ! This evening we come to feast. Around this symb
 
 God of mercy and grace. We gather tonight to remember your love toward us in Christ. No greater love has there been than when you “[proved your] love for us in this: while we were still sinners, Christ died for us” (Romans 5:8). But, we confess, our memories grow weak in this earthly wilderness. Our ears are often too dull to heed your word. Our eyes are too weak to see your works. Our appetites draw us away from that which satisfies. Our minds are easily shackled with falsehood. Our feet are prone to wander in sin. Our hearts are enticed by shallow loves. Today, as all days, we need your mercy and grace and love. This night, may our encounter with your love help us to “love the Lord [our] God with all [our] heart and with all [our] soul and with all [our] strength and with all [our] mind” (Luke 10:27). Amen!
 
-### FEASTING IN LAMENT: GRIEVING THE BURDEN AND BONDAGE OF SIN
+## Feasting in Lament: Grieving the Burden and Bondage of Sin
 
 ### CUP OF BITTERNESS
 
@@ -252,7 +252,7 @@ Get up Lord! Strike your blow!
 Get up Lord! Let them know!
 Salvation is yours!
 
-### FEASTING IN CONFESSION: ACKNOWLEDGING OUR GUILT AND SHAME
+## Feasting in Confession: Acknowledging Our Guilt and Shame
 
 ### CUP OF CONFESSION
 
@@ -398,7 +398,7 @@ And shall be till I die;
 Redeeming love has been my theme,
 And shall be till I die.
 
-### FEASTING IN FAITH: CELEBRATING REDEMPTION IN CHRIST
+## Feasting in Faith: Celebrating Redemption in Christ
 
 ### CUP OF FAITH
 
@@ -584,7 +584,7 @@ Let’s enjoy a meal together!
 
 *Fellowship together around the main meal.*
 
-### FEASTING IN OBEDIENCE: WALKING FAITHFULLY IN GOD’S WAYS
+## Feasting in Obedience: Walking Faithfully in God’s Ways
 
 ### CUP OF OBEDIENCE
 
@@ -684,7 +684,7 @@ May I reach heaven’s joys, O bright heaven’s Sun!
 Heart of my own heart, whatever befall,
 Still be my Vision, O Ruler of all.
 
-### FEASTING IN HOPE: LOOKING FORWARD TO THE LIFE TO COME
+## FEASTING IN HOPE: LOOKING FORWARD TO THE LIFE TO COME
 
 ### CUP OF HOPE
 
