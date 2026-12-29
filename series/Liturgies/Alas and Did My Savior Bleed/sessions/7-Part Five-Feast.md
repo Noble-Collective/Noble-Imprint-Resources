@@ -789,38 +789,38 @@ Christ has risen. Death and sin are defeated. The victory of the cross gives way
 
 ##### VERSE 1
 
-Christ, the Lord, is risen today,  
-Sons of men and angels say:  
-Raise your joys and triumphs high;  
-Sing, ye heavens, and earth, reply.
+Christ, the Lord, is risen today, Alleluia!  
+Sons of men and angels say, Alleluia!  
+Raise your joys and triumphs high, Alleluia!  
+Sing, ye heavens, and earth, reply, Alleluia!
 
 ##### VERSE 2
 
-Love’s redeeming work is done;  
-Fought the fight, the battle won:  
-Lo! our Sun’s eclipse is o’er;  
-Lo! He sets in blood no more.
+Love’s redeeming work is done, Alleluia!  
+Fought the fight, the battle won, Alleluia!  
+Lo! our Sun’s eclipse is o’er, Alleluia!  
+Lo! He sets in blood no more, Alleluia!
 
 ##### VERSE 3
 
-Vain the stone, the watch, the seal;  
-Christ hath burst the gates of hell:  
-Death in vain forbids His rise;  
-Christ hath opened paradise.
+Vain the stone, the watch, the seal, Alleluia!  
+Christ hath burst the gates of hell, Alleluia!  
+Death in vain forbids His rise, Alleluia!  
+Christ hath opened paradise, Alleluia!
 
 ##### VERSE 4
 
-Lives again our glorious King:  
-Where, O death, is now thy sting?  
-Once He died our souls to save:  
-Where thy victory, O grave?
+Lives again our glorious King, Alleluia!  
+Where, O death, is now thy sting? Alleluia!  
+Once He died our souls to save, Alleluia!  
+Where thy victory, O grave? Alleluia!
 
 ##### VERSE 5
 
-Soar we now where Christ hath led,  
-Following our exalted Head;  
-Made like Him, like Him we rise;  
-Ours the cross, the grave, the skies.
+Soar we now where Christ hath led, Alleluia!  
+Following our exalted Head, Alleluia!  
+Made like Him, like Him we rise, Alleluia!  
+Ours the cross, the grave, the skies, Alleluia!
 
 << Charles Wesley, “Christ the Lord Is Risen Today”
 
@@ -829,6 +829,10 @@ Ours the cross, the grave, the skies.
 Do not be afraid, for I know that you are looking for Jesus, who was crucified. He is not here; He has risen, just as He said! Come, see the place where He lay.
 
 << Matthew 28:5–6
+
+### BIBLICAL MEDLEY
+
+
 
 ### SACRED SONG
 
