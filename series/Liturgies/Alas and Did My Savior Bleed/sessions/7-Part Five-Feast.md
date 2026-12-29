@@ -824,7 +824,11 @@ Ours the cross, the grave, the skies.
 
 << Charles Wesley, “Christ the Lord Is Risen Today”
 
+### COMMUNITY CONFESSION
 
+Do not be afraid, for I know that you are looking for Jesus, who was crucified. He is not here; He has risen, just as He said! Come, see the place where He lay.
+
+<< Matthew 28:5–6
 
 ### SACRED SONG
 
@@ -873,17 +877,6 @@ His reign shall know no end;
 And round His piercèd feet  
 Fair flowers of Paradise extend  
 Their fragrance ever sweet.
-
-##### VERSE 5
-
-Crown Him the Lord of years,  
-The Potentate of time;  
-Creator of the rolling spheres,  
-Ineffably sublime:  
-All hail, Redeemer, hail!  
-For Thou hast died for me;  
-Thy praise shall never, never fail  
-Throughout eternity.
 
 << Matthew Bridges and Godfrey Thring, “Crown Him with Many Crowns”
 
