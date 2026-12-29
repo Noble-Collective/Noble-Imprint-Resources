@@ -777,11 +777,12 @@ Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. O
 
 << J. Gresham Machen, _Christianity and Liberalism_
 
-This Easter liturgy is a community celebration of Christ's resurrection from the dead. The suffering of the Good Friday sacrifice is transfigured into glorious hope and bright prospects of resurrection morning. Christ is no longer in the grave. He has conquered death and brings life and light to all who believe. We confess a living Savior, and he lives forevermore. We serve a risen Lord, and he secures for us life unending and an imperishable inheritance in world without end. In this final epilogue of the festal season, rejoice that the Lord lives. Praise God that your life is hid with Christ. 
+This Easter liturgy is a community celebration of Christ's resurrection from the dead. The suffering of the Good Friday sacrifice is transfigured into glorious hope and bright prospect of resurrection morning. Christ is no longer in the grave. He has conquered death and brings life and light to all who believe. Satan and sin are defeated. We confess a living Savior, and he lives forevermore. We serve a risen Lord, and he secures for us life unending and an imperishable inheritance in world without end. In this final epilogue of the festal season, rejoice that the Lord lives. Praise God that your life is hid with Christ. Bear witness to the world that Jesus reigns on high.
 
 ### EASTER PRELUDE
 
-Christ has risen. Death and sin are defeated. The victory of the cross gives way to the triumph of the empty tomb. We cannot find Good Friday to be good unless we know the empty tomb three days later. In this final corporate liturgy, raise your voices and lift your hearts with elevated joy at the God who promises you forgiven life in his death and unending life in his resurrection.
+Christ has risen. Death and sin are defeated. The victory of the cross gives way to the triumph of the empty tomb. We cannot find Good Friday to be good unless we know the empty tomb three days later. Raise your voices and lift your hearts with elevated joy at the God who promises you forgiveness, salvation, and everlasting life. Rejoice for the Lord is risen today!
+
 ### SACRED SONG
 
 #### Christ the Lord Is Risen Today
@@ -822,6 +823,8 @@ Made like Him, like Him we rise;
 Ours the cross, the grave, the skies.
 
 << Charles Wesley, “Christ the Lord Is Risen Today”
+
+
 
 ### SACRED SONG
 
@@ -884,6 +887,8 @@ Throughout eternity.
 
 << Matthew Bridges and Godfrey Thring, “Crown Him with Many Crowns”
 
+
+### BENEDICTION
 
 
 
