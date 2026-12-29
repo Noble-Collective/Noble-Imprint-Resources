@@ -826,9 +826,13 @@ Ours the cross, the grave, the skies, Alleluia!
 
 ### COMMUNITY CONFESSION
 
-Woman, why are you weeping?
+Why are you weeping?
 
 << John 20:13
+
+Why do you look for the living among the dead? He is not here; He has risen! 
+
+<< Luke 24:5–6
 
 The Son of Man must be delivered into the hands of sinful men, and be crucified, and on the third day rise again.
 
@@ -841,14 +845,6 @@ Do not be afraid, for I know that you are looking for Jesus, who was crucified. 
 Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. He has risen! He is not here! See the place where they put Him.
 
 << Mark 16:6
-
-Why do you look for the living among the dead? He is not here; He has risen! Remember how He told you while He was still in Galilee.
-
-<< Luke 24:5–6
-
-
-
-
 
 
 ### BIBLICAL MEDLEY
