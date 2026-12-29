@@ -663,11 +663,11 @@ But hear the final words of the risen Christ. The historical events are good new
 
 ### RESPONSIVE PRAYER
 
-Mighty God, speak Christ's peace into my troubled heart. Let me experience the gift of joy in the risen Christ. What I read in Scripture help me to joyously embrace with a believing heart. Make me an unashamed witness of the gospel everywhere I go. Empower me by the Holy Spirit to boldly speak the good news. Help me to preach Christ's death and resurrection without regard for my personal safety. Make me a faithful witness of the Lord. Amen.
+Mighty God, speak Christ's peace into my troubled heart. Let me experience the gift of joy in the risen Christ. Make me an unashamed witness of the gospel everywhere I go. Help me to preach Christ's death and resurrection without regard for my personal safety. Make me a faithful witness of the Lord. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. What mixture of emotions were the disciples feeling when Christ appeared to them? How can you resonate with this blend of emotions?
+1. In this scene, what mixture of emotions were the disciples feeling? How can you resonate with these emotions?
 2. How did Jesus confirm his the reality of his resurrection and the truth of the gospel to his disciples?
 3. What mission did Jesus give his disciples? How is this mission the cause of all Christians in all generations?
 
