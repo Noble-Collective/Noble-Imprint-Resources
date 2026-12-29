@@ -777,7 +777,9 @@ Ancher, Anna. _Communion in Skagen Church, Sunlight through the Window_. 1899. O
 
 << J. Gresham Machen, _Christianity and Liberalism_
 
-This Easter liturgy is a community celebration of Christ's resurrection from the dead. The suffering of the Good Friday sacrifice is transfigured into glorious hope and bright prospects of resurrection morning. Christ is no longer in the grave. He has conquered death and brings life and light to all who believe. We confess a living Savior,  feast is a community meal that solemnly celebrates the great work of salvation accomplished for us on the cross. During this feast, churches remember Christ's death on the cross, considering the bitter cup of suffering and death that he would drink. We feast slowly and prayerfully lest we rush too quickly and recklessly past the landmark event of sacrifice and substitution which is for us salvation and redemption.
+This Easter liturgy is a community celebration of Christ's resurrection from the dead. The suffering of the Good Friday sacrifice is transfigured into glorious hope and bright prospects of resurrection morning. Christ is no longer in the grave. He has conquered death and brings life and light to all who believe. We confess a living Savior, and he lives forevermore. We serve a risen Lord, and he secures for us life unending and an imperishable inheritance in world without end. In this final epilogue of the festal season, rejoice that the Lord has 
+
+feast is a community meal that solemnly celebrates the great work of salvation accomplished for us on the cross. During this feast, churches remember Christ's death on the cross, considering the bitter cup of suffering and death that he would drink. We feast slowly and prayerfully lest we rush too quickly and recklessly past the landmark event of sacrifice and substitution which is for us salvation and redemption.
 
 ### EASTER PRELUDE
 
