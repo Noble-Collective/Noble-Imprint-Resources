@@ -838,9 +838,14 @@ Because they have taken my Lord away, and I do not know where they have put Him.
 
 << John 20:13
 
+##### LEADER
+
 Why do you look for the living among the dead? He is not here; He has risen! 
 
 << Luke 24:5–6
+
+
+##### LEADER
 
 The Son of Man must be delivered into the hands of sinful men, and be crucified, and on the third day rise again.
 
