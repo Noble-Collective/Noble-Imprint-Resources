@@ -89,9 +89,9 @@ Tonight, we remember and grieve the bitterness of sin. We drink this bitter cup 
 
 *Drink the cup.*
 
-*Point (or hold up) to the unlit candle.*
-
 ### LIGHT AND DARKNESS
+
+*Point (or hold up) to the unlit candle.*
 
 ##### LEADER
 
@@ -115,7 +115,7 @@ When God made the world, all creation was a perfect and flourishing paradise. Al
 
 ##### LEADER
 
-This egg represents the beginning of life. With this symbol, we remember the creation of the world and the fall of humanity. In fact, we remember that we ourselves are guilty in Adam and born in sin. This evening, we gather to lament—to mourn evil in the world, to groan the loss of paradise, to protest the rule of darkness, and to grieve our own sinful condition. Outside of Christ, each of us lives in an exile of guilt, shame, and fear. Left to ourselves, we stand guilty before a holy God!
+This egg represents the beginning of life. With this symbol, we remember the creation of the world and the fall of humanity. In fact, we remember that we ourselves are guilty in Adam and born in sin. This evening, we gather to lament—to mourn evil in the world, to groan over the loss of paradise, to protest the rule of darkness, and to grieve our own sinful condition. Outside of Christ, each of us lives in an exile of guilt, shame, and fear. Left to ourselves, we stand guilty before a holy God!
 
 Take the egg from your plate. Let us eat in remembrance that we were born in sin.
 
@@ -211,7 +211,7 @@ The Scriptures remind us of sin’s bitterness.
 
 ##### PEOPLE
 
-“Out of the depths [we] cry to You, O Lord! O Lord, hear [our] voice; let Your ears be attentive to [our] plea for mercy.” (Psalm 130:1)
+“Out of the depths [we] cry to You, O Lord! O Lord, hear [our] voice; let Your ears be attentive to [our] plea for mercy.” (Psalm 130:1–2)
 
 ##### LEADER
 
@@ -219,7 +219,7 @@ The Scriptures remind us of sin’s bitterness.
 
 ##### PEOPLE
 
-Blessed are you, our God, Creator of the universe. All that you made was very good. But, the first man ate wrongly, loving the food more than the Giver of food. All creation was struck and groaned. We have been struck and we groan. Great giver of all good things we taste the bitterness and long for something greater. Amen.
+Blessed are you, our God, Creator of the universe. All that you made was very good. But, the first man ate wrongly, loving the food more than the Giver of food. All creation was struck and groaned. We have been struck and we groan. Great giver of all good things, we taste the bitterness and long for something greater. Amen.
 
 ### LAMENT SONG
 
@@ -240,7 +240,7 @@ But you are my shield—
 My glory, shine around.
 Lift up my head.
 Answer me
-As I cry to you
+As I cry to you.
 
 ##### VERSE 2
 
@@ -342,7 +342,7 @@ Blessed are you, our God. It is you who makes us holy and commands us to go and 
 
 ##### LEADER
 
-This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters, “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar ... [and] every service they imposed was harsh” (Exodus 1:14). Greater than the burden of brick and mortar, we were all burdened under the harsh rule of sin and Satan. But, God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us that genuine confession to God brings the sweetness of freedom and redemption.
+This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters, “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar ... [and] every service they imposed was harsh” (Exodus 1:13–14). Greater than the burden of brick and mortar, we were all burdened under the harsh rule of sin and Satan. But, God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us that genuine confession to God brings the sweetness of freedom and redemption.
 
 Take a piece of matzah and put some haroset on it. Let us eat to remember the burden of sin and sweet freedom of confession.
 
@@ -469,7 +469,7 @@ God sent his son, Jesus, into the world to save us from our sin. Into the darkne
 
 “In Him was life, and that life was the light of men. The Light shines in the darkness, and the darkness has not overcome it.” (John 1:4–5)
 
-As the light of the world, Jesus rescues us from the darkness of sin, death, judgment. We celebrate this work of salvation on the cross. The Bible testifies to this work of salvation.
+As the light of the world, Jesus rescues us from the darkness of sin, death, and judgment. We celebrate this work of salvation on the cross. The Bible testifies to this work of salvation.
 
 ### SAVIOR OF THE WORLD
 
@@ -479,7 +479,7 @@ As the light of the world, Jesus rescues us from the darkness of sin, death, jud
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16).
+We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -487,7 +487,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16).
+We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -495,7 +495,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16).
+We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -503,7 +503,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16).
+We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -511,7 +511,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16).
+We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -519,7 +519,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16).
+We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -527,7 +527,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16).
+We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ### ON THIS NIGHT
 
@@ -845,9 +845,9 @@ Than when we’ve first begun
 
 ### BENEDICTION
 
-##### LEADER
+*Turn the lights on in the room.*
 
-Turn the lights on in the room.
+##### LEADER
 
 “Now may the God of peace, who through the blood of the eternal covenant brought back from the dead our Lord Jesus, that great Shepherd of the sheep, equip you with every good thing to do His will. And may He accomplish in us what is pleasing in His sight through Jesus Christ, to whom be glory forever and ever. Amen.” (Hebrews 13:20–21)
 
