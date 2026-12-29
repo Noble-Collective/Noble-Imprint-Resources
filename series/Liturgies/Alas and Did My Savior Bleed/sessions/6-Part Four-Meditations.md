@@ -791,12 +791,12 @@ So much has been recorded in Holy Scripture. But so much of Jesus' deeds were un
 
 ### RESPONSIVE PRAYER
 
-Good Shepherd, deepen my love for you. Let it be wholehearted and sincere. Empower me to follow you every day. Outfit me for your shepherding work. Make me tender and true. Make my life a living witness to your glorious gospel. May it play a small part in filling the world with an abundant supply of your redeeming grace and resurrection power.
+Good Shepherd, deepen my love for you. Let it be wholehearted and sincere. Empower me to follow you every day. Outfit me for your shepherding work. Make me tender and true. Make me a conduit of your  life a living witness to your glorious gospel. May it play a small part in filling the world with an abundant supply of your redeeming grace and resurrection power. Amen
 
 ### REFLECTION QUESTIONS
 
 1. What did Jesus and Peter discuss after breakfast? What is significant about the threefold nature of this conversation?
-2. How did Jesus describe a disciple's life and Christian ministry? How do we know when we are trusting him and following his commands? 
+2. How did Jesus describe Christian life and ministry? What does it mean to trust and obey Jesus?
 3. How does John end his gospel? How is this a fitting word for living a life of faith in Jesus' resurrection power?
 
 ![Painting](11 E- van Eyck - 1425 - The three Marys at the tomb)
