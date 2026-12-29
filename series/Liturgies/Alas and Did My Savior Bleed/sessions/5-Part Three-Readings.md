@@ -668,7 +668,7 @@ Receive my confession, O my only Hope of Salvation, Jesus Christ, my Lord and Go
 
 ## Sixth Day of Lent
 
-Lifte
+**Lifted Up**
 
 ### SCRIPTURE READING
 
@@ -773,6 +773,8 @@ O Lord, pardon me, me, all those sins which Your Son Christ Jesus suffered for, 
 << John Donne, _Devotions upon Emergent Occasions_
 
 ## Seventh Day of Lent
+
+**Warrior, Priest, and King**
 
 ### SCRIPTURE READING
 
@@ -909,6 +911,8 @@ This week, we meditate on offerings: Old Testament sacrifices that prefigure Chr
 
 ## Eighth Day of Lent
 
+**When I See the Blood**
+
 ### SCRIPTURE READING
 
 #### It Is the Lord’s Passover
@@ -1043,6 +1047,8 @@ O God Of Life, You have filled our hearts with joy unspeakable and full of glory
 
 ## Ninth Day of Lent
 
+**Present the Blood**
+
 ### SCRIPTURE READING
 
 #### A Pleasing Aroma to the Lord
@@ -1146,6 +1152,8 @@ O most loving Father, weigh not my sins, but remember the most gentle promises. 
 << Thomas Becon, _Prayers and Other Pieces_
 
 ## Tenth Day of Lent
+
+
 
 ### SCRIPTURE READING
 
