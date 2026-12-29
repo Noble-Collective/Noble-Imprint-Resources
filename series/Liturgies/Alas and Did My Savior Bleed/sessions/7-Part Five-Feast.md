@@ -826,7 +826,15 @@ Ours the cross, the grave, the skies, Alleluia!
 
 ### COMMUNITY CONFESSION
 
+##### LEADER
+
 Why are you weeping?
+
+<< John 20:13
+
+##### PEOPLE
+
+Because they have taken my Lord away, and I do not know where they have put Him.
 
 << John 20:13
 
