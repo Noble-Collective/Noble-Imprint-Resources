@@ -5051,7 +5051,7 @@ Oh the precious juice of the fruit of the vine, wherewith You refresh my soul! I
 
 ## Thirty-Ninth Day of Lent
 
-
+**If Anyone Is Thirsty**
 
 ### SCRIPTURE READING
 
@@ -5212,6 +5212,8 @@ Happy is that people whose God is the Lord.—But ah, what can I say! No sin lik
 
 ## Fortieth Day of Lent
 
+**I Lay Down My Life**
+
 ### SCRIPTURE READING
 
 #### I Am the Good Shepherd
@@ -5350,6 +5352,8 @@ O Lamb of God, You who take away the sin of the world, we bless Your holy name f
 
 ## Forty-First Day of Lent
 
+**They Plotted to Kill Him**
+
 ### SCRIPTURE READING
 
 #### Preparation for the Day of My Burial
@@ -5470,6 +5474,8 @@ Blessed Jesus, Your poor creature comes to You upon these encouragements. I come
 << John Flavel, _A Token for Mourners_
 
 ## Forty-Second Day of Lent
+
+**Loved Them to the Very End**
 
 ### SCRIPTURE READING
 
