@@ -2078,7 +2078,7 @@ Eternal God, Thou dost teach me, and ask of me a hearty reliance on Thee in all 
 
 ## Seventeenth Day of Lent
 
-
+**Shout in Triumph**
 
 ### SCRIPTURE READING
 
@@ -2188,6 +2188,8 @@ O holy King of Sion, eternal Jesus, who, with great humility and infinite love, 
 << Jeremy Taylor, _The Great Exemplar_
 
 ## Eighteenth Day of Lent
+
+**This Magnificent Price**
 
 ### SCRIPTURE READING
 
@@ -2320,9 +2322,11 @@ Mortify our pride, and clothe us with humility, mortify our passion, and put upo
 
 ## Nineteenth Day of Lent
 
+**The One They Have Pierced**
+
 ### SCRIPTURE READING
 
-#### They Will Look on Me, the One They Have Pierced
+#### They Will Look on Me
 
 Thus declares the Lord, who stretches out the heavens and lays the foundation of the earth, who forms the spirit of man within him: “Behold, I will make Jerusalem a cup of drunkenness to all the surrounding peoples. Judah will be besieged, as well as Jerusalem. On that day, when all the nations of the earth gather against her, I will make Jerusalem a heavy stone for all the peoples; all who would heave it away will be severely injured. On that day, declares the Lord, I will strike every horse with panic, and every rider with madness. I will keep a watchful eye on the house of Judah, but I will strike with blindness all the horses of the nations. Then the leaders of Judah will say in their hearts: ‘The people of Jerusalem are my strength, for the Lord of Hosts is their God.’ 
 
@@ -2445,6 +2449,8 @@ When I look on Him, I will consider the dignity of the Person pierced by and for
 << John Willison, _Sacramental Meditations_
 
 ## Twentieth Day of Lent
+
+**A Fountain Will Be Opened**
 
 ### SCRIPTURE READING
 
@@ -2586,6 +2592,8 @@ Help me, gracious God, that my sins may be blotted out, and that a time of refre
 << Benjamin Jenks, _Prayers and Offices of Devotion_
 
 ## Twenty-First Day of Lent
+
+**They Will Be My People**
 
 ### SCRIPTURE READING
 
@@ -2735,6 +2743,8 @@ This week, we reflect on longings: intense desires and deep yearnings from the P
 
 ## Twenty-Second Day of Lent
 
+**The Path of Life**
+
 ### SCRIPTURE READING
 
 #### You Will Not Let Your Holy One See Decay
@@ -2872,6 +2882,8 @@ Blessed Lord Jesus Christ, almighty and victorious Prince, who burst the bands o
 
 ## Twenty-Third Day of Lent
 
+**His Heel Against Me**
+
 ### SCRIPTURE READING
 
 #### Even My Close Friend
@@ -3004,6 +3016,8 @@ Your favor is the end of all my wishes, the constant subject of my prayer. Oh! Y
 << Elizabeth Rowe, _Devout Exercises of the Heart_
 
 ## Twenty-Fourth Day of Lent
+
+
 
 ### SCRIPTURE READING
 
