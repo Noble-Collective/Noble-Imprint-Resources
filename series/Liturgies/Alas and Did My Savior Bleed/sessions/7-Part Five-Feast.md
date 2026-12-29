@@ -38,6 +38,14 @@ For to this you were called, because Christ also suffered for you, leaving you a
 
 << 1 Peter 2:21–25
 
+### CONFESSING THE GOSPEL
+
+*In the final moments, prior to the feast, take a moment to offer a prayer of confession to the Lord. Let your prayer be a confession of sin and a confession of the good news of the gospel. You can use the following Scripture passage as a confession.*
+
+This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into the world to save sinners, of whom I am the worst. But for this very reason I was shown mercy, so that in me, the worst of sinners, Christ Jesus might display His perfect patience as an example to those who would believe in Him for eternal life. Now to the King eternal, immortal, and invisible, the only God, be honor and glory forever and ever. Amen. 
+
+<< 1 Timothy 1:15–17
+
 ## A First Word: An Invitation to Feast
 
 ### GATHERING SONG
@@ -348,6 +356,14 @@ The Scriptures help us confess our sin to God.
 
 Now, pause in silence to offer your own confession of sin to God.
 
+### ASSURANCE OF PARDON
+
+##### LEADER
+
+The Lord is compassionate and gracious, slow to anger, abounding in loving devotion. He will not always accuse us, nor harbor His anger forever. He has not dealt with us according to our sins or repaid us according to our iniquities. For as high as the heavens are above the earth, so great is His loving devotion for those who fear Him. As far as the east is from the west, so far has He removed our transgressions from us. As a father has compassion on his children, so the Lord has compassion on those who fear Him.
+
+<< Psalm 103:8–13
+
 ### CONFESSION SONG
 
 #### There Is a Fountain
@@ -397,6 +413,19 @@ And shall be till I die,
 And shall be till I die;
 Redeeming love has been my theme,
 And shall be till I die.
+
+##### VERSE 5
+
+Then in a nobler, sweeter song,
+I’ll sing Thy pow’r to save,
+When this poor lisping, stamm’ring tongue
+Lies silent in the grave:
+Lies silent in the grave,
+Lies silent in the grave;
+When this poor lisping, stamm’ring tongue
+Lies silent in the grave.
+
+<< William Cowper, “There Is a Fountain”
 
 ## Feasting in Faith: Celebrating Redemption in Christ
 
