@@ -366,9 +366,9 @@ Now, pause in silence to offer your own confession of sin to God.
 
 ##### LEADER
 
-The Lord is compassionate and gracious, slow to anger, abounding in loving devotion. He will not always accuse us, nor harbor His anger forever. He has not dealt with us according to our sins or repaid us according to our iniquities. For as high as the heavens are above the earth, so great is His loving devotion for those who fear Him. As far as the east is from the west, so far has He removed our transgressions from us. As a father has compassion on his children, so the Lord has compassion on those who fear Him.
+If You, O Lord, kept track of iniquities, then who, O Lord, could stand? But with You there is forgiveness, so that You may be feared. I wait for the Lord; my soul does wait, and in His word I put my hope. My soul waits for the Lord more than watchmen wait for the morning—more than watchmen wait for the morning. O Israel, put your hope in the Lord, for with the Lord is loving devotion, and with Him is redemption in abundance. And He will redeem Israel from all iniquity.
 
-<< Psalm 103:8–13
+<< Psalm 130:3–8
 
 ### CONFESSION SONG
 
