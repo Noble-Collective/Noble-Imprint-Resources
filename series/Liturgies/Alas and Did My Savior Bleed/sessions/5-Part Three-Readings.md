@@ -16,6 +16,43 @@ This week, we meditate on foreshadowings: figures, events, and places in the Old
 
 ## First Day of Lent
 
+<Poem>
+
+The Lamb’s high banquet we await,
+In snow-white robes of royal state;
+And now, the Red Sea’s channel past,
+To Christ our Prince we sing at last.
+
+Upon the altar of the cross,
+His body has redeemed our loss;
+And tasting of His roseate blood,
+Our lives are hid with Him in God.
+
+Protected in the Paschal night
+From the destroying angel’s might,
+In triumph went the ransomed free
+From Pharaoh’s cruel tyranny.
+
+Now Christ, our Passover, is slain,
+The Lamb of God without a stain;
+His flesh, the true unleavened bread,
+Is freely offered in our stead.
+
+O all-sufficient sacrifice!
+Beneath Him, hell defeated lies:
+The captives set free by the Lord,
+Whose crowns of life have been restored.
+
+We praise Him, rising from the grave,
+From death returning, strong to save;
+With His right hand the tyrant chains,
+And Paradise for us regains.
+
+</Poem>
+
+<< Latin hymn, “The Lamb’s High Banquet We Await” (tr. John Mason Neale, altered)
+
+
 ### SCRIPTURE READING
 
 #### The Lord Will Provide
