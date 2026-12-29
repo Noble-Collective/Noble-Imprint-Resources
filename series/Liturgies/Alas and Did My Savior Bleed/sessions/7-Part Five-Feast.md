@@ -840,10 +840,15 @@ Because they have taken my Lord away, and I do not know where they have put Him.
 
 ##### LEADER
 
-Why do you look for the living among the dead? He is not here; He has risen! 
+Why do you look for the living among the dead? 
 
-<< Luke 24:5–6
+<< Luke 24:5
 
+##### PEOPLE
+
+He is not here; He has risen! 
+
+<< Luke 24:6
 
 ##### LEADER
 
@@ -851,11 +856,21 @@ The Son of Man must be delivered into the hands of sinful men, and be crucified,
 
 << Luke 24:7
 
+##### LEADER
+
 Do not be afraid, for I know that you are looking for Jesus, who was crucified. He is not here; He has risen, just as He said! Come, see the place where He lay.
 
-<< Matthew 28:5–6
+<< Matthew 28:5
 
-Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. He has risen! He is not here! See the place where they put Him.
+##### LEADER
+
+He is not here; He has risen, just as He said!
+
+<< Matthew 28:6
+
+Do not be alarmed. You are looking for Jesus the Nazarene, who was crucified. 
+
+<< Mark 16:6 He has risen! He is not here! See the place where they put Him.
 
 << Mark 16:6
 
