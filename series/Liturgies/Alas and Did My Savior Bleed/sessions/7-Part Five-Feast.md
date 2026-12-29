@@ -832,6 +832,15 @@ Do not be afraid, for I know that you are looking for Jesus, who was crucified. 
 
 ### BIBLICAL MEDLEY
 
+#### To the Raised and Redeemed
+
+##### LEADER
+
+For what I received I passed on to you as of first importance: that Christ died for our sins according to the Scriptures, that He was buried, that He was raised on the third day according to the Scriptures. He was delivered over to death for our trespasses and was raised to life for our justification. Remember Jesus Christ, raised from the dead, descended from David, as proclaimed by my gospel. I know that my Redeemer lives, and in the end He will stand upon the earth. Even after my skin has been destroyed, yet in my flesh I will see God. When the perishable has been clothed with the imperishable and the mortal with immortality, then the saying that is written will come to pass: “Death has been swallowed up in victory.” “Where, O Death, is your victory? Where, O Death, is your sting?” The sting of death is sin, and the power of sin is the law. But thanks be to God, who gives us the victory through our Lord Jesus Christ! O Lord, You pulled me up from Sheol; You spared me from descending into the Pit. For if we have been united with Him like this in His death, we will certainly also be united with Him in His resurrection. Therefore, my beloved brothers, be steadfast and immovable. Always excel in the work of the Lord, because you know that your labor in the Lord is not in vain.
+
+<< 1 Corinthians 15:3–4; Romans 4:25; 2 Timothy 2:8;
+<< Job 19:25–26; 1 Corinthians 15:54–57; Psalm 30:3;
+<< Romans 6:5; 1 Corinthians 15:58
 
 
 ### SACRED SONG
