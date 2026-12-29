@@ -293,7 +293,7 @@ Be to me, O Lord, that living Bread that gives life to the world, and supports w
 
 ## Third Day of Lent
 
-
+**A Righteous Sufferer**
 
 ### SCRIPTURE READING
 
@@ -399,6 +399,8 @@ O Savior of the world, God of gods, light of light, You that are the brightness 
 << John Wesley, “Forms of Prayer”
 
 ## Fourth Day of Lent
+
+**Death of the Firstborn**
 
 ### SCRIPTURE READING
 
@@ -542,6 +544,8 @@ Worthy also is the Lamb that was slain to receive blessing, and honor, and glory
 
 ## Fifth Day of Lent
 
+**Redemption Rights**
+
 ### SCRIPTURE READING
 
 #### A Kinsman-Redeemer
@@ -663,6 +667,8 @@ Receive my confession, O my only Hope of Salvation, Jesus Christ, my Lord and Go
 << William Bright, _Ancient Collects_
 
 ## Sixth Day of Lent
+
+Lifte
 
 ### SCRIPTURE READING
 
