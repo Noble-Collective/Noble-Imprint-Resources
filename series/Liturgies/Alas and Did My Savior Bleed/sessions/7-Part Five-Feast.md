@@ -14,15 +14,15 @@
 
 This Good Friday feast is a community meal that solemnly celebrates the great work of salvation accomplished for us on the cross. During this feast, churches remember Christ's death on the cross, considering the bitter cup of suffering and death that he would drink. We feast slowly and prayerfully lest we rush too quickly and recklessly past the landmark event of sacrifice and substitution which is for us salvation and redemption.
 
-## Good Friday Preamble
+### GOOD FRIDAY PREAMBLE
 
-### QUIETING YOUR HEART
+#### Quieting Your Heart
 
 *As you gather for the feast, take time to quiet your heart, still your mind, and focus your attention. Tonight we will remember the rejection, suffering, and crucifixion of Christ. You can pray this prayer to help you prepare for the evening together.*
 
 Gracious God, Thank you for your Son and his sacrifice on the cross. Jesus is payment for sin. Through faith, may I live in the righteousness of his life. He is the light of the world. By believing in his name, may his light dispel all darkness in me. Jesus is the promised Savior. With full and complete trust, may I learn to surrender my life to Jesus as my Redeemer and Lord. May I humbly receive his love so that I can love God fully and love others truly. Amen!
 
-### GREETING ONE ANOTHER
+#### Greeting One Another
 
 *As others gather at your table, greet them with the following words.*
 
@@ -30,7 +30,7 @@ Grace and peace to you from God our Father and the Lord Jesus Christ.
 
 << Philippians 1:2
 
-### REFLECTING ON THE WORD
+#### Reflecting on the Word
 
 *As you wait for the service to begin, reflect on this passage of the Bible.*
 
@@ -38,7 +38,7 @@ For to this you were called, because Christ also suffered for you, leaving you a
 
 << 1 Peter 2:21–25
 
-### CONFESSING THE GOSPEL
+#### Confessing the Gospel
 
 *In the final moments, prior to the feast, take a moment to offer a prayer of confession to the Lord. Let your prayer be a confession of sin and a confession of the good news of the gospel. You can use the following Scripture passage as a confession.*
 
@@ -46,7 +46,9 @@ This is a trustworthy saying, worthy of full acceptance: Christ Jesus came into 
 
 << 1 Timothy 1:15–17
 
-## A First Word: An Invitation to Feast
+## A First Word
+
+**An Invitation to Feast**
 
 ### GATHERING SONG
 
@@ -71,7 +73,9 @@ Greetings in the name of Christ! This evening we come to feast. Around this symb
 
 God of mercy and grace. We gather tonight to remember your love toward us in Christ. No greater love has there been than when you “[proved your] love for us in this: while we were still sinners, Christ died for us” (Romans 5:8). But, we confess, our memories grow weak in this earthly wilderness. Our ears are often too dull to heed your word. Our eyes are too weak to see your works. Our appetites draw us away from that which satisfies. Our minds are easily shackled with falsehood. Our feet are prone to wander in sin. Our hearts are enticed by shallow loves. Today, as all days, we need your mercy and grace and love. This night, may our encounter with your love help us to “love the Lord [our] God with all [our] heart and with all [our] soul and with all [our] strength and with all [our] mind” (Luke 10:27). Amen!
 
-## Feasting in Lament: Grieving the Burden and Bondage of Sin
+## Feasting in Lament
+
+**Grieving the Burden and Bondage of Sin**
 
 ### CUP OF BITTERNESS
 
@@ -260,7 +264,9 @@ Get up Lord! Strike your blow!
 Get up Lord! Let them know!
 Salvation is yours!
 
-## Feasting in Confession: Acknowledging Our Guilt and Shame
+## Feasting in Confession
+
+**Acknowledging Our Guilt and Shame**
 
 ### CUP OF CONFESSION
 
@@ -427,7 +433,9 @@ Lies silent in the grave.
 
 << William Cowper, “There Is a Fountain”
 
-## Feasting in Faith: Celebrating Redemption in Christ
+## Feasting in Faith
+
+**Celebrating Redemption in Christ**
 
 ### CUP OF FAITH
 
@@ -613,7 +621,9 @@ Let’s enjoy a meal together!
 
 *Fellowship together around the main meal.*
 
-## Feasting in Obedience: Walking Faithfully in God’s Ways
+## Feasting in Obedience
+
+**Walking Faithfully in God’s Ways**
 
 ### CUP OF OBEDIENCE
 
@@ -721,7 +731,9 @@ May I reach heaven’s joys, O bright heaven’s Sun!
 Heart of my own heart, whatever befall,
 Still be my Vision, O Ruler of all.
 
-## Feasting in Hope: Looking Forward to the Life to Come
+## Feasting in Hope
+
+**Looking Forward to the Life to Come**
 
 ### CUP OF HOPE
 
@@ -827,7 +839,11 @@ Bright shining as the sun
 We’ve no less days to sing God’s praise
 Than when we’ve first begun
 
-## A Last Word: Benediction and Blessing
+## A Last Word
+
+**Benediction and Blessing**
+
+### BENEDICTION
 
 ##### LEADER
 
