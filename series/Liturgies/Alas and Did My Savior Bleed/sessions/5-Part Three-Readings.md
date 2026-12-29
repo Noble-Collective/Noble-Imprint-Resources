@@ -16,6 +16,8 @@ This week, we meditate on foreshadowings: figures, events, and places in the Old
 
 ## First Day of Lent
 
+### From Death Returning, Strong to Save
+
 <Poem>
 
 The Lamb’s high banquet we await,
