@@ -876,6 +876,42 @@ O Father of all mercy, who have begun Your work in us, further endow us with all
 
 ### BIBLICAL MEDLEY
 
+<Poem>
+
+The day of resurrection,
+    Earth, tell it out abroad:
+The Passover of gladness,
+    The Passover of God.
+From death to life eternal,
+    From earth unto the sky,
+Our Christ hath brought us over,
+    With hymns of victory.
+
+Our hearts be pure from evil,
+    That we may see aright
+The Lord in rays eternal
+    Of resurrection light;
+And, listening to His accents,
+    May hear, so calm and plain,
+His own “All hail!” and, hearing,
+    May raise the victor-strain.
+
+Now let the heavens be joyful,
+    Let earth her song begin,
+Let the round world keep triumph,
+    And all that is therein;
+In grateful exultation
+    Their notes let all things blend,
+For Christ the Lord is risen,
+    Our Joy that hath no end.
+
+</Poem>
+
+<< John of Damascus, “The Day of Resurrection” (tr. John Mason Neale)
+
+
+### BIBLICAL MEDLEY
+
 #### To the Raised and Redeemed
 
 ##### LEADER
