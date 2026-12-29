@@ -737,7 +737,7 @@ Later, by the Sea of Tiberias, Jesus again revealed Himself to the disciples. He
 
 ### DEVOTIONAL MEDITATION
 
-Jesus had committed his disciples to a time of seeing, hearing, and waiting. With every appearance, Jesus was revealing himself to them and to us. He was making their faith solid. He was galvanizing their eyewitness testimony. He was also healing their spiritual wounds. These important moments would prepare them for a future work. For now, they go back to their old work: fishing on the waters of the Sea of Tiberias. Not quite sure of what precisely lies ahead, the drifting disciples discover that they cannot return to what lay behind. They spend the whole night fishing but catch nothing. There was nothing for these disciples in their old life. The only clarity they needed came from the distant shore.
+Jesus had committed his disciples to a time of seeing, hearing, and waiting. With every appearance, Jesus revealed himself to them and to us. He was making their faith solid. He was galvanizing their eyewitness testimony. He was also healing their spiritual wounds. These important moments would prepare them for a future work. For now, they go back to their old work: fishing on the waters of the Sea of Tiberias. Unsure of the future, the drifting disciples discover there was nothing for them in their old life.  they cannot return to what lay behind. They spend the whole night fishing but catch nothing. The only clarity they needed came from the distant shore.
 
 See the empty nets. Witness the tired disciples. But look on the shoreline. In the early morning half-light, Jesus appeared to them. O hidden glory! O concealed majesty! O veiled deity! Was it the dim light that prevented them from knowing it was Jesus? Was it dark sadness that lingered in their discouraged hearts obscuring their vision? Was it the fishless nets or unfruitful midnight hours that made Jesus unrecognizable to them at this short distance? Was it remnants of unbelief or memories of shameful denial that veiled our Lord from his beloved companions? Or was it Jesus himself restraining quickening sight until there was a deep stirring of hearts? But the nets are not empty for long. And their eyes will not be dim after a brief but powerful encounter. 
 
@@ -749,7 +749,7 @@ He calls them breakfast. He asks for some of the fish from the haul. Witness thi
 
 ### RESPONSIVE PRAYER
 
-Loving Lord, show me your glory fully revealed in the incarnate Son. Help me learn of your compassion from the forgiving Christ. Secure me in divine power by the presence of the resurrected Jesus. Nourish me by the abundant provisions graciously offered in the risen Messiah. Use me for your worldwide harvest. Amen.
+Loving Lord, show me your glory fully revealed in the incarnate Son. Help me learn of your compassion from the forgiving Christ. Secure me in divine power by the presence of the resurrected Jesus. Nourish me by the abundant provisions graciously offered in the risen Messiah. Amen.
 
 ### REFLECTION QUESTIONS
 
