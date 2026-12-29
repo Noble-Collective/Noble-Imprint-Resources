@@ -749,13 +749,13 @@ He calls them breakfast. He asks for some of the fish from the haul. Witness thi
 
 ### RESPONSIVE PRAYER
 
-Loving Lord, show me your true glory fully revealed in the incarnate Son. Help me learn of your compassion from the forgiving Christ. Secure me in divine power by the accompanying presence of the resurrected Jesus. Nourish me by the abundant provisions graciously offered in the risen Messiah. Use me for your worldwide harvest. Amen.
+Loving Lord, show me your glory fully revealed in the incarnate Son. Help me learn of your compassion from the forgiving Christ. Secure me in divine power by the presence of the resurrected Jesus. Nourish me by the abundant provisions graciously offered in the risen Messiah. Use me for your worldwide harvest. Amen.
 
 ### REFLECTION QUESTIONS
 
-1. How did Jesus meet his disciples at the sea? When do they finally recognize  takes place as they finally are able to recognize Jesus on the shoreline?
-2. What did Jesus provide for his disciples at sea and on the shoreline? How are both of these provisions signs of Jesus' grace and restoration?
-3. What is significant about the breakfast meal Jesus shares with his disciples? What is Jesus trying to communicated to his disciples and to us?
+1. How did Jesus meet his disciples at the sea? When do they finally recognize Jesus on the shoreline?
+2. What did Jesus provide for his disciples on the shore? How are these signs of Jesus' grace and restoration?
+3. What is significant about Jesus' breakfast meal with his disciples? What is Jesus communicating to them and us?
 
 ## Seventh Day of Easter Week: Easter Saturday
 
