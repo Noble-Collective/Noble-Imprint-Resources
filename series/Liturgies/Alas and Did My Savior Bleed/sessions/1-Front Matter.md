@@ -1,6 +1,5 @@
 # Front Matter
 
-<!-- page ii -->
 ## Front Matter
 
 ### Series’ Title
@@ -20,7 +19,6 @@ A Table in the Wilderness: Ecclesial Liturgies for Christian Pilgrims
 <br>
 <br>
 
-<!-- page iii -->
 Alas and Did My Savior Bleed: 
 A Community Liturgy for Lent, Good Friday, and Easter
 <br>
@@ -39,7 +37,6 @@ Noble Imprint
 <br>
 <br>
 
-<!-- page vi -->
 ### Publishing and Licensing
 
 _Alas and Did My Savior Bleed: A Community Liturgy for Lent, Good Friday, and Easter_
@@ -60,7 +57,6 @@ Scripture quotations are from the BSB (The Holy Bible, Berean Standard Bible), a
 <br>
 <br>
 
-<!-- page vii -->
 ### Introductory Quotes
 
 <Poem>
@@ -86,7 +82,6 @@ It is certain that Christ fought and overcame all his enemies: he gave them the 
 
 << Thomas Boston, “Of Christ’s Exaltation”
 
-<!-- page viii -->
 ### Poem
 
 #### For Now to Sorrow Must I Tune My Song
@@ -134,7 +129,6 @@ That they would fitly fall in order’d Characters.
 <br>
 <br>
 
-<!-- page ix -->
 for Noble City Church—
 our family of fellow
 sojourners and exiles
@@ -142,7 +136,6 @@ sojourners and exiles
 <br>
 <br>
 <br>
-
 
 ![Painting](01 E- Church - 1860 - Twilight in the wilderness)
 Church, Frederic Edwin. _Twilight in the Wilderness_. 1860. Oil on canvas, 101.6 x 162.6 cm. Cleveland Museum of Art.
