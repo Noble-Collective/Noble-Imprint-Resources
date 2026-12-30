@@ -142,7 +142,7 @@ sojourners and exiles
 <br>
 <br>
 <br>
-<!-- page x -->
+
 
 ![Painting](01 E- Church - 1860 - Twilight in the wilderness)
 Church, Frederic Edwin. _Twilight in the Wilderness_. 1860. Oil on canvas, 101.6 x 162.6 cm. Cleveland Museum of Art.
