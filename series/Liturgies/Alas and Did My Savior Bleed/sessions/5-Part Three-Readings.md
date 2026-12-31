@@ -662,7 +662,7 @@ The counsel of God, proceeding from his eternal love toward the elect, (the gate
 
 #### My Soul Hangs Simply on the Boundlessness of Your Love
 
-Receive my confession, O my only Hope of Salvation, Jesus Christ, my Lord and God. I am lost, and altogether in thought, word, and deed, and in all evils, I am overwhelmed. You Who justify the ungodly and quicken the dead, Lord my God, justify me and revive me. Save me, O Lord, King of eternal glory, Who can save. Grant me to will and to do, and to accomplish, what is pleasing to You, and profitable to myself; give me aid in distress, consolation in persecution, and strength in all temptation, grant me pardon for past evils, amendment of present evils, and be pleased to send me protection against evils to come. Yours it is to give the sinner a stricken heart and a fountain of tears. It is mine, if You will grant it, to weep for my sins; it is Yours to efface them speedily, as a cloud. I beseech You, O Lord, to forget my sins, and to remember Your mercies. O Christ, spare me, pity me, not according to my deserts, but according to Your mercy. Do not despise me a sinner. Do not cast me away, but receive me according to Your word, that I may live, and not be disappointed of my hope. Give me a fountain of tears, O Fountain of life. My hope of salvation is in no works of mine; but my soul hangs simply on the boundlessness of Your love, and confides in the multitude of Your mercies. Amen!
+Receive my confession, O my only Hope of Salvation, Jesus Christ, my Lord and God. I am lost, and altogether in thought, word, and deed, and in all evils, I am overwhelmed. You Who justify the ungodly and quicken the dead, Lord my God, justify me and revive me. Save me, O Lord, King of eternal glory, Who can save. Grant me to will and to do, and to accomplish, what is pleasing to You, and profitable to myself; give me aid in distress, consolation in persecution, and strength in all temptation, grant me pardon for past evils, amendment of present evils, and be pleased to send me protection against evils to come. Yours it is to give the sinner a stricken heart and a fountain of tears. It is mine, if You will grant it, to weep for my sins; it is Yours to efface them speedily, as a cloud. I beseech You, O Lord, to forget my sins, and to remember Your mercies. O Christ, spare me, pity me, not according to my deserts, but according to Your mercy. Do not despise me, a sinner. Do not cast me away, but receive me according to Your word, that I may live, and not be disappointed of my hope. Give me a fountain of tears, O Fountain of life. My hope of salvation is in no works of mine; but my soul hangs simply on the boundlessness of Your love, and confides in the multitude of Your mercies. Amen!
 
 << William Bright, _Ancient Collects_
 
@@ -1163,7 +1163,7 @@ When anyone brings a grain offering to the Lord, his offering must consist of fi
 
 Now if you bring an offering of grain baked in an oven, it must consist of fine flour, either unleavened cakes mixed with oil or unleavened wafers coated with oil. If your offering is a grain offering prepared on a griddle, it must be unleavened bread made of fine flour mixed with oil. Crumble it and pour oil on it; it is a grain offering. If your offering is a grain offering cooked in a pan, it must consist of fine flour with oil. When you bring to the Lord the grain offering made in any of these ways, it is to be presented to the priest, and he shall take it to the altar. The priest is to remove the memorial portion from the grain offering and burn it on the altar as an offering made by fire, a pleasing aroma to the Lord. But the remainder of the grain offering shall belong to Aaron and his sons; it is a most holy part of the offerings made by fire to the Lord. 
 
-No grain offering that you present to the Lord may be made with leaven, for you are not to burn any leaven or honey as an offering made by fire to the Lord. You may bring them to the Lord as an offering of firstfruits, but they are not to be offered on the altar as a pleasing aroma. And you shall season each of your grain offerings with salt. You must not leave the salt of the covenant of your God out of your grain offering; you are to add salt to each of your offerings. If you bring a grain offering of firstfruits to the Lord, you shall offer crushed heads of new grain roasted on the fire. And you are to put oil and frankincense on it; it is grain offering. The priest shall then burn the memorial portion of the crushed grain and the oil, together with all its frankincense, as an offering made by fire to the Lord.
+No grain offering that you present to the Lord may be made with leaven, for you are not to burn any leaven or honey as an offering made by fire to the Lord. You may bring them to the Lord as an offering of firstfruits, but they are not to be offered on the altar as a pleasing aroma. And you shall season each of your grain offerings with salt. You must not leave the salt of the covenant of your God out of your grain offering; you are to add salt to each of your offerings. If you bring a grain offering of firstfruits to the Lord, you shall offer crushed heads of new grain roasted on the fire. And you are to put oil and frankincense on it; it is a grain offering. The priest shall then burn the memorial portion of the crushed grain and the oil, together with all its frankincense, as an offering made by fire to the Lord.
 
 << Leviticus 2:1–16
 
@@ -1534,7 +1534,7 @@ With power to speak Thy gracious word;
 That all who to Thy wounds will flee,
 May find eternal life in Thee.
 
-Thou, God of power. Thou, God of love.
+Thou, God of power, Thou, God of love,
 Let the whole world Thy mercy prove!
 Now let Thy word o’er all prevail;
 Now take the spoils of death and hell.
@@ -1707,7 +1707,7 @@ For sin atone, Lord, shall I flee?
 
 Thy wounds, not mine, O Christ,
 Can heal my bruised soul,
-Thy stripes not mine, contain
+Thy stripes, not mine, contain
 The balm to make me whole.
 To whom, save Thee, who canst alone
 For sin atone, Lord, shall I flee?
@@ -1797,7 +1797,7 @@ The Atonement is Christianity in epitome. It is the heart of Christianity as a s
 
 #### Your Medicine Is Mightier
 
-The true Mediator, that Mediator between God and man, the Man Christ Jesus, appeared betwixt mortal sinners and the immortal Just One; mortal with men, just with God. He was showed forth to holy men of old; that so they, through faith in His Passion to come, as we through faith of it passed, might be saved. For as Man, He was a Mediator; but as the Word, not in the middle between God and man, because equal to God, and God with God, and together one God. How have You loved us, good Father, who spared not Your only Son, but delivered Him up for us ungodly! How have You loved us, for whom He that thought it no robbery to be equal with You, was made subject even to the death of the cross, He alone, free among the dead, having power to lay down his life, and power to take it again: for us to You both Victor and Victim, and therefore Victor, because the Victim; for us to You Priest and Sacrifice, and therefore Priest because the Sacrifice. Well then is my hope strong in Him, that You will heal all my infirmities. For many and great are my infirmities, many they are, and great; but Your medicine is mightier.
+The true Mediator, that Mediator between God and man, the Man Christ Jesus, appeared betwixt mortal sinners and the immortal Just One; mortal with men, just with God. He was showed forth to holy men of old; that so they, through faith in His Passion to come, as we through faith of it passed, might be saved. For as Man, He was a Mediator; but as the Word, not in the middle between God and man, because equal to God, and God with God, and together one God. How have You loved us, good Father, who spared not Your only Son, but delivered Him up for us ungodly! How have You loved us, for whom He that thought it no robbery to be equal with You, was made subject even to the death of the cross, He alone, free among the dead, having power to lay down His life, and power to take it again: for us to You both Victor and Victim, and therefore Victor, because the Victim; for us to You Priest and Sacrifice, and therefore Priest because the Sacrifice. Well then is my hope strong in Him, that You will heal all my infirmities. For many and great are my infirmities, many they are, and great; but Your medicine is mightier.
 
 << Augustine, _Confessions_
 
@@ -1954,7 +1954,7 @@ Meanwhile I come to the cross with all my sins, negligences, and ignorances, and
 
 #### A Voice of One Calling
 
-“Comfort, comfort My people,” says your God. “Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the Lord double for all her sins.” A voice of one calling: “Prepare the way for the Lord in the wilderness; a make a straight highway for our God in the desert. Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain. And the glory of the Lord will be revealed, and all humanity together will see it.” For the mouth of the Lord has spoken. 
+“Comfort, comfort My people,” says your God. “Speak tenderly to Jerusalem, and proclaim to her that her forced labor has been completed; her iniquity has been pardoned. For she has received from the hand of the Lord double for all her sins.” A voice of one calling: “Prepare the way for the Lord in the wilderness; make a straight highway for our God in the desert. Every valley shall be lifted up, and every mountain and hill made low; the uneven ground will become smooth, and the rugged land a plain. And the glory of the Lord will be revealed, and all humanity together will see it.” For the mouth of the Lord has spoken. 
 
 A voice says, “Cry out!” And I asked, “What should I cry out?” “All flesh is like grass, and all its glory like the flowers of the field. The grass withers and the flowers fall when the breath of the Lord blows on them; indeed, the people are grass. The grass withers and the flowers fall, but the word of our God stands forever.” 
 
@@ -2072,7 +2072,7 @@ Moreover, we confess, that God did then at length fulfill His promise, made unto
 
 #### A Hearty Reliance on You
 
-Eternal God, You do teach me, and ask of me a hearty reliance on You in all things. It is Your earnest desire to be my God. As such I must regard You, or suffer the loss of eternal salvation. My heart shall neither build nor rely on anything else, whether it be property, honor, wisdom, power, purity, or any other creature. I thank You for Your infinite mercy that You do condescend to me, a lost person, in such a fatherly way. Unbidden, unsought, and undeserved by me, You do offer Yourself to be my God, and will accept me. You will be my comfort, help, protection and strength in every time of need. Although we poor, blind creatures have sought many gods elsewhere, and would still have to seek, if You had not openly made Yourself known and presented Yourself to us as our God. Who is able forever and ever to thank You sufficiently for this blessing? I am sorry and pray for pardon because I have so grievously provoked Your anger with my countless idolatries. Guard my heart that I may no more become so forgetful and ungrateful as to seek other gods on earth, or comfort in any other creature. My own God, enable me to remain pure, graceful, and wholly Yours. Amen.
+Eternal God, You do teach me, and ask of me a hearty reliance on You in all things. It is Your earnest desire to be my God. As such I must regard You, or suffer the loss of eternal salvation. My heart shall neither build nor rely on anything else, whether it be property, honor, wisdom, power, purity, or any other creature. I thank You for Your infinite mercy that You do condescend to me, a lost person, in such a fatherly way. Unbidden, unsought, and undeserved by me, You do offer Yourself to be my God, and will accept me. You will be my comfort, help, protection and strength in every time of need. We poor, blind creatures have sought many gods elsewhere, and would still have to seek, if You had not openly made Yourself known and presented Yourself to us as our God. Who is able forever and ever to thank You sufficiently for this blessing? I am sorry and pray for pardon because I have so grievously provoked Your anger with my countless idolatries. Guard my heart that I may no more become so forgetful and ungrateful as to seek other gods on earth, or comfort in any other creature. My own God, enable me to remain pure, graceful, and wholly Yours. Amen.
 
 << Martin Luther, “A Simple Way to Pray”
 
@@ -2174,7 +2174,7 @@ Commix; He was a Lamb, yet Lion too.
 
 #### Beautify It With All Sorts of Ornaments of Virtues
 
-Also, we believe that our Savior Jesus Christ, being true God, was also made true man, His natures not being confounded, but so united in one and the same person, that they shall never hereafter be dissolved. Neither do we differ any thing in those points, which the Church, being taught out of the holy Gospels, does believe, concerning our Savior Jesus Christ, conceived of the Holy Ghost, born of the Virgin Mary, and who, at the length, after He had discharged the office of preaching the Gospel, died on the cross, and was buried, and descended into hell, and the third day was called back from the dead unto life eternal: the which life when He had by divers arguments proved unto witnesses, hereunto appointed, He was carried up into heaven, to the right hand of His Father, from whence we look that He should come to judge the quick and the dead. In the meantime, let us acknowledge, that He is nevertheless present with His Church; that He does renew and sanctify it, and, as His only beloved spouse, beautify it with all sorts of ornaments of virtues. And in these things, we do nothing vary from the fathers, nor from the common consent of Christians. We think it sufficient, after this sort to testify our faith.
+Also, we believe that our Savior Jesus Christ, being true God, was also made true man, His natures not being confounded, but so united in one and the same person, that they shall never hereafter be dissolved. Neither do we differ anything in those points, which the Church, being taught out of the holy Gospels, does believe, concerning our Savior Jesus Christ, conceived of the Holy Ghost, born of the Virgin Mary, and who, at the length, after He had discharged the office of preaching the Gospel, died on the cross, and was buried, and descended into hell, and the third day was called back from the dead unto life eternal: the which life when He had by divers arguments proved unto witnesses, hereunto appointed, He was carried up into heaven, to the right hand of His Father, from whence we look that He should come to judge the quick and the dead. In the meantime, let us acknowledge, that He is nevertheless present with His Church; that He does renew and sanctify it, and, as His only beloved spouse, beautify it with all sorts of ornaments of virtues. And in these things, we do nothing vary from the fathers, nor from the common consent of Christians. We think it sufficient, after this sort to testify our faith.
 
 << Tetrapolitan Confession, Article 2
 
@@ -2304,7 +2304,7 @@ How long?—Thou knowest!—Christ, from Thee!
 
 #### He Is a Cunning Workman
 
-The propitiation for sin as the death and passion of Christ: although the giving of Christ to the death of the cross be attributed in the same words to God and Christ, to Judas, Pilate, and the Jews: yet they are declared to meet in one and the same action; whereby there appears no less difference between God and Christ’s purpose, and theirs, than between light and darkness.
+The propitiation for sin is the death and passion of Christ: although the giving of Christ to the death of the cross be attributed in the same words to God and Christ, to Judas, Pilate, and the Jews: yet they are declared to meet in one and the same action; whereby there appears no less difference between God and Christ’s purpose, and theirs, than between light and darkness.
 
 God is a cunning workman, which with an ill tool will work cunningly. And as a most excellent apothecary makes a medicine of the mixture of poison in it, which is not yet poisonous, but rather medicinal; so the Lord in guiding and managing the poison of sin, draws treacle from the sins of men, as it were poison, in such sort as they turn to His glory and good of His Church: and cannot be charged with sin, no more than the apothecary with poisoning, in so ordering the poison, as it does the contrary, by His skill, unto that which by nature it would do. And as in painting, the black color gives grace to other beautiful colors, in making them show better: so it is in this work of God, in which the sin and untruth of men (as by a black and dark color) causes the truth and righteousness of God (as the white) to be more commended, and to appear better.
 
@@ -2458,7 +2458,7 @@ When I look on Him, I will consider the dignity of the Person pierced by and for
 
 “On that day a fountain will be opened to the house of David and the people of Jerusalem, to cleanse them from sin and impurity. And on that day, declares the Lord of Hosts, I will erase the names of the idols from the land, and they will no longer be remembered. I will also remove the prophets and the spirit of impurity from the land. And if anyone still prophesies, his father and mother who bore him will say to him, ‘You shall not remain alive, because you have spoken falsely in the name of the Lord.’ When he prophesies, his father and mother who bore him will pierce him through. And on that day every prophet who prophesies will be ashamed of his vision, and he will not put on a hairy cloak in order to deceive. He will say, ‘I am not a prophet; I work the land, for I was purchased as a servant in my youth.’ If someone asks him, ‘What are these wounds on your chest?’ he will answer, ‘These are the wounds I received in the house of my friends.’ 
 
-“Awake, O sword, against My Shepherd, against the man who is My Companion, declares the Lord of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. And in all the land, declares the Lord, two-thirds will be cut off and perish, but a third will be left in it. This third I will bring through the fire; I will refine them like silver and test them like gold. They will call on My name, and I will answer them. I will say, ‘They are My people,’ and they will say, ‘The Lord is our God.’ ”
+“Awake, O sword, against My Shepherd, against the man who is My Companion, declares the Lord of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. And in all the land, declares the Lord, two-thirds will be cut off and perish, but a third will be left in it. This third I will bring through the fire; I will refine them like silver and test them like gold. They will call on My name, and I will answer them. I will say, ‘They are My people,’ and they will say, ‘The Lord is our God.’”
 
 << Zechariah 13:1–9
 
@@ -3561,9 +3561,9 @@ Almighty God, we know You through Jesus Christ our Lord, our Priest and Savior. 
 
 God arises. His enemies are scattered, and those who hate Him flee His presence. As smoke is blown away, You will drive them out; as wax melts before the fire, the wicked will perish in the presence of God. But the righteous will be glad and rejoice before God; they will celebrate with joy. Sing to God! Sing praises to His name. Exalt Him who rides on the clouds—His name is the Lord—and rejoice before Him. A father of the fatherless, and a defender of the widows, is God in His holy habitation. God settles the lonely in families; He leads the prisoners out to prosperity, but the rebellious dwell in a sun-scorched land. 
 
-O God, when You went out before Your people, when You marched through the wasteland, Selah the earth shook and the heavens poured down rain before God, the One on Sinai, before God, the God of Israel. You sent abundant rain, O God; You refreshed Your weary inheritance. Your flock settled therein; O God, from Your bounty You provided for the poor. The Lord gives the command; a great company of women proclaim it: “Kings and their armies flee in haste; she who waits at home divides the plunder. Though you lie down among the sheepfolds, the wings of the dove are covered with silver, and her feathers with shimmering gold.” When the Almighty scattered the kings in the land, it was like the snow falling on Zalmon. 
+O God, when You went out before Your people, when You marched through the wasteland, the earth shook and the heavens poured down rain before God, the One on Sinai, before God, the God of Israel. You sent abundant rain, O God; You refreshed Your weary inheritance. Your flock settled therein; O God, from Your bounty You provided for the poor. The Lord gives the command; a great company of women proclaim it: “Kings and their armies flee in haste; she who waits at home divides the plunder. Though you lie down among the sheepfolds, the wings of the dove are covered with silver, and her feathers with shimmering gold.” When the Almighty scattered the kings in the land, it was like the snow falling on Zalmon. 
 
-A mountain of God is Mount Bashan; a mountain of many peaks is Mount Bashan. Why do you gaze in envy, O mountains of many peaks? This is the mountain God chose for His dwelling, where the Lord will surely dwell forever. The chariots of God are tens of thousands—thousands of thousands are they; the Lord is in His sanctuary as He was at Sinai. You have ascended on high; You have led captives away. You have received gifts from men, even from the rebellious, that the Lord God may dwell there. Blessed be the Lord, who daily bears our burden, the God of our salvation. Selah Our God is a God of deliverance; the Lord God is our rescuer from death. 
+A mountain of God is Mount Bashan; a mountain of many peaks is Mount Bashan. Why do you gaze in envy, O mountains of many peaks? This is the mountain God chose for His dwelling, where the Lord will surely dwell forever. The chariots of God are tens of thousands—thousands of thousands are they; the Lord is in His sanctuary as He was at Sinai. You have ascended on high; You have led captives away. You have received gifts from men, even from the rebellious, that the Lord God may dwell there. Blessed be the Lord, who daily bears our burden, the God of our salvation. Our God is a God of deliverance; the Lord God is our rescuer from death. 
 
 << Psalm 68:1–20
 
@@ -4290,7 +4290,7 @@ Our justification does come freely by the mere mercy of God, and of so great and
 
 My soul, rejoice thou in thy God,
 Boast of Him all the day,
-Walk in His law, and kiss His rod
+Walk in His law, and kiss His rod,
 Cleave close to Him alway.
 
 What though thy outward man decay,
@@ -4907,7 +4907,7 @@ To whom shall we come but unto the living one for life, and to the eternal for t
 
 ## Thirty-Eighth Day of Lent
 
-**Come Down from Heaven**
+**Come Down From Heaven**
 
 ### SCRIPTURE READING
 
