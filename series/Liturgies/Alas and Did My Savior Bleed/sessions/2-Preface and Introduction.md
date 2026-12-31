@@ -18,7 +18,9 @@ Liturgy—ordered corporate worship for collective spiritual growth—serves the
 
 These liturgies invite private and collective spiritual reflection—slow contemplative musing on the glorious riches of the gospel. As collections for theological and spiritual devotion, these guides recount the Christ narrative throughout the high and holy seasons of the year. They suite festal celebration and devotional reading in individual, familial, and ecclesial contexts. We have compiled readings, selected excerpts, and written meditations that span a variety of genres, traditions, and eras. Importantly, you will find Scripture, God's inspired Word, as the spine of the whole work, surrounded by hymns, quotations, poems, confessions, prayers, readings, and meditations. While offering a healthy blend of sound doctrine from the history of the church, the liturgies also focus thematically during daily, weekly, and seasonal readings.
 
-We have brought a host of historical guests to the liturgical table, believing that the church global and historic is the most fitting context to read God's word and celebrate the gospel news. In this liturgy, many voices are from ages past, making their voice sound both ancient and honorable, vintage and venerable. In this way, we have taken pains to make these bygone authors accessible, without distorting their message or robbing them of their 
+We have brought a host of historical guests to the liturgical table, believing that the church global and historic is the most fitting context to read God's word and celebrate the gospel news. In this liturgy, many voices are from ages past, making their voice sound both ancient and honorable, vintage and venerable. For modern readers, it can be a challenge to read the likes of Augustine, Watson, Clairvaux, and Whitefield. In this way, we have taken pains to make these bygone authors accessible to the present day without distorting their message or robbing them of their burnish. But these authors 
+
+
 Their age, but they have cured like aged wine. 
 prayers, confessions, quotations,  Around core biblical texts, are    a variety of sourcescontemplation. genres, traditions, ages, 
 
