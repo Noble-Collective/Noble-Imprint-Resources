@@ -20,7 +20,7 @@ This Good Friday feast is a community meal that solemnly celebrates the great wo
 
 *As you gather for the feast, take time to quiet your heart, still your mind, and focus your attention. Tonight we will remember the rejection, suffering, and crucifixion of Christ. You can pray this prayer to help you prepare for the evening together.*
 
-Gracious God, Thank you for your Son and his sacrifice on the cross. Jesus is payment for sin. Through faith, may I live in the righteousness of his life. He is the light of the world. By believing in his name, may his light dispel all darkness in me. Jesus is the promised Savior. With full and complete trust, may I learn to surrender my life to Jesus as my Redeemer and Lord. May I humbly receive his love so that I can love God fully and love others truly. Amen!
+Gracious God, thank you for your Son and his sacrifice on the cross. Jesus is payment for sin. Through faith, may I live in the righteousness of his life. He is the light of the world. By believing in his name, may his light dispel all darkness in me. Jesus is the promised Savior. With full and complete trust, may I learn to surrender my life to Jesus as my Redeemer and Lord. May I humbly receive his love so that I can love God fully and love others truly. Amen!
 
 #### Greeting One Another
 
@@ -326,7 +326,7 @@ God promises to cleanse sinners who confess their sins in genuine faith and sinc
 
 “Your boasting is not good. Do you not know that a little leaven works through the whole batch of dough? Get rid of the old leaven, that you may be a new unleavened batch, as you really are. For Christ, our Passover lamb, has been sacrificed. Therefore let us keep the feast, not with the old bread, leavened with malice and wickedness, but with the unleavened bread of sincerity and of truth.” (1 Corinthians 5:6–8)
 
-Like sin can be hidden in our hearts, leavened bread is hidden throughout this room. All the children can stand and try to find all the bread in the room. Once you find some bread, you need to bring it here in the open so that it can be removed.
+Just as sin can be hidden in our hearts, leavened bread is hidden throughout this room. All the children can stand and try to find all the bread in the room. Once you find some bread, you need to bring it here into the open so that it can be removed.
 
 *Instruct the children to find all of the leaven or leavened bread in the room. Bring it to the center and remove it from the room.*
 
@@ -342,9 +342,9 @@ Blessed are you, our God. It is you who makes us holy and commands us to go and 
 
 ##### LEADER
 
-This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters, “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar ... [and] every service they imposed was harsh” (Exodus 1:13–14). Greater than the burden of brick and mortar, we were all burdened under the harsh rule of sin and Satan. But, God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us that genuine confession to God brings the sweetness of freedom and redemption.
+This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar ... [and] every service they imposed was harsh” (Exodus 1:13–14). Greater than the burden of brick and mortar, we were all burdened under the harsh rule of sin and Satan. But, God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us that genuine confession to God brings the sweetness of freedom and redemption.
 
-Take a piece of matzah and put some haroset on it. Let us eat to remember the burden of sin and sweet freedom of confession.
+Take a piece of matzah and put some haroset on it. Let us eat to remember the burden of sin and the sweet freedom of confession.
 
 *Eat the haroset.*
 
@@ -449,7 +449,7 @@ Tonight, we remember God’s gracious redemption for all who place their faith i
 
 ##### PEOPLE
 
-God who gives unending joy, we drink this cup in celebration of Your immeasurable greatness, unimaginable generosity, and countless mercies. We love you! Amen.
+God who gives unending joy, we drink this cup in celebration of your immeasurable greatness, unimaginable generosity, and countless mercies. We love you! Amen.
 
 ### LIGHT OF THE WORLD
 
@@ -457,7 +457,7 @@ God who gives unending joy, we drink this cup in celebration of Your immeasurabl
 
 ##### LEADER
 
-God sent his son, Jesus, into the world to save us from our sin. Into the darkness of a sinful and broken world, God sent the redeeming light of his Son, Jesus.
+God sent his Son, Jesus, into the world to save us from our sin. Into the darkness of a sinful and broken world, God sent the redeeming light of his Son, Jesus.
 
 *Light the candle.*
 
@@ -539,7 +539,7 @@ On this night we remember Jesus’ suffering and death on the cross.
 
 ##### LEADER
 
-In what ways do you find this night, which is different from other nights, affects all other nights?
+In what ways do you find that this night, which is different from other nights, affects all other nights?
 
 ##### CHILDREN
 
@@ -605,11 +605,11 @@ Each table host should bring the bowl of water around to the members of your tab
 
 ##### LEADER
 
-We now come to the main course of the evening. This main course reminds us that Jesus is the center of our faith. His rejection and betrayal at the hands of humanity secured our acceptance before God. His endurance through great suffering paved a path to rest and relief from the burden of sin. His sacrifice upon the cross was a payment that brings freedom from guilt and shame. Dying a gruesome death on the cross, his death has brought unending life for all who will believe in him. As we eat, we remember that Jesus is our real food and our real drink. Jesus tells us, "I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst." (John 6:35). Let us pray!
+We now come to the main course of the evening. This main course reminds us that Jesus is the center of our faith. His rejection and betrayal at the hands of humanity secured our acceptance before God. His endurance through great suffering paved a path to rest and relief from the burden of sin. His sacrifice upon the cross was a payment that brings freedom from guilt and shame. Dying a gruesome death on the cross, his death has brought unending life for all who will believe in him. As we eat, we remember that Jesus is our real food and our real drink. Jesus tells us, "I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst" (John 6:35). Let us pray!
 
 ##### PEOPLE
 
-Loving God, Thank you for the gift of your Son. You did not abandon us to condemnation or forsake us to eternal judgment. In your wisdom and love, you have won salvation for sinful man. All praise be to our gracious and merciful God! Thank you for the food of this meal which reminds us of Jesus, the bread of life, the living water, and "the Lamb of God, who takes away the sin of the world" (John 1:29). Amen.
+Loving God, thank you for the gift of your Son. You did not abandon us to condemnation or forsake us to eternal judgment. In your wisdom and love, you have won salvation for sinful man. All praise be to our gracious and merciful God! Thank you for the food of this meal which reminds us of Jesus, the bread of life, the living water, and "the Lamb of God, who takes away the sin of the world" (John 1:29). Amen.
 
 ##### LEADER
 
@@ -663,7 +663,7 @@ May we be the salt of the earth!
 
 #### The Witness of God’s People
 
-Turn down the lights in the room. Point (or hold up) to the candle on the center table.
+*Turn down the lights in the room. Point (or hold up) to the candle on the center table.*
 
 ##### LEADER
 
@@ -673,7 +673,7 @@ God calls us to shine the light of his Son, Jesus, into the world. Jesus tells u
 
 As believers, we share in the light of Christ. From this one candle, we light the candles on our own tables.
 
-Light candles at individual tables. Either send one person to light the candle from the main candle or bring lighters to the individual tables.
+*Light candles at individual tables. Either send one person to light the candle from the main candle or bring lighters to the individual tables.*
 
 ##### PEOPLE
 
@@ -687,7 +687,7 @@ May we be the light of the world!
 
 ##### PEOPLE
 
-Most Holy God, you make us holy through the blood of your Son, Jesus Christ. We drink this cup as a symbol of the Blood that not only saves us but sanctifies us. Amen!
+Most Holy God, you make us holy through the blood of your Son, Jesus Christ. We drink this cup as a symbol of the blood that not only saves us but sanctifies us. Amen!
 
 ### PROMISE OF OBEDIENCE
 
@@ -741,7 +741,7 @@ Still be my Vision, O Ruler of all.
 
 Table host, please pour the drink into your cup. This last time, fill each cup to the full.
 
-Tonight, we remember in hope. In as much as tonight is a celebration of salvation, it is also a night of anticipation. We trust in Christ’s death, knowing that three days later he rose again from the dead. We claim the sacrifice of Christ as our pardon from judgment, while at the same time remembering that Christ ascended to his Father’s throne. In Christ we are freed from the power of sin, but we long for the day when the very presence of evil will be vanquished. As we follow Jesus as our Good Shepherd, the one who came into the world to save the lost, we look forward to Jesus’ second coming when he will triumph over all his enemies like a conquering king. To symbolize our sure and certain hope and our present pilgrimage on this earth, we leave our cups filled, as we await the celebration of Jesus’ resurrection from the dead.
+Tonight, we remember in hope. Inasmuch as tonight is a celebration of salvation, it is also a night of anticipation. We trust in Christ’s death, knowing that three days later he rose again from the dead. We claim the sacrifice of Christ as our pardon from judgment, while at the same time remembering that Christ ascended to his Father’s throne. In Christ we are freed from the power of sin, but we long for the day when the very presence of evil will be vanquished. As we follow Jesus as our Good Shepherd, the one who came into the world to save the lost, we look forward to Jesus’ second coming, when he will triumph over all his enemies like a conquering king. To symbolize our sure and certain hope and our present pilgrimage on this earth, we leave our cups filled, as we await the celebration of Jesus’ resurrection from the dead.
 
 Put down the cup on the table. Leave it full and do not drink from it.
 
@@ -872,11 +872,11 @@ van Eyck, Hubert and Jan. _Adoration of the Mystic Lamb_ (Ghent Altarpiece). 143
 
 << J. Gresham Machen, _Christianity and Liberalism_
 
-This Easter liturgy is a community celebration of Christ's resurrection from the dead. The suffering of the Good Friday sacrifice is transfigured into glorious hope and bright prospect of resurrection morning. Christ is no longer in the grave. He has conquered death and brings life and light to all who believe. Satan and sin are defeated. We confess a living Savior, and he lives forevermore. We serve a risen Lord, and he secures for us life unending and an imperishable inheritance in world without end. In this final epilogue of the festal season, rejoice that the Lord lives. Praise God that your life is hid with Christ. Bear witness to the world that Jesus reigns on high.
+This Easter liturgy is a community celebration of Christ's resurrection from the dead. The suffering of the Good Friday sacrifice is transfigured into the glorious hope and bright prospect of resurrection morning. Christ is no longer in the grave. He has conquered death and brings life and light to all who believe. Satan and sin are defeated. We confess a living Savior, and he lives forevermore. We serve a risen Lord, and he secures for us life unending and an imperishable inheritance in a world without end. In this final epilogue of the festal season, rejoice that the Lord lives. Praise God that your life is hid with Christ. Bear witness to the world that Jesus reigns on high.
 
 ### EASTER PREAMBLE
 
-Christ has risen. Death and sin are defeated. The victory of the cross gives way to the triumph of the empty tomb. We cannot find Good Friday to be good unless we know the empty tomb three days later. Raise your voices and lift your hearts with elevated joy at the God who promises you forgiveness, salvation, and everlasting life. Rejoice for the Lord is risen today!
+Christ has risen. Death and sin are defeated. The victory of the cross gives way to the triumph of the empty tomb. We cannot find Good Friday to be good unless we know the empty tomb three days later. Raise your voices and lift your hearts with elevated joy at the God who promises you forgiveness, salvation, and everlasting life. Rejoice, for the Lord is risen today!
 
 ### SACRED SONG
 
