@@ -237,7 +237,7 @@ The Scriptures remind us of sin’s bitterness.
 
 ##### PEOPLE
 
-Blessed are you, our God, Creator of the universe. All that you made was very good. But the first man ate wrongly, loving the food more than the Giver of food. All creation was struck and groaned. We have been struck and we groan. Great giver of all good things, we taste the bitterness and long for something greater. Amen.
+Blessed are you, our God, Creator of the universe. All that you made was very good. But the first man ate wrongly, loving the food more than the Giver of food. All creation was struck and groaned. We have been struck and we groan. Great Giver of all good things, we taste the bitterness and long for something greater. Amen.
 
 ### LAMENT SONG
 
@@ -886,7 +886,7 @@ van Eyck, Hubert and Jan. _Adoration of the Mystic Lamb_ (Ghent Altarpiece). 143
 
 << Romans 8:11
 
-> What was it that within a few days transformed a band of mourners into the spiritual conquerors of the world? It was not the memory of Jesus’ life; it was not the inspiration which came from past contact with Him. But it was the message, "He is risen." That message alone gave to the disciples a living Saviour; and it alone can give to us a living Saviour today.
+> What was it that within a few days transformed a band of mourners into the spiritual conquerors of the world? It was not the memory of Jesus’ life; it was not the inspiration which came from past contact with Him. But it was the message, "He is risen." That message alone gave to the disciples a living Savior; and it alone can give to us a living Savior today.
 
 << J. Gresham Machen, _Christianity and Liberalism_
 
