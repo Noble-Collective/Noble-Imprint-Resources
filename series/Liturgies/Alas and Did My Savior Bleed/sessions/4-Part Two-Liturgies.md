@@ -8,7 +8,7 @@
 
 << Isaiah 57:15
 
-> Nothing can be our redemption, but the restoration of the lost humility, the original and only true relation of the creature to its God. And so Jesus came to bring humility back to earth, to make us partakers of it, and by it to save us ... His humility is our salvation. His salvation is our humility.
+> Nothing can be our redemption, but the restoration of the lost humility, the original and only true relation of the creature to its God. And so Jesus came to bring humility back to earth, to make us partakers of it, and by it to save us … His humility is our salvation. His salvation is our humility.
 
 << Andrew Murray, _Humility_
 
@@ -203,7 +203,7 @@ Let me hide myself in Thee.
 
 ##### READER
 
-A few days later Jesus went back to Capernaum. And when the people heard that He was home, they gathered in such large numbers that there was no more room, not even outside the door, as Jesus spoke the word to them. Then a paralytic was brought to Him, carried by four men. Since they were unable to get to Jesus through the crowd, they uncovered the roof above Him, made an opening, and lowered the paralytic on his mat. When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.” But some of the scribes were sitting there and thinking in their hearts, “Why does this man speak like this? He is blaspheming! Who can forgive sins but God alone?” At once Jesus knew in His spirit that they were thinking this way within themselves. “Why are you thinking these things in your hearts?” He asked. “Which is easier: to say to a paralytic, ‘Your sins are forgiven,’ or to say, ‘Get up, pick up your mat, and walk’? But so that you may know that the Son of Man has authority on earth to forgive sins...” He said to the paralytic, “I tell you, get up, pick up your mat, and go home.” And immediately the man got up, picked up his mat, and walked out in front of them all. As a result, they were all astounded and glorified God, saying, “We have never seen anything like this!”
+A few days later Jesus went back to Capernaum. And when the people heard that He was home, they gathered in such large numbers that there was no more room, not even outside the door, as Jesus spoke the word to them. Then a paralytic was brought to Him, carried by four men. Since they were unable to get to Jesus through the crowd, they uncovered the roof above Him, made an opening, and lowered the paralytic on his mat. When Jesus saw their faith, He said to the paralytic, “Son, your sins are forgiven.” But some of the scribes were sitting there and thinking in their hearts, “Why does this man speak like this? He is blaspheming! Who can forgive sins but God alone?” At once Jesus knew in His spirit that they were thinking this way within themselves. “Why are you thinking these things in your hearts?” He asked. “Which is easier: to say to a paralytic, ‘Your sins are forgiven,’ or to say, ‘Get up, pick up your mat, and walk’? But so that you may know that the Son of Man has authority on earth to forgive sins…” He said to the paralytic, “I tell you, get up, pick up your mat, and go home.” And immediately the man got up, picked up his mat, and walked out in front of them all. As a result, they were all astounded and glorified God, saying, “We have never seen anything like this!”
 
 << Mark 2:1–12
 
