@@ -8,7 +8,25 @@
 
 << Mark 8:31
 
-> The Lamb is eaten, and is yet again Preparing to be slain. The cup is full, and mix’d, And must be drunk: Wormwood and gall To this are draughts to beguile care withal. O thou, who for our sake Didst drink up This bitter cup, Remember us, we pray, In thy day, When down The struggling throats of wicked men The dregs of thy just fury shall be thrown; O then Let thy unbounded mercy think On us, for whom Thou underwent’st this heavy doom; And give us of the well of life to drink.
+> The Lamb is eaten, and is yet again
+> Preparing to be slain.
+> The cup is full, and mix’d,
+> And must be drunk:
+> Wormwood and gall
+> To this are draughts to beguile care withal.
+> O thou, who for our sake
+> Didst drink up
+> This bitter cup,
+> Remember us, we pray,
+> In thy day,
+> When down
+> The struggling throats of wicked men
+> The dregs of thy just fury shall be thrown;
+> O then
+> Let thy unbounded mercy think
+> On us, for whom
+> Thou underwent’st this heavy doom;
+> And give us of the well of life to drink.
 
 << Jeremy Taylor, "On Good Friday"
 
