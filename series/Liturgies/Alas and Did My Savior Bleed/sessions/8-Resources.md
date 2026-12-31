@@ -8,7 +8,10 @@
 
 << Romans 6:5
 
-> Arise, arise; And with His burial-linen dry thine eyes: Christ left His grave-clothes, that we might, when grief Draws tears, or blood, not want an handkerchief.
+> Arise, arise;
+> And with His burial-linen dry thine eyes:
+> Christ left His grave-clothes, that we might, when grief
+> Draws tears, or blood, not want an handkerchief.
 
 << George Herbert, "The Dawning"
 
