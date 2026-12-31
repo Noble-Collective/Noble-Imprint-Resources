@@ -63,7 +63,7 @@ Our God is a God of deliverance; the Lord God is our rescuer from death.
 
 ##### LEADER
 
-We are stained with the guilt of sin, unclean before a holy God. We fell with Adam in Eden and are guilty of our own crimes of wickedness. But God provided a means for sin to be forgiven, guilt atoned, shame removed. Jesus Christ, the sinless Lamb of God, came to take away the sins of the world. The second memorial stone is a stone of confession and pardon. We acknowledge our guilt and plead with God for his mercy. We behold the Son of God who is our once-for-all sacrifice for sin, satisfying God's wrath and cleansing human guilt.
+We are stained with the guilt of sin, unclean before a holy God. We fell with Adam in Eden and are guilty of our own crimes of wickedness. But God provided a means for sin to be forgiven, guilt atoned, shame removed. Jesus Christ, the sinless Lamb of God, came to take away the sin of the world. The second memorial stone is a stone of confession and pardon. We acknowledge our guilt and plead with God for his mercy. We behold the Son of God who is our once-for-all sacrifice for sin, satisfying God's wrath and cleansing human guilt.
 
 ##### ALL
 
@@ -91,7 +91,7 @@ And I will make a covenant of peace with them; it will be an everlasting covenan
 
 ##### LEADER
 
-When Eden was lost, creation sank into a bitter pit. Our only recourse is to groan and grieve our lowly condition. But Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, his crucifixion, his broken body, and his shed blood are our healing. The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God lifted up on the cross, where he offers his own lament. He was a sharer in human suffering so that we could become sharers in his exalted life.
+When Eden was lost, creation sank into a bitter pit. Our only recourse is to groan and grieve our lowly condition. But Jesus took on human flesh and experienced the pain and suffering sin brings. His passion, his crucifixion, his broken body, and his shed blood are our healing. The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God lifted up on the cross, where he offers his own lament. He was a sharer in human suffering so that we could become sharers in his exalted life.
 
 ##### ALL
 
@@ -182,7 +182,7 @@ Outlive my love to thee.
 
 ##### LEADER
 
-While we behold the beauty of salvation in Christ's first coming, we also wait for his triumphant return. Let us kneel before the crucified Christ and risen Lord, who has become for us the very salvation from God. As the ransomed of God, our refrain this season is: Behold, the Lamb of God who takes away the sins of the world.
+While we behold the beauty of salvation in Christ's first coming, we also wait for his triumphant return. Let us kneel before the crucified Christ and risen Lord, who has become for us the very salvation from God. As the ransomed of God, our refrain this season is: Behold, the Lamb of God who takes away the sin of the world.
 
 ##### ALL
 
