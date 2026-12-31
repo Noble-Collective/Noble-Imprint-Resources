@@ -330,7 +330,7 @@ The Scriptures help us lament in prayer to God.
 
 ### LEAVEN
 
-#### The Cleansing from Sin
+#### The Cleansing From Sin
 
 *Hold up the leaven or leavened bread.*
 
@@ -360,7 +360,7 @@ Blessed are you, our God. It is you who makes us holy and commands us to go and 
 
 ##### LEADER
 
-This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar ... [and] every service they imposed was harsh” (Exodus 1:13–14). Greater than the burden of brick and mortar was the harsh rule of sin and Satan that burdened us all. But God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us that genuine confession to God brings the sweetness of freedom and redemption.
+This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar … [and] every service they imposed was harsh” (Exodus 1:13–14). Greater than the burden of brick and mortar was the harsh rule of sin and Satan that burdened us all. But God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us that genuine confession to God brings the sweetness of freedom and redemption.
 
 Take a piece of matzah and put some haroset on it. Let us eat to remember the burden of sin and the sweet freedom of confession.
 
