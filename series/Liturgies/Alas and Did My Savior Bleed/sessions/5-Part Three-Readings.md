@@ -273,11 +273,11 @@ Me much to live up to thy praise anew.
   If on this angel fare I’m fed, I shall
   Sing forth thy glory with bright angels all.
 
-<< Edward Taylor, “Living Bread, That Came Down From Heaven”
+<< Edward Taylor, “Living Bread, That Came Down from Heaven”
 
 ### CONFESSIONAL INSTRUCTION
 
-#### The Bread of Life Which Came Down from Heaven
+#### The Bread of Life Which Came Down From Heaven
 
 We believe that he died and rose again to deliver us from everlasting death, and to procure us also everlasting life, but also by that he dwells in us, and is joined with us as the head with his members, to the end to make us partakers by the force of this joining together. We receive Christ with the fruition of his benefits, by the preaching of the Gospel, as Saint Paul witnesses, in that our Lord Jesus promises us, that we are bone of his bones, and flesh of his flesh: and again, that he is the bread of life, which came down from heaven to nourish our soul: we are one with him.
 
@@ -388,7 +388,7 @@ But to our wounds God’s wounds alone can speak,
 
 Following, therefore, the holy fathers, we all teach with one accord one and the same Son, our Lord Jesus Christ, perfect in His Godhead and perfect in His manhood, true God and true man, consisting of a reasonable soul and of a body, of one substance with the Father as touching the Godhead, and of one substance with us as touching the manhood, like unto us in everything, sin excepted, according to the Godhead begotten of the Father before all time, but in the last days, for us men and for our salvation, according to the manhood, born of the Virgin Mary, the God-bearer, one and the same Christ, Son, Lord,—only-begotten, confessed in two natures, without confusion, without change, without rending or separation; while the difference of the natures is in no way denied by reason of the union, on the other hand, the peculiarity of each nature is preserved, and both concur in one Person and Hypostasis. We do not confess One separated into two persons, but one and the same Son and only-begotten and God the Logos, the Lord Jesus Christ as the prophets announced of Him, and He Himself taught us, and the creed of the fathers has handed down to us.
 
-<< The Chalcedonian Decree Concerning the Faith
+<< The Chalcedonian Decree concerning the Faith
 
 ### REFLECTIVE PRAYER
 
@@ -522,7 +522,7 @@ He calls His storm-tossed saints to Heaven and home.
 
 </Poem>
 
-<< Prudentius, Cathemerinon V, translated by R. Martin Pope
+<< Prudentius, _Cathemerinon_ V (tr. R. Martin Pope)
 
 ### CONFESSIONAL INSTRUCTION
 
@@ -724,9 +724,9 @@ Since Jesus, thy righteousness, lives.
 
 God’s medicine is for the sick, and his healing is for the diseased. The grace of God through the atonement of our Lord Jesus Christ is for men who are actually and really guilty. We do not preach a sentimental salvation from fancied guilt, but real and true pardon for actual offenses. I care nothing for sham sinners: you who never did anything wrong, you who are so good in yourselves that you are all right—I leave you, for I am sent to preach Christ to those who are full of sin, and worthy of eternal wrath. The serpent of brass was a remedy for those who had been bitten. For men who have been bitten by the fiery serpents of sin Jesus Christ is lifted up: not for you only who are as yet playing with the serpent, not for you only who have warmed it in your bosom, and felt it creeping over your flesh, but for you who are actually bitten, and are mortally wounded. If any man be bitten so that he has become diseased with sin, and feels the deadly venom in his blood, it is for him that Jesus is set forth today.
 
-Now, we know that many have perished as the result of sin. We are not in doubt as to what sin will do, for we are told by the infallible word, that “the wages of sin is death,” and, yet again, “Sin, when it is finished, brings forth death.” We know, also, that this death is endless misery. We believe in what the Lord has said in all its solemnity of dread, and, knowing the terrors of the Lord, we persuade men to escape therefrom. But it was for men who had endured the mortal bite, for men upon whose pallid faces death began to set his seal, for men whose veins were burning with the awful poison of the serpent within them .... This particular remedy of a serpent lifted on a pole was exceedingly instructive, though I do not suppose that Israel understood it. We have been taught by our Lord and know the meaning. It was a serpent impaled upon a pole. As you would take a sharp pole and drive it through a serpent’s head to kill it, so this brazen serpent was exhibited as killed, and hung up as dead before all eyes. It was the image of a dead snake. 
+Now, we know that many have perished as the result of sin. We are not in doubt as to what sin will do, for we are told by the infallible word, that “the wages of sin is death,” and, yet again, “Sin, when it is finished, brings forth death.” We know, also, that this death is endless misery. We believe in what the Lord has said in all its solemnity of dread, and, knowing the terrors of the Lord, we persuade men to escape therefrom. But it was for men who had endured the mortal bite, for men upon whose pallid faces death began to set his seal, for men whose veins were burning with the awful poison of the serpent within them. This particular remedy of a serpent lifted on a pole was exceedingly instructive, though I do not suppose that Israel understood it. We have been taught by our Lord and know the meaning. It was a serpent impaled upon a pole. As you would take a sharp pole and drive it through a serpent’s head to kill it, so this brazen serpent was exhibited as killed, and hung up as dead before all eyes. It was the image of a dead snake. 
 
-Wonder of wonders that our Lord Jesus should condescend to be symbolized by a dead serpent. The instruction to us after reading John’s gospel is this: our Lord Jesus Christ, in infinite humiliation, deigned to come into the world, and to be made a curse for us. The brazen serpent had no venom of itself, but it took the form of a fiery serpent. Christ is no sinner, and in him is no sin. But the brazen serpent was in the form of a serpent; and so was Jesus sent forth by God “in the likeness of sinful flesh.” He came under the law, and sin was imputed to him, and therefore he came under the wrath and curse of God for our sakes. In Christ Jesus, if you will look at him upon the cross, you will see that sin is slain and hung up as a dead serpent: there too is death put to death, for “he has abolished death and brought life and immortality to light:” and there also is the curse forever ended because he has endured it ... Thus are these serpents hung up upon the cross as a spectacle to all beholders, all slain by our dying Lord. Sin, death, and the curse are as dead serpents now. Oh, what a sight! If you can see it, what joy it will give you. Had the Hebrews understood it, that dead serpent, dangling from a pole, would have prophesied to them the glorious sight which this day our faith gazes upon—Jesus slain, and sin, death, and hell slain in him.
+Wonder of wonders that our Lord Jesus should condescend to be symbolized by a dead serpent. The instruction to us after reading John’s gospel is this: our Lord Jesus Christ, in infinite humiliation, deigned to come into the world, and to be made a curse for us. The brazen serpent had no venom of itself, but it took the form of a fiery serpent. Christ is no sinner, and in him is no sin. But the brazen serpent was in the form of a serpent; and so was Jesus sent forth by God “in the likeness of sinful flesh.” He came under the law, and sin was imputed to him, and therefore he came under the wrath and curse of God for our sakes. In Christ Jesus, if you will look at him upon the cross, you will see that sin is slain and hung up as a dead serpent: there too is death put to death, for “he has abolished death and brought life and immortality to light:” and there also is the curse forever ended because he has endured it. Thus are these serpents hung up upon the cross as a spectacle to all beholders, all slain by our dying Lord. Sin, death, and the curse are as dead serpents now. Oh, what a sight! If you can see it, what joy it will give you. Had the Hebrews understood it, that dead serpent, dangling from a pole, would have prophesied to them the glorious sight which this day our faith gazes upon—Jesus slain, and sin, death, and hell slain in him.
 
 << Charles Spurgeon, “Lifting up the Brazen Serpent”
 
@@ -919,7 +919,7 @@ This week, we meditate on offerings: Old Testament sacrifices that prefigure Chr
 
 Now the Lord said to Moses and Aaron in the land of Egypt, “This month is the beginning of months for you; it shall be the first month of your year. Tell the whole congregation of Israel that on the tenth day of this month each man must select a lamb for his family, one per household. If the household is too small for a whole lamb, they are to share with the nearest neighbor based on the number of people, and apportion the lamb accordingly. Your lamb must be an unblemished year-old male, and you may take it from the sheep or the goats. You must keep it until the fourteenth day of the month, when the whole assembly of the congregation of Israel will slaughter the animals at twilight. 
 
-They are to take some of the blood and put it on the sides and tops of the doorframes of the houses where they eat the lambs. They are to eat the meat that night, roasted over the fire, along with unleavened bread and bitter herbs. Do not eat any of the meat raw or cooked in boiling water, but only roasted over the fire— its head and legs and inner parts. Do not leave any of it until morning; before the morning you must burn up any part that is left over. This is how you are to eat it: You must be fully dressed for travel, with your sandals on your feet and your staff in your hand. You are to eat in haste; it is the Lord’s Passover. On that night I will pass through the land of Egypt and strike down every firstborn male, both man and beast, and I will execute judgment against all the gods of Egypt. I am the Lord. The blood on the houses where you are staying will distinguish them; when I see the blood, I will pass over you. No plague will fall on you to destroy you when I strike the land of Egypt. And this day will be a memorial for you, and you are to celebrate it as a feast to the Lord, as a permanent statute for the generations to come. 
+“They are to take some of the blood and put it on the sides and tops of the doorframes of the houses where they eat the lambs. They are to eat the meat that night, roasted over the fire, along with unleavened bread and bitter herbs. Do not eat any of the meat raw or cooked in boiling water, but only roasted over the fire—its head and legs and inner parts. Do not leave any of it until morning; before the morning you must burn up any part that is left over. This is how you are to eat it: You must be fully dressed for travel, with your sandals on your feet and your staff in your hand. You are to eat in haste; it is the Lord’s Passover. On that night I will pass through the land of Egypt and strike down every firstborn male, both man and beast, and I will execute judgment against all the gods of Egypt. I am the Lord. The blood on the houses where you are staying will distinguish them; when I see the blood, I will pass over you. No plague will fall on you to destroy you when I strike the land of Egypt. And this day will be a memorial for you, and you are to celebrate it as a feast to the Lord, as a permanent statute for the generations to come.” 
 
 << Exodus 12:1–14
 
@@ -1055,9 +1055,9 @@ O God of Life, You have filled our hearts with joy unspeakable and full of glory
 
 Then the Lord called to Moses and spoke to him from the Tent of Meeting, saying, “Speak to the Israelites and tell them: When any of you brings an offering to the Lord, you may bring as your offering an animal from the herd or the flock. If one’s offering is a burnt offering from the herd, he is to present an unblemished male. He must bring it to the entrance to the Tent of Meeting for its acceptance before the Lord. He is to lay his hand on the head of the burnt offering, so it can be accepted on his behalf to make atonement for him. And he shall slaughter the young bull before the Lord, and Aaron’s sons the priests are to present the blood and sprinkle it on all sides of the altar at the entrance to the Tent of Meeting. Next, he is to skin the burnt offering and cut it into pieces. The sons of Aaron the priest shall put a fire on the altar and arrange wood on the fire. Then Aaron’s sons the priests are to arrange the pieces, including the head and the fat, atop the burning wood on the altar. The entrails and legs must be washed with water, and the priest shall burn all of it on the altar as a burnt offering, an offering made by fire, a pleasing aroma to the Lord.
 
-If, however, one’s offering is a burnt offering from the flock—from the sheep or goats—he is to present an unblemished male. He shall slaughter it on the north side of the altar before the Lord, and Aaron’s sons the priests are to sprinkle its blood against the altar on all sides. He is to cut the animal into pieces, and the priest shall arrange them, including the head and fat, atop the burning wood that is on the altar. The entrails and legs must be washed with water, and the priest shall bring all of it and burn it on the altar; it is a burnt offering, an offering made by fire, a pleasing aroma to the Lord. 
+“If, however, one’s offering is a burnt offering from the flock—from the sheep or goats—he is to present an unblemished male. He shall slaughter it on the north side of the altar before the Lord, and Aaron’s sons the priests are to sprinkle its blood against the altar on all sides. He is to cut the animal into pieces, and the priest shall arrange them, including the head and fat, atop the burning wood that is on the altar. The entrails and legs must be washed with water, and the priest shall bring all of it and burn it on the altar; it is a burnt offering, an offering made by fire, a pleasing aroma to the Lord. 
 
-If, instead, one’s offering to the Lord is a burnt offering of birds, he is to present a turtledove or a young pigeon. Then the priest shall bring it to the altar, twist off its head, and burn it on the altar; its blood should be drained out on the side of the altar. And he is to remove the crop with its contents and throw it to the east side of the altar, in the place for ashes. He shall tear it open by its wings, without dividing the bird completely. And the priest is to burn it on the altar atop the burning wood. It is a burnt offering, an offering made by fire, a pleasing aroma to the Lord.
+“If, instead, one’s offering to the Lord is a burnt offering of birds, he is to present a turtledove or a young pigeon. Then the priest shall bring it to the altar, twist off its head, and burn it on the altar; its blood should be drained out on the side of the altar. And he is to remove the crop with its contents and throw it to the east side of the altar, in the place for ashes. He shall tear it open by its wings, without dividing the bird completely. And the priest is to burn it on the altar atop the burning wood. It is a burnt offering, an offering made by fire, a pleasing aroma to the Lord.”
 
 << Leviticus 1:1–17
 
@@ -1281,7 +1281,7 @@ Was the flour to be of the best quality, and impregnated with oil? We must offer
 
 #### Sacrifice a Thank Offering to God
 
-Hear, O My people, and I will speak, O Israel, and I will testify against you: I am God, your God. I do not rebuke you for your sacrifices, and your burnt offerings are ever before Me. I have no need for a bull from your stall or goats from your pens, for every beast of the forest is Mine— the cattle on a thousand hills. I know every bird in the mountains, and the creatures of the field are Mine. If I were hungry, I would not tell you, for the world is Mine, and the fullness thereof. Do I eat the flesh of bulls, or drink the blood of goats? Sacrifice a thank offering to God, and fulfill your vows to the Most High. Call upon Me in the day of trouble; I will deliver you, and you will honor Me.
+Hear, O My people, and I will speak, O Israel, and I will testify against you: I am God, your God. I do not rebuke you for your sacrifices, and your burnt offerings are ever before Me. I have no need for a bull from your stall or goats from your pens, for every beast of the forest is Mine—the cattle on a thousand hills. I know every bird in the mountains, and the creatures of the field are Mine. If I were hungry, I would not tell you, for the world is Mine, and the fullness thereof. Do I eat the flesh of bulls, or drink the blood of goats? Sacrifice a thank offering to God, and fulfill your vows to the Most High. Call upon Me in the day of trouble; I will deliver you, and you will honor Me.
 
 << Psalm 50:7–15
 
@@ -1944,7 +1944,7 @@ You know, Lord, all my failings, errors, infirmities, and negligences; but You a
 
 Meanwhile I come to the cross with all my sins, negligences, and ignorances, and cast myself on the free mercy of God in Christ as my only hope and refuge. Lord, receive and pardon me, and give me Your renewing grace. Oh how inexpressibly valuable are the promises of Holy Scripture! Your ways, O Lord, are not as our ways; You are infinite in love, as in wisdom, and in power. O may I never forsake You; guide me, guard me, purify me, strengthen me, keep me from falling, and at length present me faultless before the presence of Your glory with exceeding joy. Oh may I bear a part in that bright and glad assemblage! Who will, who among them all can, have more cause than myself for gratitude and love? Meanwhile may I prove my gratitude on earth, by giving up myself to Your service, and living universally to Your glory. O Lord, enable me to be thus wholly Yours.
 
-<< William Wilberforce, Journal (1807)
+<< William Wilberforce, _Journal_ (1807)
 
 ## Sixteenth Day of Lent
 
@@ -2330,9 +2330,9 @@ Mortify our pride, and clothe us with humility, mortify our passion, and put upo
 
 Thus declares the Lord, who stretches out the heavens and lays the foundation of the earth, who forms the spirit of man within him: “Behold, I will make Jerusalem a cup of drunkenness to all the surrounding peoples. Judah will be besieged, as well as Jerusalem. On that day, when all the nations of the earth gather against her, I will make Jerusalem a heavy stone for all the peoples; all who would heave it away will be severely injured. On that day, declares the Lord, I will strike every horse with panic, and every rider with madness. I will keep a watchful eye on the house of Judah, but I will strike with blindness all the horses of the nations. Then the leaders of Judah will say in their hearts: ‘The people of Jerusalem are my strength, for the Lord of Hosts is their God.’ 
 
-On that day I will make the clans of Judah like a firepot in a woodpile, like a flaming torch among the sheaves; they will consume all the peoples around them on the right and on the left, while the people of Jerusalem remain secure there. The Lord will save the tents of Judah first, so that the glory of the house of David and of the people of Jerusalem may not be greater than that of Judah. On that day the Lord will defend the people of Jerusalem, so that the weakest among them will be like David, and the house of David will be like God, like the angel of the Lord going before them. So on that day I will set out to destroy all the nations that come against Jerusalem. 
+“On that day I will make the clans of Judah like a firepot in a woodpile, like a flaming torch among the sheaves; they will consume all the peoples around them on the right and on the left, while the people of Jerusalem remain secure there. The Lord will save the tents of Judah first, so that the glory of the house of David and of the people of Jerusalem may not be greater than that of Judah. On that day the Lord will defend the people of Jerusalem, so that the weakest among them will be like David, and the house of David will be like God, like the angel of the Lord going before them. So on that day I will set out to destroy all the nations that come against Jerusalem. 
 
-Then I will pour out on the house of David and on the people of Jerusalem a spirit of grace and prayer, and they will look on Me, the One they have pierced. They will mourn for Him as one mourns for an only child, and grieve bitterly for Him as one grieves for a firstborn son. On that day the wailing in Jerusalem will be as great as the wailing of Hadad-rimmon in the plain of Megiddo. The land will mourn, each clan on its own: the clan of the house of David and their wives, the clan of the house of Nathan and their wives, the clan of the house of Levi and their wives, the clan of Shimei and their wives, and all the remaining clans and their wives.
+“Then I will pour out on the house of David and on the people of Jerusalem a spirit of grace and prayer, and they will look on Me, the One they have pierced. They will mourn for Him as one mourns for an only child, and grieve bitterly for Him as one grieves for a firstborn son. On that day the wailing in Jerusalem will be as great as the wailing of Hadad-rimmon in the plain of Megiddo. The land will mourn, each clan on its own: the clan of the house of David and their wives, the clan of the house of Nathan and their wives, the clan of the house of Levi and their wives, the clan of Shimei and their wives, and all the remaining clans and their wives.”
 
 << Zechariah 12:1–14
 
@@ -2384,7 +2384,7 @@ Sacrifice to cancel guilt!
 None shall ever be confounded
 Who on him their hope have built.
 
-<< Thomas Kelly, "Stricken, Smitten and Afflicted"
+<< Thomas Kelly, “Stricken, Smitten, and Afflicted”
 
 ### HISTORIC WITNESS
 
@@ -2458,7 +2458,7 @@ When I look on Him, I will consider the dignity of the Person pierced by and for
 
 “On that day a fountain will be opened to the house of David and the people of Jerusalem, to cleanse them from sin and impurity. And on that day, declares the Lord of Hosts, I will erase the names of the idols from the land, and they will no longer be remembered. I will also remove the prophets and the spirit of impurity from the land. And if anyone still prophesies, his father and mother who bore him will say to him, ‘You shall not remain alive, because you have spoken falsely in the name of the Lord.’ When he prophesies, his father and mother who bore him will pierce him through. And on that day every prophet who prophesies will be ashamed of his vision, and he will not put on a hairy cloak in order to deceive. He will say, ‘I am not a prophet; I work the land, for I was purchased as a servant in my youth.’ If someone asks him, ‘What are these wounds on your chest?’ he will answer, ‘These are the wounds I received in the house of my friends.’ 
 
-Awake, O sword, against My Shepherd, against the man who is My Companion, declares the Lord of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. And in all the land, declares the Lord, two-thirds will be cut off and perish, but a third will be left in it. This third I will bring through the fire; I will refine them like silver and test them like gold. They will call on My name, and I will answer them. I will say, ‘They are My people,’ and they will say, ‘The Lord is our God.’ ”
+“Awake, O sword, against My Shepherd, against the man who is My Companion, declares the Lord of Hosts. Strike the Shepherd, and the sheep will be scattered, and I will turn My hand against the little ones. And in all the land, declares the Lord, two-thirds will be cut off and perish, but a third will be left in it. This third I will bring through the fire; I will refine them like silver and test them like gold. They will call on My name, and I will answer them. I will say, ‘They are My people,’ and they will say, ‘The Lord is our God.’ ”
 
 << Zechariah 13:1–9
 
@@ -2599,9 +2599,9 @@ Help me, gracious God, that my sins may be blotted out, and that a time of refre
 
 #### This Is the Covenant I Will Make
 
-Behold, the days are coming, declares the Lord, when I will make a new covenant with the house of Israel and with the house of Judah. It will not be like the covenant I made with their fathers when I took them by the hand to lead them out of the land of Egypt—a covenant they broke, though I was a husband to them,” declares the Lord. “But this is the covenant I will make with the house of Israel after those days, declares the Lord. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people. No longer will each man teach his neighbor or his brother, saying, ‘Know the Lord,’ because they will all know Me, from the least of them to the greatest, declares the Lord. For I will forgive their iniquities and will remember their sins no more.” 
+“Behold, the days are coming, declares the Lord, when I will make a new covenant with the house of Israel and with the house of Judah. It will not be like the covenant I made with their fathers when I took them by the hand to lead them out of the land of Egypt—a covenant they broke, though I was a husband to them,” declares the Lord. “But this is the covenant I will make with the house of Israel after those days, declares the Lord. I will put My law in their minds and inscribe it on their hearts. And I will be their God, and they will be My people. No longer will each man teach his neighbor or his brother, saying, ‘Know the Lord,’ because they will all know Me, from the least of them to the greatest, declares the Lord. For I will forgive their iniquities and will remember their sins no more.” 
 
-Thus says the Lord, who gives the sun for light by day, who sets in order the moon and stars for light by night, who stirs up the sea so that its waves roar—the Lord of Hosts is His name: “Only if this fixed order departed from My presence, declares the Lord, would Israel’s descendants ever cease to be a nation before Me. This is what the Lord says: “Only if the heavens above could be measured and the foundations of the earth below searched out would I reject all of Israel’s descendants because of all they have done,” declares the Lord. “The days are coming,” declares the Lord, “when this city will be rebuilt for Me, from the tower of Hananel to the Corner Gate. The measuring line will once again stretch out straight to the hill of Gareb and then turn toward Goah. The whole valley of the dead bodies and ashes, and all the fields as far as the Kidron Valley, to the corner of the Horse Gate to the east, will be holy to the Lord. It will never again be uprooted or demolished.”
+Thus says the Lord, who gives the sun for light by day, who sets in order the moon and stars for light by night, who stirs up the sea so that its waves roar—the Lord of Hosts is His name: “Only if this fixed order departed from My presence, declares the Lord, would Israel’s descendants ever cease to be a nation before Me.” This is what the Lord says: “Only if the heavens above could be measured and the foundations of the earth below searched out would I reject all of Israel’s descendants because of all they have done,” declares the Lord. “The days are coming,” declares the Lord, “when this city will be rebuilt for Me, from the tower of Hananel to the Corner Gate. The measuring line will once again stretch out straight to the hill of Gareb and then turn toward Goah. The whole valley of the dead bodies and ashes, and all the fields as far as the Kidron Valley, to the corner of the Horse Gate to the east, will be holy to the Lord. It will never again be uprooted or demolished.”
 
 << Jeremiah 31:31–40
 
@@ -2870,7 +2870,7 @@ The holy church throughout all the world doth knowledge Thee: The Father of an i
 
 We therefore pray Thee, help Thy servants, whom Thou hast redeemed with Thy precious blood. Make them to be numbered with Thy saints, in glory everlasting. O Lord, save Thy people, and bless Thine heritage. Govern them and lift them up for ever. Day by day we magnify Thee, and we worship Thy name ever world without end. Vouchsafe, O Lord, to keep us this day without sin. O Lord, have mercy upon us, have mercy upon us. O Lord, let Thy mercy lighten upon us, as our trust is in Thee. O Lord, in Thee have I trusted, let me never be confounded.
 
-<< Te Deum Laudamus, The Book of Common Prayer (1549)
+<< _The Book of Common Prayer_ (1549), “Te Deum Laudamus”
 
 ### REFLECTIVE PRAYER
 
@@ -4081,7 +4081,7 @@ Dear God, and most meek and merciful Father, we heartily beseech You to be merci
 
 Forgive us our sins, forgive us our iniquities, cleanse us from our filthiness, wash us from our wickedness, pour out Your holy Spirit upon us. Take from us our hard hearts, our stony hearts, our impenitent hearts, our distrusting and doubtful hearts, our carnal, our secure, our idle and beastly, our foolish hearts, our impure, malicious, arrogant, envious, wrathful, impatient, covetous, hypocritical, and epicureal hearts: and in place thereof give us new hearts, soft hearts, faithful hearts, merciful hearts, loving, obedient, chaste, pure, holy, righteous, true, simple, lowly, and penitent hearts; and give us hearts to fear You, to love You, trust in You forever. Write Your law in our hearts, graft it in our minds, we heartily beseech You.
 
-<< John Bradford, “Prayer on the Wrath of God Against Sin”
+<< John Bradford, “Prayer on the Wrath of God against Sin”
 
 ## Thirty-Second Day of Lent
 
@@ -4951,7 +4951,7 @@ Yet, passing, points to the glad feast above,
 Giving sweet foretaste of the festal joy,  
 The Lamb’s great bridal feast of bliss and love.
 
-<< Horatius Bonar, “Here Would I Feed Upon the Bread of God”
+<< Horatius Bonar, “Here Would I Feed upon the Bread of God”
 
 ### HISTORIC WITNESS
 
