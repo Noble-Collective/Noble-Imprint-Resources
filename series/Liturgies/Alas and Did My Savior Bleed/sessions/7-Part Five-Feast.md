@@ -65,13 +65,13 @@ Praise Father, Son, and Holy Ghost.
 
 ##### LEADER
 
-Greetings in the name of Christ! This evening we come to feast. Around this symbolic meal, we gather to remember, to confess, to fellowship, and (even) to celebrate. As pilgrims longing for our permanent residence in “the city of the living God” (Hebrews 12:22), this feast strengthens us in our present sojourn as we trek together toward our future homeland. Tonight, the cross is at the center of our gathering, as it is ever at the center of our faith. The cross—that object which represents suffering, judgment, and death—is God’s divine instrument for salvation, forgiveness, and mercy. This evening, we invite you to listen, look, eat, sing, and pray—to engage your whole being—so that your faith will be nourished. As we will see, God really can “prepare a table in the wilderness” (Psalm 78:19). In fact, God can transform a wilderness feast into a banquet of joy and hope. Let us pray!
+Greetings in the name of Christ! This evening we come to feast. Around this symbolic meal, we gather to remember, to confess, to fellowship, and (even) to celebrate. As we, like pilgrims, long for our permanent residence in “the city of the living God” (Hebrews 12:22), this feast strengthens us in our present sojourn as we trek together toward our future homeland. Tonight, the cross is at the center of our gathering, as it is ever at the center of our faith. The cross—that object which represents suffering, judgment, and death—is God’s divine instrument for salvation, forgiveness, and mercy. This evening, we invite you to listen, look, eat, sing, and pray—to engage your whole being—so that your faith will be nourished. As we will see, God really can “prepare a table in the wilderness” (Psalm 78:19). In fact, God can transform a wilderness feast into a banquet of joy and hope. Let us pray!
 
 ### PRAYER FOR HELP
 
 ##### LEADER
 
-God of mercy and grace. We gather tonight to remember your love toward us in Christ. No greater love has there been than when you “[proved your] love for us in this: while we were still sinners, Christ died for us” (Romans 5:8). But, we confess, our memories grow weak in this earthly wilderness. Our ears are often too dull to heed your word. Our eyes are too weak to see your works. Our appetites draw us away from that which satisfies. Our minds are easily shackled with falsehood. Our feet are prone to wander in sin. Our hearts are enticed by shallow loves. Today, as all days, we need your mercy and grace and love. This night, may our encounter with your love help us to “love the Lord [our] God with all [our] heart and with all [our] soul and with all [our] strength and with all [our] mind” (Luke 10:27). Amen!
+God of mercy and grace, we gather tonight to remember your love toward us in Christ. No greater love has there been than when you “[proved your] love for us in this: while we were still sinners, Christ died for us” (Romans 5:8). But, we confess, our memories grow weak in this earthly wilderness. Our ears are often too dull to heed your word. Our eyes are too weak to see your works. Our appetites draw us away from that which satisfies. Our minds are easily shackled with falsehood. Our feet are prone to wander in sin. Our hearts are enticed by shallow loves. Today, as all days, we need your mercy and grace and love. This night, may our encounter with your love help us to “love the Lord [our] God with all [our] heart and with all [our] soul and with all [our] strength and with all [our] mind” (Luke 10:27). Amen!
 
 ## Feasting in Lament
 
@@ -91,7 +91,7 @@ Tonight, we remember and grieve the bitterness of sin. We drink this bitter cup 
 
 ### LIGHT AND DARKNESS
 
-*Point (or hold up) to the unlit candle.*
+*Point to (or hold up) the unlit candle.*
 
 ##### LEADER
 
@@ -219,7 +219,7 @@ The Scriptures remind us of sin’s bitterness.
 
 ##### PEOPLE
 
-Blessed are you, our God, Creator of the universe. All that you made was very good. But, the first man ate wrongly, loving the food more than the Giver of food. All creation was struck and groaned. We have been struck and we groan. Great giver of all good things, we taste the bitterness and long for something greater. Amen.
+Blessed are you, our God, Creator of the universe. All that you made was very good. But the first man ate wrongly, loving the food more than the Giver of food. All creation was struck and groaned. We have been struck and we groan. Great giver of all good things, we taste the bitterness and long for something greater. Amen.
 
 ### LAMENT SONG
 
@@ -332,7 +332,7 @@ Just as sin can be hidden in our hearts, leavened bread is hidden throughout thi
 
 ##### PEOPLE
 
-Blessed are you, our God. It is you who makes us holy and commands us to go and sin no more. As a picture of our scorn of sin and worldly, lesser desires, we remove the leaven of this place. May we always be so fervent in removing those things that harm our relationship with you, harm our relationship with our neighbor, and harm ourselves. Any leaven which is in our possession that we did not see, any sin in us that we did not see, which we did not remove, we leave in your hands to rid. Amen.
+Blessed are you, our God. It is you who makes us holy and commands us to go and sin no more. As a picture of our scorn of sin and worldly, lesser desires, we remove the leaven of this place. May we always be so fervent in removing those things that harm our relationship with you, harm our relationship with our neighbor, and harm ourselves. Any leaven which is in our possession that we did not see, any sin in us that we did not see, which we did not remove, we leave in your hands to remove. Amen.
 
 ### HAROSET
 
@@ -342,7 +342,7 @@ Blessed are you, our God. It is you who makes us holy and commands us to go and 
 
 ##### LEADER
 
-This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar ... [and] every service they imposed was harsh” (Exodus 1:13–14). Greater than the burden of brick and mortar, we were all burdened under the harsh rule of sin and Satan. But, God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us that genuine confession to God brings the sweetness of freedom and redemption.
+This apple mixture (called haroset) is a sweet blend of apples, walnuts, honey, and cinnamon. The thick texture reminds us of the heavy bondage of sin, a bondage the Israelites felt during their time as Egyptian slaves. Their Egyptian taskmasters “worked the Israelites ruthlessly and made their lives bitter with hard labor in brick and mortar ... [and] every service they imposed was harsh” (Exodus 1:13–14). Greater than the burden of brick and mortar was the harsh rule of sin and Satan that burdened us all. But God did not leave us in our bondage. In this way, the thick and sweet apple mixture reminds us that genuine confession to God brings the sweetness of freedom and redemption.
 
 Take a piece of matzah and put some haroset on it. Let us eat to remember the burden of sin and the sweet freedom of confession.
 
@@ -443,7 +443,7 @@ Lies silent in the grave.
 
 Table host, once again pour a small amount of drink into each cup.
 
-Tonight, we remember God’s gracious redemption for all who place their faith in Christ. God sent his Son into the world to rescue sinners from eternal judgment. For those who turn to Jesus in faith and repent from their sin, God offers freedom from guilt, shame, and fear. We drink this savory cup to symbolically remember the sweetness of God’s redemption. Let us drink together!
+Tonight, we remember God’s gracious redemption for all who place their faith in Christ. God sent his Son into the world to rescue sinners from eternal judgment. For those who turn to Jesus in faith and repent of their sin, God offers freedom from guilt, shame, and fear. We drink this savory cup to symbolically remember the sweetness of God’s redemption. Let us drink together!
 
 *Drink the cup.*
 
@@ -453,7 +453,7 @@ God who gives unending joy, we drink this cup in celebration of your immeasurabl
 
 ### LIGHT OF THE WORLD
 
-*Point (or hold up) to the unlit candle.*
+*Point to (or hold up) the unlit candle.*
 
 ##### LEADER
 
@@ -477,7 +477,7 @@ As the light of the world, Jesus rescues us from the darkness of sin, death, and
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
+We confess, “[Jesus,] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -485,7 +485,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
+We confess, “[Jesus,] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -493,7 +493,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
+We confess, “[Jesus,] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -501,7 +501,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
+We confess, “[Jesus,] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -509,7 +509,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
+We confess, “[Jesus,] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -517,7 +517,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
+We confess, “[Jesus,] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ##### LEADER
 
@@ -525,7 +525,7 @@ We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthe
 
 ##### PEOPLE
 
-We confess, “[Jesus] you are the Christ, the Son of the living God.” (Matthew 16:16)
+We confess, “[Jesus,] you are the Christ, the Son of the living God.” (Matthew 16:16)
 
 ### ON THIS NIGHT
 
@@ -605,11 +605,11 @@ Each table host should bring the bowl of water around to the members of your tab
 
 ##### LEADER
 
-We now come to the main course of the evening. This main course reminds us that Jesus is the center of our faith. His rejection and betrayal at the hands of humanity secured our acceptance before God. His endurance through great suffering paved a path to rest and relief from the burden of sin. His sacrifice upon the cross was a payment that brings freedom from guilt and shame. Dying a gruesome death on the cross, his death has brought unending life for all who will believe in him. As we eat, we remember that Jesus is our real food and our real drink. Jesus tells us, "I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst" (John 6:35). Let us pray!
+We now come to the main course of the evening. This main course reminds us that Jesus is the center of our faith. His rejection and betrayal at the hands of humanity secured our acceptance before God. His endurance through great suffering paved a path to rest and relief from the burden of sin. His sacrifice upon the cross was a payment that brings freedom from guilt and shame. His gruesome death on the cross has brought unending life for all who will believe in him. As we eat, we remember that Jesus is our real food and our real drink. Jesus tells us, "I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst" (John 6:35). Let us pray!
 
 ##### PEOPLE
 
-Loving God, thank you for the gift of your Son. You did not abandon us to condemnation or forsake us to eternal judgment. In your wisdom and love, you have won salvation for sinful man. All praise be to our gracious and merciful God! Thank you for the food of this meal which reminds us of Jesus, the bread of life, the living water, and "the Lamb of God, who takes away the sin of the world" (John 1:29). Amen.
+Loving God, thank you for the gift of your Son. You did not abandon us to condemnation or leave us to eternal judgment. In your wisdom and love, you have won salvation for sinful man. All praise be to our gracious and merciful God! Thank you for the food of this meal which reminds us of Jesus, the bread of life, the living water, and "the Lamb of God, who takes away the sin of the world" (John 1:29). Amen.
 
 ##### LEADER
 
@@ -663,7 +663,7 @@ May we be the salt of the earth!
 
 #### The Witness of God’s People
 
-*Turn down the lights in the room. Point (or hold up) to the candle on the center table.*
+*Turn down the lights in the room. Point to (or hold up) the candle on the center table.*
 
 ##### LEADER
 
@@ -741,7 +741,7 @@ Still be my Vision, O Ruler of all.
 
 Table host, please pour the drink into your cup. This last time, fill each cup to the full.
 
-Tonight, we remember in hope. Inasmuch as tonight is a celebration of salvation, it is also a night of anticipation. We trust in Christ’s death, knowing that three days later he rose again from the dead. We claim the sacrifice of Christ as our pardon from judgment, while at the same time remembering that Christ ascended to his Father’s throne. In Christ we are freed from the power of sin, but we long for the day when the very presence of evil will be vanquished. As we follow Jesus as our Good Shepherd, the one who came into the world to save the lost, we look forward to Jesus’ second coming, when he will triumph over all his enemies like a conquering king. To symbolize our sure and certain hope and our present pilgrimage on this earth, we leave our cups filled, as we await the celebration of Jesus’ resurrection from the dead.
+Tonight, we remember in hope. As much as tonight is a celebration of salvation, it is also a night of anticipation. We trust in Christ’s death, knowing that three days later he rose again from the dead. We claim the sacrifice of Christ as our pardon from judgment, while at the same time remembering that Christ ascended to his Father’s throne. In Christ we are freed from the power of sin, but we long for the day when the very presence of evil will be vanquished. As we follow Jesus as our Good Shepherd, the one who came into the world to save the lost, we look forward to Jesus’ second coming, when he will triumph over all his enemies like a conquering king. To symbolize our sure and certain hope and our present pilgrimage on this earth, we leave our cups filled, as we await the celebration of Jesus’ resurrection from the dead.
 
 Put down the cup on the table. Leave it full and do not drink from it.
 
@@ -751,7 +751,7 @@ Put down the cup on the table. Leave it full and do not drink from it.
 
 #### The Future Promise
 
-*Hold up a vine of grapes.*
+*Hold up a cluster of grapes.*
 
 ##### LEADER
 
@@ -763,7 +763,7 @@ At this time, the children will go out and grab a cluster of grapes. They will b
 
 Let us feast on these grapes together in hope of our life to come!
 
-*Eat a grape from the vine.*
+*Eat a grape from the cluster.*
 
 ##### LEADER
 
@@ -811,31 +811,31 @@ The Lord is my light and my salvation—whom shall I fear? The Lord is the stron
 
 ##### VERSE 1
 
-Amazing grace how sweet the sound
-That saved a wretch like me
-I once was lost but now am found
-Was blind but now I see
+Amazing grace! how sweet the sound,
+That saved a wretch like me!
+I once was lost, but now am found,
+Was blind, but now I see.
 
 ##### VERSE 2
 
-’Twas grace that taught my heart to fear
-And grace my fears relieved
+’Twas grace that taught my heart to fear,
+And grace my fears relieved;
 How precious did that grace appear
-The hour I first believed
+The hour I first believed!
 
 ##### VERSE 3
 
-Through many dangers toils and snares
-I have already come
-’Tis grace has brought me safe thus far
-And grace will lead me home
+Through many dangers, toils, and snares,
+I have already come;
+’Tis grace has brought me safe thus far,
+And grace will lead me home.
 
 ##### VERSE 4
 
-When we’ve been there ten thousand years
-Bright shining as the sun
+When we’ve been there ten thousand years,
+Bright shining as the sun,
 We’ve no less days to sing God’s praise
-Than when we’ve first begun
+Than when we’ve first begun.
 
 ## A Last Word
 
