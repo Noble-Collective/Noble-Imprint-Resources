@@ -594,7 +594,7 @@ And save me for Thy nature’s sake.
 Hast Thou not undertook my cause,
 Lord over all, to worms allied?
 Answer me from that bleeding cross,
-Demand Thy dearly-ransom’d bride
+Demand Thy dearly-ransom’d bride,
 And let my soul, betroth’d to Thee,
 Thine wholly, Thine for ever be!
 
@@ -706,7 +706,7 @@ If his dying thy debt had not paid?
 
 It is not thy tears of repentance or prayers,
 But the blood that atones for the soul;
-On him then who shed it thou mayest at once
+On him, then, who shed it, thou mayest at once
 Thy weight of iniquities roll.
 
 ##### VERSE 4
@@ -1004,7 +1004,7 @@ To wrench, and rack thy blessed limbs!
 How meek, and patient was thy spirit!
     How didst thou cry,
     And groan on high
-    _Father forgive_
+    _Father forgive_,
     And let them live,
 I die to make my foes inherit!
 
@@ -1017,7 +1017,7 @@ How shall thy dust thy praises sing!
     One constant spring!
     Then would I bring
 Thee two small mites, and be at strife
-    Which should most vie
+    Which should most vie,
     My heart, or eye,
     Teaching my years
     In smiles, and tears
@@ -1404,7 +1404,7 @@ And, though he was provoked to retract
 His blest resolves, for such, so good an act,
 By the abusive carriages of those,
 That did both him, his love, and grace oppose:
-Yet he, as unconcerned with such things
+Yet he, as unconcerned with such things,
 Goes on, determines to make captives kings,
 Yea, many of his murderers he takes
 Into his favour, and them princes makes.
@@ -4182,10 +4182,10 @@ THE DEVIL
 He drain'd the dregs from out my cup:
 So how should I be lifted up?"
 
-"And Might."—
-"Get thee behind me. Lord,
-Who hast redeem'd and not abhorr'd
-My soul, oh keep it by Thy Word."
+"Thou shalt have Knowledge."
+"Helpless dust!
+In Thee, O Lord, I put my trust:
+Answer Thou for me, Wise and Just."
 
 </Poem>
 
@@ -4313,10 +4313,10 @@ Thy glory I despise,
 No gain I find in aught below,
 For God hath made me wise.
 
-Come Jesus quickly, Blessed Lord.
+Come, Jesus, quickly! Blessed Lord,
 Thy face when shall I see?
 O let me count each hour a day
-'Till I dissolved be.
+Till I dissolved be.
 
 </Poem>
 
