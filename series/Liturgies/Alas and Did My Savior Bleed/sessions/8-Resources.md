@@ -12,7 +12,7 @@
 
 << George Herbert, "The Dawning"
 
-We have come to the end of the year's climax, the most holy days of the year. What makes Advent and Christmas joyful is Christ's work in his suffering, death, and resurrection. These past historic events must not remain in our distant memory but at the forefront of our spiritual minds. In Jesus, we have been liberated from sin and promised a glorious future. During the rest of the year, we daily live in the way of the cross and the power of his resurrection.
+We have come to the end of the year's climax, the most holy days of the year. What makes Advent and Christmas joyful is Christ's work in his suffering, death, and resurrection. These past historic events must remain not in our distant memory but at the forefront of our spiritual minds. In Jesus, we have been liberated from sin and promised a glorious future. During the rest of the year, we daily live in the way of the cross and the power of his resurrection.
 
 ## Glossary
 
@@ -26,7 +26,7 @@ a non-Psalm song, hymn, or lyrical rendition in Scripture
 
 ### Catechism
 
-a question and answer tool that establishes believers and churches in basic Christian doctrine
+a question-and-answer tool that establishes believers and churches in basic Christian doctrine
 
 ### Confession
 
@@ -54,7 +54,7 @@ a read-and-response prayer, many times put in a list of brief petitions followed
 
 ### Liturgy
 
-an ordered sequence for guided worship incorporating prayers, songs, confessions, readings, and responses usually designed for corporate worship (and at times can be used for personal devotional worship)
+an ordered sequence for guided worship incorporating prayers, songs, confessions, readings, and responses usually designed for corporate worship (and at times used for personal devotional worship)
 
 ### Meditation
 
