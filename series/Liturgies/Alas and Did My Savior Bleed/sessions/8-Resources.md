@@ -12,7 +12,7 @@
 
 << George Herbert, "The Dawning"
 
-We have come to the end the year's climax, the most holy days of they year. What makes Advent and Christmas joyful is Christ's work in his suffering, death, and resurrection. These past historic events must not remain in our distant memory but on the forefronts of our spiritual minds. In Jesus, we have been liberated from sin and promised a glorious future. During the rest of the year, we daily live in the way of the cross and the power of the his resurrection.
+We have come to the end of the year's climax, the most holy days of the year. What makes Advent and Christmas joyful is Christ's work in his suffering, death, and resurrection. These past historic events must not remain in our distant memory but at the forefront of our spiritual minds. In Jesus, we have been liberated from sin and promised a glorious future. During the rest of the year, we daily live in the way of the cross and the power of his resurrection.
 
 ## Glossary
 
@@ -66,7 +66,7 @@ a thematic arrangement of biblical texts organized for public or devotional read
 
 ### Reading
 
-a selection, excerpt or passage chosen for public or private reflection
+a selection, excerpt, or passage chosen for public or private reflection
 
 ### Rite
 
