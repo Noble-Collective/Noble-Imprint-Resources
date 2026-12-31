@@ -21,7 +21,7 @@ We are the redeemed people of God. In Christ, our sin is forgiven, our guilt is 
 
 ##### LEADER
 
-Christ has died and risen again. God's one and only Son has come to save his people from their sin. Come and behold him. Come and find in the crucified Christ payment for sin, divine wrath satisfied, wickedness disarmed, and reconciliation with God. Come and look at our risen Lord where death is defeated, victory is secure, eternal life is guaranteed, and new creation is launched. Since the fall of Eden, humanity has lived under curse, facing God's righteous judgment for sin. No human scheme could lift sinful mankind out of the deadly pit it had made. Across the ages, people have longed for a deliverer. In the fullness of time, God came through on his promises. God so loved the world, that he sent his only Son to save, to rescue, to heal, to redeem. God's Son took on flesh and entered into world that he had made. He made a great descent into the ruined world to raise it up to new life. For thirty years of life and three years of ministry, people beheld the Son of Man. Come now and behold him for yourself. See again the miracles he has performed and wonder at his grace and power. Listen again to his teachings and recognize his truth and authority. Follow him through his final week up on hill at Calvary and marvel at his mercy and love. Go to visit him in the garden grave and find the stone rolled away and hope reborn. But before we arrive at the finale, take time to behold Christ through ancient eyes. Let figures and signs, offerings and sacrifices, longings and laments, visions and oracles, and feasts and festivals guide you to the cross and the empty tomb. This Lent season, we remember what it was like to anticipate, to feel again the deep longing for salvation and deliverance. During this time, we dress ourselves in sackcloth and sit in ashes to remember our heinous sin so that we can even more glory in the incarnate Son. But we do so in hope. For, in Christ, we have been dressed in his righteousness and have become sharers with him in his resurrection.
+Christ has died and risen again. God's one and only Son has come to save his people from their sin. Come and behold him. Come and find in the crucified Christ payment for sin, divine wrath satisfied, wickedness disarmed, and reconciliation with God. Come and look at our risen Lord in whom death is defeated, victory is secure, eternal life is guaranteed, and new creation is launched. Since the fall of Eden, humanity has lived under a curse, facing God's righteous judgment for sin. No human scheme could lift sinful mankind out of the deadly pit it had made. Across the ages, people have longed for a deliverer. In the fullness of time, God came through on his promises. God so loved the world that he sent his only Son to save, to rescue, to heal, to redeem. God's Son took on flesh and entered into the world that he had made. He made a great descent into the ruined world to raise it up to new life. For thirty years of life and three years of ministry, people beheld the Son of Man. Come now and behold him for yourself. See again the miracles he has performed and wonder at his grace and power. Listen again to his teachings and recognize his truth and authority. Follow him through his final week up the hill at Calvary and marvel at his mercy and love. Go to visit him in the garden grave and find the stone rolled away and hope reborn. But before we arrive at the finale, take time to behold Christ through ancient eyes. Let figures and signs, offerings and sacrifices, longings and laments, visions and oracles, and feasts and festivals guide you to the cross and the empty tomb. This Lent season, we remember what it was like to anticipate, to feel again the deep longing for salvation and deliverance. During this time, we dress ourselves in sackcloth and sit in ashes to remember our heinous sin so that we can glory even more in the incarnate Son. But we do so in hope. For, in Christ, we have been dressed in his righteousness and have become sharers with him in his resurrection.
 
 ##### ALL
 
@@ -49,7 +49,7 @@ I will remember the works of the Lord; yes, I will remember Your wonders of old.
 
 ##### LEADER
 
-When humans rebelled against God, we ruined God's good world. Our pride sent the world plummeting into corruption and despair. Beautiful creation became subjected to futility and humans became captives to sin. In God's grace, he sent his Son to descend into the sinful world to rescue it from eternal destruction. The first memorial stone is a stone of humility and rescue. We renounce our pride and humble ourselves before our great God. We behold the Son of God who humbled himself and became a servant obedient to death, even death on a cross.
+When humans rebelled against God, we ruined God's good world. Our pride sent the world plummeting into corruption and despair. Beautiful creation became subjected to futility, and humans became captives to sin. In God's grace, he sent his Son to descend into the sinful world to rescue it from eternal destruction. The first memorial stone is a stone of humility and rescue. We renounce our pride and humble ourselves before our great God. We behold the Son of God who humbled himself and became a servant obedient to death, even death on a cross.
 
 ##### ALL
 
@@ -77,11 +77,11 @@ And I will cleanse them from all the iniquity they have committed against Me, an
 
 ##### LEADER
 
-Sin sabotaged the order and harmony of God's world. Relationships are fractured and communion with God is broken. But God sent Christ—the only mediator between God and men—to restore relationship with God. The third memorial stone is a stone of repentance and covenant. We turn from our sinful ways and turn to God in faith and trust. We rest in what he has accomplished for us. We behold the Son of God whose shed blood became the means of enacting a new covenant, a new promised relationship with God.
+Sin sabotaged the order and harmony of God's world. Relationships are fractured, and communion with God is broken. But God sent Christ—the only mediator between God and men—to restore relationship with God. The third memorial stone is a stone of repentance and covenant. We turn from our sinful ways and turn to God in faith and trust. We rest in what he has accomplished for us. We behold the Son of God whose shed blood became the means of enacting a new covenant, a new promised relationship with God.
 
 ##### ALL
 
-And I will make a covenant of peace with them; it will be an everlasting covenant. I will establish them and multiply them, and I will set My sanctuary among them forever. My dwelling place will be with them; I will be their God, and they will be My people
+And I will make a covenant of peace with them; it will be an everlasting covenant. I will establish them and multiply them, and I will set My sanctuary among them forever. My dwelling place will be with them; I will be their God, and they will be My people.
 
 << Ezekiel 37:26–27
 
@@ -91,7 +91,7 @@ And I will make a covenant of peace with them; it will be an everlasting covenan
 
 ##### LEADER
 
-When Eden was lost, creation sank into a bitter pit. Our only recourse is the groan and grieve our lowly condition. But Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, his crucifixion, his broken body, and his shed blood are our healing. The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God lifted up on the cross where he offers his own lament on the cross. He was a sharer in human suffering so that we could become a sharer in his exalted life.
+When Eden was lost, creation sank into a bitter pit. Our only recourse is to groan and grieve our lowly condition. But Jesus took on human flesh and experienced the pain and suffering of human sin. His passion, his crucifixion, his broken body, and his shed blood are our healing. The fourth memorial stone is a stone of lament and exaltation. We grieve our loss and cry out to the Lord for help. We behold the Son of God lifted up on the cross, where he offers his own lament. He was a sharer in human suffering so that we could become sharers in his exalted life.
 
 ##### ALL
 
@@ -105,7 +105,7 @@ O Lord, the hope of Israel, all who abandon You will be put to shame. All who tu
 
 ##### LEADER
 
-When we abandoned God, we put ourselves in a position of great need. Our defiance against the Holy One, made us deserving of judgment. But God sent his beloved Son to rescue us from eternal punishment and unending torment. In Jesus is redemption, reconciliation, justification, atonement, and triumph over evil. The fifth memorial stone is a stone of self-examination and salvation. We look into the mirror of the word and let it examine our hearts. We see our sin and brokenness by stepping into the light. We behold the Son of God whose light exposes our darkness and whose death is our redeeming power.
+When we abandoned God, we put ourselves in a position of great need. Our defiance against the Holy One made us deserving of judgment. But God sent his beloved Son to rescue us from eternal punishment and unending torment. In Jesus is redemption, reconciliation, justification, atonement, and triumph over evil. The fifth memorial stone is a stone of self-examination and salvation. We look into the mirror of the word and let it examine our hearts. We see our sin and brokenness by stepping into the light. We behold the Son of God whose light exposes our darkness and whose death is our redeeming power.
 
 ##### ALL
 
@@ -119,11 +119,11 @@ But Israel will be saved by the Lord with an everlasting salvation; you will not
 
 ##### LEADER
 
-Our love for ourselves is most egregious. We have sought first place—even above God's place—and have fallen headlong into a bleak and broken existence. But God sent his Son to redeem for himself a people from every tribe and every language. The sixth memorial stone is a stone of self-denial and community. We put Christ first and ourselves last. We put the needs of others before our own. We behold the Son of God did not cling to his heavenly glory but lowered himself and became a selfless sacrifice for our sin.
+Our love for ourselves is most egregious. We have sought first place—even above God's place—and have fallen headlong into a bleak and broken existence. But God sent his Son to redeem for himself a people from every tribe and every language. The sixth memorial stone is a stone of self-denial and community. We put Christ first and ourselves last. We put the needs of others before our own. We behold the Son of God who did not cling to his heavenly glory but lowered himself and became a selfless sacrifice for our sin.
 
 ##### ALL
 
-For you are a people holy to the Lord your God. The Lord has chosen you to be a people for His prized possession out of all the peoples on the face of the earth
+For you are a people holy to the Lord your God. The Lord has chosen you to be a people for His prized possession out of all the peoples on the face of the earth.
 
 << Deuteronomy 14:2
 
@@ -182,7 +182,7 @@ Outlive my love to thee.
 
 ##### LEADER
 
-While we behold the beauty of salvation in Christ's first coming, we also wait for his triumphant return. Let us kneel before crucified Christ and risen Lord who has become for the very salvation from God. As the ransomed of God, our refrain this season is: Behold, the Lamb of God who takes away the sins of the world.
+While we behold the beauty of salvation in Christ's first coming, we also wait for his triumphant return. Let us kneel before the crucified Christ and risen Lord, who has become for us the very salvation from God. As the ransomed of God, our refrain this season is: Behold, the Lamb of God who takes away the sins of the world.
 
 ##### ALL
 
