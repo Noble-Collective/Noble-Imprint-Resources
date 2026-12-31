@@ -190,5 +190,5 @@ Now may the God of peace, who through the blood of the eternal covenant brought 
 
 << Hebrews 13:20–21
 
-![Painting](02 E- Millet - 1860 - Shepherd tending his flock)
-Millet, Jean-François. _Shepherd Tending His Flock_. 1860–1863. Oil on canvas, 81.8 x 100.5 cm. Brooklyn Museum.
+![Painting](02 E- Friedrich - 1830 - A walk at dusk)
+Friedrich, Caspar David. _A Walk at Dusk_. 1830–1835. Oil on canvas, 33.3 x 43.7 cm. J. Paul Getty Museum.

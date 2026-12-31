@@ -86,17 +86,17 @@ Seghers, Gerard. _The Denial of Saint Peter_. 1620–1625. Oil on canvas, 157.5 
 ![Painting](16 E- van Gogh - 1889 - The olive orchard)
 van Gogh, Vincent. _The Olive Orchard_. 1889. Oil on canvas, 73 x 92 cm. National Gallery of Art.
 
-![Painting](17 E- Rembrandt - 1629 - Judas repentant, returning the pieces of silver)
-Rembrandt van Rijn. _Judas Repentant, Returning the Pieces of Silver_. 1629. Oil on oak panel, 79 x 102.3 cm. Private collection.
-
-![Painting](18 E- Hendrix - 1869 - Holy women on their way to Golgotha)
+![Painting](17 E- Hendrix - 1869 - Holy women on their way to Golgotha)
 Hendrix, Louis. _Holy Women on Their Way to Golgotha_. 1869. Oil on panel, 50 x 71 cm. Royal Museum of Fine Arts Antwerp.
+
+![Painting](18 E- Carracci - 1600 - Holy women at the tomb)
+Carracci, Annibale. _Holy Women at Christ’s Tomb_. 1600. Oil on canvas, 121 x 145.5 cm. Hermitage Museum.
 
 ![Painting](19 E- Schjerfbeck - 1900 - Churchgoers, Easter morning)
 Schjerfbeck, Helene. _Churchgoers (Easter Morning)_. 1900. Oil on canvas, 70 x 95 cm. Ateneum.
 
-![Painting](20 E- Pissarro - 1872 - Orchard in bloom, Louveciennes)
-Pissarro, Camille. _Orchard in Bloom, Louveciennes_. 1872. Oil on canvas, 45.1 x 54.9 cm. National Gallery of Art.
+![Painting](20 E- van Gogh - 1890 - Almond blossom)
+van Gogh, Vincent. _Almond Blossom_. 1890. Oil on canvas, 73.5 x 92.4 cm. Van Gogh Museum.
 
 ## Hymns, Songs, and Carols
 

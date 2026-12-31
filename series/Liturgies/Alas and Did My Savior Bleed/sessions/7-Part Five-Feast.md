@@ -875,8 +875,8 @@ As the feast concludes, greet one another with the following blessing:
 
 “The grace of our Lord Jesus Christ be with you.” (Romans 16:20)
 
-![Painting](12 E- van Eyck - 1432 - Adoration of the mystic lamb)
-van Eyck, Hubert and Jan. _Adoration of the Mystic Lamb_ (Ghent Altarpiece). 1432. Oil on panel, 134.3 x 237.5 cm. Saint Bavo’s Cathedral, Ghent.
+![Painting](12 E- Le Nain - 1645 - A family meal)
+Le Nain family. _A Family Meal_. 1645–1655. Oil on canvas, 92 x 120.5 cm. Cleveland Museum of Art.
 
 ## Easter Postlude: Let Us Rejoice
 
@@ -1092,5 +1092,5 @@ But our citizenship is in heaven, and we eagerly await a Savior from there, the 
 
 << Philippians 3:20–4:1
 
-![Painting](13 E- van Gogh - 1890 - Almond blossom)
-van Gogh, Vincent. _Almond Blossom_. 1890. Oil on canvas, 73.5 x 92.4 cm. Van Gogh Museum.
+![Painting](13 E- van Eyck - 1432 - Adoration of the mystic lamb)
+van Eyck, Hubert and Jan. _Adoration of the Mystic Lamb_ (Ghent Altarpiece). 1432. Oil on panel, 134.3 x 237.5 cm. Saint Bavo’s Cathedral, Ghent.
