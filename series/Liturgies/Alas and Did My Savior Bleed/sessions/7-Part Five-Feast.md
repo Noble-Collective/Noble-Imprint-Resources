@@ -259,9 +259,9 @@ As I cry to you.
 
 ##### BRIDGE
 
-Get up Lord! Save my soul!
-Get up Lord! Strike your blow!
-Get up Lord! Let them know!
+Get up, Lord! Save my soul!
+Get up, Lord! Strike your blow!
+Get up, Lord! Let them know!
 Salvation is yours!
 
 ## Feasting in Confession
@@ -597,7 +597,7 @@ On this night we remember that Jesus bore the curse by being hung on a tree…
 
 We prepare ourselves for fellowship around an evening meal. We wash our hands in water as a symbol. Tonight, the cleansing effect of water reminds us that only the blood of Jesus can purify us from our sin and guilt.
 
-Each table host should bring the bowl of water around to the members of your table.
+Each table host should bring the bowl of water around to the members of the table.
 
 *Dip your hands in water.*
 
@@ -647,9 +647,9 @@ Tonight, we remember what it means to be a redeemed people: saved from sin, sanc
 
 God calls us to season the world with the grace of the gospel and the testimony of our lives. Jesus teaches us, “You are the salt of the earth. But if the salt loses its savor, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled by men” (Matthew 5:13). Paul also instructs us, “Act wisely toward outsiders, redeeming the time. Let your speech always be gracious, seasoned with salt, so that you may know how to answer everyone” (Colossians 4:5–6).
 
-We dip our finger into the bowl of salt water and spread it to the ground to represent our responsibility to season the earth with the grace of Christ.
+We dip our finger into the bowl of salt water and spread it on the ground to represent our responsibility to season the earth with the grace of Christ.
 
-Dip your finger in the salt water. Spread it to the ground.
+Dip your finger in the salt water. Spread it on the ground.
 
 ##### LEADER
 
