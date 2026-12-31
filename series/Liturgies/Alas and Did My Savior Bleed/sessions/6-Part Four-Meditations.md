@@ -39,7 +39,7 @@ As they approached Jerusalem and came to Bethphage on the Mount of Olives, Jesus
 
 Behold, your King has come! Worldly pomp could not compete with the grandeur of his humility. Earthly ceremony was unfit to honor the majesty of his meekness. Mortal powers were unmanned by the might of his formidable gentleness. Imperial treasuries were as meager mites compared to the riches of his unhurried patience. Human prestige and manly preeminence were but hollow and frail when met with the glory of this noble lowliness. The strongest warriors and mightiest militants were feeble and frail in contest against the courage of Christ's self-denying power. Can you see yourself along the road? Can you hear yourself among the shouts?
 
-Our King has come! Christ's coronation commands our full attention. Let us give him our all! Look at the foal! A humble beast of burden was the transport of our heavenly King! Behold, the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, a tribute to the majestic One. Behold, the spectacle: the eternal Lord honored by a spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him foreshadowed the universal reign of the promised Messiah. Behold, the display: disciples making ready the way for the Lord. Remember the branches! The limbs of trees mimic outstretched human arms in celebration of our triumphant Lord. Hear the shouts! Exclamations of praise to our gracious Savior. Behold, the wonder: sinners redeemed by Jesus from Nazareth.
+Our King has come! Christ's coronation commands our full attention. Let us give him our all! Look at the foal! A humble beast of burden was the transport of our heavenly King! Behold the sight: Jesus' lowliness and lordship put on display with a young borrowed donkey! See the cloaks, a tribute to the majestic One. Behold the spectacle: the eternal Lord honored by a spontaneous tapestry of shed attire. Witness the gathering multitude! The great horde forming before him foreshadowed the universal reign of the promised Messiah. Behold the display: disciples making ready the way for the Lord. Remember the branches! The limbs of trees mimic outstretched human arms in celebration of our triumphant Lord. Hear the shouts! Exclamations of praise to our gracious Savior. Behold the wonder: sinners redeemed by Jesus from Nazareth.
 
 On this day, our unassuming Royal paved the road for all true disciples. Salvation entered Jerusalem—and marched into the world—on the back of a donkey's foal. The One carried on the beast of burden rode into the Royal City to carry our burdens away. His estimable parade into Zion's city would lead him to Calvary's hill. His humble entrance into Israel's capital would make a way for sinners to inhabit a heavenly home. In sincere faith, take up the shout of the crowd, "Hosanna to the Son of David!" With great joy, believe the report from the prophet, "See, your King comes to you!" With homage and devotion, echo the cry from the multitude, "Hosanna in the highest!" Join the guild of gospel harbingers and spread the news, "This is Jesus!" Find your place in the choir of earthly and heavenly vocalists with the exclamation, "Hosanna in the highest!"
 
@@ -192,7 +192,7 @@ Merciful Lord, I am guilty of the most vile crimes. In word, thought, deed, and 
 
 ## Fifth Day of Holy Week, Part I: Maundy Thursday
 
-**One Who Is Eating with Me**
+**One Who Is Eating With Me**
 
 ### OPENING REFLECTION
 
@@ -234,7 +234,7 @@ Gracious God, I know my sinful condition runs deep—it is tragic and serious. E
 
 ## Fifth Day of Holy Week, Part II: Maundy Thursday
 
-**That You Will Not Enter Temptation**
+**That You Will Not Enter Into Temptation**
 
 ### OPENING REFLECTION
 
@@ -573,7 +573,7 @@ Here comes Mary running to Peter and John. She has seen the rolled stone and bri
 
 See what they see during this most miraculous dawn. Believe as they believed. Understand what Scripture has prophesied. The tomb's stone is rolled away. The burial linens lying inside the tomb. The cloth around the head rolled up, separate from the linens. No grave robber heist has taken place in this tomb. This is a sheer miracle, divine wonder, unsheathed heavenly power. Death is dethroned and disarmed. The grave of mourning becomes a garden of joy. And their witness is our sight. Their trustworthy testimony gives us a clear vision of this most marvelous occurrence. This ancient word bears witness of Christ risen from the dead. We can believe because of what they have seen and recorded. 
 
-Do not leave the tomb yet. Even though Peter and John have returned home, linger with Mary. She has a message for us all. Hear her weeping outside the tomb. She grieves the loss of her Lord. See the sight when she enters: two angels sitting where Jesus was laid. But still she sees not his body. She grieves that her Christ has been taken. Mary laments with us all the sinful, God-forsaking world in which we live. But suddenly a most amazing happening. A man appears to weeping Mary: "Why are you weeping?" and "Whom are you seeking?" Like Mary, our grief is a clue to our searching heart. Look for Christ with humble faith. Seek for Christ in your deepest pain. Search for the resurrected Lord in childlike belief.
+Do not leave the tomb yet. Even though Peter and John have returned home, linger with Mary. She has a message for us all. Hear her weeping outside the tomb. She grieves the loss of her Lord. See the sight when she looks in: two angels sitting where Jesus was laid. But still she sees not his body. She grieves that her Christ has been taken. Mary laments with us all the sinful, God-forsaking world in which we live. But suddenly a most amazing happening. A man appears to weeping Mary: "Why are you weeping?" and "Whom are you seeking?" Like Mary, our grief is a clue to our searching heart. Look for Christ with humble faith. Seek for Christ in your deepest pain. Search for the resurrected Lord in childlike belief.
 
 Mary cannot quite see who is directly in front of her. Her vision is obscured by the flurry of astonishing events, the rush of heavy emotion, and the limits of human sight. But all it takes is Jesus saying her name. Suddenly, the darkness of the obscuring dawn is gone and clarity of spiritual understanding is revealed. There stands the resurrected Christ. He is no gardener; he is the restorer of Eden's lost paradise. He is no nameless man tending the tomb; he is the Teacher and Master. He is not a mere man buried in the grave; he is the resurrected Son of God. He is no lost or stolen corpse; he is the risen Lord. Let your love of Christ constrain you to run to the empty tomb. Let your faith in Christ claim him as risen as the Scriptures foretold. Let your encounter with Christ transfigure you into a worldwide gospel witness.
 
@@ -767,7 +767,7 @@ Loving Lord, show me your glory fully revealed in the incarnate Son. Help me lea
 
 << Isaiah 40:11
 
->  Sick, we truly stand in need of the Saviour; having wandered, of one to guide us; blind, of one to lead us to the light; thirsty, of the fountain of life, of which whosoever partakes, shall no longer thirst; dead, we need life; sheep, we need a shepherd; we who are children need a tutor, while universal humanity stands in need of Jesus.
+>  Sick, we truly stand in need of the Savior; having wandered, of one to guide us; blind, of one to lead us to the light; thirsty, of the fountain of life, of which whosoever partakes, shall no longer thirst; dead, we need life; sheep, we need a shepherd; we who are children need a tutor, while universal humanity stands in need of Jesus.
 
 << Clement of Alexandria, _The Instructor_
 
