@@ -12,7 +12,7 @@
 
 << Jonathan Edwards, _Miscellanies_
 
-This week, we meditate on foreshadowings: figures, events, and places in the Old Testament that point to Christ. These are but dim shadows; Jesus is the brilliant substance of all these things, the fulfillment of God's grand work of redemption. Throughout history, God has worked through people and events that subtly hinted at the full salvation found in Christ. Remember Isaac on Moriah, the bread from heaven, the suffering Jeremiah, and the Passover lamb. Meditate again on Boaz redeeming Ruth, the healing bronze serpent, the warrior Abram, and the priest-king Melchizedek. With eyes of faith, these true and sacred stories can help you journey to Calvary and the empty tomb. Prayerfully journey in this sacred story.
+This week, we meditate on foreshadowings: figures, events, and places in the Old Testament that point to Christ. These are but dim shadows; Jesus is the brilliant substance of all these things, the fulfillment of God's grand work of redemption. Throughout history, God has worked through people and events that subtly hinted at the full salvation found in Christ. Remember Isaac on Moriah, the bread from heaven, the suffering Jeremiah, and the Passover lamb. Meditate again on Boaz redeeming Ruth, the healing bronze serpent, the warrior Abram, and the priest-king Melchizedek. Seen with eyes of faith, these true and sacred stories can help you journey to Calvary and the empty tomb. Prayerfully journey in this sacred story.
 
 ## First Day of Lent
 
@@ -1236,7 +1236,7 @@ But when I digg’d, I saw a worm devoure
             What show’d so well.
 
 At length I met a rev’rend good old man,
-            Whom when of Peace
+            Whom when for Peace
     I did demand, he thus began:
     There was a Prince of old
 At Salem dwelt, who liv’d with good increase
@@ -2114,7 +2114,7 @@ Are praising Thee on high,
 And mortal men and all things
 Created make reply.
 The people of the Hebrews
-With palms to meet Thee went;
+With palms before Thee went;
 Our praise and prayer and anthems
 Before Thee we present.
 
@@ -2821,7 +2821,7 @@ He rose, the Prince, to-day,—
 Life of the dead and dying,
 He triumphed o’er decay.
 The Lord of life is risen:
-In ruin lies death’s prison,
+In ruins lies death’s prison,
 Its keeper bound in chains.
 
 We hear in Thy blest greeting,
@@ -3903,7 +3903,7 @@ Not only had a view
 Of Sinai in a blaze,
 But learn'd the gospel too:
 The types and figures were a glass,
-In which they saw the Saviour's face.
+In which they saw a Saviour's face.
 
 The paschal sacrifice,
 And blood-besprinkled door,
@@ -4310,7 +4310,7 @@ For wonders that I see.
 
 Base world, I trample on thy face,
 Thy glory I despise,
-No gain I find in ought below,
+No gain I find in aught below,
 For God hath made me wise.
 
 Come Jesus quickly, Blessed Lord.
@@ -4326,7 +4326,7 @@ O let me count each hour a day
 
 #### The Guilt of the Sin Was Imputed
 
-Although God created man upright and perfect, and gave him a righteous law, which had been unto life had he kept it, and threatened death upon the breach thereof, yet he did not long abide in this honor; Satan using the subtlety of the serpent to subdue Eve, then by her seducing Adam, who, without any compulsion, did willfully transgress the law of their creation, and the command given unto them, in eating the forbidden fruit, which God was pleased, according to his wise and holy counsel to permit, having purposed to order it to his own glory.
+Although God created man upright and perfect, and gave him a righteous law, which had been unto life had he kept it, and threatened death upon the breach thereof, yet he did not long abide in this honor; Satan using the subtlety of the serpent to seduce Eve, then by her seducing Adam, who, without any compulsion, did willfully transgress the law of their creation, and the command given unto them, in eating the forbidden fruit, which God was pleased, according to his wise and holy counsel to permit, having purposed to order it to his own glory.
 
 Our first parents, by this sin, fell from their original righteousness and communion with God, and we in them, whereby death came upon all: all becoming dead in sin, and wholly defiled in all the faculties and parts of soul and body. They being the root, and by God's appointment, standing in the room and stead of all mankind, the guilt of the sin was imputed, and corrupted nature conveyed, to all their posterity descending from them by ordinary generation, being now conceived in sin, and by nature children of wrath, the servants of sin, the subjects of death, and all other miseries, spiritual, temporal, and eternal, unless the Lord Jesus set them free.
 
@@ -4500,7 +4500,7 @@ Life is given through Thy Name.
 ##### VERSE 2
 
 Paschal Lamb, by God appointed,  
-All our sins were on Thee laid;  
+All our sins on Thee were laid;  
 By Almighty Love anointed,  
 Thou hast full atonement made:  
 All Thy people are forgiven  
@@ -4625,7 +4625,7 @@ van Gogh, Vincent. _Still Life with Bible_. 1885. Oil on canvas, 65.7 x 78.5 cm.
 
 << John Owen, _The Glory of Christ_
 
-This week, we reflect on festivals: John's portrayal of Jesus as the fulfillment of the Old Testament feasts. During Jesus' ministry, he taught and acted in ways that would depict him as the climax of festal joy. In his life, death, and resurrection, Jesus brought an end to human hunger, thirst, death, and despair. Listen to Jesus during the marriage banquet in Cana and during the sacred feast of Passover. See him heal on the Sabbath and teach during the Feast of Tabernacles. During the Feast of Dedication, find him as the Good Shepherd. As his final Passover took place, discover Jesus as our atoning sacrifice, life-giving substitute, and loving master. Accept Jesus' invitation to his blessed banquet and find him as the feast's rich and promised fare.
+This week, we reflect on festivals: John's portrayal of Jesus as the fulfillment of the Old Testament feasts. During Jesus' ministry, he taught and acted in ways that would depict him as the climax of festal joy. In his life, death, and resurrection, Jesus brought an end to human hunger, thirst, death, and despair. Listen to Jesus during the marriage banquet in Cana and during the sacred feast of Passover. See him heal on the Sabbath and teach during the Feast of Tabernacles. During the Feast of Dedication, find him as the Good Shepherd. As his final Passover takes place, discover Jesus as our atoning sacrifice, life-giving substitute, and loving master. Accept Jesus' invitation to his blessed banquet and find him as the feast's rich and promised fare.
 
 ## Thirty-Sixth Day of Lent
 
@@ -5467,7 +5467,7 @@ The death of the cross, as it was most reproachful, so also was it most bitter o
 
 #### Give Me Christ, and Deny Me Whatever Else You Please
 
-Lord, give me Christ, and deny me whatever else You please. Pardon my sin, save my soul; and, in order to both, unite me with Christ, and I will never repine or open my mouth. Do what You will with me: let me be friendless, let me be childless, let me be poor, let me be anything rather than a Christless, graceless, hopeless soul. Lord Jesus, here am I, a poor guilty sinner, deeply laden with sin, fear, and trouble, upon one hand; and there is a just God, a severe law, and everlasting burning, upon the other hand—but blessed be God, O blessed be God for Jesus the Mediator, who interposes betwixt me and it! You are the only door of hope at which I can escape; Your blood, the only means of my pardon and salvation. You have promised, that he that comes to You shall in nowise be cast out. 
+Lord, give me Christ, and deny me whatever else You please. Pardon my sin, save my soul; and, in order to both, unite me with Christ, and I will never repine or open my mouth. Do what You will with me: let me be friendless, let me be childless, let me be poor, let me be anything rather than a Christless, graceless, hopeless soul. Lord Jesus, here am I, a poor guilty sinner, deeply laden with sin, fear, and trouble, upon one hand; and there is a just God, a severe law, and everlasting burnings, upon the other hand—but blessed be God, O blessed be God for Jesus the Mediator, who interposes betwixt me and it! You are the only door of hope at which I can escape; Your blood, the only means of my pardon and salvation. You have promised, that he that comes to You shall in nowise be cast out. 
 
 Blessed Jesus, Your poor creature comes to You upon these encouragements. I come: O but it is with many staggerings, with many doubts and fears of the issue! yet I am willing to come and make a covenant with You this day. I take You this day to be my Lord, and submit heartily to all Your disposals: do what You will with me, or with mine; let me be rich or poor, anything or nothing, in this world. I am willing to be as You would have me. And I do likewise give myself to You this day, to be Yours: all I am, all I have, shall be Yours; Yours to serve You, and Yours to be disposed at Your pleasure. You shall henceforth be my highest Lord, my chiefest good, my last end.
 
