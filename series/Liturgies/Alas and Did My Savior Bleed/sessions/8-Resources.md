@@ -77,11 +77,11 @@ a symbolic act, ritual, or observance often done in the context of a corporate c
 
 ## Artwork
 
-![Painting](14 E- Brendekilde - 1884 - The morning after the carnival)
-Brendekilde, Hans Andersen. _The Morning after the Carnival_. 1884. Oil on canvas, 95 x 125.5 cm. Kunsten Museum of Modern Art Aalborg.
+![Painting](14 E- Recco - 1660 - A bound lamb beside a basket of eggs)
+Recco, Giovanni Battista. _A Bound Lamb beside a Basket of Eggs, an Allegory of Easter_. Before 1660. Oil on canvas, 49.5 x 62.8 cm. Private collection.
 
-![Painting](15 E- Monet - 1863 - Still life with bottle, carafe, bread and wine)
-Monet, Claude. _Still Life with Bottle, Carafe, Bread, and Wine_. 1862–1863. Oil on canvas, 39.7 x 59.9 cm. National Gallery of Art.
+![Painting](15 E- Seghers - 1620 - The denial of Saint Peter)
+Seghers, Gerard. _The Denial of Saint Peter_. 1620–1625. Oil on canvas, 157.5 x 227.3 cm. North Carolina Museum of Art.
 
 ![Painting](16 E- van Gogh - 1889 - The olive orchard)
 van Gogh, Vincent. _The Olive Orchard_. 1889. Oil on canvas, 73 x 92 cm. National Gallery of Art.
