@@ -215,49 +215,53 @@ All food is for the production and sustaining of life. The tree of life indicate
 
 ### POETICAL VERSE
 
-#### Eat, Eat Me, Soul
+#### Bread of Life From Heaven Down Came
+
+<Poem>
 
 I kenning through astronomy divine
-  The world’s bright battlement, wherein I spy
+    The world’s bright battlement, wherein I spy
 A golden path my pencil cannot line
-  From that bright throne unto my threshold lie.
-  And while my puzzled thoughts about it pore
-  I find the Bread of Life in’t at my door.
+    From that bright throne unto my threshold lie.
+    And while my puzzled thoughts about it pore
+    I find the Bread of Life in’t at my door.
 
 When that this bird of paradise put in
-  This wicker cage (my corpse) to tweedle praise
+    This wicker cage (my corpse) to tweedle praise
 Had pecked the fruit forbid: and so did fling
-  Away its food: and lost its golden days;
-  It fell into celestial famine sore:
-  And never could attain a morsel more.
+    Away its food: and lost its golden days;
+    It fell into celestial famine sore:
+    And never could attain a morsel more.
 
 Alas! alas! Poor bird, what wilt thou do?
-  This creature’s field no food for souls e’er gave.
+    This creature’s field no food for souls e’er gave.
 And if thou knock at angels’ doors they show
-  An empty barrel: they no soul bread have.
-  Alas! Poor bird, the world’s white loaf is done,
-  And cannot yield thee here the smallest crumb.
+    An empty barrel: they no soul bread have.
+    Alas! Poor bird, the world’s white loaf is done,
+    And cannot yield thee here the smallest crumb.
 
 In this sad state, God’s tender bowels run
-  Out streams of grace: and he to end all strife
+    Out streams of grace: and he to end all strife
 The purest wheat in heaven, his dear, dear Son
-  Grinds, and kneads up into this Bread of Life.
-  Which Bread of Life from heaven down came and stands
-  Dished on thy table up by angels’ hands.
+    Grinds, and kneads up into this Bread of Life.
+    Which Bread of Life from heaven down came and stands
+    Dished on thy table up by angels’ hands.
 
 Did God mould up this bread in heaven, and bake,
-  Which from his table came, and to thine goeth?
+    Which from his table came, and to thine goeth?
 Doth he bespeak thee thus: This soul bread take,
-  Come eat thy fill of this thy God’s white loaf?
-  It’s food too fine for angels, yet come, take
-  And eat thy fill. It’s heaven’s sugar cake.
+    Come eat thy fill of this thy God’s white loaf?
+    It’s food too fine for angels, yet come, take
+    And eat thy fill. It’s heaven’s sugar cake.
 
 What grace is this knead in this loaf? This thing
-  Souls are but petty things it to admire.
+    Souls are but petty things it to admire.
 Ye angels, help: this fill would to the brim
-  Heav’n’s whelmed-down crystal meal bowl, yea and higher.
-  This Bread of Life dropped in thy mouth, doth cry:
-  Eat, eat me, soul, and thou shalt never die.
+    Heav’n’s whelmed-down crystal meal bowl, yea and higher.
+    This Bread of Life dropped in thy mouth, doth cry:
+    Eat, eat me, soul, and thou shalt never die.
+
+</Poem>
 
 << Edward Taylor, “I Am the Living Bread”
 
