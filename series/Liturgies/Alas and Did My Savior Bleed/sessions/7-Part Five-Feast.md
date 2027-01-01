@@ -52,7 +52,7 @@ Grace and peace to you from God our Father and the Lord Jesus Christ.
 
 *As you wait for the service to begin, reflect on this passage of the Bible.*
 
-For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps: ‘He committed no sin, and no deceit was found in His mouth.’ When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats, but entrusted Himself to Him who judges justly. He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. ‘By His stripes you are healed.’ For ‘you were like sheep going astray,’ but now you have returned to the Shepherd and Overseer of your souls. 
+For to this you were called, because Christ also suffered for you, leaving you an example, that you should follow in His footsteps: “He committed no sin, and no deceit was found in His mouth.” When they heaped abuse on Him, He did not retaliate; when He suffered, He made no threats, but entrusted Himself to Him who judges justly. He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.” For “you were like sheep going astray,” but now you have returned to the Shepherd and Overseer of your souls. 
 
 << 1 Peter 2:21–25
 
@@ -78,6 +78,8 @@ Praise God from Whom all blessings flow.
 Praise Him all creatures here below.
 Praise Him above ye heav’nly host.
 Praise Father, Son, and Holy Ghost.
+
+<< Thomas Ken, "Doxology"
 
 ### GREETINGS
 
@@ -750,6 +752,8 @@ May I reach heaven’s joys, O bright heaven’s Sun!
 Heart of my own heart, whatever befall,
 Still be my Vision, O Ruler of all.
 
+<< Irish hymn, "Be Thou My Vision"
+
 ## Feasting in Hope
 
 **Looking Forward to the Life to Come**
@@ -857,6 +861,8 @@ When we’ve been there ten thousand years,
 Bright shining as the sun,
 We’ve no less days to sing God’s praise
 Than when we’ve first begun.
+
+<< John Newton, "Amazing Grace"
 
 ## A Last Word
 
