@@ -215,67 +215,51 @@ All food is for the production and sustaining of life. The tree of life indicate
 
 ### POETICAL VERSE
 
-#### Manna Must Be My Meat
+#### Eat, Eat Me, Soul
 
-Count me not lickerish if my soul do pine
-  And long for angels’ bread of heaven’s wheat,
-Ground in thy querns, searced in the law’s lawn fine,
-  And baked in heaven’s bakehouse for our meat.
-  Is’t die of famine, Lord? My stomach’s weak.
-  And if I live, manna must be my meat.
+I kenning through astronomy divine
+  The world’s bright battlement, wherein I spy
+A golden path my pencil cannot line
+  From that bright throne unto my threshold lie.
+  And while my puzzled thoughts about it pore
+  I find the Bread of Life in’t at my door.
 
-I’m sick; my sickness is mortality
-  And sin, both complicate (the worst of all).
-No cure is found under the crystal sky
-  Save manna, that from heaven down doth fall.
-  My queasy stomach this alone doth crave.
-  Nought but a bit of manna can me save.
+When that this bird of paradise put in
+  This wicker cage (my corpse) to tweedle praise
+Had pecked the fruit forbid: and so did fling
+  Away its food: and lost its golden days;
+  It fell into celestial famine sore:
+  And never could attain a morsel more.
 
-This bread came down from heaven in a dew
-  In which it bedded was, until the sun
-Removed its cover lid: and did it shew
-  Dished daily food, while forty years do run.
-  For Israel’s camp to feast upon their fill
-  Thy emblem, Lord, in print by perfect skill.
+Alas! alas! Poor bird, what wilt thou do?
+  This creature’s field no food for souls e’er gave.
+And if thou knock at angels’ doors they show
+  An empty barrel: they no soul bread have.
+  Alas! Poor bird, the world’s white loaf is done,
+  And cannot yield thee here the smallest crumb.
 
-Thou in thy word as in a bed of dews
-  Like manna on thy camp dost fall and light
-Hid manna, till the sunshine bright removes
-  The rug, and doth display its beauty bright
-  Like pearly bdellium white and clear to set
-  The sight, and appetite the same to get.
+In this sad state, God’s tender bowels run
+  Out streams of grace: and he to end all strife
+The purest wheat in heaven, his dear, dear Son
+  Grinds, and kneads up into this Bread of Life.
+  Which Bread of Life from heaven down came and stands
+  Dished on thy table up by angels’ hands.
 
-This is a shining glass, wherein thy face,
-  My Lord, as Bread of Life, is clearly seen.
-The Bread of Life, and life of lively grace,
-  Of such as live upon’t do flourish green.
-  That makes their lives that on it live ascend
-  In heavenly rays to heaven that have none end.
+Did God mould up this bread in heaven, and bake,
+  Which from his table came, and to thine goeth?
+Doth he bespeak thee thus: This soul bread take,
+  Come eat thy fill of this thy God’s white loaf?
+  It’s food too fine for angels, yet come, take
+  And eat thy fill. It’s heaven’s sugar cake.
 
-Refresh my sight, Lord, with thy manna’s eye.
-  Delight my taste with this sweet honeyed cake.
-Enrich my stomach with this cake bread high.
-  And with this angels’ bread me recreate.
-  Lord, make my soul thy manna’s golden pot
-  Within thine ark: and never more forgot.
+What grace is this knead in this loaf? This thing
+  Souls are but petty things it to admire.
+Ye angels, help: this fill would to the brim
+  Heav’n’s whelmed-down crystal meal bowl, yea and higher.
+  This Bread of Life dropped in thy mouth, doth cry:
+  Eat, eat me, soul, and thou shalt never die.
 
-Here’s food for ev’ry day, and th’ seventh too:
-  (Though’t never fell upon the seventh day
-But on the first, and ev’ry weekday new)
-  And now is on the camp shower’d ev’ry way.
-  Yet where it is not rightly used it turns
-  To nauseous scent, and doth occasion worms.
-
-Its first day’s mess dished up in heavenly dew.
-  Lord, feed me always with’t: it will enable
-Me much to live up to thy praise anew.
-  Angels’ delight, attending on this table.
-  If on this angel fare I’m fed, I shall
-  Sing forth thy glory with bright angels all.
-
-<< Edward Taylor, “Living Bread, That Came Down from Heaven”
-
-
+<< Edward Taylor, “I Am the Living Bread”
 
 ### CONFESSIONAL INSTRUCTION
 
