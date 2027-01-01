@@ -2862,13 +2862,13 @@ In Jesus’ kingdom live.
 
 ### CONFESSIONAL INSTRUCTION
 
-#### Bless Thine Heritage
+#### Bless Your Heritage
 
-We praise Thee, O God, we knowledge Thee to be the Lord. All the earth doth worship Thee, the Father everlasting. To Thee all Angels cry aloud, the heavens and all the powers therein. To Thee Cherubim and Seraphim continually do cry, Holy, holy, holy, Lord God of Sabaoth. Heaven and earth are replenished with the majesty of Thy glory. The glorious company of the Apostles praise Thee. The goodly fellowship of the Prophets praise Thee. The noble army of Martyrs praise Thee. 
+We praise You, O God, we acknowledge You to be the Lord. All the earth worships You, the Father everlasting. To You all Angels cry aloud, the heavens and all the powers therein. To You Cherubim and Seraphim continually cry, Holy, holy, holy, Lord God of Sabaoth. Heaven and earth are replenished with the majesty of Your glory. The glorious company of the Apostles praise You. The goodly fellowship of the Prophets praise You. The noble army of Martyrs praise You. 
 
-The holy church throughout all the world doth knowledge Thee: The Father of an infinite majesty; Thy honourable, true, and only Son; The Holy Ghost also being the Comforter. Thou art the King of Glory, O Christ. Thou art the everlasting Son of the Father. When Thou tookest upon Thee to deliver man, Thou didst not abhor the virgin’s womb. When Thou hadst overcomed the sharpness of death, Thou didst open the kingdom of heaven to all believers. Thou sittest on the right hand of God, in the glory of the Father. We believe that Thou shalt come to be our judge. 
+The holy church throughout all the world acknowledges You: The Father of an infinite majesty; Your honorable, true, and only Son; The Holy Ghost also being the Comforter. You are the King of Glory, O Christ. You are the everlasting Son of the Father. When You took upon Yourself to deliver man, You did not abhor the virgin’s womb. When You had overcome the sharpness of death, You opened the kingdom of heaven to all believers. You sit on the right hand of God, in the glory of the Father. We believe that You shall come to be our judge. 
 
-We therefore pray Thee, help Thy servants, whom Thou hast redeemed with Thy precious blood. Make them to be numbered with Thy saints, in glory everlasting. O Lord, save Thy people, and bless Thine heritage. Govern them and lift them up for ever. Day by day we magnify Thee, and we worship Thy name ever world without end. Vouchsafe, O Lord, to keep us this day without sin. O Lord, have mercy upon us, have mercy upon us. O Lord, let Thy mercy lighten upon us, as our trust is in Thee. O Lord, in Thee have I trusted, let me never be confounded.
+We therefore pray You, help Your servants, whom You have redeemed with Your precious blood. Make them to be numbered with Your saints, in glory everlasting. O Lord, save Your people, and bless Your heritage. Govern them and lift them up forever. Day by day we magnify You, and we worship Your name ever world without end. Vouchsafe, O Lord, to keep us this day without sin. O Lord, have mercy upon us, have mercy upon us. O Lord, let Your mercy lighten upon us, as our trust is in You. O Lord, in You have I trusted, let me never be confounded.
 
 << _The Book of Common Prayer_ (1549), “Te Deum Laudamus”
 
