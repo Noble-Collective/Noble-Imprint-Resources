@@ -275,6 +275,8 @@ Me much to live up to thy praise anew.
 
 << Edward Taylor, “Living Bread, That Came Down from Heaven”
 
+
+
 ### CONFESSIONAL INSTRUCTION
 
 #### The Bread of Life Which Came Down From Heaven
