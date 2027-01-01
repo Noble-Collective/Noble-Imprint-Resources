@@ -16,7 +16,7 @@
 > To this are draughts to beguile care withal.
 > O thou, who for our sake
 > Didst drink up
-> This bitter cup.
+> This bitter cup!
 
 << Jeremy Taylor, "On Good Friday"
 
