@@ -16,17 +16,7 @@
 > To this are draughts to beguile care withal.
 > O thou, who for our sake
 > Didst drink up
-> This bitter cup,
-> Remember us, we pray,
-> In thy day,
-> When down
-> The struggling throats of wicked men
-> The dregs of thy just fury shall be thrown;
-> O then
-> Let thy unbounded mercy think
-> On us, for whom
-> Thou underwent’st this heavy doom;
-> And give us of the well of life to drink.
+> This bitter cup.
 
 << Jeremy Taylor, "On Good Friday"
 
