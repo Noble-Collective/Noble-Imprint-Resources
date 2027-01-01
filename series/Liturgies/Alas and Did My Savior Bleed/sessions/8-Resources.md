@@ -25,7 +25,7 @@ a blessing spoken over an assembled gathering, usually at the end of a corporate
 
 ### Canticle
 
-a non-Psalm song, hymn, or lyrical rendition in Scripture
+a song, hymn, or lyrical rendition in Scripture, usually outside the Psalms
 
 ### Catechism
 
